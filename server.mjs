@@ -128,6 +128,23 @@ function sendJson(res, status, payload) {
   res.end(JSON.stringify(payload));
 }
 
+/** Parse a single `bytes=a-b` Range header. Returns null (no/ignored range), 'invalid', or { start, end }. */
+function parseRange(header, size) {
+  const match = /^bytes=(\d*)-(\d*)$/.exec(String(header || '').trim());
+  if (!match || (!match[1] && !match[2])) return null;
+  let start;
+  let end;
+  if (match[1]) {
+    start = Number(match[1]);
+    end = match[2] ? Math.min(Number(match[2]), size - 1) : size - 1;
+  } else {
+    start = Math.max(0, size - Number(match[2]));
+    end = size - 1;
+  }
+  if (start > end || start >= size) return 'invalid';
+  return { start, end };
+}
+
 const server = createServer((req, res) => {
   try {
     const url = new URL(req.url, `http://localhost:${PORT}`);
@@ -159,11 +176,24 @@ const server = createServer((req, res) => {
     if (!existsSync(filePath) || !statSync(filePath).isFile()) return sendJson(res, 404, { error: 'not found' });
 
     const ext = extname(filePath).toLowerCase();
-    res.writeHead(200, {
+    const size = statSync(filePath).size;
+    const headers = {
       'content-type': MIME[ext] || 'application/octet-stream',
       'cache-control': ['.html', '.js', '.css', '.json'].includes(ext) ? 'no-cache' : 'public, max-age=60',
       'accept-ranges': 'bytes',
-    });
+    };
+    // Byte ranges: browsers need 206 responses to seek inside audio (pause/resume, scrubbing).
+    const range = parseRange(req.headers.range, size);
+    if (range === 'invalid') {
+      res.writeHead(416, { 'content-range': `bytes */${size}` });
+      return res.end();
+    }
+    if (range) {
+      res.writeHead(206, { ...headers, 'content-range': `bytes ${range.start}-${range.end}/${size}`, 'content-length': range.end - range.start + 1 });
+      if (req.method === 'HEAD') return res.end();
+      return createReadStream(filePath, range).pipe(res);
+    }
+    res.writeHead(200, { ...headers, 'content-length': size });
     if (req.method === 'HEAD') return res.end();
     createReadStream(filePath).pipe(res);
   } catch (error) {
