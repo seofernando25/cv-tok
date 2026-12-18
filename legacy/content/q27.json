@@ -1,0 +1,130 @@
+{
+  "id": 27,
+  "title": "The giant head",
+  "module": "arch",
+  "accent": "violet",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "In VGG-16, which part holds most of the 138 million weights?"
+    },
+    {
+      "key": "see",
+      "narration": "Tiny three by three convs up front, then three colossal dense towers: 4096, 4096, 1000."
+    },
+    {
+      "key": "test",
+      "narration": "VGG skips normalization; max pooling has zero weights; early filters are tiny."
+    },
+    {
+      "key": "why",
+      "narration": "Option D, the fully connected head: flattening into 4096 units holds 102.8 million weights."
+    },
+    {
+      "key": "recap",
+      "narration": "Dense heads hoard parameters. Global average pooling, the GoogLeNet fix, starves them."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "VGG-16 has 138M weights and one giant dense head hogging ~90% of them. no wonder GoogLeNet said no thanks",
+    "hashtags": "#computervision #vgg16 #cnn #architectures #examtok #csi5341",
+    "likes": 24100,
+    "saves": 3800,
+    "shares": 940,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "pooling_pete",
+        "text": "answered B because pooling shrinks the map so it must hold the weights 😭",
+        "likes": 512,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "pooling has zero trainable params — it just takes the max 😅",
+            "likes": 210,
+            "time": "3h"
+          },
+          {
+            "user": "pooling_pete",
+            "text": "zero. ZERO. tattooing it on my hand before the exam",
+            "likes": 64,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "flattened_at_2am",
+        "text": "7×7×512 = 25088 inputs into 4096 units. my calculator filed a complaint",
+        "likes": 388,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "25088 × 4096 = 102.8M in one single layer. the calculator survives, barely",
+            "likes": 95,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "googlenet_stan",
+        "text": "global average pooling walking in like \"i'll take those 102 million weights off your hands\"",
+        "likes": 301,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "mara.codes",
+        "text": "wait so all 13 conv layers together are only ~11% of the params??",
+        "likes": 177,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "yep — 14.7M of the 138M. the dense head is the heavyweight",
+            "likes": 88,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "batchnorm_bandit",
+        "text": "chose A. vanilla VGG-16 has no normalization layers at all. learned that the hard way",
+        "likes": 143,
+        "time": "7h",
+        "replies": []
+      },
+      {
+        "user": "exam_eve_goblin",
+        "text": "this plus the resnet shortcut one = my whole architectures section sorted 🙏",
+        "likes": 96,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the swarm has you covered. good luck out there",
+            "likes": 40,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "tensor_tilly",
+        "text": "the giant head visual is going straight into my notes",
+        "likes": 58,
+        "time": "38m",
+        "replies": [
+          {
+            "user": "study_buddy_ana",
+            "text": "same, the split bar alone is worth the save",
+            "likes": 12,
+            "time": "20m"
+          }
+        ]
+      }
+    ]
+  }
+}

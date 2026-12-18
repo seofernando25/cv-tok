@@ -1,0 +1,47 @@
+{
+  "id": 2,
+  "title": "The Median on Trial",
+  "format": "courtroom",
+  "module": "filtering",
+  "accent": "amber",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "exhibit-b",
+  "cast": {
+    "JUDGE": { "voice": "Gacrux", "style": "Stern, slow, gravelly courtroom judge. Weighty pauses.", "label": "THE JUDGE", "color": "amber" },
+    "PROSECUTOR": { "voice": "Alnilam", "style": "Firm, cutting, confident prosecutor building a case, crisp and deliberate.", "label": "PROSECUTION", "color": "rose" },
+    "DEFENCE": { "voice": "Aoede", "style": "Breezy, persuasive, a little desperate defence lawyer, quick and charming.", "label": "DEFENCE", "color": "sky" }
+  },
+  "beats": [
+    { "key": "gavel", "speaker": "JUDGE", "narration": "Order in the court. The median filter stands accused.", "hold": 0.3 },
+    { "key": "charge", "speaker": "JUDGE", "narration": "The charge: posing as a linear filter, while being nothing of the sort." },
+    { "key": "case", "speaker": "PROSECUTOR", "narration": "Your honor, a linear filter obeys superposition. Filter a sum, and you get the sum of the filters. The median does not." },
+    { "key": "exhibit-a", "speaker": "PROSECUTOR", "narration": "Exhibit A. Window of three. Signal one: one, zero, zero. Median, zero. Signal two: zero, one, zero. Median, zero. Zero plus zero is zero." },
+    { "key": "exhibit-b", "speaker": "PROSECUTOR", "narration": "Now add the signals first. One, one, zero. The median is one. Not zero. One.", "hold": 0.4 },
+    { "key": "objection", "speaker": "DEFENCE", "narration": "Objection! It slides across the image. It's shift-invariant. It even erases salt and pepper noise. Surely that makes my client linear?" },
+    { "key": "overruled", "speaker": "JUDGE", "narration": "Overruled. Sliding is not linearity. Neither is what it removes. Linear means additive, and this one is not.", "hold": 0.3 },
+    { "key": "edges", "speaker": "DEFENCE", "narration": "But your honor, it keeps edges sharp where a blur would smear them!" },
+    { "key": "admirable", "speaker": "JUDGE", "narration": "Admirable. Also irrelevant." },
+    { "key": "verdict", "speaker": "JUDGE", "narration": "The court finds the median filter non-linear. Ranking the values breaks additivity, and no kernel can copy it.", "hold": 0.4 },
+    { "key": "sentence", "speaker": "JUDGE", "narration": "Sort the values, and superposition leaves the room. Court adjourned.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "the median filter vs the law of superposition (guilty)",
+    "hashtags": "#medianfilter #linearity #imageprocessing #computervision #studytok",
+    "likes": 22100,
+    "saves": 6900,
+    "shares": 1480,
+    "sound": "original sound · cv.tok · Gacrux, Alnilam, Aoede",
+    "comments": [
+      { "user": "order_in_the_court", "text": "exhibit A is the only counterexample I needed. 1,0,0 plus 0,1,0 and it falls apart", "likes": 861, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "one counterexample is all it takes to break a universal rule", "likes": 133, "time": "2h" } ] },
+      { "user": "salt_n_pepper", "text": "but it removes impulse noise SO well, how is that not a point for the defence", "likes": 540, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "great at its job, still non-linear. those are different questions", "likes": 91, "time": "4h" } ] },
+      { "user": "linear_larry", "text": "so a median filter can never be written as a convolution kernel?", "likes": 322, "time": "8h",
+        "replies": [ { "user": "cv.tok", "text": "right. convolution is linear and shift-invariant, the median is only shift-invariant", "likes": 70, "time": "7h" } ] },
+      { "user": "gaussian_gabe", "text": "the defence lawyer voice is sending me", "likes": 205, "time": "1d", "replies": [] },
+      { "user": "sorted_sam", "text": "we sort, therefore we are not linear", "likes": 158, "time": "1d", "replies": [] }
+    ]
+  }
+}

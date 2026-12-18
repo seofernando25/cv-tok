@@ -1,0 +1,130 @@
+{
+  "id": 19,
+  "title": "Dense web vs local stamp",
+  "module": "cnn",
+  "accent": "blue",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Fully connected wires everything to everything. Convolution refuses. What prior separates them?"
+    },
+    {
+      "key": "see",
+      "narration": "Dense layer: every input to every output. Convolution: one three by three stamp, reused."
+    },
+    {
+      "key": "test",
+      "narration": "Attention? Transformers. All-to-all? That is dense. Unshared kernels? Locally connected, not conv."
+    },
+    {
+      "key": "why",
+      "narration": "Option D. Sparse local connectivity, shared weights. Zero outside the kernel, tied across positions: translation equivariance."
+    },
+    {
+      "key": "recap",
+      "narration": "Local stamp, shared everywhere. Few parameters, translation equivariance. That is convolution."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "conv = sparse local connectivity + shared weights. the dense web had 24 edges, the stamp has 9 and reuses them everywhere 📌",
+    "hashtags": "#computervision #cnn #deeplearning #examtok #learnontiktok",
+    "likes": 24700,
+    "saves": 3800,
+    "shares": 1100,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "kernelpanic",
+        "text": "the moment the dense web collapsed into one little 3x3 stamp i felt that in my soul",
+        "likes": 518,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "that collapse IS the inductive bias. most weights forced to zero, the rest tied together.",
+            "likes": 94,
+            "time": "2h"
+          },
+          {
+            "user": "gradient_girl",
+            "text": "wait so the stamp sliding around is literally the same 9 numbers?",
+            "likes": 41,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "softmaxxed",
+        "text": "prof said 'conv is just a constrained matrix multiply' and i did not get it until this video",
+        "likes": 287,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly — most entries forced to zero, and the nonzero ones repeat in a pattern. that's the whole trick.",
+            "likes": 63,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "leaf_classifier",
+        "text": "so option B (all-to-all) is literally describing the fully connected layer itself?? trap question",
+        "likes": 196,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "fnord_42",
+            "text": "yea it's asking what distinguishes CONV from FC, so B describes FC not conv",
+            "likes": 55,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "night_before_crew",
+        "text": "watched this at 2am before the exam. the rainbow stamp thing stuck way better than my notes",
+        "likes": 143,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "mira.studies",
+        "text": "translation equivariance finally clicked: shift the input, the output shifts the same way. because the SAME stamp slides across",
+        "likes": 221,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "nailed it. shared weights + local connectivity = equivariance for free.",
+            "likes": 47,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "teapot_404",
+        "text": "option C is locally connected layer, option A is self-attention, option B is the FC layer. D is the only one that's actually conv",
+        "likes": 89,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "pooling_pete",
+        "text": "9 weights vs 225. that parameter count difference is absurd",
+        "likes": 67,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "and that's just one 5x5 map with a 3x3 kernel. scale up to real images and the gap gets ridiculous.",
+            "likes": 28,
+            "time": "2h"
+          }
+        ]
+      }
+    ]
+  }
+}

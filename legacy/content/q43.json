@@ -1,0 +1,109 @@
+{
+  "id": 43,
+  "title": "Two cameras, one row",
+  "module": "geometry",
+  "accent": "emerald",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Two cameras, parallel axes. Why do horizontal epipolar lines save compute?"
+    },
+    {
+      "key": "see",
+      "narration": "The point and both camera centers span a plane, slicing both images on one row."
+    },
+    {
+      "key": "test",
+      "narration": "Curved arcs, vertical bands, polar circles? Calibration is required, and matches stay on one row."
+    },
+    {
+      "key": "why",
+      "narration": "Answer A: same-row scanlines collapse the search from two dimensions to one."
+    },
+    {
+      "key": "recap",
+      "narration": "Rectified stereo: same row, one slide, match found. Epipoles sit at infinity."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "two cameras, one row. rectified stereo turns matching into a 1D slide 📌",
+    "hashtags": "#computervision #stereo #epipolargeometry #examtok #csi5341",
+    "likes": 21500,
+    "saves": 3100,
+    "shares": 880,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "disparity_kid",
+        "text": "wait the match is literally on the SAME row?? my 2am self searched the entire image",
+        "likes": 342,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "same row, one slide. your 2am self could have slept 😌",
+            "likes": 96,
+            "time": "2h"
+          },
+          {
+            "user": "pixel_pusher",
+            "text": "and disparity d = xL - xR hands you depth on a plate",
+            "likes": 41,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "epipole_enjoyer",
+        "text": "epipoles at infinity is such an elegant flex",
+        "likes": 187,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "rectify_rick",
+        "text": "prof said the math isn't needed, then asked why horizontal lines are an advantage. rude",
+        "likes": 264,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "he does love a why question 🌶️",
+            "likes": 58,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "scanline_sam",
+        "text": "the token sliding along one row finally made 1D search click for me",
+        "likes": 153,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "baseline_betty",
+        "text": "baseline b, focal f, depth Z = bf/d. writing it on my hand for the exam",
+        "likes": 98,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "night_owl_nina",
+            "text": "you've got this!!",
+            "likes": 12,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "trap_spotter",
+        "text": "option D tried me with the polar circles. epipoles at infinity means straight lines, not circles",
+        "likes": 76,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

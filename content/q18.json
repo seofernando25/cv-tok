@@ -1,0 +1,134 @@
+{
+  "id": 18,
+  "title": "POV: Too Much Momentum",
+  "format": "pov",
+  "module": "backprop",
+  "accent": "violet",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "peek",
+  "cast": {
+    "NARRATOR": {
+      "voice": "Zephyr",
+      "style": "Bright, second-person, conspiratorial, like whispering a secret to the viewer. Quick and playful.",
+      "label": ""
+    }
+  },
+  "beats": [
+    {
+      "key": "pov",
+      "speaker": "NARRATOR",
+      "narration": "POV: you're a ball with way too much momentum.",
+      "hold": 0.3
+    },
+    {
+      "key": "feel",
+      "speaker": "NARRATOR",
+      "narration": "You feel the slope under you. Steep. So you push downhill, and keep your old speed on top."
+    },
+    {
+      "key": "classic",
+      "speaker": "NARRATOR",
+      "narration": "That's classical momentum. Slope right here, plus your velocity. You can't feel the wall coming."
+    },
+    {
+      "key": "over",
+      "speaker": "NARRATOR",
+      "narration": "Whoosh. Past the bottom. The slope shoves you back, and you overshoot again."
+    },
+    {
+      "key": "peek",
+      "speaker": "NARRATOR",
+      "narration": "So you get sneaky. Before you step, you look ahead. Where will my speed put me?"
+    },
+    {
+      "key": "ahead",
+      "speaker": "NARRATOR",
+      "narration": "That's Nesterov. Measure the slope there, at the lookahead point, and use that to update."
+    },
+    {
+      "key": "brake",
+      "speaker": "NARRATOR",
+      "narration": "From out there, the slope already points back at you. So you brake early, before the bottom, not after."
+    },
+    {
+      "key": "rule",
+      "speaker": "NARRATOR",
+      "narration": "Same velocity. Still first-order, no Hessian. Only one thing changes: where you ask for the slope.",
+      "hold": 0.3
+    },
+    {
+      "key": "lock",
+      "speaker": "NARRATOR",
+      "narration": "Don't ask where you are. Ask where you're about to be.",
+      "hold": 0.4
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "POV: you're Nesterov and you can see the future (one step of it)",
+    "hashtags": "#nesterov #momentum #optimization #deeplearning #pov #studytok",
+    "likes": 21400,
+    "saves": 5200,
+    "shares": 930,
+    "sound": "original sound · cv.tok · Zephyr",
+    "comments": [
+      {
+        "user": "gradient.goblin",
+        "text": "the ball peeking ahead like a cautious driver 😭",
+        "likes": 701,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "hessian.hater",
+        "text": "so Nesterov is second order since it looks ahead?",
+        "likes": 311,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "nope! still first order. it only evaluates the gradient at a different point, no Hessian anywhere",
+            "likes": 402,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "tired_ta",
+        "text": "exam: classical = gradient at current weights, Nesterov = gradient at the lookahead point",
+        "likes": 288,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "epoch_reset",
+        "text": "does it reset velocity every epoch?",
+        "likes": 74,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "no, velocity carries across updates in both methods",
+            "likes": 120,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "adam_apologist",
+        "text": "ok but where's the part where it scales by squared gradients",
+        "likes": 40,
+        "time": "2d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "that's RMSProp and Adam. different video 😌",
+            "likes": 66,
+            "time": "2d"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": 40,
+  "title": "Who sees it all first?",
+  "format": "street-interview",
+  "module": "transformers",
+  "accent": "pink",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "expert-vit",
+  "cast": {
+    "HOST": { "voice": "Zubenelgenubi", "style": "Casual, friendly street interviewer holding a mic, quick and curious, a little amused by the answers.", "label": "" },
+    "P1": { "voice": "Puck", "style": "Unsure passer-by, hesitant, trailing off, lots of ums, rising intonation as if guessing.", "label": "KERNEL · 3×3", "color": "amber" },
+    "P2": { "voice": "Leda", "style": "Very confident college student, fast and certain, slightly smug, tiny pause before the wrong bit.", "label": "PATCH · 16×16", "color": "rose" },
+    "P3": { "voice": "Algenib", "style": "Gruff, gravelly old-timer, grumpy and absolutely sure of himself, short sentences.", "label": "SOFTMAX · AGE UNKNOWN", "color": "teal" },
+    "EXPERT": { "voice": "Rasalgethi", "style": "Calm, informative professor, clear and measured, a hint of warmth.", "label": "THE EXPERT", "color": "sky" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "Quick question. Who sees the whole image first?", "hold": 0.3 },
+    { "key": "ask", "speaker": "HOST", "narration": "A vision transformer, or a C N N? We asked the street." },
+    { "key": "p1", "speaker": "P1", "narration": "Uh... the C N N? Because it's, like, convolving over the whole picture? Every layer sees everything. I think?" },
+    { "key": "p2", "speaker": "P2", "narration": "C N Ns start local, sure. But transformers need way less data. They've got really strong spatial priors." },
+    { "key": "p3", "speaker": "P3", "narration": "Transformers hard-code translation equivariance. Weight sharing. Everybody knows that. Next question." },
+    { "key": "host-turn", "speaker": "HOST", "narration": "Okay. Let's find someone who's actually read the paper." },
+    { "key": "expert-cnn", "speaker": "EXPERT", "narration": "In a C N N, layer one sees a tiny patch. Three by three, maybe five by five. Each layer widens the view a little, so the receptive field grows gradually with depth." },
+    { "key": "expert-vit", "speaker": "EXPERT", "narration": "A vision transformer cuts the image into patches. Self-attention lets every patch look at every other patch, starting in layer one. Global, immediately." },
+    { "key": "expert-price", "speaker": "EXPERT", "narration": "The price is weaker spatial priors. A C N N has locality and weight sharing built in. A ViT has to learn them, so it usually wants more data, or heavy pretraining." },
+    { "key": "lock", "speaker": "HOST", "narration": "Global from layer one. Locality has to be earned." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "we asked strangers about ViT vs CNN receptive fields (it went badly)",
+    "hashtags": "#vit #cnn #transformers #streetinterview #computervision",
+    "likes": 21400,
+    "saves": 4600,
+    "shares": 2210,
+    "sound": "original sound · cv.tok · Zubenelgenubi, Puck, Leda, Algenib, Rasalgethi",
+    "comments": [
+      { "user": "softmax_sage", "text": "SOFTMAX, AGE UNKNOWN is sending me", "likes": 1320, "time": "2h",
+        "replies": [ { "user": "cv.tok", "text": "he was very sure about the equivariance though", "likes": 240, "time": "2h" } ] },
+      { "user": "patch_sixteen", "text": "i was PATCH 16x16 and i stand by 'strong priors' (i do not)", "likes": 877, "time": "4h",
+        "replies": [ { "user": "cv.tok", "text": "classic. it's the CNN that has the strong priors", "likes": 190, "time": "3h" } ] },
+      { "user": "tired_ta", "text": "exam line: ViT attends globally from layer one, CNN grows its receptive field through depth", "likes": 505, "time": "6h", "replies": [] },
+      { "user": "kernel_3x3", "text": "i said CNN sees everything in layer 1. layer 1. i have been humbled", "likes": 311, "time": "1d", "replies": [] },
+      { "user": "attn_is_all", "text": "so a CNN needs depth to see far, and a ViT needs data to behave?", "likes": 262, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "that's a good one-liner for it", "likes": 120, "time": "1d" } ] }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": 44, "title": "Near moves more", "format": "whiteboard", "module": "geometry",
+  "accent": "amber", "mood": "lofi", "captions": "karaoke", "posterBeat": "equation",
+  "cast": {
+    "NARRATOR": { "voice": "Achernar", "style": "Soft, calm, close-mic whisper-teacher, like an ASMR whiteboard lesson. Unhurried, gentle emphasis on the key words.", "label": "", "rate": 1.2 }
+  },
+  "beats": [
+    { "key": "blank-board", "speaker": "NARRATOR", "narration": "Hold a finger close. Blink left, then right. See how it jumps?" },
+    { "key": "rig", "speaker": "NARRATOR", "narration": "Two cameras, a baseline b apart. One point near. One point far." },
+    { "key": "rays", "speaker": "NARRATOR", "narration": "Rays from each camera. The near point's rays spread wide, so its projections land far apart. The far point's rays are almost parallel, so its projections nearly coincide." },
+    { "key": "equation", "speaker": "NARRATOR", "narration": "That gap is the disparity. d equals x left minus x right, which equals b times f over Z." },
+    { "key": "aha", "speaker": "NARRATOR", "narration": "Depth sits in the denominator. Double the distance, and the disparity halves." },
+    { "key": "boxed", "speaker": "NARRATOR", "narration": "Near points shift a lot. Far points barely move. Disparity goes as one over depth.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "near moves more. the whole of stereo on one whiteboard",
+    "hashtags": "#stereo #disparity #depth #computervision #studytok #whiteboard",
+    "likes": 27400, "saves": 9800, "shares": 1920,
+    "sound": "original sound · cv.tok · Achernar",
+    "comments": [
+      { "user": "chalk_and_code", "text": "the finger blink thing is how I finally remembered it", "likes": 1511, "time": "2h",
+        "replies": [ { "user": "cv.tok", "text": "do it with one finger near your nose and one at arm's length. instant stereo lab", "likes": 305, "time": "1h" } ] },
+      { "user": "ztimesd", "text": "Z = bf/d and I will never forget it again", "likes": 872, "time": "4h", "replies": [] },
+      { "user": "disparity_dan", "text": "wait, so far-away stuff has almost zero disparity? that's why stereo is bad at long range", "likes": 640, "time": "7h",
+        "replies": [ { "user": "cv.tok", "text": "exactly. one pixel of error at tiny d is a huge depth error", "likes": 199, "time": "6h" } ] },
+      { "user": "tired_ta", "text": "exam: nearer point = larger disparity. depth and disparity are inversely proportional", "likes": 511, "time": "1d", "replies": [] },
+      { "user": "lofi_lena", "text": "the marker sounds, the soft voice. 10/10 study session", "likes": 428, "time": "1d", "replies": [] }
+    ]
+  }
+}

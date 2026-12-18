@@ -1,0 +1,130 @@
+{
+  "id": 50,
+  "title": "Hard to guess, easy to see",
+  "module": "transformers",
+  "accent": "amber",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Why does MAE mask three quarters of patches, far more than text?"
+    },
+    {
+      "key": "see",
+      "narration": "A photo splits into patches. Most become mask tokens; visible ones enter the encoder."
+    },
+    {
+      "key": "test",
+      "narration": "Decoder crash? Class labels? Fewer bits? None explain the extreme masking rate."
+    },
+    {
+      "key": "why",
+      "narration": "Option D: neighbors correlate strongly, so small gaps interpolate trivially. Mask more for semantics."
+    },
+    {
+      "key": "recap",
+      "narration": "Images are redundant, words are not. Mask most patches so reconstruction learns semantics."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "MAE masks 75% of patches because your neighboring pixels are snitches. words don't snitch. learn the difference ✏️",
+    "hashtags": "#computervision #mae #transformers #selfsupervised #examtok #learningsystems",
+    "likes": 31200,
+    "saves": 4800,
+    "shares": 1500,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "patchwork_pri",
+        "text": "the way 75% masking finally clicked — neighboring pixels literally give away the answer",
+        "likes": 892,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "spatial redundancy is the whole trick. images are basically cheat codes.",
+            "likes": 234,
+            "time": "2h"
+          },
+          {
+            "user": "token_dad",
+            "text": "pixels be snitching to the decoder fr",
+            "likes": 87,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "bert_stan_2026",
+        "text": "wait so BERT masks 15% and MAE masks 75%? that's a massive difference. why tho",
+        "likes": 445,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "words have context but no spatial redundancy. a pixel's neighbor literally tells you what it is.",
+            "likes": 156,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "2am_crammer",
+        "text": "prof said 'think about redundancy' and i thought he meant my sleep schedule",
+        "likes": 567,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "gradient_goblin",
+            "text": "spatial redundancy. not your personal redundancy. we're all running on fumes",
+            "likes": 103,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "mask_token_mike",
+        "text": "the side-by-side of image patch vs missing word is so clear. one missing word = good luck. one missing patch = ask your neighbor",
+        "likes": 338,
+        "time": "3h",
+        "replies": []
+      },
+      {
+        "user": "pixel_vector_pat",
+        "text": "option C really said patches hold FEWER bits than letters. brother have you seen a pixel vector. it's dense",
+        "likes": 289,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "a 16x16 patch is 768 numbers. a letter is one character. do the math.",
+            "likes": 92,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "self_supervised_sam",
+        "text": "MAE predicting pixels not labels. no class labels needed. self-supervision is actually so clean",
+        "likes": 201,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "night_before_crew",
+        "text": "sending this to my study group with the caption 'the pixels are redundant and so is my understanding'",
+        "likes": 378,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "we've all been there. mask 75% of your notes and see what sticks.",
+            "likes": 64,
+            "time": "1h"
+          }
+        ]
+      }
+    ]
+  }
+}

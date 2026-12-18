@@ -1,0 +1,117 @@
+{
+  "id": 34,
+  "title": "Proposals move in-house",
+  "module": "detect",
+  "accent": "rose",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Faster R-CNN made proposals in-house. What replaced the slow external Selective Search step?"
+    },
+    {
+      "key": "see",
+      "narration": "One shared CNN backbone. A tiny network slides across its feature map, scoring anchor boxes."
+    },
+    {
+      "key": "test",
+      "narration": "Haar cascades? Corner pooling? Global pooling? Those belong to other detectors entirely."
+    },
+    {
+      "key": "why",
+      "narration": "Option D: a learned Region Proposal Network with anchors, sharing the backbone's features."
+    },
+    {
+      "key": "recap",
+      "narration": "Proposals move in-house: anchors on shared features, scored by a learned RPN."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "selective search was doing ALL the work from OUTSIDE the network. faster r-cnn said 'not anymore' and brought proposals in-house 🔥",
+    "hashtags": "#computervision #fasterrcnn #objectdetection #examtok #stem",
+    "likes": 22100,
+    "saves": 3400,
+    "shares": 890,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "anchor_baby",
+        "text": "the anchors lighting up one by one?? i felt that in my soul",
+        "likes": 487,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "three shapes, one feature map. that's the whole trick",
+            "likes": 92,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "selective_search_survivor",
+        "text": "remember waiting for selective search to finish? good times. not.",
+        "likes": 356,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "kernelpanic",
+            "text": "2000 proposals and a prayer",
+            "likes": 78,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "haar_cascade_hater",
+        "text": "option A tried to bring viola-jones to a faster r-cnn fight. wrong arena bestie",
+        "likes": 234,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "night_before_crew",
+        "text": "watching this at 2am and finally understanding why shared features matter",
+        "likes": 189,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "one backbone, two heads. compute once, use twice",
+            "likes": 45,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "roi_pooling_enjoyer",
+        "text": "the way the proposals flow into roi pooling so cleanly?? chef's kiss",
+        "likes": 145,
+        "time": "3h",
+        "replies": []
+      },
+      {
+        "user": "mira.studies",
+        "text": "saved. the exam will ask about RPN and i will be READY",
+        "likes": 112,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "cornernet_stan",
+        "text": "option B is literally cornernet tho. why would they put that here",
+        "likes": 98,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "because the exam loves a good distractor",
+            "likes": 67,
+            "time": "1h"
+          }
+        ]
+      }
+    ]
+  }
+}

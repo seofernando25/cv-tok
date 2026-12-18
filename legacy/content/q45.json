@@ -1,0 +1,130 @@
+{
+  "id": 45,
+  "title": "Where stereo goes blind",
+  "module": "geometry",
+  "accent": "emerald",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Why can't we trust stereo depth maps as ground truth for monocular models?"
+    },
+    {
+      "key": "see",
+      "narration": "Patches slide along scanlines. Texture peaks once; blank or shiny regions stay flat."
+    },
+    {
+      "key": "test",
+      "narration": "Rectified views stay perspective. Labels are noisy, not exact. Mirrors go blank, not dense."
+    },
+    {
+      "key": "why",
+      "narration": "Option B: holes on textureless or reflective regions. Missing pixels corrupt the supervision."
+    },
+    {
+      "key": "recap",
+      "narration": "No texture, no match, no depth. Check stereo for holes first."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "stereo depth maps have blind spots — textureless & shiny surfaces = holes. don't trust them blindly as ground truth 👀",
+    "hashtags": "#computervision #stereo #depthmaps #monoculardepth #examtok #csi5341",
+    "likes": 21300,
+    "saves": 3400,
+    "shares": 890,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "disparity_dan",
+        "text": "the flat similarity curve is such a clean way to show 'no unique match'",
+        "likes": 456,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "flat curve = stereo goes blind there. that's the whole video",
+            "likes": 92,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "mono_depth_maxxer",
+        "text": "training monocular depth on raw stereo labels without masking holes:",
+        "likes": 389,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "your loss function is about to file a formal complaint",
+            "likes": 134,
+            "time": "4h"
+          },
+          {
+            "user": "gradient_girl",
+            "text": "the holes were inside the loss all along",
+            "likes": 45,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "epipolar_ella",
+        "text": "wait option D is backwards?? mirrors give MISSING labels not dense ones",
+        "likes": 201,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly — glossy surfaces break patch matching so those pixels drop out entirely",
+            "likes": 67,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "prof_lang_cameo",
+        "text": "as your lecturer I am contractually obligated to say 'nice visual'",
+        "likes": 312,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "tenure-track comment section",
+            "likes": 88,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "kernelpanic",
+        "text": "me: stereo is ground truth. me after this video: stereo is ground truth WITH HOLES",
+        "likes": 267,
+        "time": "3h",
+        "replies": []
+      },
+      {
+        "user": "night_before_crew",
+        "text": "0.75x speed on the scanline slide = free revision before the exam",
+        "likes": 158,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "swiss_cheese_depth",
+        "text": "the depth map looks like swiss cheese and I mean that with love",
+        "likes": 143,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "artisanal ground truth, locally sourced holes",
+            "likes": 51,
+            "time": "1h"
+          }
+        ]
+      }
+    ]
+  }
+}

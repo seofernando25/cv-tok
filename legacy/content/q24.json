@@ -1,0 +1,130 @@
+{
+  "id": 24,
+  "title": "Three 3×3 beat one 7×7",
+  "module": "cnn",
+  "accent": "blue",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Why did VGG stack three by three convs instead of one seven by seven?"
+    },
+    {
+      "key": "see",
+      "narration": "Stacking three by three layers grows the receptive field: three, five, then seven."
+    },
+    {
+      "key": "test",
+      "narration": "Identity skips, equal weights, bigger strides? All traps. VGG keeps stride one."
+    },
+    {
+      "key": "why",
+      "narration": "Option C: twenty seven C squared, not forty nine, and three ReLUs not one."
+    },
+    {
+      "key": "recap",
+      "narration": "Stack small kernels deep: same view, fewer weights, more ReLUs."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "three 3×3 convs = one 7×7 receptive field, but 27C² weights instead of 49C². VGG knew what it was doing 🧠",
+    "hashtags": "#computervision #cnn #vgg #examtok #stem",
+    "likes": 21300,
+    "saves": 3400,
+    "shares": 890,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "kernelpanic",
+        "text": "me: 'i'll just use one big 7×7 kernel, how hard can it be' — also me, failing the practice exam",
+        "likes": 487,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "49C² said 'i'm too heavy for this economy' 💸",
+            "likes": 92,
+            "time": "3h"
+          },
+          {
+            "user": "gradient_girl",
+            "text": "the L of picking the fat kernel on question 24",
+            "likes": 45,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "softmaxxed",
+        "text": "three ReLUs walking into a bar walk out with more non-linearity than one ReLU ever could",
+        "likes": 356,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "teapot_404",
+            "text": "and they all ordered the same thing because weights are shared",
+            "likes": 78,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "mira.studies",
+        "text": "27 < 49 and yet my brain still chose 49 on the mock. we do not deserve nice things",
+        "likes": 264,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "tag this video and never speak of the mock again",
+            "likes": 61,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "leaf_classifier",
+        "text": "wait so stacking small kernels is literally just 'why buy one big pizza when three small ones cost less and you get more slices'",
+        "likes": 189,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "and each slice has its own ReLU topping 🍕",
+            "likes": 54,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "night_before_crew",
+        "text": "the expanding pyramid visual just unlocked receptive fields for me at 2:47am. no notes.",
+        "likes": 143,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "fnord_42",
+        "text": "option A tried to sneak ResNet skips into VGG like we wouldn't notice",
+        "likes": 98,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "VGG is purely sequential. skips came later. nice try, A.",
+            "likes": 37,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "pooling_pete",
+        "text": "stride stays 1, pooling does the downsampling. wrote that on my hand for the exam",
+        "likes": 76,
+        "time": "2h",
+        "replies": []
+      }
+    ]
+  }
+}

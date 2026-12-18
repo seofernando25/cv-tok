@@ -1,0 +1,38 @@
+{
+  "id": 28,
+  "title": "Squeeze, then convolve",
+  "format": "cheat-code",
+  "module": "arch",
+  "accent": "lime",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "proof",
+  "cast": {
+    "HOST": { "voice": "Puck", "style": "Hype gamer announcing a secret cheat code. Fast, energetic, grinning, punches the numbers.", "label": "" }
+  },
+  "beats": [
+    { "key": "unlock", "speaker": "HOST", "narration": "Cheat code unlocked. Squeeze first, then spend.", "hold": 0.3 },
+    { "key": "code", "speaker": "HOST", "narration": "The combo is one by one, then five by five. Before any big filter, press the one by one." },
+    { "key": "boss", "speaker": "HOST", "narration": "Here's the boss. A five by five filter reading a hundred ninety-two channels needs about one hundred twenty million multiplications. Brutal." },
+    { "key": "proof", "speaker": "HOST", "narration": "Now squeeze to sixteen channels first. Two point four million for the squeeze, ten million for the big filter. Twelve million total. Ten times cheaper.", "hold": 0.3 },
+    { "key": "use", "speaker": "HOST", "narration": "Same height and width out, ReLU kept on. That's every Inception branch in GoogLeNet. Wide filter coming? Make the input narrow first." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "the Inception cheat code: 120M → 12M multiplications",
+    "hashtags": "#googlenet #inception #cnn #computervision #cheatcode",
+    "likes": 19700,
+    "saves": 5200,
+    "shares": 990,
+    "sound": "original sound · cv.tok · Puck",
+    "comments": [
+      { "user": "kernel.kween", "text": "the boss HP bar made bottlenecks click instantly", "likes": 702, "time": "3h", "replies": [] },
+      { "user": "rotation_invariant", "text": "so 1x1 convs also make it rotation invariant right?", "likes": 140, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "no. a 1x1 only mixes channels at one pixel. it changes depth, not orientation", "likes": 211, "time": "4h" } ] },
+      { "user": "relu_or_lose", "text": "the ReLU after the 1x1 is what the exam wants you to remember", "likes": 388, "time": "8h", "replies": [] },
+      { "user": "mac_count", "text": "checked: 28*28*32*25*192 = 120,422,400. confirmed", "likes": 276, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "respect. and 784*16*192 plus 784*32*25*16 is 12.4M", "likes": 95, "time": "1d" } ] },
+      { "user": "konami_code_kid", "text": "up up down down 1x1 5x5", "likes": 502, "time": "2d", "replies": [] }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": 39,
+  "title": "Encode once, prompt fast",
+  "module": "detect",
+  "accent": "rose",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "You click one photo ten times. Why doesn't SAM re-run its heavy encoder?"
+    },
+    {
+      "key": "see",
+      "narration": "Heavy encoder runs once, caching the embedding. A nimble decoder fuses prompts with it."
+    },
+    {
+      "key": "test",
+      "narration": "Spatial maps stay inside the decoder; re-encoding every click kills latency."
+    },
+    {
+      "key": "why",
+      "narration": "Answer B: encode once, then decode each prompt quickly against the cached embedding."
+    },
+    {
+      "key": "recap",
+      "narration": "Encode once, prompt fast. Heavy embedding cached; light decoder does the rest."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "encode once, prompt fast ⚡ why SAM never re-runs the heavy ViT on every click",
+    "hashtags": "#computervision #segmentation #sam #examtok #csi5341",
+    "likes": 24600,
+    "saves": 3100,
+    "shares": 880,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "masked_mara",
+        "text": "clicked 47 points on my cat photo and sam still said 'cat' 😭",
+        "likes": 512,
+        "time": "4h",
+        "replies": [
+          { "user": "cv.gauntlet", "text": "the cat has been segmented. justice for dogs.", "likes": 96, "time": "3h" },
+          { "user": "pixel_pat", "text": "47 points?? just box the cat", "likes": 41, "time": "3h" }
+        ]
+      },
+      {
+        "user": "vit_h_enjoyer",
+        "text": "the heavy encoder is basically a bouncer who only works one shift",
+        "likes": 287,
+        "time": "5h",
+        "replies": [
+          { "user": "cv.gauntlet", "text": "one shift, then it is on break forever. cached.", "likes": 64, "time": "4h" }
+        ]
+      },
+      {
+        "user": "confused_cart",
+        "text": "wait so the embedding is like a summary of the image that the decoder keeps reusing?",
+        "likes": 173,
+        "time": "2h",
+        "replies": [
+          { "user": "cv.gauntlet", "text": "exactly — compute the summary once, ask it a hundred questions.", "likes": 58, "time": "2h" }
+        ]
+      },
+      {
+        "user": "late_night_lab",
+        "text": "encode once prompt fast is my gym motto now",
+        "likes": 229,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "prof_lang_cameo",
+        "text": "this is why SAM feels instant in the demo 🧪",
+        "likes": 148,
+        "time": "7h",
+        "replies": [
+          { "user": "softmax_sam", "text": "lecturer in the comments!!", "likes": 33, "time": "6h" }
+        ]
+      },
+      {
+        "user": "box_prompt_betty",
+        "text": "me re-running the whole model per click in my head during the exam",
+        "likes": 301,
+        "time": "1h",
+        "replies": [
+          { "user": "cv.gauntlet", "text": "we have all been there. the cached embedding believes in you.", "likes": 47, "time": "1h" }
+        ]
+      },
+      {
+        "user": "iou_and_about_it",
+        "text": "option D was such a trap, my finger hovered over it",
+        "likes": 88,
+        "time": "3h",
+        "replies": []
+      }
+    ]
+  }
+}

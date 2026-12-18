@@ -1,0 +1,123 @@
+{
+  "id": 48,
+  "title": "Attention replaces the cube",
+  "module": "geometry",
+  "accent": "emerald",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Classical stereo builds a giant cost cube. STTR says: attention instead. Why?"
+    },
+    {
+      "key": "see",
+      "narration": "Each epipolar scanline becomes a token chain. Cross-attention matches left to right, dynamically."
+    },
+    {
+      "key": "test",
+      "narration": "Bigger cubes? Diffusion textures? Bundle adjustment? All miss the real reason."
+    },
+    {
+      "key": "why",
+      "narration": "Option D: attention matches tokens dynamically, dropping fixed disparity windows and the heavy cube."
+    },
+    {
+      "key": "recap",
+      "narration": "No cube, no cap. Attention matches anywhere along the line."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "STTR said 'what if the cost volume was just... attention' and honestly? fair. 📦➡️⚡ #stereo #transformers",
+    "hashtags": "#computervision #stereo #transformers #examtok #csi5341",
+    "likes": 15200,
+    "saves": 1870,
+    "shares": 534,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "disparity_drifter",
+        "text": "the cube dissolving into light lines?? that's the entire STTR paper in one transition 😭",
+        "likes": 342,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "heavy tensor → lightweight tokens. that's the whole vibe ✨",
+            "likes": 89,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "prof_lang_stan",
+        "text": "when the prof says 'why use the transformer to replace the cost volume' and you wrote 'because transformers are cool'",
+        "likes": 287,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "close but no. it's memory + the hard-coded max disparity range 💀",
+            "likes": 134,
+            "time": "4h"
+          },
+          {
+            "user": "disparity_drifter",
+            "text": "i wrote the same thing fr",
+            "likes": 42,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "epipolar_enjoyer",
+        "text": "wait so cross-attention is just matching tokens without a slider limiting the search??",
+        "likes": 156,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "basically yes — dynamic matching along the epipolar line, no fixed [0, D_max] window",
+            "likes": 73,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "gpu_poor",
+        "text": "the max disparity slider being locked at 192 is so real. my GPU felt that in its VRAM",
+        "likes": 201,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "study_group_survivor",
+        "text": "me explaining STTR to my study group: 'it's attention but for stereo' · them: 'that's not an explanation' · me: 'watch the tiktok'",
+        "likes": 98,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the tiktok is the explanation 🫡",
+            "likes": 31,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "night_before_crew",
+        "text": "saving all 50 before the stereo section of the exam 😭 this one's going in the favorites",
+        "likes": 67,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "cost_volume_victim",
+        "text": "3D/4D cost volume = H × W × D × channels of pure suffering. attention said 'hold my beam'",
+        "likes": 178,
+        "time": "7h",
+        "replies": []
+      }
+    ]
+  }
+}

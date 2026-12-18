@@ -1,0 +1,43 @@
+{
+  "id": 47,
+  "title": "Depth can't see movers",
+  "format": "kinetic-type",
+  "module": "geometry",
+  "accent": "emerald",
+  "mood": "hype",
+  "captions": "off",
+  "posterBeat": "mover",
+  "cast": {
+    "NARRATOR": { "voice": "Alnilam", "style": "Firm, rhythmic spoken-word cadence. Punchy phrases, hard stops between sentences, building intensity.", "label": "" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "NARRATOR", "narration": "Depth gives you flow for free. Until something moves.", "hold": 0.3 },
+    { "key": "unproject", "speaker": "NARRATOR", "narration": "One photo. MoGe predicts a depth for every pixel, plus the camera's focal length." },
+    { "key": "reproject", "speaker": "NARRATOR", "narration": "Lift every pixel into three D. Move the camera by a known amount. Project it back down." },
+    { "key": "flow", "speaker": "NARRATOR", "narration": "How far each pixel jumped is its optical flow. No flow network. No labels." },
+    { "key": "static", "speaker": "NARRATOR", "narration": "On walls, roads and buildings, it's exact. The world holds still. Only the camera moves." },
+    { "key": "mover", "speaker": "NARRATOR", "narration": "Now a pedestrian walks sideways, and the camera doesn't move at all." },
+    { "key": "fail", "speaker": "NARRATOR", "narration": "Predicted flow: zero. Real flow: one whole person's worth. The math never knew he moved.", "hold": 0.3 },
+    { "key": "why", "speaker": "NARRATOR", "narration": "Reprojection explains the camera's motion, and nothing else. Independent movers are invisible to it." },
+    { "key": "not", "speaker": "NARRATOR", "narration": "It isn't a focal length problem. It isn't a stereo rig problem. MoGe is monocular, and it's fine." },
+    { "key": "lock", "speaker": "NARRATOR", "narration": "Depth explains the camera. It can't explain the walker.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "free optical flow, with one tiny catch",
+    "hashtags": "#opticalflow #moge #depth #computervision #studytok",
+    "likes": 18400,
+    "saves": 4100,
+    "shares": 880,
+    "sound": "original sound · cv.tok · Alnilam",
+    "comments": [
+      { "user": "flow.state", "text": "the WALKS sliding off screen while the number says ZERO is so good", "likes": 640, "time": "4h",
+        "replies": [ { "user": "cv.tok", "text": "zero is what the math predicts. the person disagrees", "likes": 112, "time": "3h" } ] },
+      { "user": "raft_or_bust", "text": "so do I just feed this into RAFT for the movers?", "likes": 301, "time": "6h",
+        "replies": [ { "user": "cv.tok", "text": "that's the usual fix: learned flow handles movers, or you mask them out", "likes": 90, "time": "5h" } ] },
+      { "user": "pinhole_pat", "text": "wait so a spinning fan in a static room breaks it too?", "likes": 215, "time": "9h", "replies": [] },
+      { "user": "tired_ta", "text": "reminder: you also need the camera pose to be known. depth alone is not enough", "likes": 188, "time": "1d", "replies": [] },
+      { "user": "monocular_mike", "text": "no stereo rig needed is the underrated part", "likes": 97, "time": "1d", "replies": [] }
+    ]
+  }
+}

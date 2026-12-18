@@ -1,0 +1,137 @@
+{
+  "id": 40,
+  "title": "Global from layer one",
+  "module": "transformers",
+  "accent": "amber",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "ViT or CNN — which one sees the whole image from layer one?"
+    },
+    {
+      "key": "see",
+      "narration": "One patch attends to every patch instantly. A conv sees only its neighbors."
+    },
+    {
+      "key": "test",
+      "narration": "Less data? Global conv? Hard-coded equivariance? All backwards — check the receptive field."
+    },
+    {
+      "key": "why",
+      "narration": "Option A. Attention mixes globally at once; convolution grows its view layer by layer."
+    },
+    {
+      "key": "recap",
+      "narration": "Transformers go global day one. CNNs earn their view layer by layer."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "vit said 'i already know everyone' on layer one. cnn said 'let me meet the neighbors first' ☕",
+    "hashtags": "#computervision #vit #cnn #transformers #csi5341 #examtok",
+    "likes": 28700,
+    "saves": 4200,
+    "shares": 1100,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "receptive_rita",
+        "text": "cnn be out here expanding its social circle one layer at a time like it's making friends at a new school",
+        "likes": 542,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "3×3 squad in layer one, 5×5 by layer two, whole cafeteria by layer three",
+            "likes": 128,
+            "time": "2h"
+          },
+          {
+            "user": "patch_paul",
+            "text": "meanwhile vit already has everyone's number and is in the group chat",
+            "likes": 87,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "option_b_betty",
+        "text": "i picked B because 'less data' sounded nice and now i'm sitting with my choices",
+        "likes": 389,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "weaker spatial priors = needs MORE data or strong pretraining. the trap got you",
+            "likes": 94,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "2am_attention",
+        "text": "watched this at 2am and the arcs going everywhere finally made self-attention click. global from layer one?? no way",
+        "likes": 311,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "night_owl_nina",
+            "text": "2am club rise up",
+            "likes": 52,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "kernel_kam",
+        "text": "my 3×3 kernel has trust issues. it only talks to its immediate neighbors and even then it shares weights with everyone",
+        "likes": 267,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "weight sharing = translation equivariance. the kernel is committed to the bit",
+            "likes": 71,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "dr.patel.cameo",
+        "text": "compare the effective receptive field of layer 1. that is the whole question. see me if you missed it",
+        "likes": 198,
+        "time": "7h",
+        "replies": []
+      },
+      {
+        "user": "softmax_szn",
+        "text": "vit: no spatial prior, needs all the data. cnn: strong local prior, data efficient. the trade-off is the whole exam ngl",
+        "likes": 156,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "grad_student_greg",
+            "text": "and then the prof asks it as a 2-mark question like it's nothing",
+            "likes": 43,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "mira.studies",
+        "text": "saving this before the gauntlet. 'global day one vs gradual growth' is going on my formula sheet",
+        "likes": 92,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "50/50 incoming. receptive fields checked, priorities straight",
+            "likes": 24,
+            "time": "1h"
+          }
+        ]
+      }
+    ]
+  }
+}

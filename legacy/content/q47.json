@@ -1,0 +1,103 @@
+{
+  "id": 47,
+  "title": "Depth can't see movers",
+  "module": "geometry",
+  "accent": "emerald",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "MoGe depth plus camera motion gives free flow. What breaks?"
+    },
+    {
+      "key": "see",
+      "narration": "One image becomes a point cloud. Move the camera, reproject, static points match."
+    },
+    {
+      "key": "test",
+      "narration": "Static scenes work fine. MoGe predicts focal length. No stereo rig needed."
+    },
+    {
+      "key": "why",
+      "narration": "Option B: it assumes a static scene. A walking pedestrian breaks it."
+    },
+    {
+      "key": "recap",
+      "narration": "Camera motion only? Flow works. Anything moves alone? Depth is blind."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "MoGe depth + known camera motion = free optical flow... until something moves on its own",
+    "hashtags": "#computervision #opticalflow #moge #examtok #stem #learnontiktok",
+    "likes": 24700,
+    "saves": 3100,
+    "shares": 890,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "flow_state_andy",
+        "text": "the pedestrian walking sideways while the camera stands still is such a clean test case",
+        "likes": 342,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly — ego-motion only. independent movers break it every time",
+            "likes": 89,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "depth_first_search",
+        "text": "so reprojection flow is basically 'pretend the world is a statue' energy",
+        "likes": 256,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "moge_stan",
+        "text": "MoGe predicting focal length from ONE image still blows my mind",
+        "likes": 189,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "geometry_goblin",
+            "text": "monocular depth + focal = full 3D lift. wild.",
+            "likes": 34,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "exam_goblin",
+        "text": "prof: 'consider a pedestrian' me: 'why is this personal'",
+        "likes": 421,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "static_scene_sam",
+        "text": "the static scene assumption is doing ALL the heavy lifting here",
+        "likes": 167,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "one assumption, one failure mode. that's the whole question.",
+            "likes": 52,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "night_before_crew",
+        "text": "rewatched this 3x. the residual spike visual is unreal",
+        "likes": 98,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

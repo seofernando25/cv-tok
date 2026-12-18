@@ -1,0 +1,35 @@
+{
+  "id": 46, "title": "Don't punish the invisible", "format": "x-ray", "module": "geometry",
+  "accent": "sky", "mood": "tense", "captions": "karaoke", "posterBeat": "hidden",
+  "cast": {
+    "TECH": { "voice": "Erinome", "style": "Clear, clinical radiologist reading a scan. Calm and precise, slightly clipped, a hint of concern when the anomaly appears.", "label": "RADIOLOGY", "rate": 1.1 }
+  },
+  "beats": [
+    { "key": "exterior", "speaker": "TECH", "narration": "Scanner on. There's something hiding in this video.", "hold": 0.3 },
+    { "key": "frames", "speaker": "TECH", "narration": "Two frames. I zero, then I one. A car drives across the street, and the flow network has to say where every pixel went." },
+    { "key": "warp", "speaker": "TECH", "narration": "First, the photometric loss. Use the forward flow to warp I one back toward I zero. If the flow is right, the warp matches I zero, and the difference is near nothing." },
+    { "key": "background", "speaker": "TECH", "narration": "The static background lines up perfectly. Dark. Quiet. Almost zero error." },
+    { "key": "hidden", "speaker": "TECH", "narration": "But look closer. The mailbox is visible in I zero. In I one, the car has slid in front of it. Nothing in that frame can match it." },
+    { "key": "false-alarm", "speaker": "TECH", "narration": "Warp anyway, and the loss lights up. Big error. But the flow isn't wrong. That pixel simply has no right answer." },
+    { "key": "finding", "speaker": "TECH", "narration": "Diagnosis. Occlusion. A pixel hidden in the other frame has no valid match.", "hold": 0.3 },
+    { "key": "mask", "speaker": "TECH", "narration": "Treatment. An occlusion mask. Drop those pixels from the photometric loss, so the network is never punished for the invisible." },
+    { "key": "lock", "speaker": "TECH", "narration": "Don't punish the invisible.", "hold": 0.7 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "scanned an optical flow loss. found an occlusion. masked it. patient is fine",
+    "hashtags": "#opticalflow #occlusion #photometricloss #computervision #studytok",
+    "likes": 18900, "saves": 6100, "shares": 940,
+    "sound": "original sound · cv.tok · Erinome",
+    "comments": [
+      { "user": "mailbox_truther", "text": "the mailbox did nothing wrong and got a huge loss. justice for the mailbox", "likes": 1330, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "mailbox is being treated. mask applied", "likes": 288, "time": "2h" } ] },
+      { "user": "warp_factor", "text": "so is the warp forward flow on I1 back to I0? I always flip that", "likes": 590, "time": "6h",
+        "replies": [ { "user": "cv.tok", "text": "yes: sample I1 at p plus the flow, compare with I0 at p. visible pixels should match", "likes": 177, "time": "5h" } ] },
+      { "user": "tired_ta", "text": "exam: occluded pixels have no match in the other image, so mask them out of the photometric loss", "likes": 702, "time": "1d", "replies": [] },
+      { "user": "flowfan", "text": "does the mask come from a forward-backward consistency check?", "likes": 244, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "that's one common way to estimate it, yes", "likes": 93, "time": "1d" } ] },
+      { "user": "xray_vision", "text": "cyan scan beam + soft voice = I am calm and also scared", "likes": 366, "time": "2d", "replies": [] }
+    ]
+  }
+}

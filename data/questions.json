@@ -1,0 +1,1602 @@
+[
+  {
+    "id": 1,
+    "question": "Which property defines a classical point-processing operation such as gamma correction or intensity thresholding?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Each output uses a local patch of neighbors",
+        "correct": false,
+        "why": "Describes neighborhood operations like blurring or edge filters rather than point processing."
+      },
+      {
+        "letter": "B",
+        "text": "Each output mixes global Fourier coefficients",
+        "correct": false,
+        "why": "Refers to frequency-domain filtering, which draws on the whole spatial image at once."
+      },
+      {
+        "letter": "C",
+        "text": "Each output ranks pixels inside a sliding window",
+        "correct": false,
+        "why": "Describes order-statistic neighborhood filters such as median or min/max filtering."
+      },
+      {
+        "letter": "D",
+        "text": "Each output depends only on its own input pixel",
+        "correct": true,
+        "why": "Point processing applies a mapping s = T(r) independently to every individual pixel intensity."
+      }
+    ],
+    "answer": "D",
+    "hint": "Think about the formula s = T(r) and how many pixels go into computing s."
+  },
+  {
+    "id": 2,
+    "question": "Why is the median filter classified as a non-linear spatial filter?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sorting and picking the median breaks additivity",
+        "correct": true,
+        "why": "Order-statistic ranking does not obey F(ax1 + bx2) = aF(x1) + bF(x2)."
+      },
+      {
+        "letter": "B",
+        "text": "It shifts image borders by half a window step",
+        "correct": false,
+        "why": "Sub-pixel shifts or border offsets do not determine whether a filter obeys linearity."
+      },
+      {
+        "letter": "C",
+        "text": "It assigns unequal weights to corner pixels",
+        "correct": false,
+        "why": "Unequal fixed weights still form a linear weighted sum that satisfies superposition."
+      },
+      {
+        "letter": "D",
+        "text": "It removes high frequencies in Fourier space",
+        "correct": false,
+        "why": "Ideal low-pass frequency cutoffs are linear shift-invariant operations."
+      }
+    ],
+    "answer": "A",
+    "hint": "Check whether the median of a summed pair of signals equals the sum of their medians."
+  },
+  {
+    "id": 3,
+    "question": "What distinguishes formal mathematical 2D convolution from cross-correlation?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Formal convolution pads borders with reflections",
+        "correct": false,
+        "why": "Boundary padding choices are independent of whether the kernel is flipped."
+      },
+      {
+        "letter": "B",
+        "text": "Cross-correlation runs two separate 1D passes",
+        "correct": false,
+        "why": "Running two 1D passes describes separable filters rather than cross-correlation."
+      },
+      {
+        "letter": "C",
+        "text": "Formal convolution flips the kernel on both axes",
+        "correct": true,
+        "why": "Flipping horizontally and vertically gives formal convolution commutativity and associativity."
+      },
+      {
+        "letter": "D",
+        "text": "Cross-correlation divides patches by patch norm",
+        "correct": false,
+        "why": "Dividing by intensity norm specifically defines normalized cross-correlation (NCC)."
+      }
+    ],
+    "answer": "C",
+    "hint": "Look at the sign inside the index offsets of the formal convolution sum."
+  },
+  {
+    "id": 4,
+    "question": "Suppose three small linear kernels are formally convolved sequentially with a large image. Why does associativity speed this up?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Associativity removes intermediate weights",
+        "correct": false,
+        "why": "Fusing linear filters merges coefficients into a slightly larger kernel rather than dropping weights."
+      },
+      {
+        "letter": "B",
+        "text": "Combined kernels turn symmetric automatically",
+        "correct": false,
+        "why": "Convolving arbitrary asymmetric kernels does not force symmetry."
+      },
+      {
+        "letter": "C",
+        "text": "Small kernels can be fused before touching the image",
+        "correct": true,
+        "why": "Because (I * F1) * F2 * F3 = I * (F1 * F2 * F3), combining tiny filters first avoids repeated full-image passes."
+      },
+      {
+        "letter": "D",
+        "text": "Combined kernels skip all border handling",
+        "correct": false,
+        "why": "A fused larger kernel still needs appropriate boundary handling at image edges."
+      }
+    ],
+    "answer": "C",
+    "hint": "Compare filtering a huge image three times against combining the filters first."
+  },
+  {
+    "id": 5,
+    "question": "Why is Normalized Cross-Correlation (NCC) often preferred over Sum of Squared Differences (SSD) in template matching?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "NCC keeps exact raw pixel intensity errors",
+        "correct": false,
+        "why": "SSD measures raw squared differences; NCC normalizes intensities to a similarity score."
+      },
+      {
+        "letter": "B",
+        "text": "NCC stays invariant to global brightness scaling",
+        "correct": true,
+        "why": "Normalization makes NCC resemble cosine similarity, protecting against uniform lighting shifts."
+      },
+      {
+        "letter": "C",
+        "text": "NCC avoids padding issues at image corners",
+        "correct": false,
+        "why": "Valid search placement is identical for both metrics unless padding rules change."
+      },
+      {
+        "letter": "D",
+        "text": "NCC handles arbitrary 90-degree rotations",
+        "correct": false,
+        "why": "Standard NCC is not rotation-invariant without testing rotated templates."
+      }
+    ],
+    "answer": "B",
+    "hint": "Consider what happens to each metric if every pixel in the scene doubles in brightness."
+  },
+  {
+    "id": 6,
+    "question": "In Assignment 1, a linear binary classifier achieved high closed-world accuracy yet flagged most unseen leaf species as positive. What caused this collapse?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Linear boundaries collapse to zero far out",
+        "correct": false,
+        "why": "Linear decision margins grow linearly in magnitude away from the hyperplane rather than collapsing."
+      },
+      {
+        "letter": "B",
+        "text": "Open positive half-spaces catch unseen inputs",
+        "correct": true,
+        "why": "A linear hyperplane w^T x + b = 0 assumes a closed world and leaves unbounded regions mapped to positive."
+      },
+      {
+        "letter": "C",
+        "text": "Cross-entropy updates halt on new leaf textures",
+        "correct": false,
+        "why": "The collapse occurred at test time when weights were fixed, not from training updates."
+      },
+      {
+        "letter": "D",
+        "text": "Binary classifiers reject all out-of-distribution data",
+        "correct": false,
+        "why": "Out-of-distribution samples were falsely accepted as positive rather than rejected."
+      }
+    ],
+    "answer": "B",
+    "hint": "Picture what a single straight line divides an entire 2D plane into."
+  },
+  {
+    "id": 7,
+    "question": "How do discriminative and generative models differ in the probability distributions they learn?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Discriminative fits P(y|x); generative fits P(x,y)",
+        "correct": true,
+        "why": "Discriminative models learn posterior boundaries directly while generative models model the joint or data likelihood."
+      },
+      {
+        "letter": "B",
+        "text": "Discriminative models maximize latent variance",
+        "correct": false,
+        "why": "Maximizing projected variance describes PCA rather than general discriminative classifiers."
+      },
+      {
+        "letter": "C",
+        "text": "Generative models emit only discrete class IDs",
+        "correct": false,
+        "why": "Generative models estimate continuous or discrete data distributions and can sample new inputs."
+      },
+      {
+        "letter": "D",
+        "text": "Generative models never accept labeled datasets",
+        "correct": false,
+        "why": "Class-conditional generative models routinely use labels to learn P(x|y) and P(y)."
+      }
+    ],
+    "answer": "A",
+    "hint": "Contrast modeling the boundary between labels against modeling how the data itself is distributed."
+  },
+  {
+    "id": 8,
+    "question": "If you lower the positive probability threshold of a trained binary classifier, how do Recall and Precision generally shift?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Recall drops while precision usually increases",
+        "correct": false,
+        "why": "This happens when raising the threshold, which makes positive predictions stricter."
+      },
+      {
+        "letter": "B",
+        "text": "Both recall and precision drop together sharply",
+        "correct": false,
+        "why": "Lowering the threshold cannot create additional false negatives, so recall cannot decrease."
+      },
+      {
+        "letter": "C",
+        "text": "True positive rate stays fixed at every cutoff",
+        "correct": false,
+        "why": "True positive rate equals recall, which responds directly to threshold adjustments."
+      },
+      {
+        "letter": "D",
+        "text": "Recall rises or holds; precision usually falls",
+        "correct": true,
+        "why": "More samples are labeled positive, capturing true positives at least as often while typically adding false positives."
+      }
+    ],
+    "answer": "D",
+    "hint": "Ask what happens to true positives and false positives when the bar for predicting positive is easier to clear."
+  },
+  {
+    "id": 9,
+    "question": "Why is Intersection over Union (IoU) generally preferred over raw pixel accuracy when evaluating imbalanced semantic segmentation?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "IoU omits false positives from its denominator",
+        "correct": false,
+        "why": "IoU = TP / (TP + FP + FN), so false positives explicitly reduce the score."
+      },
+      {
+        "letter": "B",
+        "text": "Background pixels inflate raw accuracy scores",
+        "correct": true,
+        "why": "Predicting background everywhere can yield high accuracy while IoU for the foreground class collapses toward zero."
+      },
+      {
+        "letter": "C",
+        "text": "Pixel accuracy over-penalizes tiny edge shifts",
+        "correct": false,
+        "why": "Small minority foreground regions contribute very little to overall pixel accuracy."
+      },
+      {
+        "letter": "D",
+        "text": "Raw pixel accuracy ignores true positive counts",
+        "correct": false,
+        "why": "Pixel accuracy counts true positives and true negatives directly in its numerator."
+      }
+    ],
+    "answer": "B",
+    "hint": "Imagine scoring a detector that predicts 'background' on every pixel of an image containing a small object."
+  },
+  {
+    "id": 10,
+    "question": "Why must Assignment 2 (stoneflies) and Assignment 3 (GTSRB traffic signs) be split by specimen ID or video track ID instead of randomly by image?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Near-duplicates leak identity across splits",
+        "correct": true,
+        "why": "Frames from the same track or specimen share lighting and backgrounds, letting models memorize instances instead of generalizing."
+      },
+      {
+        "letter": "B",
+        "text": "Random splits unbalance validation batch sizes",
+        "correct": false,
+        "why": "Random splitting produces even subset sizes; the hazard is shared instance identity across splits."
+      },
+      {
+        "letter": "C",
+        "text": "Cross-entropy requires grouped mini-batch keys",
+        "correct": false,
+        "why": "Standard cross-entropy acts per sample and does not require specimen or track grouping."
+      },
+      {
+        "letter": "D",
+        "text": "BatchNorm crashes on shuffled video frame orders",
+        "correct": false,
+        "why": "BatchNorm processes each image independently in a mini-batch without requiring temporal ordering."
+      }
+    ],
+    "answer": "A",
+    "hint": "Think about what happens when two almost identical photos of the same bug land in train and test."
+  },
+  {
+    "id": 11,
+    "question": "In Assignment 3's multi-task loss $\\mathcal{L}_{\\text{cls}} + \\lambda \\mathcal{L}_{\\text{box}}$, why is a scaling weight $\\lambda$ needed alongside Smooth L1 box regression?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Cross-entropy can drown out tiny box gradients",
+        "correct": true,
+        "why": "Normalized coordinate residuals are much smaller than multi-class log-loss values, so $\\lambda$ balances gradient magnitudes."
+      },
+      {
+        "letter": "B",
+        "text": "It converts discrete labels into continuous boxes",
+        "correct": false,
+        "why": "The task heads remain separate; $\\lambda$ merely weights their contributions to the joint loss."
+      },
+      {
+        "letter": "C",
+        "text": "Smooth L1 requires $\\lambda$ to stay positive-valued",
+        "correct": false,
+        "why": "Smooth L1 is non-negative by definition for any residual regardless of weighting."
+      },
+      {
+        "letter": "D",
+        "text": "The weight forces box outputs inside zero to one",
+        "correct": false,
+        "why": "Bounding box coordinates are constrained to [0, 1] by the regression head's Sigmoid activation."
+      }
+    ],
+    "answer": "A",
+    "hint": "Compare the typical numerical scale of cross-entropy over 43 classes with normalized coordinate error."
+  },
+  {
+    "id": 12,
+    "question": "Which sequence follows the standard transfer-learning workflow for adapting a pre-trained backbone to a new classification task with limited data?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Freeze backbone, drop old head, train new head",
+        "correct": true,
+        "why": "Freezing preserves general visual features while optimizing only the newly sized task-specific output layers."
+      },
+      {
+        "letter": "B",
+        "text": "Train the whole backbone at a high learning rate",
+        "correct": false,
+        "why": "Large early updates on a small dataset typically overwrite useful pre-trained representations."
+      },
+      {
+        "letter": "C",
+        "text": "Randomize early layers and retain the old head",
+        "correct": false,
+        "why": "Early conv layers hold reusable edges and textures; keeping the old head retains outdated class outputs."
+      },
+      {
+        "letter": "D",
+        "text": "Append a new softmax directly onto old logits",
+        "correct": false,
+        "why": "Old output logits remain locked to the original task's classes and discard rich pre-head features."
+      }
+    ],
+    "answer": "A",
+    "hint": "Decide which parameters hold reusable visual primitives and which hold old task mappings."
+  },
+  {
+    "id": 13,
+    "question": "What happens mathematically if every hidden layer in a deep MLP uses a purely linear activation function?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hidden bias vectors cancel out to zero values",
+        "correct": false,
+        "why": "Biases combine into a single effective bias vector rather than canceling to zero."
+      },
+      {
+        "letter": "B",
+        "text": "The network collapses into one linear mapping",
+        "correct": true,
+        "why": "Composing affine transformations yields W_eff X + b_eff, adding no non-linear boundary capacity."
+      },
+      {
+        "letter": "C",
+        "text": "Training loss diverges immediately to infinity",
+        "correct": false,
+        "why": "Linear networks remain convex for squared loss and can converge stably without diverging."
+      },
+      {
+        "letter": "D",
+        "text": "Parameter gradients double at every deep layer",
+        "correct": false,
+        "why": "Gradient magnitudes depend on singular values of weight matrices, not guaranteed doubling."
+      }
+    ],
+    "answer": "B",
+    "hint": "Substitute Z = W1 X + b1 directly into T = W2 Z + b2 and factor."
+  },
+  {
+    "id": 14,
+    "question": "When is forward-mode automatic differentiation more efficient than reverse-mode automatic differentiation (backpropagation)?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Few input dimensions feeding many outputs",
+        "correct": true,
+        "why": "Forward-mode computes a Jacobian column per input in one forward sweep, scaling with input count."
+      },
+      {
+        "letter": "B",
+        "text": "Non-smooth pooling layers inside vision heads",
+        "correct": false,
+        "why": "Layer smoothness does not invert the input-vs-output dimensionality trade-off of AutoDiff modes."
+      },
+      {
+        "letter": "C",
+        "text": "Many weight inputs feeding one scalar loss",
+        "correct": false,
+        "why": "This exact neural-network regime favors reverse-mode, which retrieves all gradients in one backward sweep."
+      },
+      {
+        "letter": "D",
+        "text": "Deep residual blocks with skip connections",
+        "correct": false,
+        "why": "Skip connections still feed millions of weight inputs into one scalar loss, favoring reverse-mode."
+      }
+    ],
+    "answer": "A",
+    "hint": "Each sweep costs work proportional to input dimension in one mode and output dimension in the other."
+  },
+  {
+    "id": 15,
+    "question": "Why do saturating activations like sigmoid contribute to vanishing gradients in deep networks trained with backpropagation?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Their positive outputs grow without any bound",
+        "correct": false,
+        "why": "Sigmoid outputs stay strictly bounded inside (0, 1); unbounded growth belongs to activations like ReLU."
+      },
+      {
+        "letter": "B",
+        "text": "Their zero output kills all upstream bias terms",
+        "correct": false,
+        "why": "Sigmoid approaches zero asymptotically only for very negative inputs, not because of bias cancellation."
+      },
+      {
+        "letter": "C",
+        "text": "Their derivatives flip sign on negative inputs",
+        "correct": false,
+        "why": "The sigmoid derivative is always strictly positive everywhere on the real line."
+      },
+      {
+        "letter": "D",
+        "text": "Their flat tails yield near-zero derivatives",
+        "correct": true,
+        "why": "Multiplying repeated small local derivatives along the chain rule shrinks gradients exponentially toward early layers."
+      }
+    ],
+    "answer": "D",
+    "hint": "Trace what happens when many numbers smaller than 0.25 are multiplied together backward through layers."
+  },
+  {
+    "id": 16,
+    "question": "Why is Parametric ReLU (PReLU) often used instead of standard ReLU for neurons that receive negative pre-activations?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Its non-zero negative slope keeps gradients alive",
+        "correct": true,
+        "why": "Instead of multiplying backward error by zero for v <= 0, PReLU passes a scaled gradient through."
+      },
+      {
+        "letter": "B",
+        "text": "It eliminates bias parameters from dense heads",
+        "correct": false,
+        "why": "PReLU actually introduces a slope parameter instead of removing layer biases."
+      },
+      {
+        "letter": "C",
+        "text": "It squashes large positive logits under one",
+        "correct": false,
+        "why": "PReLU remains the identity function for positive inputs and never bounds them."
+      },
+      {
+        "letter": "D",
+        "text": "It guarantees convex training loss surfaces",
+        "correct": false,
+        "why": "Deep networks remain non-convex regardless of whether ReLU or PReLU is used."
+      }
+    ],
+    "answer": "A",
+    "hint": "Look at the derivative of PReLU versus ReLU whenever the pre-activation drops below zero."
+  },
+  {
+    "id": 17,
+    "question": "Which optimization method generally converges fastest near a smooth quadratic minimum when curvature varies sharply across axes?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Adam using diagonal gradient-variance scaling",
+        "correct": false,
+        "why": "Adam scales axes diagonally using first-order moments rather than capturing full off-diagonal Hessian curvature."
+      },
+      {
+        "letter": "B",
+        "text": "Fixed-rate SGD without momentum accumulation",
+        "correct": false,
+        "why": "First-order SGD zig-zags across steep narrow valleys without curvature information."
+      },
+      {
+        "letter": "C",
+        "text": "Newton's method using Hessian curvature steps",
+        "correct": true,
+        "why": "Second-order curvature rescaling points directly toward a quadratic minimum in dramatically fewer steps."
+      },
+      {
+        "letter": "D",
+        "text": "Heavy-ball momentum with cosine rate decay",
+        "correct": false,
+        "why": "Momentum dampens oscillations yet still relies purely on first-order gradient information."
+      }
+    ],
+    "answer": "C",
+    "hint": "Think about the difference between knowing only the slope versus knowing the full curvature matrix."
+  },
+  {
+    "id": 18,
+    "question": "How does Nesterov accelerated momentum conceptually differ from classical momentum during parameter updates?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "It computes exact inverse Hessian projections",
+        "correct": false,
+        "why": "Nesterov remains a first-order optimizer and avoids forming or inverting Hessians."
+      },
+      {
+        "letter": "B",
+        "text": "It resets accumulated velocity every epoch end",
+        "correct": false,
+        "why": "Both methods carry velocity continuously across updates rather than resetting each epoch."
+      },
+      {
+        "letter": "C",
+        "text": "It normalizes each weight by squared gradients",
+        "correct": false,
+        "why": "Per-parameter adaptive scaling describes RMSProp/Adam rather than Nesterov momentum."
+      },
+      {
+        "letter": "D",
+        "text": "It measures the gradient at a lookahead point",
+        "correct": true,
+        "why": "By peeking ahead along the momentum vector first, Nesterov corrects overshoots earlier."
+      }
+    ],
+    "answer": "D",
+    "hint": "Ask where the gradient is evaluated: at the current weights or slightly down the velocity path."
+  },
+  {
+    "id": 19,
+    "question": "Which structural prior distinguishes a standard convolutional layer from a fully connected layer?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Data-dependent attention scores per token pair",
+        "correct": false,
+        "why": "Input-dependent pairwise weighting characterizes self-attention rather than fixed-weight convolution."
+      },
+      {
+        "letter": "B",
+        "text": "Dense all-to-all connections across raw pixels",
+        "correct": false,
+        "why": "All-to-all connectivity describes a fully connected MLP layer with no spatial prior."
+      },
+      {
+        "letter": "C",
+        "text": "Separate unshared kernels at every spatial cell",
+        "correct": false,
+        "why": "Using distinct kernels at each pixel defines a locally connected layer rather than standard convolution."
+      },
+      {
+        "letter": "D",
+        "text": "Sparse local connectivity and shared weights",
+        "correct": true,
+        "why": "Forcing zero weights outside the kernel and tying them across positions yields translation equivariance."
+      }
+    ],
+    "answer": "D",
+    "hint": "View convolution as a constrained matrix multiply and note what is forced to zero or repeated."
+  },
+  {
+    "id": 20,
+    "question": "How does a tiled convolutional layer differ from an unshared locally connected layer?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Locally connected layers preserve shift equivariance",
+        "correct": false,
+        "why": "Without weight sharing across positions, strict shift equivariance is lost."
+      },
+      {
+        "letter": "B",
+        "text": "Locally connected layers share weights globally",
+        "correct": false,
+        "why": "Locally connected layers do the opposite: every spatial location holds unique weights."
+      },
+      {
+        "letter": "C",
+        "text": "Tiled conv reuses a small bank of kernels modulo t",
+        "correct": true,
+        "why": "Neighboring positions use distinct filters, but the kernel set repeats periodically across space."
+      },
+      {
+        "letter": "D",
+        "text": "Tiled conv flips filters before applying strides",
+        "correct": false,
+        "why": "Kernel flipping distinguishes formal convolution from cross-correlation, not tiled layouts."
+      }
+    ],
+    "answer": "C",
+    "hint": "Picture tiled convolution as the compromise sitting between full weight sharing and zero sharing."
+  },
+  {
+    "id": 21,
+    "question": "Why is 'deconvolution' considered a misnomer for transposed (fractionally strided) convolutions inside CNN decoders?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "It performs learned upsampling via transpose",
+        "correct": true,
+        "why": "A fractionally strided conv applies the backward-pass matrix transpose with learnable weights rather than inverting a filter."
+      },
+      {
+        "letter": "B",
+        "text": "It recovers exact lost pre-convolution pixels",
+        "correct": false,
+        "why": "Standard CNN upsampling cannot invert lossy downsampling or non-linearities exactly."
+      },
+      {
+        "letter": "C",
+        "text": "It divides Fourier spectra to invert blurring",
+        "correct": false,
+        "why": "Fourier division F = G / H is true mathematical deconvolution, not what CNN transposed conv layers perform."
+      },
+      {
+        "letter": "D",
+        "text": "It unpools ReLU maps via saved switch indices",
+        "correct": false,
+        "why": "Max-unpooling with saved argmax switches is the Deconvnet visualization trick, not a learned transposed conv."
+      }
+    ],
+    "answer": "A",
+    "hint": "Compare Fourier signal recovery against simply transposing the sparse convolution matrix."
+  },
+  {
+    "id": 22,
+    "question": "How does a depthwise-separable convolution (used in MobileNet and Xception) cut parameters and computation?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "It replaces learned weights with fixed Haar masks",
+        "correct": false,
+        "why": "Both depthwise and pointwise kernels remain fully trainable parameters."
+      },
+      {
+        "letter": "B",
+        "text": "It splits spatial filtering from 1×1 mixing",
+        "correct": true,
+        "why": "One K×K filter acts per input channel first, followed by 1×1 pointwise convs combining channels."
+      },
+      {
+        "letter": "C",
+        "text": "It forces one kernel to cover all output depths",
+        "correct": false,
+        "why": "Pointwise projections still produce distinct linear combinations for each output channel."
+      },
+      {
+        "letter": "D",
+        "text": "It applies max pooling ahead of standard convs",
+        "correct": false,
+        "why": "Pooling reduces resolution rather than factorizing the spatial and channel dimensions of a filter."
+      }
+    ],
+    "answer": "B",
+    "hint": "Notice that a standard convolution merges space and depth in a single step, while this does them in two."
+  },
+  {
+    "id": 23,
+    "question": "Why are atrous (dilated) convolutions favored over repeated pooling in dense semantic segmentation backbones?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "They shrink weight counts below 1×1 kernels",
+        "correct": false,
+        "why": "Dilating a K×K kernel keeps the exact same parameter count as the standard K×K kernel."
+      },
+      {
+        "letter": "B",
+        "text": "They eliminate border padding on input maps",
+        "correct": false,
+        "why": "Larger dilated footprints actually require wider padding to preserve spatial dimensions."
+      },
+      {
+        "letter": "C",
+        "text": "They widen receptive fields at full resolution",
+        "correct": true,
+        "why": "Inserting gaps between kernel taps aggregates wide context without throwing away spatial pixel coordinates."
+      },
+      {
+        "letter": "D",
+        "text": "They make outputs invariant to object rotation",
+        "correct": false,
+        "why": "Spacing kernel taps apart enlarges coverage but does not confer rotation invariance."
+      }
+    ],
+    "answer": "C",
+    "hint": "Think about what pooling destroys that pixel-level segmentation masks desperately need."
+  },
+  {
+    "id": 24,
+    "question": "Why did VGGNet stack three 3×3 convolutional layers instead of using a single 7×7 convolutional layer?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Built-in identity skips bridging shallow blocks",
+        "correct": false,
+        "why": "VGGNet is purely sequential and lacks the residual skip connections introduced later in ResNet."
+      },
+      {
+        "letter": "B",
+        "text": "Identical weight count with smaller activations",
+        "correct": false,
+        "why": "Parameter count drops substantially, and stacking three layers actually stores more intermediate activations."
+      },
+      {
+        "letter": "C",
+        "text": "Fewer weights and three ReLUs for same field",
+        "correct": true,
+        "why": "Three 3×3 layers cover the same 7×7 receptive field with fewer parameters (27C^2 vs 49C^2) and extra non-linearities."
+      },
+      {
+        "letter": "D",
+        "text": "Faster downsampling via larger built-in strides",
+        "correct": false,
+        "why": "VGG keeps stride 1 in conv stacks and delegates spatial downsampling to separate max-pooling layers."
+      }
+    ],
+    "answer": "C",
+    "hint": "Compare the parameter counts, receptive field coverage, and number of activation layers."
+  },
+  {
+    "id": 25,
+    "question": "In Zeiler and Fergus's Deconvnet visualization method, what is the role of saved max-pooling 'switches'?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Store batch means for evaluation normalization",
+        "correct": false,
+        "why": "Running statistics belong to BatchNorm, which was introduced after the Deconvnet paper."
+      },
+      {
+        "letter": "B",
+        "text": "Track which neurons survived random dropout",
+        "correct": false,
+        "why": "Dropout masks are used during training regularization rather than inverting max-pooling."
+      },
+      {
+        "letter": "C",
+        "text": "Record argmax positions for sharp unpooling",
+        "correct": true,
+        "why": "Switches route pooled activations back to their exact winning coordinates; randomizing them blurs reconstructions."
+      },
+      {
+        "letter": "D",
+        "text": "Select which color channels receive zero-padding",
+        "correct": false,
+        "why": "Switches capture spatial locations inside pooling windows rather than channel padding rules."
+      }
+    ],
+    "answer": "C",
+    "hint": "Max-pooling discards where the maximum came from unless you remember it on the way forward."
+  },
+  {
+    "id": 26,
+    "question": "Why does standard Xavier (Glorot) initialization underperform compared to He (Kaiming) initialization in deep ReLU networks?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xavier assumes strictly positive input images",
+        "correct": false,
+        "why": "Xavier assumes zero-centered symmetric activations such as tanh or linear units."
+      },
+      {
+        "letter": "B",
+        "text": "ReLU zeroes negatives, shrinking variance",
+        "correct": true,
+        "why": "Because ReLU kills half the pre-activation distribution, He initialization scales variance up to preserve signal flow."
+      },
+      {
+        "letter": "C",
+        "text": "Xavier explodes weights on softmax classifiers",
+        "correct": false,
+        "why": "The mismatch happens in ReLU hidden layers where activations get halved, not specifically at softmax."
+      },
+      {
+        "letter": "D",
+        "text": "Xavier forces biases to large positive offsets",
+        "correct": false,
+        "why": "Xavier targets weight variance with zero-initialized biases rather than large positive shifts."
+      }
+    ],
+    "answer": "B",
+    "hint": "Compare symmetric tanh activations against an activation that clips all negative numbers to zero."
+  },
+  {
+    "id": 27,
+    "question": "In VGG-16, which portion of the network holds the vast majority of its trainable parameters?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The depthwise normalization layers after ReLU",
+        "correct": false,
+        "why": "Standard VGG-16 uses no BatchNorm layers, and even with BN, affine terms are tiny relative to dense layers."
+      },
+      {
+        "letter": "B",
+        "text": "The stacked max-pooling downsampling layers",
+        "correct": false,
+        "why": "Pooling layers contain zero trainable parameters."
+      },
+      {
+        "letter": "C",
+        "text": "The early 3×3 RGB convolutional filter banks",
+        "correct": false,
+        "why": "Early spatial layers have tiny kernels and relatively few channels, keeping weights small."
+      },
+      {
+        "letter": "D",
+        "text": "The final fully connected classification head",
+        "correct": true,
+        "why": "Flattening the 7×7×512 map into dense 4096-unit layers accounts for roughly four-fifths of VGG-16's weights."
+      }
+    ],
+    "answer": "D",
+    "hint": "Remember why GoogLeNet replaced VGG-style dense heads with Global Average Pooling."
+  },
+  {
+    "id": 28,
+    "question": "What is the main purpose of placing 1×1 convolutions ahead of 3×3 and 5×5 branches inside a GoogLeNet Inception module?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Guarantee exact rotation-invariant feature maps",
+        "correct": false,
+        "why": "1×1 pointwise convs mix channels at a single pixel without imparting rotation invariance."
+      },
+      {
+        "letter": "B",
+        "text": "Eliminate non-linearities from parallel paths",
+        "correct": false,
+        "why": "1×1 bottleneck layers in Inception are paired with ReLU activations rather than removing them."
+      },
+      {
+        "letter": "C",
+        "text": "Upsample small maps to match original resolution",
+        "correct": false,
+        "why": "1×1 convolutions keep spatial height and width unchanged."
+      },
+      {
+        "letter": "D",
+        "text": "Shrink channel depth as bottlenecks to cut cost",
+        "correct": true,
+        "why": "Projecting down incoming channels before wide spatial convolutions drastically lowers compute and parameters."
+      }
+    ],
+    "answer": "D",
+    "hint": "Think about what costs the most when running a 5×5 filter on hundreds of input channels."
+  },
+  {
+    "id": 29,
+    "question": "In ResNet, when is a projection shortcut used instead of a pure identity skip connection?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Only inside the final softmax output block",
+        "correct": false,
+        "why": "Projection shortcuts appear between residual stages inside the backbone rather than at softmax."
+      },
+      {
+        "letter": "B",
+        "text": "When spatial size or channel depth changes",
+        "correct": true,
+        "why": "Adding F(x) + W(x) requires a 1×1 strided projection so both tensors match shapes for element-wise addition."
+      },
+      {
+        "letter": "C",
+        "text": "Every time a block uses batch normalization",
+        "correct": false,
+        "why": "Identity shortcuts work seamlessly alongside BatchNorm whenever tensor shapes stay equal."
+      },
+      {
+        "letter": "D",
+        "text": "Whenever ReLU outputs zero on negative batches",
+        "correct": false,
+        "why": "Zero activations occur routinely across ReLU networks and do not require changing the shortcut type."
+      }
+    ],
+    "answer": "B",
+    "hint": "Ask what must be true about tensor shapes to compute F(x) + x element by element."
+  },
+  {
+    "id": 30,
+    "question": "Which combination of design choices reflects how ConvNeXt modernized ResNet using transformer-era insights?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Inverted bottlenecks, GELU, and LayerNorm",
+        "correct": true,
+        "why": "ConvNeXt pairs larger 7×7 depthwise convs with inverted bottlenecks, fewer activations, GELU, and LayerNorm."
+      },
+      {
+        "letter": "B",
+        "text": "Local Response Normalization and 11×11 kernels",
+        "correct": false,
+        "why": "LRN and 11×11 input filters are legacy AlexNet choices that modern CNNs retired."
+      },
+      {
+        "letter": "C",
+        "text": "Stacked hourglass decoders with corner pooling",
+        "correct": false,
+        "why": "Hourglass backbones and corner pooling characterize CornerNet rather than ConvNeXt."
+      },
+      {
+        "letter": "D",
+        "text": "Haar integral filters with AdaBoost cascades",
+        "correct": false,
+        "why": "Integral images and AdaBoost cascades belong to the classical Viola-Jones face detector."
+      }
+    ],
+    "answer": "A",
+    "hint": "Recall the Swin-inspired macro and micro tweaks applied to a pure convolutional backbone."
+  },
+  {
+    "id": 31,
+    "question": "What classical method is mathematically equivalent to an undercomplete linear autoencoder minimizing squared reconstruction error?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Non-linear t-SNE neighborhood embedding",
+        "correct": false,
+        "why": "t-SNE optimizes local pairwise probability divergences rather than linear squared reconstruction."
+      },
+      {
+        "letter": "B",
+        "text": "A KL-regularized variational latent prior",
+        "correct": false,
+        "why": "KL-regularized probabilistic latents define VAEs, not deterministic linear autoencoders."
+      },
+      {
+        "letter": "C",
+        "text": "Principal Component Analysis (PCA) subspace",
+        "correct": true,
+        "why": "A linear bottleneck trained with L2 loss spans the same variance-maximizing principal directions as SVD/PCA."
+      },
+      {
+        "letter": "D",
+        "text": "Discrete centroid clustering via k-means",
+        "correct": false,
+        "why": "k-means assigns points to discrete cluster centers instead of projecting onto a continuous linear subspace."
+      }
+    ],
+    "answer": "C",
+    "hint": "Think of the zero-mean SVD factorization minimizing orthogonal projection error."
+  },
+  {
+    "id": 32,
+    "question": "How do Dropout and Batch Normalization typically change behavior when switching from training to inference?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Dropout injects noise; BN zeroes half the units",
+        "correct": false,
+        "why": "Noise injection and unit dropping do not describe inference behavior for either layer."
+      },
+      {
+        "letter": "B",
+        "text": "Dropout turns off; BN uses running stats",
+        "correct": true,
+        "why": "Disabling Dropout yields deterministic full-capacity predictions, and running mean/variance avoid batch dependence."
+      },
+      {
+        "letter": "C",
+        "text": "Dropout stays active; BN drops affine scales",
+        "correct": false,
+        "why": "Keeping Dropout active corrupts test predictions stochastically, and BN keeps its learned gamma and beta."
+      },
+      {
+        "letter": "D",
+        "text": "Both recompute statistics per single image",
+        "correct": false,
+        "why": "Single-image statistics cannot form a batch estimate in BatchNorm and ignore Dropout's test-time identity behavior."
+      }
+    ],
+    "answer": "B",
+    "hint": "Consider why test predictions should stay deterministic even for a single input image."
+  },
+  {
+    "id": 33,
+    "question": "Which training and validation loss curve pattern signals underfitting?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Both training and validation plateau high",
+        "correct": true,
+        "why": "When both losses remain high and stop improving, the model lacks capacity or optimization progress."
+      },
+      {
+        "letter": "B",
+        "text": "Validation stays steadily below training loss",
+        "correct": false,
+        "why": "A slight gap can occur with strong training regularization like Dropout, not classic underfitting."
+      },
+      {
+        "letter": "C",
+        "text": "Training drops near zero; validation climbs up",
+        "correct": false,
+        "why": "A widening gap with rising validation loss is the textbook signature of overfitting."
+      },
+      {
+        "letter": "D",
+        "text": "Training diverges upward; validation hits zero",
+        "correct": false,
+        "why": "Diverging training loss with zero validation loss is an inconsistent/unrealistic failure pattern."
+      }
+    ],
+    "answer": "A",
+    "hint": "Ask what the curves look like when the model cannot even fit the training data well."
+  },
+  {
+    "id": 34,
+    "question": "In the R-CNN family, what replaced the slow external Selective Search proposal step inside Faster R-CNN?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "A Haar-feature cascade across image pyramids",
+        "correct": false,
+        "why": "Haar cascades belong to classical Viola-Jones detection rather than Faster R-CNN."
+      },
+      {
+        "letter": "B",
+        "text": "Paired corner pooling and embedding heatmaps",
+        "correct": false,
+        "why": "Corner pooling with paired heatmaps is the hallmark of anchor-free CornerNet."
+      },
+      {
+        "letter": "C",
+        "text": "Global average pooling on raw RGB patches",
+        "correct": false,
+        "why": "Global pooling collapses spatial coordinates required for proposing candidate boxes."
+      },
+      {
+        "letter": "D",
+        "text": "A learned Region Proposal Network with anchors",
+        "correct": true,
+        "why": "Faster R-CNN slides a small conv RPN over shared feature maps using multi-aspect anchor boxes."
+      }
+    ],
+    "answer": "D",
+    "hint": "Faster R-CNN made proposal generation share the CNN backbone instead of relying on an offline algorithm."
+  },
+  {
+    "id": 35,
+    "question": "How does SSD (Single Shot MultiBox Detector) detect both small and large objects in a single forward pass?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Predicting anchors only from the final 1×1 map",
+        "correct": false,
+        "why": "A single 1×1 map loses the fine spatial grid needed to localize multiple small objects."
+      },
+      {
+        "letter": "B",
+        "text": "Bipartite matching over learned decoder queries",
+        "correct": false,
+        "why": "Transformer queries trained with bipartite matching describe DETR rather than SSD."
+      },
+      {
+        "letter": "C",
+        "text": "Default anchors across multi-scale feature maps",
+        "correct": true,
+        "why": "High-resolution early maps catch small objects while coarser deep maps hold anchors suited for large objects."
+      },
+      {
+        "letter": "D",
+        "text": "Cropping and re-running VGG per proposed region",
+        "correct": false,
+        "why": "Running the CNN separately on thousands of warped crops describes original R-CNN."
+      }
+    ],
+    "answer": "C",
+    "hint": "Think about why SSD attaches detection heads to maps shrinking from 38×38 down to 1×1."
+  },
+  {
+    "id": 36,
+    "question": "How does CornerNet formulate object detection without relying on pre-defined anchor boxes?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Multi-scale anchor boxes scored via focal loss",
+        "correct": false,
+        "why": "This uses dense anchor boxes rather than CornerNet's anchor-free keypoint design."
+      },
+      {
+        "letter": "B",
+        "text": "Iterative 2D motion vectors across video pairs",
+        "correct": false,
+        "why": "Estimating pixel motion across frames defines optical flow rather than single-image CornerNet."
+      },
+      {
+        "letter": "C",
+        "text": "Pixel-wise masks refined by U-Net encoder skips",
+        "correct": false,
+        "why": "Dense per-pixel mask decoding characterizes semantic segmentation models like U-Net."
+      },
+      {
+        "letter": "D",
+        "text": "Paired corner keypoints via corner pooling",
+        "correct": true,
+        "why": "It predicts top-left and bottom-right corner heatmaps, offsets, and embeddings to group corners of each object."
+      }
+    ],
+    "answer": "D",
+    "hint": "Remember the two parallel prediction modules leaving the Stacked Hourglass network."
+  },
+  {
+    "id": 37,
+    "question": "Which two hand-designed components of classical object detection pipelines does DETR largely remove?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bounding-box coordinate regression loss terms",
+        "correct": false,
+        "why": "DETR explicitly trains bounding-box regression losses (L1 and GIoU) inside its matching loss."
+      },
+      {
+        "letter": "B",
+        "text": "Hand-crafted anchors and NMS post-processing",
+        "correct": true,
+        "why": "Learned object queries and set-based bipartite matching assign one prediction per ground-truth object directly."
+      },
+      {
+        "letter": "C",
+        "text": "Convolutional image feature extraction backbones",
+        "correct": false,
+        "why": "DETR still extracts initial visual feature maps with a CNN backbone such as ResNet."
+      },
+      {
+        "letter": "D",
+        "text": "Positional encodings and multi-head attention",
+        "correct": false,
+        "why": "DETR relies directly on spatial positional encodings and transformer attention layers."
+      }
+    ],
+    "answer": "B",
+    "hint": "Focus on what one-to-one Hungarian bipartite matching makes unnecessary at inference."
+  },
+  {
+    "id": 38,
+    "question": "What is the main purpose of U-Net's skip connections linking encoder stages directly to matching decoder stages?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Enforce global shift invariance across output masks",
+        "correct": false,
+        "why": "Segmentation aims for pixel-accurate alignment (equivariance), not throwing away positions."
+      },
+      {
+        "letter": "B",
+        "text": "Replace transposed convs with bilinear smoothing",
+        "correct": false,
+        "why": "Skip connections complement upsampling paths rather than replacing them with smoothing."
+      },
+      {
+        "letter": "C",
+        "text": "Restore fine boundaries lost while downsampling",
+        "correct": true,
+        "why": "Concatenating high-resolution encoder maps supplies crisp edge detail alongside deep semantic context."
+      },
+      {
+        "letter": "D",
+        "text": "Compress output channels for image-level labels",
+        "correct": false,
+        "why": "U-Net outputs full-resolution spatial masks rather than a single image-level classification vector."
+      }
+    ],
+    "answer": "C",
+    "hint": "Think about what the encoder knows early on versus what the deep bottleneck knows."
+  },
+  {
+    "id": 39,
+    "question": "Why does the Segment Anything Model (SAM) separate a heavy image encoder from a lightweight prompt-guided mask decoder?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "To avoid spatial feature maps inside the decoder",
+        "correct": false,
+        "why": "The mask decoder explicitly fuses spatial image embeddings with prompt tokens to emit masks."
+      },
+      {
+        "letter": "B",
+        "text": "To encode once and decode new prompts quickly",
+        "correct": true,
+        "why": "Computing the heavy image embedding once lets the lightweight decoder update masks rapidly across interactive prompts."
+      },
+      {
+        "letter": "C",
+        "text": "To retrain backbone weights for each new user",
+        "correct": false,
+        "why": "SAM runs zero-shot inference with frozen weights driven solely by prompt embeddings."
+      },
+      {
+        "letter": "D",
+        "text": "To re-encode the image after every click prompt",
+        "correct": false,
+        "why": "Re-running the heavy ViT per click would destroy interactive latency; embeddings are computed once."
+      }
+    ],
+    "answer": "B",
+    "hint": "Consider the interactive UX of clicking multiple points on the same photo in real time."
+  },
+  {
+    "id": 40,
+    "question": "How does a Vision Transformer's (ViT) core spatial inductive bias contrast with a standard CNN?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "ViTs attend globally; CNNs focus locally first",
+        "correct": true,
+        "why": "Self-attention connects all patch tokens immediately, whereas CNNs expand receptive fields gradually through depth."
+      },
+      {
+        "letter": "B",
+        "text": "ViTs need less data due to strict spatial priors",
+        "correct": false,
+        "why": "Because ViTs have weaker spatial priors than CNNs, they typically need more data or stronger pretraining."
+      },
+      {
+        "letter": "C",
+        "text": "CNNs mix every distant pixel in layer one",
+        "correct": false,
+        "why": "Early convolutional kernels span only tiny local neighborhoods such as 3×3 or 5×5."
+      },
+      {
+        "letter": "D",
+        "text": "ViTs hard-code translation equivariance first",
+        "correct": false,
+        "why": "CNNs hard-code local translation equivariance via weight sharing; ViTs learn spatial patterns weakly from positions."
+      }
+    ],
+    "answer": "A",
+    "hint": "Compare the effective receptive field of layer 1 in a ViT versus layer 1 in a CNN."
+  },
+  {
+    "id": 41,
+    "question": "Why does the Swin Transformer alternate W-MSA (windowed) and SW-MSA (shifted-window) attention across consecutive blocks?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "To turn attention cost exponential in pixels",
+        "correct": false,
+        "why": "Window partitioning reduces cost from quadratic to linear in image size, not exponential."
+      },
+      {
+        "letter": "B",
+        "text": "To swap attention out for 5×5 depthwise convs",
+        "correct": false,
+        "why": "SW-MSA remains multi-head self-attention evaluated on shifted spatial windows."
+      },
+      {
+        "letter": "C",
+        "text": "To discard positional bias from deeper layers",
+        "correct": false,
+        "why": "Swin retains relative position biases inside windows across its stages."
+      },
+      {
+        "letter": "D",
+        "text": "To keep linear cost while linking windows",
+        "correct": true,
+        "why": "Local windows avoid full global quadratic scaling, and shifting lets neighboring windows exchange context."
+      }
+    ],
+    "answer": "D",
+    "hint": "Think about what happens if tokens can only ever talk inside fixed non-overlapping boxes."
+  },
+  {
+    "id": 42,
+    "question": "In Assignment 3, adding spatial self-attention without positional encodings boosted sign classification accuracy yet slightly lowered bounding-box IoU. Why?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Attention removes channels before the box head",
+        "correct": false,
+        "why": "Self-attention preserves embedding channel dimensions (96 in that block) rather than dropping them."
+      },
+      {
+        "letter": "B",
+        "text": "Tokenization turns Sigmoid outputs unbounded",
+        "correct": false,
+        "why": "The Sigmoid activation at the regression head still bounds coordinates strictly within [0, 1]."
+      },
+      {
+        "letter": "C",
+        "text": "Permutation invariance blurs boundary cues",
+        "correct": true,
+        "why": "Global token mixing helps recognize interior pictograms while diluting exact spatial coordinate awareness."
+      },
+      {
+        "letter": "D",
+        "text": "Smooth L1 ignores gradients from self-attention",
+        "correct": false,
+        "why": "Backpropagation flows normally through attention weights into earlier features."
+      }
+    ],
+    "answer": "C",
+    "hint": "Consider what self-attention ignores when you flatten a 9×9 map without telling it where each cell came from."
+  },
+  {
+    "id": 43,
+    "question": "In rectified stereo with parallel optical axes, what is the computational advantage of epipolar lines aligning horizontally?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Horizontal scanlines turn 2D search into 1D",
+        "correct": true,
+        "why": "The matching pixel for a point in one image lies along the same row in the opposing camera view."
+      },
+      {
+        "letter": "B",
+        "text": "Curved epipolar arcs remove camera calibration",
+        "correct": false,
+        "why": "Rectified stereo relies on calibrated camera geometry to achieve parallel scanline alignment."
+      },
+      {
+        "letter": "C",
+        "text": "Vertical epipolar bands require full 2D search",
+        "correct": false,
+        "why": "The key advantage is avoiding 2D search altogether by locking matches onto the same horizontal row."
+      },
+      {
+        "letter": "D",
+        "text": "Epipolar circles switch search to polar grids",
+        "correct": false,
+        "why": "Parallel optical axes push epipoles to infinity, turning epipolar lines straight and horizontal rather than circular."
+      }
+    ],
+    "answer": "A",
+    "hint": "Remember that an epipolar line is the projection of the other camera's 3D viewing ray."
+  },
+  {
+    "id": 44,
+    "question": "In a rectified stereo pair, how does pixel disparity relate qualitatively to a 3D point's distance (depth) from the cameras?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Closer points exhibit larger disparity shifts",
+        "correct": true,
+        "why": "Because Z is proportional to 1/d, nearby points project further apart horizontally between left and right views."
+      },
+      {
+        "letter": "B",
+        "text": "Distant points show larger disparity than near",
+        "correct": false,
+        "why": "Disparity is inversely proportional to depth, so very distant objects exhibit almost zero shift."
+      },
+      {
+        "letter": "C",
+        "text": "Disparity depends solely on vertical row height",
+        "correct": false,
+        "why": "Horizontal disparity is governed by baseline, focal length, and depth, not row index."
+      },
+      {
+        "letter": "D",
+        "text": "Disparity stays constant at all scene depths",
+        "correct": false,
+        "why": "If disparity were constant, stereo triangulation could not distinguish near objects from far ones."
+      }
+    ],
+    "answer": "A",
+    "hint": "Hold one finger close to your nose and blink left and right, then compare with a far wall."
+  },
+  {
+    "id": 45,
+    "question": "Which issue makes commercial binocular stereo depth maps challenging as ground-truth supervision for monocular depth models?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Lack of perspective projection in rectified views",
+        "correct": false,
+        "why": "Rectified stereo cameras remain perspective pinhole cameras."
+      },
+      {
+        "letter": "B",
+        "text": "Holes on textureless or reflective regions",
+        "correct": true,
+        "why": "Missing pixels on uniform or shiny surfaces, occlusion borders, and sensor noise corrupt supervision."
+      },
+      {
+        "letter": "C",
+        "text": "Exact metric depth over-constraining focal cues",
+        "correct": false,
+        "why": "Binocular stereo often suffers from noise, holes, and scale ambiguity rather than overly exact labels."
+      },
+      {
+        "letter": "D",
+        "text": "Overly dense labels across flat glossy mirrors",
+        "correct": false,
+        "why": "Glossy, reflective, and mirror-like surfaces typically produce missing or erroneous stereo matches."
+      }
+    ],
+    "answer": "B",
+    "hint": "Think about where stereo patch matching fails to find a unique horizontal correspondence."
+  },
+  {
+    "id": 46,
+    "question": "When training optical flow with a photometric warping loss between frames I0 and I1, why are occluded pixels masked out?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Occluded regions carry infinite flow speeds",
+        "correct": false,
+        "why": "Occlusion arises from visibility changes behind foreground edges, not infinite motion vectors."
+      },
+      {
+        "letter": "B",
+        "text": "Warping turns static backgrounds negative-valued",
+        "correct": false,
+        "why": "Image warping samples existing frame intensities without negating them."
+      },
+      {
+        "letter": "C",
+        "text": "Photometric loss stops being differentiable",
+        "correct": false,
+        "why": "Photometric differences stay differentiable everywhere; the problem is semantic correspondence invalidity."
+      },
+      {
+        "letter": "D",
+        "text": "Occluded pixels lack a valid visible match",
+        "correct": true,
+        "why": "A pixel hidden in the other frame has no true correspondence, so penalizing color mismatch injects false error."
+      }
+    ],
+    "answer": "D",
+    "hint": "If a moving car hides a mailbox in frame 1, should you punish the model for not finding the mailbox there?"
+  },
+  {
+    "id": 47,
+    "question": "What is the key limitation of generating optical flow by unprojecting MoGe single-image depth estimates and reprojecting them with known camera motion?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "It fails on static scenes with camera motion",
+        "correct": false,
+        "why": "Static rigid scenes under known camera motion are precisely the setting where reprojection flow works."
+      },
+      {
+        "letter": "B",
+        "text": "It assumes a static scene, failing on movers",
+        "correct": true,
+        "why": "Reprojection captures ego-motion only and cannot account for independently moving objects in the scene."
+      },
+      {
+        "letter": "C",
+        "text": "It cannot estimate focal length from one view",
+        "correct": false,
+        "why": "MoGe specifically predicts both depth and camera focal length from a single image."
+      },
+      {
+        "letter": "D",
+        "text": "It requires synchronized stereo rigs at test",
+        "correct": false,
+        "why": "MoGe is a monocular predictor and does not require a dual-camera stereo rig."
+      }
+    ],
+    "answer": "B",
+    "hint": "Consider a pedestrian walking sideways while the camera stands completely still."
+  },
+  {
+    "id": 48,
+    "question": "Why does STTR (Stereo Transformer) replace the classical 3D/4D stereo cost volume with cross-attention along epipolar lines?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "To build higher-resolution 4D disparity cubes",
+        "correct": false,
+        "why": "STTR aims to replace heavy volumetric cost tensors rather than enlarging them."
+      },
+      {
+        "letter": "B",
+        "text": "To synthesize mesh textures by diffusion steps",
+        "correct": false,
+        "why": "STTR estimates stereo correspondences/depth and is not a generative texture diffusion model."
+      },
+      {
+        "letter": "C",
+        "text": "To trade epipolar lines for bundle adjustment",
+        "correct": false,
+        "why": "STTR operates on rectified epipolar lines rather than running multi-view bundle adjustment."
+      },
+      {
+        "letter": "D",
+        "text": "To drop fixed disparity windows and cube memory",
+        "correct": true,
+        "why": "Cross-attention matches left-right epipolar tokens dynamically without hard-coding a maximum disparity range."
+      }
+    ],
+    "answer": "D",
+    "hint": "Think about the memory cost and hard-coded search limit of classical stereo cost volumes."
+  },
+  {
+    "id": 49,
+    "question": "How does DINO prevent representation collapse during self-distillation without negative pairs or BYOL's extra predictor network?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Huge batch negatives plus an MLP predictor",
+        "correct": false,
+        "why": "Large in-batch negative queues belong to SimCLR/MoCo, and an asymmetric predictor belongs to BYOL."
+      },
+      {
+        "letter": "B",
+        "text": "Normalized pixel MSE on masked image patches",
+        "correct": false,
+        "why": "Reconstructing masked pixel patches via MSE describes Masked Autoencoders (MAE), not DINO."
+      },
+      {
+        "letter": "C",
+        "text": "Teacher centering and sharpening with EMA",
+        "correct": true,
+        "why": "Subtracting a running center prevents one dimension from dominating, and sharpening avoids uniform trivial outputs."
+      },
+      {
+        "letter": "D",
+        "text": "Supervised cross-entropy on ImageNet labels",
+        "correct": false,
+        "why": "DINO is self-supervised and trains student-teacher views without ground-truth class labels."
+      }
+    ],
+    "answer": "C",
+    "hint": "One trick stops a single winner-take-all class, and the other stops a flat uniform output."
+  },
+  {
+    "id": 50,
+    "question": "Why does Masked Autoencoder (MAE) pretraining mask out about 75% of image patches, far higher than typical text masking rates?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "MAE decoders crash above a quarter visible",
+        "correct": false,
+        "why": "The lightweight decoder handles full token sequences including mask tokens without a 25% cap."
+      },
+      {
+        "letter": "B",
+        "text": "Higher masking forces class-label supervision",
+        "correct": false,
+        "why": "MAE stays purely self-supervised, predicting masked pixel values rather than class labels."
+      },
+      {
+        "letter": "C",
+        "text": "ViT patches hold less bits than single letters",
+        "correct": false,
+        "why": "Image patches contain dense pixel vectors and carry plenty of local signal, not fewer bits than letters."
+      },
+      {
+        "letter": "D",
+        "text": "High spatial redundancy makes small gaps easy",
+        "correct": true,
+        "why": "Neighboring image pixels correlate strongly, so low masking allows trivial interpolation instead of semantic learning."
+      }
+    ],
+    "answer": "D",
+    "hint": "Ask how easy it is to guess one missing pixel patch from its eight surrounding neighbors compared to guessing a missing word."
+  }
+]

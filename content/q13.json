@@ -1,0 +1,118 @@
+{
+  "id": 13,
+  "title": "A Hundred Layers, One",
+  "format": "infinite-zoom",
+  "module": "backprop",
+  "accent": "violet",
+  "mood": "dreamy",
+  "captions": "karaoke",
+  "posterBeat": "core",
+  "cast": {
+    "NARRATOR": {
+      "voice": "Iapetus",
+      "style": "Clear, hushed and wonder-filled, like a science documentary narrator slowly zooming into the unseen. Unhurried, with soft emphasis on key words.",
+      "label": "",
+      "color": "violet",
+      "rate": 0.95
+    }
+  },
+  "beats": [
+    {
+      "key": "wide",
+      "speaker": "NARRATOR",
+      "narration": "A hundred layers deep. Worth exactly one."
+    },
+    {
+      "key": "layers",
+      "speaker": "NARRATOR",
+      "narration": "Zoom in. Two neighbouring layers, both purely linear. The first multiplies by a matrix W one, and adds a bias. The second does the same with W two."
+    },
+    {
+      "key": "substitute",
+      "speaker": "NARRATOR",
+      "narration": "Closer. Feed the first output straight into the second. Substitute it in, and factor out the input."
+    },
+    {
+      "key": "core",
+      "speaker": "NARRATOR",
+      "narration": "W two times W one. That's just one new matrix. And the biases? They don't cancel. They merge into one bias vector.",
+      "hold": 0.5
+    },
+    {
+      "key": "out",
+      "speaker": "NARRATOR",
+      "narration": "Pull back. Every layer you stacked folds into the same thing. One matrix, one bias. A single linear map."
+    },
+    {
+      "key": "why",
+      "speaker": "NARRATOR",
+      "narration": "No new curves. No new boundary. Depth bought you nothing, because nothing ever bent. Put a ReLU between the layers, and the collapse breaks."
+    },
+    {
+      "key": "close",
+      "speaker": "NARRATOR",
+      "narration": "Depth only counts when something bends.",
+      "hold": 0.5
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "a hundred linear layers = one (zoom in to see why)",
+    "hashtags": "#deeplearning #mlp #activationfunction #linearalgebra #studytok",
+    "likes": 27300,
+    "saves": 8800,
+    "shares": 1900,
+    "sound": "original sound · cv.tok · Iapetus",
+    "comments": [
+      {
+        "user": "w_eff",
+        "text": "the pull back at the end hit me harder than it should have",
+        "likes": 1204,
+        "time": "3h",
+        "replies": []
+      },
+      {
+        "user": "bias_is_not_zero",
+        "text": "wait the biases combine, they don't cancel? I wrote cancel on my quiz",
+        "likes": 512,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "they merge: b_eff = W2 b1 + b2. generally not zero",
+            "likes": 334,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "relu_fan",
+        "text": "so does one ReLU in the middle already break it?",
+        "likes": 289,
+        "time": "9h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yes, the composition stops being a single matrix, so extra layers can add capacity",
+            "likes": 201,
+            "time": "8h"
+          }
+        ]
+      },
+      {
+        "user": "grad_goblin",
+        "text": "also it doesn't diverge btw, linear nets train fine, they're just boring",
+        "likes": 176,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "zoomzoomzoom",
+        "text": "the dreamy narrator voice for matrix multiplication is so unfair",
+        "likes": 98,
+        "time": "2d",
+        "replies": []
+      }
+    ]
+  }
+}

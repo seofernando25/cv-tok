@@ -1,0 +1,139 @@
+{
+  "id": 19,
+  "title": "The Night Inspector",
+  "format": "one-analogy",
+  "module": "cnn",
+  "accent": "teal",
+  "mood": "dreamy",
+  "captions": "karaoke",
+  "posterBeat": "match",
+  "cast": {
+    "NARRATOR": {
+      "voice": "Sulafat",
+      "style": "Warm, unhurried storyteller, bedtime-story tone with gentle wonder. Soft pauses between sentences.",
+      "label": "",
+      "rate": 1.18
+    }
+  },
+  "beats": [
+    {
+      "key": "night",
+      "speaker": "NARRATOR",
+      "narration": "One inspector. A quilt a mile wide.",
+      "hold": 0.4
+    },
+    {
+      "key": "lantern",
+      "speaker": "NARRATOR",
+      "narration": "Her lantern lights just a three by three patch. That's all she ever sees at once."
+    },
+    {
+      "key": "checklist",
+      "speaker": "NARRATOR",
+      "narration": "She has one checklist: stripes, edges, loose stitches. She slides along, using the very same checklist everywhere."
+    },
+    {
+      "key": "stare",
+      "speaker": "NARRATOR",
+      "narration": "Hire a worker who stares at the whole quilt, one weight per pixel."
+    },
+    {
+      "key": "many",
+      "speaker": "NARRATOR",
+      "narration": "Or hire an inspector per patch, each with a private checklist. A corner never teaches the centre."
+    },
+    {
+      "key": "match",
+      "speaker": "NARRATOR",
+      "narration": "Now map it back. The lantern is sparse local connectivity: each output touches a few inputs, and the rest of its row is zero."
+    },
+    {
+      "key": "share",
+      "speaker": "NARRATOR",
+      "narration": "The one checklist is weight sharing. The same few numbers repeat on every row, shifted along."
+    },
+    {
+      "key": "equi",
+      "speaker": "NARRATOR",
+      "narration": "So a stripe anywhere gets the same response, moved to where the stripe is. Translation equivariance."
+    },
+    {
+      "key": "breaks",
+      "speaker": "NARRATOR",
+      "narration": "Where the story breaks: real layers carry many checklists, one per filter, and check every patch at once."
+    },
+    {
+      "key": "lock",
+      "speaker": "NARRATOR",
+      "narration": "Few connections. One shared checklist. Same stripe, same answer, anywhere.",
+      "hold": 0.4
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "a convolution is one inspector with one checklist (and a very patient lantern)",
+    "hashtags": "#convolution #cnn #weightsharing #computervision #studytok",
+    "likes": 29800,
+    "saves": 8900,
+    "shares": 1320,
+    "sound": "original sound · cv.tok · Sulafat",
+    "comments": [
+      {
+        "user": "kernel.kween",
+        "text": "the banded matrix with the same three numbers sliding down is the image I needed",
+        "likes": 1020,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "that's the 'constrained matrix multiply' view: zeros outside the band, same values repeated",
+            "likes": 171,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "mlp_maximalist",
+        "text": "so a fully connected layer is the worker who stares at everything?",
+        "likes": 402,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yes. all-to-all connections, no spatial prior at all",
+            "likes": 88,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "tired_ta",
+        "text": "locally connected = separate kernel per position. conv = shared. don't mix them up on the exam",
+        "likes": 613,
+        "time": "8h",
+        "replies": []
+      },
+      {
+        "user": "attention_andy",
+        "text": "isn't this just attention?",
+        "likes": 96,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "attention weights depend on the input and every token can see every other. conv weights are fixed and local",
+            "likes": 140,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "lantern.lover",
+        "text": "i would read a whole book about this inspector",
+        "likes": 55,
+        "time": "2d",
+        "replies": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": 6,
+  "title": "The open half-space trap",
+  "module": "learning",
+  "accent": "teal",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Near-perfect accuracy on seen leaves. Then forty-eight of fifty unseen leaves flipped positive. Why?"
+    },
+    {
+      "key": "see",
+      "narration": "A straight boundary splits feature space in two. The positive half-space never ends."
+    },
+    {
+      "key": "test",
+      "narration": "Margins do not shrink far out, training already stopped, and nothing rejects strangers."
+    },
+    {
+      "key": "why",
+      "narration": "Option B: the open positive half-space catches every unseen input past the line."
+    },
+    {
+      "key": "recap",
+      "narration": "One line, two half-spaces, no far edge. Trust it only inside the cage."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "98% accurate until it met a leaf it had never seen. the open half-space trap",
+    "hashtags": "#computervision #machinelearning #examtok #linearclassifiers #learning",
+    "likes": 24700,
+    "saves": 3100,
+    "shares": 880,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "leafday_learner",
+        "text": "my assignment 1 classifier called every leaf an ulmus. including a photo of my desk",
+        "likes": 512,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "that is the open half-space saying hi. 48 of 50 unseen leaves went positive",
+            "likes": 96,
+            "time": "3h"
+          },
+          {
+            "user": "kernelpanic",
+            "text": "your desk has never been so confidently classified",
+            "likes": 44,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "precision_gremlin",
+        "text": "precision went 96 to 34 and i felt that in my soul",
+        "likes": 287,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "salix_enjoyer",
+        "text": "salix aurita and salix cinerea walked into a half-space and never walked out",
+        "likes": 198,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "unbounded positive region, no bouncer at the door",
+            "likes": 61,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "gradient_girl",
+        "text": "wait the line keeps going forever past the data?? so my test set was just a tiny cage",
+        "likes": 176,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "mira.studies",
+            "text": "exactly. the plane does not stop at your test split",
+            "likes": 38,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "night_before_crew",
+        "text": "the wire cage around the training points is such a clean visual for closed-world assumption",
+        "likes": 143,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "teapot_404",
+        "text": "prof lang said 'closed world assumption' in week 2 and nobody understood it until this video",
+        "likes": 221,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "week 2 foreshadowing is undefeated",
+            "likes": 29,
+            "time": "6h"
+          }
+        ]
+      },
+      {
+        "user": "overfit_andy",
+        "text": "checked my notebook: 48/50 unseen flagged positive. the half-space ate my precision",
+        "likes": 89,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

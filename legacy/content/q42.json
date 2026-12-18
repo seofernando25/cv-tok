@@ -1,0 +1,130 @@
+{
+  "id": 42,
+  "title": "Order matters",
+  "module": "transformers",
+  "accent": "amber",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Self-attention boosted sign classification, but boxes got worse. What gives?"
+    },
+    {
+      "key": "see",
+      "narration": "Flatten the nine by nine map. Without position tags, shuffling tokens changes nothing."
+    },
+    {
+      "key": "test",
+      "narration": "Channels dropped? Sigmoid unbounded? Gradients blocked? None of those hold up."
+    },
+    {
+      "key": "why",
+      "narration": "Option C: permutation invariance. Interior cues survive, but boundary coordinates blur."
+    },
+    {
+      "key": "recap",
+      "narration": "No position tags means no spatial order. Attention needs to know where."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "attention without position tags is just a bag of words (or tokens). order matters 📍",
+    "hashtags": "#computervision #transformers #selfattention #examtok #stem",
+    "likes": 21300,
+    "saves": 3400,
+    "shares": 890,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "tokenized_",
+        "text": "the shuffle test actually made permutation invariance click for me at 2am",
+        "likes": 487,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "same tokens, same output. order was never in the room 🚪",
+            "likes": 92,
+            "time": "2h"
+          },
+          {
+            "user": "patch_embeddable",
+            "text": "wait so the model literally cannot tell token 1 from token 81??",
+            "likes": 34,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "kernelpanic",
+        "text": "prof: 'add self-attention.' me: 'accuracy goes up.' prof: 'but what about the boxes.' me:",
+        "likes": 356,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "me: '...permutation invariance?' prof: 'finally.'",
+            "likes": 128,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "bbox_bandit",
+        "text": "my bounding boxes be like: i knew WHERE that sign was before attention came along",
+        "likes": 234,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "softmaxxed",
+        "text": "option B tried to blame the sigmoid. the sigmoid has done nothing wrong 🙏",
+        "likes": 178,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "sigmoid stays bounded in [0,1]. it's innocent.",
+            "likes": 45,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "night_before_crew",
+        "text": "nine by nine = 81 tokens. attention matrix = 81 by 81. my brain = 1 by 1",
+        "likes": 145,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "mira.studies",
+        "text": "saving all 50 before the exam like they're limited edition",
+        "likes": 98,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "42/50 and counting. the swarm sees you. 🐝",
+            "likes": 31,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "positional_encoding",
+        "text": "as a positional encoding myself, i feel seen",
+        "likes": 267,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "gradient_girl",
+            "text": "we see you. we value you. please don't leave the embedding 🫂",
+            "likes": 56,
+            "time": "1h"
+          }
+        ]
+      }
+    ]
+  }
+}

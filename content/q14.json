@@ -1,0 +1,124 @@
+{
+  "id": 14,
+  "title": "Forward vs Reverse",
+  "format": "split-race",
+  "module": "backprop",
+  "accent": "sky",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "race2",
+  "cast": {
+    "ANNOUNCER": {
+      "voice": "Puck",
+      "style": "Excited stadium race announcer, big energy, quick and punchy, stretches key words, shouts the winners.",
+      "label": "",
+      "color": "sky",
+      "rate": 1.05
+    }
+  },
+  "beats": [
+    {
+      "key": "challenge",
+      "speaker": "ANNOUNCER",
+      "narration": "Two ways to differentiate. One finish line. Who wins?"
+    },
+    {
+      "key": "setup-one",
+      "speaker": "ANNOUNCER",
+      "narration": "Race one! Two inputs, a thousand outputs. The Jacobian is a thousand rows by two columns."
+    },
+    {
+      "key": "go",
+      "speaker": "ANNOUNCER",
+      "narration": "On your marks! Forward mode gets one sweep per input column. Reverse mode gets one sweep per output row. Go!"
+    },
+    {
+      "key": "race-one",
+      "speaker": "ANNOUNCER",
+      "narration": "Forward needs two sweeps. Reverse needs a thousand. Forward takes it, and it isn't close!",
+      "hold": 0.4
+    },
+    {
+      "key": "setup-two",
+      "speaker": "ANNOUNCER",
+      "narration": "Race two! A million weights, one scalar loss. Now the Jacobian is one row, a million wide."
+    },
+    {
+      "key": "race-two",
+      "speaker": "ANNOUNCER",
+      "narration": "Reverse needs one backward sweep. Forward needs a million, one per weight. Reverse wins by a landslide!",
+      "hold": 0.4
+    },
+    {
+      "key": "why",
+      "speaker": "ANNOUNCER",
+      "narration": "The cost follows the smaller side. Few inputs, many outputs? Forward. Many inputs, one output, like a network's loss? Reverse. That's backprop."
+    },
+    {
+      "key": "close",
+      "speaker": "ANNOUNCER",
+      "narration": "Count the inputs and outputs. Pick your lane.",
+      "hold": 0.4
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "forward vs reverse autodiff: the stadium edition",
+    "hashtags": "#autodiff #backprop #jacobian #computervision #studytok",
+    "likes": 16700,
+    "saves": 3900,
+    "shares": 740,
+    "sound": "original sound · cv.tok · Puck",
+    "comments": [
+      {
+        "user": "jacobian_jenny",
+        "text": "a million wide by one tall is the image I needed",
+        "likes": 690,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "fwd_mode_enjoyer",
+        "text": "forward mode never gets its flowers",
+        "likes": 412,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "few inputs, many outputs. it has its moments",
+            "likes": 233,
+            "time": "6h"
+          }
+        ]
+      },
+      {
+        "user": "smooth_pooling",
+        "text": "is it about non-smooth layers? like max pooling?",
+        "likes": 150,
+        "time": "10h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "nope. it's only about how many inputs vs outputs, not how smooth the layers are",
+            "likes": 187,
+            "time": "9h"
+          }
+        ]
+      },
+      {
+        "user": "resnet_rider",
+        "text": "skip connections don't change it either, still millions of inputs into one loss",
+        "likes": 201,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "sweep_sweep",
+        "text": "the announcer going FOR A LANDSLIDE about transposes lol",
+        "likes": 131,
+        "time": "2d",
+        "replies": []
+      }
+    ]
+  }
+}

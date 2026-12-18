@@ -1,0 +1,90 @@
+{
+  "id": 17,
+  "title": "Know the curvature",
+  "module": "backprop",
+  "accent": "coral",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Steep valley, shallow valley. Which optimizer reaches the bottom fastest?"
+    },
+    {
+      "key": "see",
+      "narration": "Picture an elongated bowl. Gradient descent zig-zags. Momentum overshoots. Newton reads the curvature."
+    },
+    {
+      "key": "test",
+      "narration": "Adam only scales diagonally. SGD has no curvature. Momentum still uses first-order gradients."
+    },
+    {
+      "key": "why",
+      "narration": "Newton's method, option C. The Hessian rescales each axis, jumping straight to the minimum."
+    },
+    {
+      "key": "recap",
+      "narration": "Know the slope, you crawl. Know the curvature, you leap. Second order wins."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "GD zig-zags, momentum overshoots, Newton just reads the room (and the Hessian) 📐",
+    "hashtags": "#computervision #optimization #newton #examtok #backprop",
+    "likes": 15200,
+    "saves": 1890,
+    "shares": 430,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "descent_enjoyer",
+        "text": "me watching GD take 47 steps to go 2 units",
+        "likes": 342,
+        "time": "4h",
+        "replies": [
+          { "user": "cv.gauntlet", "text": "the zig-zag is real 😭", "likes": 56, "time": "3h" }
+        ]
+      },
+      {
+        "user": "hessian_hive",
+        "text": "Newton walking in like 'I brought the full curvature matrix'",
+        "likes": 289,
+        "time": "5h",
+        "replies": [
+          { "user": "sgd_stan", "text": "I brought vibes and a learning rate", "likes": 94, "time": "4h" }
+        ]
+      },
+      {
+        "user": "momentum_andy",
+        "text": "heavy ball momentum really said 'I'll just overshoot and hope for the best'",
+        "likes": 167,
+        "time": "3h",
+        "replies": []
+      },
+      {
+        "user": "adam_optimizer",
+        "text": "Adam be like 'I scale each axis independently' and misses the off-diagonal gossip",
+        "likes": 221,
+        "time": "6h",
+        "replies": [
+          { "user": "cv.gauntlet", "text": "diagonal only — no cross-axis tea ☕", "likes": 43, "time": "5h" }
+        ]
+      },
+      {
+        "user": "quadratic_q",
+        "text": "the bowl looked so judgmental looking down at GD",
+        "likes": 98,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "night_owl_studies",
+        "text": "2am realization: Newton is just GD with a cheat code",
+        "likes": 156,
+        "time": "1h",
+        "replies": [
+          { "user": "cv.gauntlet", "text": "the cheat code is called H-inverse 🗝️", "likes": 38, "time": "1h" }
+        ]
+      }
+    ]
+  }
+}

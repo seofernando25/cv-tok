@@ -1,0 +1,306 @@
+{
+ "order": [
+  24,
+  32,
+  15,
+  50,
+  6,
+  23,
+  30,
+  3,
+  35,
+  27,
+  5,
+  19,
+  14,
+  43,
+  34,
+  17,
+  36,
+  7,
+  39,
+  37,
+  21,
+  25,
+  22,
+  33,
+  4,
+  46,
+  48,
+  1,
+  31,
+  44,
+  29,
+  40,
+  47,
+  9,
+  20,
+  10,
+  41,
+  12,
+  18,
+  13,
+  45,
+  38,
+  8,
+  16,
+  42,
+  49,
+  2,
+  26,
+  11,
+  28
+ ],
+ "videos": {
+  "1": {
+   "format": "day-in-the-life",
+   "group": "story",
+   "length": "short"
+  },
+  "2": {
+   "format": "courtroom",
+   "group": "story",
+   "length": "mid"
+  },
+  "3": {
+   "format": "hidden-in-plain-sight",
+   "group": "thinking",
+   "length": "short"
+  },
+  "4": {
+   "format": "recipe",
+   "group": "craft",
+   "length": "mid"
+  },
+  "5": {
+   "format": "detective-noir",
+   "group": "story",
+   "length": "mid"
+  },
+  "6": {
+   "format": "cold-open",
+   "group": "story",
+   "length": "long"
+  },
+  "7": {
+   "format": "two-voice-argument",
+   "group": "social",
+   "length": "mid"
+  },
+  "8": {
+   "format": "paradox",
+   "group": "thinking",
+   "length": "short"
+  },
+  "9": {
+   "format": "myth-buster",
+   "group": "thinking",
+   "length": "mid"
+  },
+  "10": {
+   "format": "heist",
+   "group": "story",
+   "length": "long"
+  },
+  "11": {
+   "format": "podcast-clip",
+   "group": "social",
+   "length": "mid"
+  },
+  "12": {
+   "format": "speedrun",
+   "group": "game",
+   "length": "short"
+  },
+  "13": {
+   "format": "infinite-zoom",
+   "group": "visual",
+   "length": "mid"
+  },
+  "14": {
+   "format": "split-race",
+   "group": "visual",
+   "length": "mid"
+  },
+  "15": {
+   "format": "villain-origin",
+   "group": "story",
+   "length": "long"
+  },
+  "16": {
+   "format": "confession",
+   "group": "story",
+   "length": "mid"
+  },
+  "17": {
+   "format": "sports-commentary",
+   "group": "story",
+   "length": "mid"
+  },
+  "18": {
+   "format": "pov",
+   "group": "social",
+   "length": "short"
+  },
+  "19": {
+   "format": "one-analogy",
+   "group": "craft",
+   "length": "mid"
+  },
+  "20": {
+   "format": "odd-one-out",
+   "group": "game",
+   "length": "short"
+  },
+  "21": {
+   "format": "stitch",
+   "group": "social",
+   "length": "short"
+  },
+  "22": {
+   "format": "satisfying-build",
+   "group": "visual",
+   "length": "mid"
+  },
+  "23": {
+   "format": "before-after",
+   "group": "visual",
+   "length": "short"
+  },
+  "24": {
+   "format": "the-number",
+   "group": "thinking",
+   "length": "short"
+  },
+  "25": {
+   "format": "escape-room",
+   "group": "game",
+   "length": "mid"
+  },
+  "26": {
+   "format": "slow-mo-replay",
+   "group": "visual",
+   "length": "mid"
+  },
+  "27": {
+   "format": "unboxing",
+   "group": "social",
+   "length": "mid"
+  },
+  "28": {
+   "format": "cheat-code",
+   "group": "craft",
+   "length": "short"
+  },
+  "29": {
+   "format": "spot-the-bug",
+   "group": "thinking",
+   "length": "short"
+  },
+  "30": {
+   "format": "history-drama",
+   "group": "story",
+   "length": "long"
+  },
+  "31": {
+   "format": "shadow-play",
+   "group": "visual",
+   "length": "mid"
+  },
+  "32": {
+   "format": "group-chat",
+   "group": "social",
+   "length": "mid"
+  },
+  "33": {
+   "format": "beat-the-clock",
+   "group": "game",
+   "length": "short"
+  },
+  "34": {
+   "format": "interview",
+   "group": "social",
+   "length": "mid"
+  },
+  "35": {
+   "format": "nature-doc",
+   "group": "story",
+   "length": "mid"
+  },
+  "36": {
+   "format": "thought-experiment",
+   "group": "thinking",
+   "length": "mid"
+  },
+  "37": {
+   "format": "first-principles",
+   "group": "thinking",
+   "length": "long"
+  },
+  "38": {
+   "format": "map-journey",
+   "group": "visual",
+   "length": "mid"
+  },
+  "39": {
+   "format": "eli5-levels",
+   "group": "craft",
+   "length": "long"
+  },
+  "40": {
+   "format": "street-interview",
+   "group": "social",
+   "length": "mid"
+  },
+  "41": {
+   "format": "hypnotic-loop",
+   "group": "visual",
+   "length": "short"
+  },
+  "42": {
+   "format": "counterfactual",
+   "group": "thinking",
+   "length": "mid"
+  },
+  "43": {
+   "format": "socratic",
+   "group": "thinking",
+   "length": "mid"
+  },
+  "44": {
+   "format": "whiteboard",
+   "group": "craft",
+   "length": "short"
+  },
+  "45": {
+   "format": "would-you-rather",
+   "group": "game",
+   "length": "short"
+  },
+  "46": {
+   "format": "x-ray",
+   "group": "visual",
+   "length": "mid"
+  },
+  "47": {
+   "format": "kinetic-type",
+   "group": "visual",
+   "length": "short"
+  },
+  "48": {
+   "format": "dating-show",
+   "group": "social",
+   "length": "mid"
+  },
+  "49": {
+   "format": "tier-list",
+   "group": "social",
+   "length": "mid"
+  },
+  "50": {
+   "format": "pause-predict",
+   "group": "thinking",
+   "length": "short"
+  }
+ }
+}

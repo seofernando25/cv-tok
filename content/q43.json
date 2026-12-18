@@ -1,0 +1,35 @@
+{
+  "id": 43, "title": "Two cameras, one row", "format": "socratic", "module": "geometry",
+  "accent": "sky", "mood": "minimal", "captions": "karaoke", "posterBeat": "q3",
+  "cast": {
+    "ASKER": { "voice": "Autonoe", "style": "Bright, curious questioner. Genuinely wondering, rising intonation on the crux questions.", "label": "ASK", "color": "sky" },
+    "ANSWER": { "voice": "Schedar", "style": "Even, patient, calm teacher. Short confident answers, no hurry.", "label": "ANSWER", "color": "amber" }
+  },
+  "beats": [
+    { "key": "q1", "speaker": "ASKER", "narration": "A pixel in the left camera. Where is it in the right one?", "hold": 0.3 },
+    { "key": "a1", "speaker": "ANSWER", "narration": "Not anywhere. On one line. The right camera's view of the ray through that pixel is a line, and the match must sit on it." },
+    { "key": "q2", "speaker": "ASKER", "narration": "Okay. Which line? What decides how it tilts?" },
+    { "key": "a2", "speaker": "ANSWER", "narration": "How the two cameras are posed. Tilt one, and every epipolar line swings. They all fan out from one point, the epipole." },
+    { "key": "q3", "speaker": "ASKER", "narration": "So what if the cameras sit side by side, optical axes parallel, image planes level?", "hold": 0.3 },
+    { "key": "a3", "speaker": "ANSWER", "narration": "Then the epipole flies off to infinity. The fan stops converging, and the lines run parallel. Straight, horizontal. The same row in both images." },
+    { "key": "q4", "speaker": "ASKER", "narration": "And what does that buy us?", "hold": 0.3 },
+    { "key": "a4", "speaker": "ANSWER", "narration": "A two dimensional search becomes a one dimensional one. Instead of scanning the whole right image, you slide along a single row. Fewer candidates, less compute, fewer false matches." },
+    { "key": "lock", "speaker": "ANSWER", "narration": "Parallel axes. Epipole at infinity. One row to search.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "four questions to understand why stereo rigs are built parallel",
+    "hashtags": "#stereo #epipolargeometry #computervision #disparity #studytok",
+    "likes": 19800, "saves": 7200, "shares": 1010,
+    "sound": "original sound · cv.tok · Autonoe + Schedar",
+    "comments": [
+      { "user": "rowrowrow", "text": "the fan turning into parallel lines as the epipole leaves is so clean", "likes": 1022, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "that's literally the whole idea. epipole to infinity, lines parallel", "likes": 212, "time": "2h" } ] },
+      { "user": "baseline_barry", "text": "so rectification is just making real cameras act like this ideal one?", "likes": 634, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "yes, you warp both images so the epipolar lines become rows. needs calibration first", "likes": 178, "time": "4h" } ] },
+      { "user": "tired_ta", "text": "exam: scanline-aligned, epipoles at infinity, matching is a 1D horizontal search. memorise it", "likes": 543, "time": "8h", "replies": [] },
+      { "user": "pixelpaul", "text": "I thought the epipolar lines were curved at first lol", "likes": 287, "time": "1d", "replies": [] },
+      { "user": "sokrates_sam", "text": "this format is just me interrogating my own homework", "likes": 401, "time": "1d", "replies": [] }
+    ]
+  }
+}

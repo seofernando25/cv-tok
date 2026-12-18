@@ -1,0 +1,139 @@
+{
+  "id": 3,
+  "title": "One minus sign",
+  "format": "hidden-in-plain-sight",
+  "module": "filtering",
+  "accent": "indigo",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "zoom",
+  "cast": {
+    "NARRATOR": {
+      "voice": "Achernar",
+      "style": "Soft, almost whispering, detail-obsessed. Slow, hushed, with tiny pauses before the thing you are meant to notice.",
+      "label": "",
+      "color": "indigo",
+      "rate": 1.12
+    }
+  },
+  "beats": [
+    {
+      "key": "twins",
+      "speaker": "NARRATOR",
+      "narration": "Two filters. They look identical.",
+      "hold": 0.4
+    },
+    {
+      "key": "same",
+      "speaker": "NARRATOR",
+      "narration": "Same three by three kernel. Same nine numbers. Same sliding window across the image."
+    },
+    {
+      "key": "closer",
+      "speaker": "NARRATOR",
+      "narration": "Look closer. Watch which weight the top left pixel meets.",
+      "hold": 0.3
+    },
+    {
+      "key": "zoom",
+      "speaker": "NARRATOR",
+      "narration": "On the left, it meets one. On the right, it meets nine.",
+      "hold": 0.4
+    },
+    {
+      "key": "flip",
+      "speaker": "NARRATOR",
+      "narration": "Formal convolution flips the kernel first. Left to right, then top to bottom. A half turn."
+    },
+    {
+      "key": "sign",
+      "speaker": "NARRATOR",
+      "narration": "It hides in the index offsets. Cross-correlation adds. Convolution subtracts. One minus sign."
+    },
+    {
+      "key": "matters",
+      "speaker": "NARRATOR",
+      "narration": "That flip is what gives convolution its tidy algebra. Commutative. Associative. And with a symmetric kernel, nothing changes at all."
+    },
+    {
+      "key": "lock",
+      "speaker": "NARRATOR",
+      "narration": "Same kernel. Same window. One minus sign.",
+      "hold": 0.5
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "convolution vs cross-correlation: spot the difference",
+    "hashtags": "#convolution #crosscorrelation #computervision #cnn #studytok",
+    "likes": 27300,
+    "saves": 9100,
+    "shares": 2210,
+    "sound": "original sound · cv.tok · Achernar",
+    "comments": [
+      {
+        "user": "flipflop.fay",
+        "text": "i've said 'convolution' for years and meant correlation. the minus sign is wild",
+        "likes": 1020,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "deep learning libraries do it too. their conv layers are cross-correlation",
+            "likes": 340,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "kernel_kween",
+        "text": "so symmetric kernels like a gaussian don't care",
+        "likes": 611,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "exactly. flip a symmetric kernel and you get the same kernel back",
+            "likes": 122,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "sobel_sam",
+        "text": "sobel is NOT symmetric tho, it flips sign. careful!",
+        "likes": 398,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "good catch. it is antisymmetric, so the flip negates the result",
+            "likes": 89,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "pad_or_not",
+        "text": "does padding change which one it is?",
+        "likes": 177,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "no, padding is a separate choice. it's only the flip",
+            "likes": 55,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "zoomed_in",
+        "text": "the loupe animation is so satisfying",
+        "likes": 133,
+        "time": "2d",
+        "replies": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "id": 4,
+  "title": "Mix the kernels first",
+  "format": "recipe",
+  "module": "filtering",
+  "accent": "amber",
+  "mood": "lofi",
+  "captions": "karaoke",
+  "posterBeat": "secret",
+  "cast": {
+    "CHEF": {
+      "voice": "Algieba",
+      "style": "Smooth, warm TV chef, relaxed and delighted. A little wink in the voice. Savors the key ingredients.",
+      "label": "",
+      "color": "amber"
+    }
+  },
+  "beats": [
+    {
+      "key": "intro",
+      "speaker": "CHEF",
+      "narration": "Tonight: three tiny filters, one very big image.",
+      "hold": 0.3
+    },
+    {
+      "key": "ingredients",
+      "speaker": "CHEF",
+      "narration": "Our ingredients. One huge image. Three small linear kernels, all to be convolved in a row."
+    },
+    {
+      "key": "slow",
+      "speaker": "CHEF",
+      "narration": "The slow way? Season the whole image with kernel one. Then the whole image again with kernel two. And again with three. Three full passes. Messy."
+    },
+    {
+      "key": "secret",
+      "speaker": "CHEF",
+      "narration": "Chef's secret. Don't touch the image yet. Mix the kernels together first, in a tiny bowl.",
+      "hold": 0.3
+    },
+    {
+      "key": "mix",
+      "speaker": "CHEF",
+      "narration": "A taste in one dimension. One, one, folded into one, one, makes one, two, one. Fold in a third, and you get one, three, three, one."
+    },
+    {
+      "key": "grow",
+      "speaker": "CHEF",
+      "narration": "In two dimensions, three small three by threes melt into a single seven by seven."
+    },
+    {
+      "key": "law",
+      "speaker": "CHEF",
+      "narration": "Is that allowed? Yes. Convolution is associative. Move the brackets, and the dish doesn't change.",
+      "hold": 0.2
+    },
+    {
+      "key": "pour",
+      "speaker": "CHEF",
+      "narration": "Now pour the image through once. One pass. No intermediate copies cluttering the counter."
+    },
+    {
+      "key": "reuse",
+      "speaker": "CHEF",
+      "narration": "And the bowl keeps. Mix it once, and reuse it on every image you cook."
+    },
+    {
+      "key": "taste",
+      "speaker": "CHEF",
+      "narration": "Taste test. Away from the borders, it's the very same dish. Combine first, touch the image once. Bon appetit.",
+      "hold": 0.5
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "fuse your kernels before you cook (associativity, but make it dinner)",
+    "hashtags": "#convolution #associativity #imageprocessing #computervision #studytok",
+    "likes": 15200,
+    "saves": 5200,
+    "shares": 840,
+    "sound": "original sound · cv.tok · Algieba",
+    "comments": [
+      {
+        "user": "sous.chef.sam",
+        "text": "1,3,3,1 is just pascal's triangle?? the kitchen metaphors are going to my head",
+        "likes": 702,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yes! convolving [1,1] with itself repeatedly walks down pascal's triangle",
+            "likes": 150,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "bigkernel_bob",
+        "text": "isn't 7x7 more multiplies per pixel than three 3x3s though",
+        "likes": 488,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "fair, 49 vs 27 per pixel for dense kernels. the win is one pass, no intermediate images, and a reusable kernel",
+            "likes": 201,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "mise_en_place",
+        "text": "does order matter? like F3 first?",
+        "likes": 260,
+        "time": "8h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "formal convolution is also commutative, so no. that's the flip paying rent",
+            "likes": 66,
+            "time": "7h"
+          }
+        ]
+      },
+      {
+        "user": "kernel_kitchen",
+        "text": "'move the brackets and the dish doesn't change' is going on a sticky note",
+        "likes": 190,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "yeschef_cv",
+        "text": "the borders caveat is what the exam wants to see",
+        "likes": 121,
+        "time": "1d",
+        "replies": []
+      }
+    ]
+  }
+}

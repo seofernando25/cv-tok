@@ -1,0 +1,123 @@
+{
+  "id": 1,
+  "title": "One pixel in, one pixel out",
+  "module": "filtering",
+  "accent": "indigo",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Gamma correction, thresholding, contrast stretching. What do they all share?"
+    },
+    {
+      "key": "see",
+      "narration": "Gamma and threshold curves. Each pixel maps alone through s equals T of r."
+    },
+    {
+      "key": "test",
+      "narration": "Neighbors? Fourier? Sliding windows? Those all pull in more than one pixel."
+    },
+    {
+      "key": "why",
+      "narration": "Option D. Each output depends only on its own input pixel. That is point processing."
+    },
+    {
+      "key": "recap",
+      "narration": "One pixel in, one pixel out. No neighbors involved. That is the rule."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "point ops said 'you only get YOU back' and somehow that's the whole exam question 💅",
+    "hashtags": "#computervision #imageprocessing #pointops #examtok #csi5341",
+    "likes": 24200,
+    "saves": 3100,
+    "shares": 890,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "pixelhermit",
+        "text": "s = T(r) is just 'you are your own parent' and i will never forget it",
+        "likes": 487,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "no neighbors, no committee meetings, just you and the curve 🧘",
+            "likes": 96,
+            "time": "2h"
+          },
+          {
+            "user": "kernel_panic",
+            "text": "the curve is the whole personality",
+            "likes": 34,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "fourier_fomo",
+        "text": "i picked B because 'global Fourier' sounded fancy. it is not fancy. it is wrong.",
+        "likes": 312,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "fancy words do not make point ops. one pixel stays one pixel 📉",
+            "likes": 71,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "median_enjoyer",
+        "text": "waiting for the median video like it's a season finale",
+        "likes": 158,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "softmax_szn",
+            "text": "median is out here sorting its neighbors like it's better than us",
+            "likes": 45,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "2am_crammer",
+        "text": "watched this at 2am before the exam. the column going through the curve?? immortal.",
+        "likes": 203,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "grad_student_greg",
+        "text": "prof said 'this is trivial' and then asked it on the exam. classic.",
+        "likes": 176,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "trivial to them, traumatic to us. we see you.",
+            "likes": 88,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "histogram_hank",
+        "text": "so gamma correction is just... a function that minds its own business",
+        "likes": 94,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "convolution_carl",
+        "text": "the way option A said 'local patch' and i felt personally attacked by my own wrong answer",
+        "likes": 141,
+        "time": "3h",
+        "replies": []
+      }
+    ]
+  }
+}

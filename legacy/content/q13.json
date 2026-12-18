@@ -1,0 +1,123 @@
+{
+  "id": 13,
+  "title": "Depth without non-linearity",
+  "module": "backprop",
+  "accent": "coral",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Stack linear layers forever. What does all that depth actually buy you?"
+    },
+    {
+      "key": "see",
+      "narration": "A grid passes through three linear layers, each shearing it a little more."
+    },
+    {
+      "key": "test",
+      "narration": "Biases cancel to zero? Loss diverges? Gradients double? All wrong."
+    },
+    {
+      "key": "why",
+      "narration": "Option B: affine maps compose into one effective weight matrix and bias."
+    },
+    {
+      "key": "recap",
+      "narration": "No non-linearity, no new capacity. Any depth collapses to one linear map."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "stack linear layers and what do you get? one big linear layer. depth needs non-linearity 🧠",
+    "hashtags": "#computervision #deeplearning #backprop #examtok #stem",
+    "likes": 22100,
+    "saves": 3400,
+    "shares": 891,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "linear_layer_larry",
+        "text": "so my 47-layer linear MLP is just... one layer with extra steps",
+        "likes": 512,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly. all that depth, zero extra expressive power 😭",
+            "likes": 89,
+            "time": "2h"
+          },
+          {
+            "user": "sgd_goblin",
+            "text": "extra steps though. extra compute bill too",
+            "likes": 34,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "backprop_babe",
+        "text": "the telescoping frames visual actually made me feel something",
+        "likes": 267,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "that fold IS the whole proof right there",
+            "likes": 41,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "exam_gremlin",
+        "text": "option C said loss diverges and I felt that in my bones",
+        "likes": 198,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "convex_carl",
+            "text": "linear + squared loss = convex. it converges just fine bestie",
+            "likes": 67,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "night_owl_studies",
+        "text": "watched this at 2am before the exam. the W_eff fold is permanently stuck in my head",
+        "likes": 145,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "matrix_mike",
+        "text": "biases don't cancel, they accumulate into b_eff. option A was a trap",
+        "likes": 112,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "they sum up. sneaky option indeed",
+            "likes": 28,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "gradient_girl",
+        "text": "prof said 'depth without non-linearity is just linear regression with extra steps' and now I finally get it",
+        "likes": 203,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "teapot_404",
+        "text": "singular values determine gradient growth, not some doubling rule. D was fake",
+        "likes": 87,
+        "time": "3h",
+        "replies": []
+      }
+    ]
+  }
+}

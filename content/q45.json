@@ -1,0 +1,31 @@
+{
+  "id": 45, "title": "Where stereo goes blind", "format": "would-you-rather", "module": "geometry",
+  "accent": "coral", "mood": "playful", "captions": "karaoke", "posterBeat": "hook",
+  "cast": {
+    "HOST": { "voice": "Laomedeia", "style": "Upbeat game-show host, fast and bubbly, big energy on RED and BLUE, dramatic pause before the twist.", "label": "", "rate": 1.1 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "Would you rather trust a depth map blindly?", "hold": 0.2 },
+    { "key": "setup", "speaker": "HOST", "narration": "Red team: train on every pixel of the stereo depth map. Blue team: mask the pixels that look suspicious. Votes are rolling in." },
+    { "key": "cost-red", "speaker": "HOST", "narration": "Red's hidden cost. Aim stereo at a blank wall or a glossy mirror. Every patch looks the same, so there's no unique match along the row. Hole." },
+    { "key": "cost-blue", "speaker": "HOST", "narration": "Blue's hidden cost? You throw some labels away. But those were holes, noisy sparkles and smeared occlusion edges. Bad teachers anyway." },
+    { "key": "twist", "speaker": "HOST", "narration": "Plot twist. A textured wall matches beautifully. One sharp peak, one clear depth. Same camera, same day.", "hold": 0.3 },
+    { "key": "verdict", "speaker": "HOST", "narration": "So it's not stereo versus no stereo. It depends on texture. Trust it where it can see. Mask it where it's blind.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "would you rather: trust the stereo depth map or mask it?",
+    "hashtags": "#stereo #depthestimation #monoculardepth #computervision #wouldyourather",
+    "likes": 21300, "saves": 5200, "shares": 2100,
+    "sound": "original sound · cv.tok · Laomedeia",
+    "comments": [
+      { "user": "team_red_forever", "text": "I picked red and I'm being personally attacked by a mirror", "likes": 1688, "time": "2h",
+        "replies": [ { "user": "cv.tok", "text": "the mirror has no feelings and no texture", "likes": 402, "time": "1h" } ] },
+      { "user": "maskmaxxing", "text": "blue. always blue. a loss with a valid mask is a happy loss", "likes": 903, "time": "4h", "replies": [] },
+      { "user": "textureless_tom", "text": "so plain white walls are stereo's kryptonite?", "likes": 712, "time": "6h",
+        "replies": [ { "user": "cv.tok", "text": "basically. nothing to match on, so the match is ambiguous. glossy and reflective surfaces too", "likes": 255, "time": "5h" } ] },
+      { "user": "tired_ta", "text": "exam answer: holes on textureless and reflective regions. one line", "likes": 540, "time": "1d", "replies": [] },
+      { "user": "depth_dolly", "text": "can we get a would you rather for loss functions", "likes": 301, "time": "2d", "replies": [] }
+    ]
+  }
+}

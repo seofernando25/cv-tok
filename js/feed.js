@@ -1,0 +1,496 @@
+// cv·tok feed: snap-scrolling slides, one live canvas per nearby slide, audio-clocked playback,
+// word-synced DOM captions, ambient light, procedural music beds, comments and browse.
+
+import { fetchCatalog, formatCount, formatTime, escapeHtml, state } from './catalog.js';
+import { icon } from './icons.js';
+import { createSoundbed } from './soundbed.js';
+import { makeEnv, buildEntry } from '../lib/timeline.js';
+import { renderVideo, NEON, neon } from '../lib/kit.js';
+
+const $ = (sel, root = document) => root.querySelector(sel);
+const pad = (id) => String(id).padStart(2, '0');
+const feed = $('#feed');
+const ambient = $('#ambient');
+const actx = ambient.getContext('2d');
+const bed = createSoundbed();
+
+let catalog = null;
+let slides = [];
+let active = -1;
+let started = false;
+let muted = false;
+let autoAdvance = true;
+const scenes = new Map();
+
+// ── slides ──────────────────────────────────────────────────────────────────
+
+function slideHtml(entry) {
+  const social = entry.content.social || {};
+  const fmt = catalog.formats?.[entry.format]?.name || entry.format;
+  const a = neon(entry.accent);
+  return `
+  <div class="player" style="--a:${a}">
+    <div class="placeholder">${escapeHtml(entry.title)}<small>${escapeHtml(fmt)}</small></div>
+    <div class="shade"></div>
+    <div class="captions ${entry.captions === 'off' ? 'off' : entry.captions === 'top' ? 'top' : ''}" aria-live="off"></div>
+    <div class="meta">
+      <div class="handle">@${escapeHtml(social.handle || 'cv.tok')} <span class="fmt">${escapeHtml(fmt)}</span></div>
+      <div class="cap">${escapeHtml(social.caption || entry.title)}</div>
+      <div class="tags">${escapeHtml(social.hashtags || '#computervision')}</div>
+      <div class="sound">${icon('music', 14)}<span>${escapeHtml(social.sound || `original sound · ${entry.title}`)}</span></div>
+    </div>
+    <div class="pause-icon"></div>
+    <span class="time"></span>
+    <div class="progress"><i><b></b></i></div>
+  </div>
+  <aside class="rail" style="--a:${a}">
+    <div class="avatar">cv</div>
+    <button class="like" type="button" aria-label="Like (L)"><span class="ico">${icon('heart', 26)}</span><span class="n">${formatCount(social.likes || 0)}</span></button>
+    <button class="talk" type="button" aria-label="Comments (C)"><span class="ico">${icon('comment', 26)}</span><span>${formatCount(countComments(social.comments))}</span></button>
+    <button class="saved" type="button" aria-label="Save"><span class="ico">${icon('bookmark', 24)}</span><span>${formatCount(social.saves || 0)}</span></button>
+    <button class="share" type="button" aria-label="Copy link"><span class="ico">${icon('share', 24)}</span><span>${formatCount(social.shares || 0)}</span></button>
+    <button class="music" type="button" aria-label="Toggle music bed (N)"><span class="ico">${icon('music', 22)}</span><span>bed</span></button>
+    <div class="disc"></div>
+  </aside>`;
+}
+
+function countComments(list = []) {
+  return list.reduce((n, c) => n + 1 + (c.replies?.length || 0), 0) * 37;
+}
+
+function buildSlides() {
+  feed.innerHTML = '';
+  slides = catalog.videos.map((entry, index) => {
+    const el = document.createElement('section');
+    el.className = 'slide';
+    el.dataset.index = index;
+    el.dataset.id = entry.id;
+    el.innerHTML = slideHtml(entry);
+    feed.appendChild(el);
+    const slide = {
+      el, entry, index,
+      player: $('.player', el),
+      captions: $('.captions', el),
+      bar: $('.progress b', el),
+      time: $('.time', el),
+      canvas: null, ctx: null, audio: null,
+      t: 0, playing: false, clock0: 0, lastBeat: -1, captionKey: '',
+    };
+    wireSlide(slide);
+    if (state.liked.has(entry.id)) $('.like', el).classList.add('on');
+    if (state.saved.has(entry.id)) $('.saved', el).classList.add('on');
+    return slide;
+  });
+}
+
+function wireSlide(slide) {
+  const { el, player, entry } = slide;
+  let lastTap = 0;
+  player.addEventListener('click', (event) => {
+    if (event.target.closest('.progress')) return;
+    const now = performance.now();
+    if (now - lastTap < 280) {
+      like(slide, true, event);
+      lastTap = 0;
+      return;
+    }
+    lastTap = now;
+    setTimeout(() => {
+      if (lastTap && performance.now() - lastTap >= 270) togglePlay(slide);
+    }, 290);
+  });
+  $('.progress', el).addEventListener('pointerdown', (event) => {
+    const seek = (e) => {
+      const r = $('.progress', el).getBoundingClientRect();
+      setTime(slide, Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * entry.duration);
+    };
+    seek(event);
+    const up = () => { window.removeEventListener('pointermove', seek); window.removeEventListener('pointerup', up); };
+    window.addEventListener('pointermove', seek);
+    window.addEventListener('pointerup', up);
+  });
+  $('.like', el).addEventListener('click', () => like(slide));
+  $('.saved', el).addEventListener('click', (e) => e.currentTarget.classList.toggle('on', state.toggle('saved', entry.id)));
+  $('.talk', el).addEventListener('click', () => openComments(entry));
+  $('.share', el).addEventListener('click', () => {
+    navigator.clipboard?.writeText(`${location.origin}${location.pathname}#q${pad(entry.id)}`);
+    toast('Link copied');
+  });
+  $('.music', el).addEventListener('click', (e) => e.currentTarget.classList.toggle('on', !bed.toggle()));
+}
+
+function like(slide, burst = false, event = null) {
+  const btn = $('.like', slide.el);
+  const on = burst ? true : state.toggle('liked', slide.entry.id);
+  if (burst && !state.liked.has(slide.entry.id)) state.toggle('liked', slide.entry.id);
+  btn.classList.toggle('on', on);
+  if (burst && event) {
+    const r = slide.player.getBoundingClientRect();
+    const h = document.createElement('i');
+    h.className = 'heart-burst';
+    h.style.left = `${event.clientX - r.left}px`;
+    h.style.top = `${event.clientY - r.top}px`;
+    slide.player.appendChild(h);
+    setTimeout(() => h.remove(), 950);
+  }
+}
+
+// ── canvases & scenes (only near the active slide) ─────────────────────────
+
+async function scene(entry) {
+  const key = `${entry.id}:${entry.rev}`;
+  if (!scenes.has(key)) scenes.set(key, import(`../videos/q${pad(entry.id)}.js?v=${entry.rev}`).then((m) => m.default));
+  return scenes.get(key);
+}
+
+function attachCanvas(slide) {
+  if (slide.canvas) return;
+  const c = document.createElement('canvas');
+  c.width = 1080;
+  c.height = 1920;
+  slide.player.prepend(c);
+  slide.canvas = c;
+  slide.ctx = c.getContext('2d');
+}
+
+function detachCanvas(slide) {
+  if (!slide.canvas) return;
+  slide.canvas.width = 0;
+  slide.canvas.remove();
+  slide.canvas = null;
+  slide.ctx = null;
+  slide.player.classList.remove('ready');
+}
+
+async function drawFrame(slide, t) {
+  const def = await scene(slide.entry);
+  if (!slide.ctx) return;
+  const env = makeEnv(slide.entry, def, t);
+  env.embedded = true;
+  slide.ctx.setTransform(1, 0, 0, 1, 0, 0);
+  try {
+    renderVideo(slide.ctx, def, t, env);
+  } catch (error) {
+    console.error(`Q${pad(slide.entry.id)} draw error`, error);
+  }
+  slide.player.classList.add('ready');
+  return env;
+}
+
+function posterT(entry) {
+  const beat = entry.beats.find((b) => b.key === entry.posterBeat) || entry.beats[1] || entry.beats[0];
+  return beat.start + beat.dur * 0.6;
+}
+
+// ── playback ────────────────────────────────────────────────────────────────
+
+function audioFor(slide) {
+  if (!slide.entry.audio) return null;
+  if (!slide.audio) {
+    slide.audio = new Audio(`${slide.entry.audio}?v=${slide.entry.rev}`);
+    slide.audio.preload = 'auto';
+  }
+  slide.audio.muted = muted;
+  return slide.audio;
+}
+
+function now(slide) {
+  if (slide.audio && !slide.audio.paused) return slide.audio.currentTime;
+  if (slide.playing) return (performance.now() - slide.clock0) / 1000;
+  return slide.t;
+}
+
+function play(slide) {
+  slide.playing = true;
+  slide.player.classList.remove('paused');
+  slide.clock0 = performance.now() - slide.t * 1000;
+  const audio = audioFor(slide);
+  if (audio) {
+    audio.currentTime = slide.t;
+    audio.play().catch(() => { /* falls back to the wall clock */ });
+  }
+  bed.play(slide.entry.mood);
+  bed.resume();
+}
+
+function pause(slide) {
+  slide.t = now(slide);
+  slide.playing = false;
+  slide.player.classList.add('paused');
+  slide.audio?.pause();
+  bed.pause();
+}
+
+function togglePlay(slide) {
+  if (slide.playing) pause(slide); else play(slide);
+}
+
+function setTime(slide, t) {
+  slide.t = t;
+  slide.clock0 = performance.now() - t * 1000;
+  if (slide.audio) slide.audio.currentTime = t;
+  if (!slide.playing) drawFrame(slide, t).then((env) => env && updateOverlay(slide, env));
+}
+
+function updateOverlay(slide, env) {
+  const { entry } = slide;
+  slide.bar.style.width = `${(env.t / entry.duration) * 100}%`;
+  slide.time.textContent = `${formatTime(env.t)} / ${formatTime(entry.duration)}`;
+  renderCaptions(slide, env);
+  // duck the music bed while words are being spoken
+  const beat = env.current;
+  const speaking = env.t >= beat.speechStart && env.t <= beat.speechEnd;
+  bed.duck(speaking ? 0.45 : 1);
+}
+
+/** TikTok-style captions: the current beat's words in chunks of ~6, current word highlighted. */
+function renderCaptions(slide, env) {
+  const beat = env.current;
+  if (slide.entry.captions === 'off' || beat.cap === 'off' || !beat.words.length) {
+    if (slide.captionKey) { slide.captions.innerHTML = ''; slide.captionKey = ''; }
+    return;
+  }
+  const words = beat.words;
+  let idx = words.findIndex((w) => env.t < w.e);
+  if (idx < 0) idx = words.length - 1;
+  const CHUNK = 6;
+  const chunks = [];
+  for (let i = 0; i < words.length; i += CHUNK) chunks.push([i, Math.min(words.length, i + CHUNK)]);
+  // rebalance a tiny last chunk
+  if (chunks.length > 1 && chunks[chunks.length - 1][1] - chunks[chunks.length - 1][0] < 3) {
+    chunks[chunks.length - 2][1] = words.length;
+    chunks.pop();
+  }
+  const [a, b] = chunks.find(([s, e]) => idx >= s && idx < e) || chunks[chunks.length - 1];
+  if (env.t < beat.speechStart - 0.05) {
+    if (slide.captionKey) { slide.captions.innerHTML = ''; slide.captionKey = ''; }
+    return;
+  }
+  const key = `${beat.key}:${a}`;
+  if (slide.captionKey !== key) {
+    slide.captionKey = key;
+    const who = beat.speakerLabel ? `<span class="who" style="--spk:${speakerColour(slide.entry, beat.speaker)}">${escapeHtml(beat.speakerLabel)}</span>` : '';
+    slide.captions.innerHTML = who + words.slice(a, b).map((w, i) => `<span class="w" data-i="${a + i}">${escapeHtml(w.w)}</span>`).join(' ');
+  }
+  for (const span of slide.captions.querySelectorAll('.w')) {
+    const w = words[Number(span.dataset.i)];
+    span.classList.toggle('on', env.t >= w.s);
+    span.classList.toggle('now', env.t >= w.s && env.t < w.e + 0.05);
+  }
+}
+
+function speakerColour(entry, speaker) {
+  const cast = entry.content.cast || {};
+  const names = Object.keys(cast);
+  const c = cast[speaker]?.color;
+  if (c) return neon(c);
+  const ring = [neon(entry.accent), NEON.teal, NEON.amber, NEON.rose, NEON.sky];
+  return ring[Math.max(0, names.indexOf(speaker)) % ring.length];
+}
+
+let ambientFrame = 0;
+async function loop() {
+  const slide = slides[active];
+  if (slide && slide.canvas) {
+    let t = now(slide);
+    if (slide.playing && t >= slide.entry.duration) {
+      if (autoAdvance && active < slides.length - 1) {
+        pause(slide);
+        slide.t = 0;
+        go(active + 1);
+      } else {
+        slide.t = 0;
+        setTime(slide, 0);
+        play(slide);
+      }
+      t = 0;
+    }
+    if (slide.playing) slide.t = t;
+    const env = await drawFrame(slide, Math.min(t, slide.entry.duration));
+    if (env) updateOverlay(slide, env);
+    if (++ambientFrame % 6 === 0 && slide.canvas) actx.drawImage(slide.canvas, 0, 0, ambient.width, ambient.height);
+  }
+  requestAnimationFrame(loop);
+}
+
+// ── activation ──────────────────────────────────────────────────────────────
+
+function activate(index) {
+  if (index === active || !slides[index]) return;
+  const prev = slides[active];
+  if (prev) {
+    pause(prev);
+    prev.el.classList.remove('active');
+  }
+  active = index;
+  const slide = slides[index];
+  slide.el.classList.add('active');
+  document.documentElement.style.setProperty('--accent', neon(slide.entry.accent));
+  history.replaceState(null, '', `#q${pad(slide.entry.id)}`);
+  state.saveWatched(slide.entry.id);
+  // keep canvases only within ±2 slides; paint posters for neighbours
+  slides.forEach((s, i) => {
+    const near = Math.abs(i - index) <= 2;
+    if (!near) {
+      detachCanvas(s);
+      if (s.audio) { s.audio.pause(); s.audio.src = ''; s.audio = null; }
+      return;
+    }
+    attachCanvas(s);
+    if (i !== index) drawFrame(s, posterT(s.entry));
+  });
+  slide.t = 0;
+  slide.captionKey = '';
+  if (started) play(slide); else drawFrame(slide, posterT(slide.entry));
+}
+
+function go(index) {
+  const target = slides[Math.max(0, Math.min(slides.length - 1, index))];
+  target?.el.scrollIntoView({ behavior: 'smooth' });
+}
+
+function observe() {
+  const io = new IntersectionObserver((items) => {
+    for (const item of items) {
+      if (item.isIntersecting && item.intersectionRatio > 0.6) activate(Number(item.target.dataset.index));
+    }
+  }, { root: feed, threshold: [0.6] });
+  slides.forEach((s) => io.observe(s.el));
+}
+
+// ── comments, browse, toast ─────────────────────────────────────────────────
+
+const PFP = ['#8B8CFF', '#2EE6C8', '#FF7A45', '#FF4F8B', '#FFC23D', '#4DA8FF', '#3DF29A', '#B983FF'];
+function pfp(user) {
+  let h = 0;
+  for (const ch of String(user)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  return `<span class="pfp" style="background:${PFP[h % PFP.length]}22;color:${PFP[h % PFP.length]}">${escapeHtml(String(user).slice(0, 2).toUpperCase())}</span>`;
+}
+function commentHtml(c, handle) {
+  const replies = (c.replies || []).map((r) => commentHtml({ ...r, replies: [] }, handle)).join('');
+  return `<li>${pfp(c.user)}<div><div class="u ${c.user === handle ? 'creator' : ''}">${escapeHtml(c.user)}</div><div class="tx">${escapeHtml(c.text)}</div><div class="sub">${escapeHtml(c.time || '')} · Reply</div></div><div class="lk">${icon('heartOutline', 16)}<br>${formatCount(c.likes || 0)}</div>${replies ? `<ol class="replies">${replies}</ol>` : ''}</li>`;
+}
+function openComments(entry) {
+  const social = entry.content.social || {};
+  $('#comments-count').textContent = `${formatCount(countComments(social.comments))} comments`;
+  $('#comments-list').innerHTML = (social.comments || []).map((c) => commentHtml(c, social.handle)).join('');
+  $('#comments').classList.add('open');
+  $('#comments').setAttribute('aria-hidden', 'false');
+}
+function closeComments() {
+  $('#comments').classList.remove('open');
+  $('#comments').setAttribute('aria-hidden', 'true');
+}
+
+function renderBrowse(q = '') {
+  const needle = q.trim().toLowerCase();
+  $('#browse-grid').innerHTML = slides.filter(({ entry }) => !needle || `${entry.title} ${entry.format} ${entry.moduleLabel} ${entry.question}`.toLowerCase().includes(needle)).map(({ entry, index }) => {
+    const fmt = catalog.formats?.[entry.format]?.name || entry.format;
+    return `<button class="card ${state.watched.has(entry.id) ? 'seen' : ''}" style="--a:${neon(entry.accent)}" data-index="${index}"><span class="k">${escapeHtml(fmt)}</span><span class="t">${escapeHtml(entry.title)}</span><span class="d">${escapeHtml(entry.moduleShort)} · ${formatTime(entry.duration)}</span></button>`;
+  }).join('');
+}
+function toggleBrowse(open) {
+  const el = $('#browse');
+  const want = open ?? !el.classList.contains('open');
+  el.classList.toggle('open', want);
+  el.setAttribute('aria-hidden', String(!want));
+  if (want) { renderBrowse($('#browse-q').value); setTimeout(() => $('#browse-q').focus(), 50); }
+}
+
+let toastTimer = 0;
+function toast(msg) {
+  const live = $('#live');
+  live.hidden = false;
+  $('span', live).textContent = msg;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { live.hidden = true; }, 2600);
+}
+
+// ── live reload ─────────────────────────────────────────────────────────────
+
+function subscribe() {
+  let es;
+  try { es = new EventSource('/api/events'); } catch (error) { return; }
+  es.addEventListener('catalog', async (event) => {
+    const msg = JSON.parse(event.data);
+    if (msg.type === 'hello' || (!msg.added.length && !msg.changed.length)) return;
+    const fresh = await fetchCatalog();
+    const byId = new Map(fresh.videos.map((v) => [v.id, v]));
+    for (const slide of slides) {
+      const next = byId.get(slide.entry.id);
+      if (next && next.rev !== slide.entry.rev) {
+        slide.entry = next;
+        if (slide.audio) { slide.audio.pause(); slide.audio = null; }
+        slide.captionKey = '';
+        if (slide.index === active && slide.playing) { slide.t = now(slide); play(slide); }
+      }
+    }
+    if (msg.added.length) toast(`${msg.added.length} new video${msg.added.length > 1 ? 's' : ''} · ${fresh.ready}/50`);
+    else toast(`updated Q${msg.changed.map(pad).join(', Q')}`);
+  });
+}
+
+// ── boot ────────────────────────────────────────────────────────────────────
+
+function keys(event) {
+  if (event.target.matches('input')) { if (event.key === 'Escape') toggleBrowse(false); return; }
+  const slide = slides[active];
+  const k = event.key;
+  if (k === 'ArrowDown' || k === 'j') { event.preventDefault(); go(active + 1); }
+  else if (k === 'ArrowUp' || k === 'k') { event.preventDefault(); go(active - 1); }
+  else if (k === ' ') { event.preventDefault(); if (!started) start(); else if (slide) togglePlay(slide); }
+  else if (k === 'ArrowRight' && slide) setTime(slide, Math.min(slide.entry.duration, now(slide) + 5));
+  else if (k === 'ArrowLeft' && slide) setTime(slide, Math.max(0, now(slide) - 5));
+  else if (k === 'm') { muted = !muted; if (slide?.audio) slide.audio.muted = muted; toast(muted ? 'Muted' : 'Sound on'); }
+  else if (k === 'n') { const on = bed.toggle(); toast(on ? 'Music bed on' : 'Music bed off'); }
+  else if (k === 'a') { autoAdvance = !autoAdvance; toast(autoAdvance ? 'Auto-advance on' : 'Loop this video'); }
+  else if (k === 'l' && slide) like(slide);
+  else if (k === 'c' && slide) ($('#comments').classList.contains('open') ? closeComments() : openComments(slide.entry));
+  else if (k === 'b') toggleBrowse();
+  else if (k === 'Escape') { closeComments(); toggleBrowse(false); }
+}
+
+function start() {
+  if (started) return;
+  started = true;
+  $('#gate').hidden = true;
+  bed.unlock();
+  const slide = slides[active];
+  if (slide) { slide.t = 0; play(slide); }
+}
+
+async function boot() {
+  catalog = await fetchCatalog();
+  if (!catalog.videos.length) {
+    feed.innerHTML = '<section class="slide"><div class="player"><div class="placeholder">The swarm is still building.<small>videos appear here live</small></div></div></section>';
+    subscribe();
+    return;
+  }
+  buildSlides();
+  observe();
+  const hash = location.hash.match(/q(\d+)/);
+  const startIndex = hash ? Math.max(0, slides.findIndex((s) => s.entry.id === Number(hash[1]))) : 0;
+  slides[startIndex].el.scrollIntoView();
+  activate(startIndex);
+  $('#gate button').addEventListener('click', start);
+  $('#prev').addEventListener('click', () => go(active - 1));
+  $('#next').addEventListener('click', () => go(active + 1));
+  $('#comments-close').addEventListener('click', closeComments);
+  $('#browse-btn').addEventListener('click', () => toggleBrowse(true));
+  $('#browse-close').addEventListener('click', () => toggleBrowse(false));
+  $('#browse-q').addEventListener('input', (e) => renderBrowse(e.target.value));
+  $('#browse-grid').addEventListener('click', (e) => {
+    const card = e.target.closest('.card');
+    if (!card) return;
+    toggleBrowse(false);
+    slides[Number(card.dataset.index)].el.scrollIntoView();
+  });
+  window.addEventListener('keydown', keys);
+  subscribe();
+  requestAnimationFrame(loop);
+}
+
+boot();
+
+// Exposed for debugging in the console.
+window.cvtok = { get slides() { return slides; }, get active() { return active; }, buildEntry };

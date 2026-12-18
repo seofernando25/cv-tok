@@ -1,0 +1,42 @@
+{
+  "id": 50,
+  "title": "Why hide 75%?",
+  "format": "pause-predict",
+  "module": "transformers",
+  "accent": "sky",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "count",
+  "cast": {
+    "HOST": { "voice": "Zephyr", "style": "Bright, teasing, playful. Conspiratorial, leans in before the question, lets the pause breathe.", "label": "", "color": "sky" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "We hide three quarters of every photo. Why?" },
+    { "key": "setup", "speaker": "HOST", "narration": "That's a masked autoencoder. Chop the image into patches, hide most of them, and make the network paint them back. Text models only mask about fifteen percent." },
+    { "key": "question", "speaker": "HOST", "narration": "So predict. If we hid just a quarter, would the network learn better, or worse? Pause and guess." },
+    { "key": "count", "silent": 3.4, "cap": "off" },
+    { "key": "reveal", "speaker": "HOST", "narration": "Worse. Hiding a little makes the job trivial." },
+    { "key": "why", "speaker": "HOST", "narration": "A missing patch is surrounded by neighbors that look almost identical. Blur them together and you're done. Nothing meaningful learned." },
+    { "key": "mask", "speaker": "HOST", "narration": "Hide seventy-five percent and those neighbors vanish too. Now the network has to understand the scene. And the encoder only processes the visible quarter, so it's cheap." },
+    { "key": "tally", "speaker": "HOST", "narration": "Did you get it? Images are redundant, so small gaps are easy." },
+    { "key": "lock", "speaker": "HOST", "narration": "Easy puzzles teach nothing. Hide more.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "pause and guess: why does MAE hide 75%?",
+    "hashtags": "#mae #maskedautoencoder #selfsupervised #computervision #studytok",
+    "likes": 19700,
+    "saves": 5200,
+    "shares": 940,
+    "sound": "original sound · cv.tok · Zephyr",
+    "comments": [
+      { "user": "gutfeeling_gus", "text": "I said better. I am humbled.", "likes": 704, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "everybody says better, that's the whole point of the trap", "likes": 140, "time": "2h" } ] },
+      { "user": "bert_fan", "text": "so text is 15 because words carry way more info per token?", "likes": 388, "time": "6h",
+        "replies": [ { "user": "cv.tok", "text": "roughly. language is dense and semantic, images are spatially redundant", "likes": 102, "time": "5h" } ] },
+      { "user": "patchwork_pat", "text": "the part where only the visible 25% goes through the encoder is the real efficiency win", "likes": 276, "time": "9h", "replies": [] },
+      { "user": "tired_ta", "text": "yes: high masking removes the interpolation shortcut", "likes": 201, "time": "1d", "replies": [] },
+      { "user": "countdown_cat", "text": "I paused at 1 and still got it wrong", "likes": 150, "time": "1d", "replies": [] }
+    ]
+  }
+}

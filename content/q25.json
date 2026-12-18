@@ -1,0 +1,40 @@
+{
+  "id": 25,
+  "title": "The Switch Room",
+  "format": "escape-room",
+  "module": "cnn",
+  "accent": "amber",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "lock-two",
+  "cast": {
+    "GAMEMASTER": { "voice": "Umbriel", "style": "Low, mysterious game master in a dim escape room. Measured, ominous but playful. Lets clues hang in the air. Slows down on the code numbers.", "label": "", "color": "amber" }
+  },
+  "beats": [
+    { "key": "locked", "speaker": "GAMEMASTER", "narration": "Locked in. Three locks. The code hides inside a CNN.", "hold": 0.5 },
+    { "key": "wall", "speaker": "GAMEMASTER", "narration": "On the wall, a max pool. Four by four goes in. Each two by two block sends out only its biggest number. Everything else is forgotten." },
+    { "key": "lock-one", "speaker": "GAMEMASTER", "narration": "Lock one wants a code. Look closer. Nine sat top right. Five, bottom left. Eight, bottom left. Seven, top left. Number the corners zero to three, row by row, and you get one, two, two, zero. Those notes are called switches.", "hold": 0.4 },
+    { "key": "lock-two", "speaker": "GAMEMASTER", "narration": "Lock two. Run the machine backward. Unpool. Without the notes, you can only guess where each number goes. Wrong guess, wrong picture. With the switches, every number returns to the exact pixel where it won. The rest stay zero.", "hold": 0.4 },
+    { "key": "lock-three", "speaker": "GAMEMASTER", "narration": "The last lock. What do switches buy you? Sharpness. Zeiler and Fergus used them to rebuild what a neuron actually saw. Scramble the switches, and the reconstruction smears into mush." },
+    { "key": "door", "speaker": "GAMEMASTER", "narration": "The door swings open. Light. Take the code with you. Max pooling forgets where. Switches remember.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "escaped the Deconvnet room with 3:12 left. the code was 1220",
+    "hashtags": "#deconvnet #maxpooling #escaperoom #cnn #visualization #studytok",
+    "likes": 24400,
+    "saves": 5200,
+    "shares": 1180,
+    "sound": "original sound · cv.tok · Umbriel",
+    "comments": [
+      { "user": "kernel.kween", "text": "1220!! I screamed when lock 2 clicked open", "likes": 690, "time": "3h", "replies": [] },
+      { "user": "zeiler_fan", "text": "and after unpooling you still rectify, then apply the transposed filters", "likes": 512, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "yes! unpool, ReLU, transposed filter. repeat down to pixel space", "likes": 188, "time": "4h" } ] },
+      { "user": "batchnorm_bro", "text": "so these are the running stats for eval right? 👀", "likes": 143, "time": "7h",
+        "replies": [ { "user": "cv.tok", "text": "nope, that's BatchNorm, it came later. switches are just argmax positions", "likes": 201, "time": "6h" } ] },
+      { "user": "tired_ta", "text": "tell me what the gap between switches and dropout masks is before the exam", "likes": 96, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "switches say where the max was. dropout masks say which units were zeroed. different jobs", "likes": 77, "time": "1d" } ] },
+      { "user": "umbriel_enjoyer", "text": "the game master voice is doing 80% of the work here", "likes": 305, "time": "2d", "replies": [] }
+    ]
+  }
+}

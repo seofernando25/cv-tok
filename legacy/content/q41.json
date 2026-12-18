@@ -1,0 +1,130 @@
+{
+  "id": 41,
+  "title": "Windows that shift",
+  "module": "transformers",
+  "accent": "amber",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Why does Swin alternate fixed and shifted window attention across blocks?"
+    },
+    {
+      "key": "see",
+      "narration": "Block one attends inside fixed windows; block two shifts the grid half a window."
+    },
+    {
+      "key": "test",
+      "narration": "Exponential cost, depthwise convs, dropped position bias. All wrong. Attention stays, cost stays linear."
+    },
+    {
+      "key": "why",
+      "narration": "Answer D: windows keep cost linear, and shifting lets neighboring windows exchange context."
+    },
+    {
+      "key": "recap",
+      "narration": "Fixed windows save compute. Shifted windows share context. Alternate them, block by block."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "swin attention: fixed windows keep it linear, shifted windows let the neighbors talk",
+    "hashtags": "#computervision #swintransformer #transformers #csi5341 #examtok",
+    "likes": 21300,
+    "saves": 3400,
+    "shares": 890,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "attention_hog",
+        "text": "W-MSA and SW-MSA sound like wifi networks and I trust them both",
+        "likes": 486,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "one of them has slightly better range",
+            "likes": 96,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "patchcord_pete",
+        "text": "the arcs crossing the old boundary at 2am carried my entire revision",
+        "likes": 352,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "night_owl_nina",
+            "text": "2am club checking in",
+            "likes": 44,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "conv_or_not",
+        "text": "wait so SW-MSA is basically a depthwise conv with extra steps? asking before the exam",
+        "likes": 141,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "still multi-head self-attention! just evaluated on shifted tiles",
+            "likes": 73,
+            "time": "5h"
+          },
+          {
+            "user": "conv_or_not",
+            "text": "ok so option B was a trap and I walked right into it",
+            "likes": 58,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "dr.patel.cameo",
+        "text": "linear cost, linked windows. see me after class if you missed this one",
+        "likes": 289,
+        "time": "7h",
+        "replies": []
+      },
+      {
+        "user": "token_tina",
+        "text": "fixed boxes = group project where nobody talks to other groups. shifted = someone finally opens the door",
+        "likes": 198,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "half a window off and suddenly the whole class is talking",
+            "likes": 41,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "quadratic_q",
+        "text": "full attention be like every token texting every other token. swin be like texting only your floor",
+        "likes": 167,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "mira.studies",
+        "text": "saving this before the gauntlet like it is limited edition",
+        "likes": 84,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "50/50 incoming. windows shifted, brains expanded",
+            "likes": 19,
+            "time": "1h"
+          }
+        ]
+      }
+    ]
+  }
+}

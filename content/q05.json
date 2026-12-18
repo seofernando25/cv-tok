@@ -1,0 +1,135 @@
+{
+  "id": 5,
+  "title": "The Case of the Brighter Suspect",
+  "format": "detective-noir",
+  "module": "filtering",
+  "accent": "red",
+  "mood": "noir",
+  "captions": "karaoke",
+  "posterBeat": "twist",
+  "cast": {
+    "DETECTIVE": {
+      "voice": "Charon",
+      "style": "World-weary noir detective, low and gravelly, dry deadpan. Slow, deliberate pauses.",
+      "label": "",
+      "color": "red"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "DETECTIVE",
+      "narration": "The lights went up. My suspect vanished.",
+      "hold": 0.3
+    },
+    {
+      "key": "case",
+      "speaker": "DETECTIVE",
+      "narration": "The case: find a template inside a photo. Three pixels. Ten, twenty, thirty. My only witness."
+    },
+    {
+      "key": "ssd",
+      "speaker": "DETECTIVE",
+      "narration": "My old partner, Sum of Squared Differences, measures distance. Small distance, good match. Simple. Honest. Naive."
+    },
+    {
+      "key": "twist",
+      "speaker": "DETECTIVE",
+      "narration": "Then somebody doubled the lights. The true match reads twenty, forty, sixty. Same face. Brighter. Distance to the template? Fourteen hundred.",
+      "hold": 0.3
+    },
+    {
+      "key": "fraud",
+      "speaker": "DETECTIVE",
+      "narration": "Meanwhile, a stranger reads thirty, twenty, ten. Backwards. Wrong. His distance? Eight hundred. Closer. Partner picks the wrong man."
+    },
+    {
+      "key": "ncc",
+      "speaker": "DETECTIVE",
+      "narration": "So I called Normalized Cross Correlation. She doesn't measure distance. She measures the angle between the patches, like cosine similarity."
+    },
+    {
+      "key": "verdict",
+      "speaker": "DETECTIVE",
+      "narration": "Doubling the brightness stretches the arrow. The angle doesn't move. Brightened match: one point zero. Backwards stranger: point seven one."
+    },
+    {
+      "key": "alibis",
+      "speaker": "DETECTIVE",
+      "narration": "Padding at the corners? Same for both metrics. Rotation? NCC folds there too. Rotate the template and search again. Not my culprit."
+    },
+    {
+      "key": "close",
+      "speaker": "DETECTIVE",
+      "narration": "Case closed. Lighting changes the length, never the angle. Trust the angle.",
+      "hold": 0.5
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "NCC vs SSD: the brightness alibi (case closed)",
+    "hashtags": "#templatematching #ncc #ssd #computervision #studytok",
+    "likes": 13400,
+    "saves": 4700,
+    "shares": 690,
+    "sound": "original sound · cv.tok · Charon",
+    "comments": [
+      {
+        "user": "noir.nerd",
+        "text": "1400 vs 800 is such a clean counterexample",
+        "likes": 610,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "SSD(t,2t) is sum of t squared. SSD(t,reversed) is smaller. that's the whole case",
+            "likes": 120,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "zero_mean_zoe",
+        "text": "what about brightness offsets, not just scaling?",
+        "likes": 402,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "zero-mean NCC subtracts each patch mean, so it handles additive shifts too",
+            "likes": 170,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "rotated_ray",
+        "text": "so we still need rotated templates?",
+        "likes": 220,
+        "time": "9h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yes, NCC is not rotation invariant",
+            "likes": 58,
+            "time": "8h"
+          }
+        ]
+      },
+      {
+        "user": "cosine_carl",
+        "text": "it's just cosine similarity wearing a trench coat",
+        "likes": 501,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "exam_ellie",
+        "text": "trust the angle is going on my cheat sheet",
+        "likes": 140,
+        "time": "1d",
+        "replies": []
+      }
+    ]
+  }
+}

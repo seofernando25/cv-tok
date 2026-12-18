@@ -1,0 +1,45 @@
+{
+  "id": 17,
+  "title": "The Curvature Cup",
+  "format": "sports-commentary",
+  "module": "backprop",
+  "accent": "coral",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "newton",
+  "cast": {
+    "PLAY": { "voice": "Puck", "style": "Excited, fast play-by-play sports commentator, voice cracking with energy on big moments.", "label": "PLAY-BY-PLAY", "color": "coral" },
+    "COLOR": { "voice": "Kore", "style": "Calm, dry analyst colour commentator, measured and precise.", "label": "ANALYST", "color": "sky" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "PLAY", "narration": "Four optimizers. One valley. Who gets to the bottom first?" },
+    { "key": "lineup", "speaker": "COLOR", "narration": "Lane one, plain S G D. Lane two, momentum. Lane three, Adam. Lane four, Newton's method." },
+    { "key": "valley", "speaker": "PLAY", "narration": "And what a valley! Steep one way, shallow the other, and tilted, so no axis lines up with it." },
+    { "key": "go", "speaker": "PLAY", "narration": "They're off! S G D zigzags across the steep walls, barely creeping down the floor." },
+    { "key": "swing", "speaker": "PLAY", "narration": "Momentum builds up speed, and overshoots! Look at it swing from side to side!" },
+    { "key": "adam", "speaker": "COLOR", "narration": "Adam rescales each axis separately. That helps. But the valley is tilted, and a per-axis scale can't untilt it." },
+    { "key": "newton", "speaker": "PLAY", "narration": "And Newton? Newton is already at the bottom! One step! One!", "hold": 0.3 },
+    { "key": "replay", "speaker": "PLAY", "narration": "Let's go to the replay, in slow motion." },
+    { "key": "why", "speaker": "COLOR", "narration": "Newton reads the Hessian, the full curvature matrix, off-diagonals included. It undoes the tilt and the stretch, so on a quadratic it points straight at the minimum." },
+    { "key": "table", "speaker": "COLOR", "narration": "The others only see the slope. Newton sees the shape. Near a smooth quadratic with sharply different curvature, that's the whole race." },
+    { "key": "final", "speaker": "PLAY", "narration": "The slope tells you which way is down. The curvature tells you how far to go.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "THE CURVATURE CUP: four optimizers, one valley, one winner",
+    "hashtags": "#optimization #newtonsmethod #adam #sgd #momentum #studytok",
+    "likes": 18700,
+    "saves": 4300,
+    "shares": 820,
+    "sound": "original sound · cv.tok · Puck, Kore",
+    "comments": [
+      { "user": "gradient.goblin", "text": "Newton walked up already finished 💀", "likes": 744, "time": "3h", "replies": [] },
+      { "user": "adam_apologist", "text": "adam is cooked in this video why", "likes": 390, "time": "4h",
+        "replies": [ { "user": "cv.tok", "text": "it's great for deep nets. but near a tilted quadratic, a diagonal scale can't match full curvature", "likes": 205, "time": "3h" } ] },
+      { "user": "hessian.hater", "text": "ok but why don't we just use Newton for everything", "likes": 512, "time": "6h",
+        "replies": [ { "user": "cv.tok", "text": "the Hessian has n squared entries and inverting it is brutal for millions of parameters", "likes": 331, "time": "5h" } ] },
+      { "user": "tired_ta", "text": "exam: GD, momentum, Newton path matching. Newton = straight line on a quadratic", "likes": 266, "time": "1d", "replies": [] },
+      { "user": "momentum.mike", "text": "my boy overshot and I felt that", "likes": 88, "time": "1d", "replies": [] }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": 46,
+  "title": "Don't punish the invisible",
+  "module": "geometry",
+  "accent": "emerald",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "A car hides a mailbox. Should flow training punish pixels it cannot see?"
+    },
+    {
+      "key": "see",
+      "narration": "Warp frame one back to frame zero. Visible pixels align; the hidden mailbox has no match."
+    },
+    {
+      "key": "test",
+      "narration": "Infinite speeds? Negative values? Lost gradients? None. The loss stays differentiable everywhere."
+    },
+    {
+      "key": "why",
+      "narration": "Option D: occluded pixels have no visible match, so their color error is false."
+    },
+    {
+      "key": "recap",
+      "narration": "No match, no penalty. Mask the invisible before the loss computes."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "when the car eats your mailbox and the photometric loss tries to fight back 🚗📬",
+    "hashtags": "#computervision #opticalflow #examtok #geometry",
+    "likes": 15200,
+    "saves": 1870,
+    "shares": 540,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "flow_state",
+        "text": "the mailbox didn't move, the car just ate it. rude.",
+        "likes": 342,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "occlusion is just nature's way of saying 'no match today'",
+            "likes": 96,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "epoch_eater",
+        "text": "me: penalize the model for not finding the mailbox\nalso me: the mailbox is behind a car",
+        "likes": 289,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "gradient_goblin",
+        "text": "option C said 'not differentiable' and i felt that in my bones. wrong but relatable",
+        "likes": 167,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "phd_procrastinator",
+            "text": "differentiable everywhere, correct nowhere 💀",
+            "likes": 45,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "lens_flare_larry",
+        "text": "wait so the loss is fine mathematically, it just lacks a valid correspondence? that's actually deep",
+        "likes": 198,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly — the math works, the semantics don't",
+            "likes": 73,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "night_owl_nav",
+        "text": "2am realization: masking occluded pixels is just 'don't grade what you can't see'",
+        "likes": 121,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "tensor_tilly",
+        "text": "the car really said 'i'm the flow now' and slid across the frame 🚗💨",
+        "likes": 84,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "and the mailbox said 'i'll just be masked thanks'",
+            "likes": 31,
+            "time": "5h"
+          }
+        ]
+      }
+    ]
+  }
+}

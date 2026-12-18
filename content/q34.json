@@ -1,0 +1,152 @@
+{
+  "id": 34,
+  "title": "Selective Search got fired",
+  "format": "interview",
+  "module": "detect",
+  "accent": "blue",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "a2-anchors",
+  "cast": {
+    "HOST": {
+      "voice": "Aoede",
+      "style": "Breezy late-night interviewer, curious, warm, a little cheeky.",
+      "label": "THE HOST",
+      "color": "amber"
+    },
+    "RPN": {
+      "voice": "Fenrir",
+      "style": "Excitable, proud, eager component who talks fast and loves explaining itself.",
+      "label": "THE RPN",
+      "color": "blue"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Tonight: the module that got Selective Search fired."
+    },
+    {
+      "key": "intro",
+      "speaker": "HOST",
+      "narration": "Please welcome the Region Proposal Network. R P N, for short."
+    },
+    {
+      "key": "greet",
+      "speaker": "RPN",
+      "narration": "Thanks! It's great to finally be inside the model."
+    },
+    {
+      "key": "q1-before",
+      "speaker": "HOST",
+      "narration": "Before you showed up, who proposed the boxes?"
+    },
+    {
+      "key": "a1-before",
+      "speaker": "RPN",
+      "narration": "Selective Search. An outside algorithm on the CPU, merging blobs for seconds per image. The whole detector just stood there waiting."
+    },
+    {
+      "key": "q2-what",
+      "speaker": "HOST",
+      "narration": "And you? What do you actually do?"
+    },
+    {
+      "key": "a2-anchors",
+      "speaker": "RPN",
+      "narration": "I slide a tiny conv over the feature map the backbone already made. At every spot I lay down anchors. Nine boxes, three sizes, three shapes."
+    },
+    {
+      "key": "a2-two",
+      "speaker": "RPN",
+      "narration": "For each one I answer two things. Is there an object? And how should this box shift?"
+    },
+    {
+      "key": "q3-guess",
+      "speaker": "HOST",
+      "narration": "Tough question. Aren't anchors just guesses?"
+    },
+    {
+      "key": "a3-honest",
+      "speaker": "RPN",
+      "narration": "Educated guesses. They're fixed templates. I learn to score them and nudge them. Then non-max suppression trims the duplicates, and the best few hundred go on to RoI pooling."
+    },
+    {
+      "key": "q4-cost",
+      "speaker": "HOST",
+      "narration": "And what does that cost?"
+    },
+    {
+      "key": "a4-cost",
+      "speaker": "RPN",
+      "narration": "Almost nothing. I share the backbone, so proposals fall out of the same forward pass. No outside module. No second look at the pixels."
+    },
+    {
+      "key": "signoff",
+      "speaker": "HOST",
+      "narration": "Proposals used to be a step you ran before the network. Now they're a layer inside it.",
+      "hold": 0.3
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "i interviewed the RPN and it would not stop talking about anchors",
+    "hashtags": "#fasterrcnn #objectdetection #rpn #computervision #studytok",
+    "likes": 27300,
+    "saves": 7800,
+    "shares": 2100,
+    "sound": "original sound · cv.tok · Aoede, Fenrir",
+    "comments": [
+      {
+        "user": "anchor_babe",
+        "text": "nine anchors per location, k = 9. three scales times three aspect ratios. got it!!",
+        "likes": 988,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yep, and for each: 2 objectness scores and 4 box offsets",
+            "likes": 205,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "selective_search_stan",
+        "text": "ok but selective search had a really good recall tho",
+        "likes": 340,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "it did. the RPN wins on speed and on being learned from the same features",
+            "likes": 118,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "nms_or_die",
+        "text": "the 'trim the duplicates' line is the best NMS explanation I've heard",
+        "likes": 512,
+        "time": "8h",
+        "replies": []
+      },
+      {
+        "user": "fenrir.fan",
+        "text": "this voice is SO excited to be a layer",
+        "likes": 402,
+        "time": "10h",
+        "replies": []
+      },
+      {
+        "user": "tired_ta",
+        "text": "exam tip: RPN shares conv features with the detector. that's the whole point",
+        "likes": 377,
+        "time": "1d",
+        "replies": []
+      }
+    ]
+  }
+}

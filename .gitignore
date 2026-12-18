@@ -1,0 +1,8 @@
+.env
+.env.*
+node_modules/
+logs/
+qa/
+audio/*.wav
+.DS_Store
+.claude/

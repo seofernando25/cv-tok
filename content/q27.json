@@ -1,0 +1,40 @@
+{
+  "id": 27,
+  "title": "Unboxing VGG sixteen",
+  "format": "unboxing",
+  "module": "arch",
+  "accent": "amber",
+  "mood": "lofi",
+  "captions": "karaoke",
+  "posterBeat": "heavy",
+  "cast": {
+    "REVIEWER": { "voice": "Iapetus", "style": "Clear, calm tech reviewer unboxing a gadget. Dry humour, unhurried, a small gasp of disbelief at the heavy part.", "label": "" }
+  },
+  "beats": [
+    { "key": "box", "speaker": "REVIEWER", "narration": "This box weighs one hundred thirty eight million parameters. Let's open it.", "hold": 0.3 },
+    { "key": "convs", "speaker": "REVIEWER", "narration": "Top layer of foam. Thirteen convolution layers, every one a tiny three by three. Weigh them. About fifteen million. Honestly, light." },
+    { "key": "pools", "speaker": "REVIEWER", "narration": "Next to them, five max pools. Weight? Zero. They only keep the biggest number in each window. And there's an empty slot where batch norm would go. VGG ships without it." },
+    { "key": "hint", "speaker": "REVIEWER", "narration": "But the box is still heavy. So what's underneath?", "hold": 0.4 },
+    { "key": "heavy", "speaker": "REVIEWER", "narration": "Whoa. Three dense layers. The first one takes a seven by seven by five twelve map, flattened to twenty-five thousand numbers, and wires every one to four thousand ninety-six units. That's one hundred three million weights. In one layer." },
+    { "key": "rest", "speaker": "REVIEWER", "narration": "The other two add seventeen million, and four million. The whole head is about one hundred twenty-four million. Nearly nine tenths of the box." },
+    { "key": "verdict", "speaker": "REVIEWER", "narration": "Verdict: great eyes, enormous head. That's why GoogLeNet swapped it for global average pooling, which weighs nothing." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "unboxing VGG-16: the weight is NOT where you think",
+    "hashtags": "#vgg #cnn #deeplearning #unboxing #studytok",
+    "likes": 24100,
+    "saves": 6900,
+    "shares": 1840,
+    "sound": "original sound · cv.tok · Iapetus",
+    "comments": [
+      { "user": "kernel.kween", "text": "I would have guessed the conv layers. the 103M in one dense layer is wild", "likes": 804, "time": "4h",
+        "replies": [ { "user": "cv.tok", "text": "7 times 7 times 512 times 4096. exam favourite, do the multiplication yourself", "likes": 190, "time": "3h" } ] },
+      { "user": "relu_or_lose", "text": "zero weights in pooling is the cheapest 2 marks of my life", "likes": 512, "time": "6h", "replies": [] },
+      { "user": "batchnorm_bro", "text": "so VGG-16 never had batchnorm? thought it did", "likes": 233, "time": "9h",
+        "replies": [ { "user": "cv.tok", "text": "original VGG-16: none. there are BN variants but the standard one has zero", "likes": 98, "time": "8h" } ] },
+      { "user": "gap_enjoyer", "text": "global average pooling carrying the whole field on its back", "likes": 311, "time": "1d", "replies": [] },
+      { "user": "unbox_therapy_fan", "text": "five stars for the foam", "likes": 87, "time": "2d", "replies": [] }
+    ]
+  }
+}

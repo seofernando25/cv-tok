@@ -1,0 +1,130 @@
+{
+  "id": 25,
+  "title": "Remember where the max was",
+  "module": "cnn",
+  "accent": "blue",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Max pooling keeps the biggest value but throws away where it came from."
+    },
+    {
+      "key": "see",
+      "narration": "Four by four grid, two by two windows. Each winning position gets saved as a switch."
+    },
+    {
+      "key": "test",
+      "narration": "BatchNorm stats? Dropout masks? Channel padding? Those belong to other layers entirely."
+    },
+    {
+      "key": "why",
+      "narration": "Option C: switches record argmax positions so unpooling restores activations sharply, not blurred."
+    },
+    {
+      "key": "recap",
+      "narration": "Remember where the max was. Save the switch, unpool with precision."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "max pooling keeps the value but ghosted the location. switches are the receipt 🧾",
+    "hashtags": "#computervision #cnn #deconvnet #maxpooling #examtok #stem",
+    "likes": 22100,
+    "saves": 3400,
+    "shares": 890,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "pooling_goblin",
+        "text": "the little amber switch tokens look like bookmarks for each pooling window 📑",
+        "likes": 342,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly — a bookmark that says 'the max was RIGHT HERE'",
+            "likes": 67,
+            "time": "2h"
+          },
+          {
+            "user": "kernelpanic",
+            "text": "bookmarks for gradients. i'm stealing that analogy for the exam",
+            "likes": 23,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "softmaxxed",
+        "text": "wait so max pooling is intentionally lossy and the switches are literally just the undo button?",
+        "likes": 289,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the undo button for WHERE, not for WHAT. the value stays pooled.",
+            "likes": 84,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "batchnorm_babe",
+        "text": "option A tried to make me think about BatchNorm during a Deconvnet question. the audacity",
+        "likes": 203,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "night_before_crew",
+        "text": "2am realization: unpooling without saved switches is just expensive blurring with extra steps",
+        "likes": 178,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "gradient_girl",
+            "text": "random switches = abstract art. saved switches = actual reconstruction",
+            "likes": 41,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "zeiler_stan",
+        "text": "Zeiler and Fergus really said 'what if we just REMEMBERED stuff' and changed computer vision forever",
+        "likes": 451,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "2014 called. it wants its argmax positions back.",
+            "likes": 112,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "mira.studies",
+        "text": "the sharp vs blurred unpool comparison is going straight into my formula sheet",
+        "likes": 95,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "teapot_404",
+        "text": "so the switch is basically GPS coordinates for the maximum value",
+        "likes": 76,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "GPS for gradients. you're getting it.",
+            "likes": 19,
+            "time": "1h"
+          }
+        ]
+      }
+    ]
+  }
+}

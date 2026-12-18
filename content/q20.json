@@ -1,0 +1,41 @@
+{
+  "id": 20,
+  "title": "Which One Repeats?",
+  "format": "odd-one-out",
+  "module": "cnn",
+  "accent": "amber",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "reveal",
+  "cast": {
+    "HOST": { "voice": "Autonoe", "style": "Bright, playful game-show host. Quick, delighted, a little teasing.", "label": "", "rate": 1.1 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "Four layers walk in. One is an impostor.", "hold": 0.3 },
+    { "key": "meet", "speaker": "HOST", "narration": "Meet the lineup: standard convolution, fully connected, locally connected, and tiled convolution." },
+    { "key": "three", "speaker": "HOST", "narration": "Three of them care about neighbours. They only look at a small local patch, never the whole image." },
+    { "key": "fc", "speaker": "HOST", "narration": "Fully connected looks at everything. That's the one who doesn't belong. Off it goes." },
+    { "key": "scale", "speaker": "HOST", "narration": "Now the three that stay differ in how they share kernels. Convolution uses one kernel everywhere. Locally connected gives every location its own." },
+    { "key": "tiled", "speaker": "HOST", "narration": "Tiled convolution sits in the middle. A small bank of kernels, say t of them, and the bank repeats. Position i and position i plus t share a kernel." },
+    { "key": "cost", "speaker": "HOST", "narration": "Neighbours get different filters, so it's richer than convolution. But the bank repeats, so it's far cheaper than locally connected." },
+    { "key": "lock", "speaker": "HOST", "narration": "Tiled convolution: a little sharing, on repeat.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "tiled convolution is the middle child of weight sharing",
+    "hashtags": "#tiledconvolution #cnn #weightsharing #computervision #studytok",
+    "likes": 18400,
+    "saves": 6100,
+    "shares": 940,
+    "sound": "original sound · cv.tok · Autonoe",
+    "comments": [
+      { "user": "mod_t_enjoyer", "text": "so kernel index is just position mod t?", "likes": 540, "time": "2h",
+        "replies": [ { "user": "cv.tok", "text": "yes. i mod t, j mod t picks which kernel from the bank", "likes": 90, "time": "1h" } ] },
+      { "user": "flip_the_kernel", "text": "tiled conv is the one that flips the kernel right", "likes": 77, "time": "4h",
+        "replies": [ { "user": "cv.tok", "text": "kind try, flipping is just convolution versus cross-correlation. it has nothing to do with tiling", "likes": 120, "time": "4h" } ] },
+      { "user": "lc_layer", "text": "locally connected still keeps shift equivariance though?", "likes": 61, "time": "7h",
+        "replies": [ { "user": "cv.tok", "text": "no. every location has unique weights, so shifting the input changes the response", "likes": 98, "time": "6h" } ] },
+      { "user": "param_counter", "text": "locally connected param count is H times W bigger, wild", "likes": 233, "time": "1d", "replies": [] }
+    ]
+  }
+}

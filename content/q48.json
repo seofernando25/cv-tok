@@ -1,0 +1,48 @@
+{
+  "id": 48,
+  "title": "STTR picks a match",
+  "format": "dating-show",
+  "module": "geometry",
+  "accent": "pink",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "door4",
+  "cast": {
+    "HOST": { "voice": "Pulcherrima", "style": "Over-the-top glossy game-show host. Big smile in the voice, dramatic pauses before reveals, upbeat.", "label": "HOST", "color": "amber" },
+    "STTR": { "voice": "Aoede", "style": "Breezy, charming, a little sassy contestant. Quick reactions, playful and warm.", "label": "STTR", "color": "pink" }
+  },
+  "beats": [
+    { "key": "intro", "speaker": "HOST", "narration": "Tonight on Match Made in Stereo: one picky contestant, four mystery doors, and a very big decision." },
+    { "key": "meet", "speaker": "STTR", "narration": "Hi! I'm STTR, the Stereo Transformer. I match pixels between a left image and a right image." },
+    { "key": "deal", "speaker": "STTR", "narration": "I have two dealbreakers. No memory hogs. And nobody tells me how far to look." },
+    { "key": "door1", "speaker": "HOST", "narration": "Door number one! The classic cost volume. A score for every pixel, at every possible disparity. Height, width, disparity. A whole cube." },
+    { "key": "react1", "speaker": "STTR", "narration": "That's a memory hog. And you picked my maximum disparity before we even met? Next!" },
+    { "key": "door2", "speaker": "HOST", "narration": "Door number two. Bundle adjustment!" },
+    { "key": "react2", "speaker": "STTR", "narration": "You want a whole album of views. I only get two rectified images. Not compatible." },
+    { "key": "door3", "speaker": "HOST", "narration": "Door three. A diffusion model that synthesizes mesh textures." },
+    { "key": "react3", "speaker": "STTR", "narration": "Gorgeous. But I find correspondences. I don't paint. Next!" },
+    { "key": "door4", "speaker": "HOST", "narration": "Door four. Cross-attention, along the epipolar line.", "hold": 0.3 },
+    { "key": "pitch", "speaker": "STTR", "narration": "Oh, I like this. Every left pixel looks along its own row in the right image, and attention weighs every position. No cube." },
+    { "key": "match", "speaker": "HOST", "narration": "No cube to store. No disparity window baked in. The heart meter says one hundred percent!" },
+    { "key": "why", "speaker": "STTR", "narration": "A close object and a far one both work, because attention finds the match dynamically. Nothing hard-coded." },
+    { "key": "lock", "speaker": "HOST", "narration": "So that's the rule. Don't search a fixed window. Attend along the line.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "STTR rejected the cost volume on live TV",
+    "hashtags": "#sttr #stereo #transformers #computervision #studytok",
+    "likes": 22600,
+    "saves": 5900,
+    "shares": 1480,
+    "sound": "original sound · cv.tok · Pulcherrima, Aoede",
+    "comments": [
+      { "user": "disparity_dan", "text": "bundle adjustment getting rejected for needing too many views is sending me", "likes": 733, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "different tool, different job. BA refines many views, STTR matches two rectified ones", "likes": 120, "time": "2h" } ] },
+      { "user": "cost.volume.cry", "text": "I am the cube and I feel attacked", "likes": 590, "time": "5h", "replies": [] },
+      { "user": "epipolar_eva", "text": "wait so STTR is only for rectified pairs?", "likes": 244, "time": "7h",
+        "replies": [ { "user": "cv.tok", "text": "yes, rectification puts matches on the same row, so attention only runs along that line", "likes": 95, "time": "6h" } ] },
+      { "user": "tired_ta", "text": "it also handles occlusion with optimal transport, ask me how I know (exam)", "likes": 201, "time": "1d", "replies": [] },
+      { "user": "softmax_sam", "text": "hard-coded max disparity is the real villain here", "likes": 118, "time": "1d", "replies": [] }
+    ]
+  }
+}

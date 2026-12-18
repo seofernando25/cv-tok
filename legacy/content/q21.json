@@ -1,0 +1,130 @@
+{
+  "id": 21,
+  "title": "Not really deconvolution",
+  "module": "cnn",
+  "accent": "blue",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "They call it deconvolution. But nothing gets inverted. What's really happening?"
+    },
+    {
+      "key": "see",
+      "narration": "Each input pixel stamps a scaled kernel onto a bigger grid. Overlaps sum. That's learned upsampling."
+    },
+    {
+      "key": "test",
+      "narration": "Exact pixel recovery? Fourier division? Max-unpooling switches? None of those is a transposed convolution."
+    },
+    {
+      "key": "why",
+      "narration": "Option A: it multiplies by the transpose of the convolution matrix, with learnable weights."
+    },
+    {
+      "key": "recap",
+      "narration": "Transpose, not inverse. Learned upsampling wearing a deconvolution name tag."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "it's not deconvolution. it's a transpose wearing a fake name 😤",
+    "hashtags": "#computervision #cnn #deeplearning #examtok #stem",
+    "likes": 21400,
+    "saves": 3200,
+    "shares": 890,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "transpose_truther",
+        "text": "the name tag vs the actual mechanism 😭 been lying to us this whole time",
+        "likes": 456,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "transpose, not inverse. say it with me 🫡",
+            "likes": 92,
+            "time": "3h"
+          },
+          {
+            "user": "kernelpanic",
+            "text": "W^T not W^-1. tattooing that on my arm",
+            "likes": 41,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "night_before_crew",
+        "text": "prof said 'deconvolution' and I wrote it down without questioning anything. anyway",
+        "likes": 289,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "fourier_fangirl",
+        "text": "option C tried to sneak Fourier division in there. not today, C.",
+        "likes": 167,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "G/H is real deconvolution. CNNs just borrowed the name 🎭",
+            "likes": 38,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "shape_shifter_42",
+        "text": "wait so it's literally just the backward-pass matrix transpose? with learned weights? that's it?",
+        "likes": 124,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "that's it. the scatter-gather of gradients, turned into a layer.",
+            "likes": 55,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "stamp_collector",
+        "text": "the little kernel stamps overlapping and summing just made it click at 2am 🙏",
+        "likes": 198,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "deconv_denier",
+        "text": "deconvolution is such a scam name smh. false advertising.",
+        "likes": 89,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "gradient_girl",
+            "text": "it's a misnomer not a scam, the math is still beautiful",
+            "likes": 23,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "mira.studies",
+        "text": "saving all 50 before the exam like they're limited edition",
+        "likes": 67,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "50/50 incoming. the swarm is cooking. 🧪",
+            "likes": 19,
+            "time": "1h"
+          }
+        ]
+      }
+    ]
+  }
+}

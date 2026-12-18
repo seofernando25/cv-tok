@@ -1,0 +1,39 @@
+{
+  "id": 29,
+  "title": "When shapes refuse to add",
+  "format": "spot-the-bug",
+  "module": "arch",
+  "accent": "emerald",
+  "mood": "lofi",
+  "captions": "karaoke",
+  "posterBeat": "bug",
+  "cast": {
+    "DEV": { "voice": "Achird", "style": "Friendly senior engineer, dry humour, calmly reading an error message aloud, a small sigh before the bug.", "label": "" }
+  },
+  "beats": [
+    { "key": "crash", "speaker": "DEV", "narration": "This ResNet block crashes on the third stage. Can you spot why?", "hold": 0.3 },
+    { "key": "trace", "speaker": "DEV", "narration": "The error says: sizes must match. Sixty-four channels on one side, one twenty-eight on the other." },
+    { "key": "clue", "speaker": "DEV", "narration": "Look at the last line. Output equals F of x, plus x. That's element-wise addition. Two tensors, same shape, or no deal." },
+    { "key": "bug", "speaker": "DEV", "narration": "There. This stage doubles the channels and halves the height and width. F of x changed shape. The identity shortcut didn't.", "hold": 0.3 },
+    { "key": "fix", "speaker": "DEV", "narration": "Fix: a projection shortcut. A one by one convolution with stride two, so x arrives in the same shape. Now they add." },
+    { "key": "rule", "speaker": "DEV", "narration": "And when shapes already match, keep the plain identity. Free, zero parameters. Project only when the shape changes." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "debugging a ResNet block that refuses to add",
+    "hashtags": "#resnet #cnn #debugging #pytorch #studytok",
+    "likes": 17300,
+    "saves": 4600,
+    "shares": 810,
+    "sound": "original sound · cv.tok · Achird",
+    "comments": [
+      { "user": "stack_trace_sam", "text": "RuntimeError: size mismatch, my entire personality", "likes": 640, "time": "2h", "replies": [] },
+      { "user": "relu_or_lose", "text": "so projection shortcut is used whenever there's a BatchNorm?", "likes": 120, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "no, BN has nothing to do with it. only when the shape changes", "likes": 233, "time": "4h" } ] },
+      { "user": "kernel.kween", "text": "1x1 with stride 2 is genuinely clever for a shortcut", "likes": 355, "time": "8h", "replies": [] },
+      { "user": "tired_ta", "text": "also you can zero-pad channels instead of projecting (option A in the paper). exam wants the 1x1 though", "likes": 188, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "correct. the lecture version is the 1x1 projection", "likes": 74, "time": "1d" } ] },
+      { "user": "git_blame_me", "text": "the red squiggle under F(x) + x got me", "likes": 97, "time": "2d", "replies": [] }
+    ]
+  }
+}

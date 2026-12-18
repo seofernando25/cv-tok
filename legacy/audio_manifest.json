@@ -1,0 +1,1922 @@
+{
+  "1": {
+    "duration": 30.0,
+    "audio": "audio/q01.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.348,
+        "end": 5.624,
+        "dur": 5.277
+      },
+      {
+        "key": "see",
+        "start": 5.624,
+        "end": 12.978,
+        "dur": 7.353
+      },
+      {
+        "key": "test",
+        "start": 12.978,
+        "end": 18.801,
+        "dur": 5.823
+      },
+      {
+        "key": "why",
+        "start": 18.801,
+        "end": 24.614,
+        "dur": 5.813
+      },
+      {
+        "key": "recap",
+        "start": 24.614,
+        "end": 30.0,
+        "dur": 5.386
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.006",
+    "generatedAt": "2026-12-18T03:10:28+00:00"
+  },
+  "2": {
+    "duration": 30.0,
+    "audio": "audio/q02.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.336,
+        "end": 5.268,
+        "dur": 4.931
+      },
+      {
+        "key": "see",
+        "start": 5.268,
+        "end": 10.872,
+        "dur": 5.604
+      },
+      {
+        "key": "test",
+        "start": 10.872,
+        "end": 17.812,
+        "dur": 6.94
+      },
+      {
+        "key": "why",
+        "start": 17.812,
+        "end": 23.714,
+        "dur": 5.902
+      },
+      {
+        "key": "recap",
+        "start": 23.714,
+        "end": 30.0,
+        "dur": 6.286
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.040",
+    "generatedAt": "2026-12-18T03:10:29+00:00"
+  },
+  "3": {
+    "duration": 30.0,
+    "audio": "audio/q03.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.31,
+        "end": 6.239,
+        "dur": 5.929
+      },
+      {
+        "key": "see",
+        "start": 6.239,
+        "end": 10.91,
+        "dur": 4.671
+      },
+      {
+        "key": "test",
+        "start": 10.91,
+        "end": 16.892,
+        "dur": 5.982
+      },
+      {
+        "key": "why",
+        "start": 16.892,
+        "end": 22.715,
+        "dur": 5.823
+      },
+      {
+        "key": "recap",
+        "start": 22.715,
+        "end": 30.0,
+        "dur": 7.285
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.128",
+    "generatedAt": "2026-12-18T03:10:29+00:00"
+  },
+  "4": {
+    "duration": 30.0,
+    "audio": "audio/q04.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.342,
+        "end": 5.163,
+        "dur": 4.821
+      },
+      {
+        "key": "see",
+        "start": 5.163,
+        "end": 11.711,
+        "dur": 6.548
+      },
+      {
+        "key": "test",
+        "start": 11.711,
+        "end": 18.357,
+        "dur": 6.646
+      },
+      {
+        "key": "why",
+        "start": 18.357,
+        "end": 24.564,
+        "dur": 6.207
+      },
+      {
+        "key": "recap",
+        "start": 24.564,
+        "end": 30.0,
+        "dur": 5.436
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.025",
+    "generatedAt": "2026-12-18T03:10:29+00:00"
+  },
+  "5": {
+    "duration": 30.0,
+    "audio": "audio/q05.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.343,
+        "end": 5.275,
+        "dur": 4.931
+      },
+      {
+        "key": "see",
+        "start": 5.275,
+        "end": 11.088,
+        "dur": 5.814
+      },
+      {
+        "key": "test",
+        "start": 11.088,
+        "end": 17.029,
+        "dur": 5.941
+      },
+      {
+        "key": "why",
+        "start": 17.029,
+        "end": 23.333,
+        "dur": 6.304
+      },
+      {
+        "key": "recap",
+        "start": 23.333,
+        "end": 30.0,
+        "dur": 6.667
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.020",
+    "generatedAt": "2026-12-18T03:10:30+00:00"
+  },
+  "6": {
+    "duration": 30.0,
+    "audio": "audio/q06.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.323,
+        "end": 7.629,
+        "dur": 7.306
+      },
+      {
+        "key": "see",
+        "start": 7.629,
+        "end": 13.072,
+        "dur": 5.443
+      },
+      {
+        "key": "test",
+        "start": 13.072,
+        "end": 18.69,
+        "dur": 5.618
+      },
+      {
+        "key": "why",
+        "start": 18.69,
+        "end": 24.825,
+        "dur": 6.135
+      },
+      {
+        "key": "recap",
+        "start": 24.825,
+        "end": 30.0,
+        "dur": 5.175
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.084",
+    "generatedAt": "2026-12-18T03:10:30+00:00"
+  },
+  "7": {
+    "duration": 30.0,
+    "audio": "audio/q07.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.355,
+        "end": 5.866,
+        "dur": 5.512
+      },
+      {
+        "key": "see",
+        "start": 5.866,
+        "end": 12.817,
+        "dur": 6.95
+      },
+      {
+        "key": "test",
+        "start": 12.817,
+        "end": 18.774,
+        "dur": 5.957
+      },
+      {
+        "key": "why",
+        "start": 18.774,
+        "end": 23.506,
+        "dur": 4.732
+      },
+      {
+        "key": "recap",
+        "start": 23.506,
+        "end": 30.0,
+        "dur": 6.494
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x0.987",
+    "generatedAt": "2026-12-18T03:10:30+00:00"
+  },
+  "8": {
+    "duration": 30.0,
+    "audio": "audio/q08.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.365,
+        "end": 4.647,
+        "dur": 4.283
+      },
+      {
+        "key": "see",
+        "start": 4.647,
+        "end": 11.056,
+        "dur": 6.408
+      },
+      {
+        "key": "test",
+        "start": 11.056,
+        "end": 17.329,
+        "dur": 6.273
+      },
+      {
+        "key": "why",
+        "start": 17.329,
+        "end": 23.331,
+        "dur": 6.002
+      },
+      {
+        "key": "recap",
+        "start": 23.331,
+        "end": 30.0,
+        "dur": 6.669
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x0.960",
+    "generatedAt": "2026-12-18T03:10:30+00:00"
+  },
+  "9": {
+    "duration": 30.0,
+    "audio": "audio/q09.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.3,
+        "end": 5.31,
+        "dur": 5.01
+      },
+      {
+        "key": "see",
+        "start": 5.31,
+        "end": 11.641,
+        "dur": 6.331
+      },
+      {
+        "key": "test",
+        "start": 11.641,
+        "end": 17.518,
+        "dur": 5.876
+      },
+      {
+        "key": "why",
+        "start": 17.518,
+        "end": 23.789,
+        "dur": 6.271
+      },
+      {
+        "key": "recap",
+        "start": 23.789,
+        "end": 30.0,
+        "dur": 6.211
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.166",
+    "generatedAt": "2026-12-18T03:10:31+00:00"
+  },
+  "10": {
+    "duration": 30.0,
+    "audio": "audio/q10.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.338,
+        "end": 4.099,
+        "dur": 3.761
+      },
+      {
+        "key": "see",
+        "start": 4.099,
+        "end": 11.292,
+        "dur": 7.193
+      },
+      {
+        "key": "test",
+        "start": 11.292,
+        "end": 18.176,
+        "dur": 6.884
+      },
+      {
+        "key": "why",
+        "start": 18.176,
+        "end": 24.364,
+        "dur": 6.188
+      },
+      {
+        "key": "recap",
+        "start": 24.364,
+        "end": 30.0,
+        "dur": 5.636
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.034",
+    "generatedAt": "2026-12-18T03:10:31+00:00"
+  },
+  "11": {
+    "duration": 30.0,
+    "audio": "audio/q11.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.325,
+        "end": 4.971,
+        "dur": 4.645
+      },
+      {
+        "key": "see",
+        "start": 4.971,
+        "end": 10.861,
+        "dur": 5.89
+      },
+      {
+        "key": "test",
+        "start": 10.861,
+        "end": 17.569,
+        "dur": 6.708
+      },
+      {
+        "key": "why",
+        "start": 17.569,
+        "end": 23.413,
+        "dur": 5.844
+      },
+      {
+        "key": "recap",
+        "start": 23.413,
+        "end": 30.0,
+        "dur": 6.587
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.076",
+    "generatedAt": "2026-12-18T03:10:32+00:00"
+  },
+  "12": {
+    "duration": 30.0,
+    "audio": "audio/q12.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.355,
+        "end": 5.783,
+        "dur": 5.428
+      },
+      {
+        "key": "see",
+        "start": 5.783,
+        "end": 11.698,
+        "dur": 5.915
+      },
+      {
+        "key": "test",
+        "start": 11.698,
+        "end": 19.327,
+        "dur": 7.629
+      },
+      {
+        "key": "why",
+        "start": 19.327,
+        "end": 24.735,
+        "dur": 5.408
+      },
+      {
+        "key": "recap",
+        "start": 24.735,
+        "end": 30.0,
+        "dur": 5.265
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x0.986",
+    "generatedAt": "2026-12-18T03:10:32+00:00"
+  },
+  "13": {
+    "duration": 30.0,
+    "audio": "audio/q13.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.367,
+        "end": 5.447,
+        "dur": 5.08
+      },
+      {
+        "key": "see",
+        "start": 5.447,
+        "end": 10.15,
+        "dur": 4.703
+      },
+      {
+        "key": "test",
+        "start": 10.15,
+        "end": 16.383,
+        "dur": 6.233
+      },
+      {
+        "key": "why",
+        "start": 16.383,
+        "end": 22.689,
+        "dur": 6.306
+      },
+      {
+        "key": "recap",
+        "start": 22.689,
+        "end": 30.0,
+        "dur": 7.311
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x0.955",
+    "generatedAt": "2026-12-18T03:10:33+00:00"
+  },
+  "14": {
+    "duration": 30.0,
+    "audio": "audio/q14.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.315,
+        "end": 5.582,
+        "dur": 5.267
+      },
+      {
+        "key": "see",
+        "start": 5.582,
+        "end": 11.336,
+        "dur": 5.753
+      },
+      {
+        "key": "test",
+        "start": 11.336,
+        "end": 17.467,
+        "dur": 6.131
+      },
+      {
+        "key": "why",
+        "start": 17.467,
+        "end": 22.806,
+        "dur": 5.339
+      },
+      {
+        "key": "recap",
+        "start": 22.806,
+        "end": 30.0,
+        "dur": 7.194
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.111",
+    "generatedAt": "2026-12-18T03:10:33+00:00"
+  },
+  "15": {
+    "duration": 30.0,
+    "audio": "audio/q15.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.347,
+        "end": 5.273,
+        "dur": 4.926
+      },
+      {
+        "key": "see",
+        "start": 5.273,
+        "end": 10.664,
+        "dur": 5.391
+      },
+      {
+        "key": "test",
+        "start": 10.664,
+        "end": 16.056,
+        "dur": 5.391
+      },
+      {
+        "key": "why",
+        "start": 16.056,
+        "end": 21.824,
+        "dur": 5.768
+      },
+      {
+        "key": "recap",
+        "start": 21.824,
+        "end": 30.0,
+        "dur": 8.176
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.009",
+    "generatedAt": "2026-12-18T03:10:34+00:00"
+  },
+  "17": {
+    "duration": 30.0,
+    "audio": "audio/q17.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.298,
+        "end": 4.594,
+        "dur": 4.295
+      },
+      {
+        "key": "see",
+        "start": 4.594,
+        "end": 12.827,
+        "dur": 8.233
+      },
+      {
+        "key": "test",
+        "start": 12.827,
+        "end": 18.716,
+        "dur": 5.889
+      },
+      {
+        "key": "why",
+        "start": 18.716,
+        "end": 24.298,
+        "dur": 5.582
+      },
+      {
+        "key": "recap",
+        "start": 24.298,
+        "end": 30.0,
+        "dur": 5.702
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.173",
+    "generatedAt": "2026-12-18T03:10:34+00:00"
+  },
+  "18": {
+    "duration": 30.0,
+    "audio": "audio/q18.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.371,
+        "end": 4.975,
+        "dur": 4.605
+      },
+      {
+        "key": "see",
+        "start": 4.975,
+        "end": 11.062,
+        "dur": 6.087
+      },
+      {
+        "key": "test",
+        "start": 11.062,
+        "end": 17.953,
+        "dur": 6.891
+      },
+      {
+        "key": "why",
+        "start": 17.953,
+        "end": 23.469,
+        "dur": 5.515
+      },
+      {
+        "key": "recap",
+        "start": 23.469,
+        "end": 30.0,
+        "dur": 6.531
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x0.945",
+    "generatedAt": "2026-12-18T03:10:35+00:00"
+  },
+  "19": {
+    "duration": 30.0,
+    "audio": "audio/q19.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.242,
+        "end": 5.619,
+        "dur": 5.377
+      },
+      {
+        "key": "see",
+        "start": 5.619,
+        "end": 10.81,
+        "dur": 5.19
+      },
+      {
+        "key": "test",
+        "start": 10.81,
+        "end": 17.474,
+        "dur": 6.664
+      },
+      {
+        "key": "why",
+        "start": 17.474,
+        "end": 24.215,
+        "dur": 6.74
+      },
+      {
+        "key": "recap",
+        "start": 24.215,
+        "end": 30.0,
+        "dur": 5.785
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.445",
+    "generatedAt": "2026-12-18T03:12:28+00:00"
+  },
+  "20": {
+    "duration": 30.0,
+    "audio": "audio/q20.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.306,
+        "end": 4.768,
+        "dur": 4.462
+      },
+      {
+        "key": "see",
+        "start": 4.768,
+        "end": 10.936,
+        "dur": 6.168
+      },
+      {
+        "key": "test",
+        "start": 10.936,
+        "end": 16.667,
+        "dur": 5.731
+      },
+      {
+        "key": "why",
+        "start": 16.667,
+        "end": 22.826,
+        "dur": 6.159
+      },
+      {
+        "key": "recap",
+        "start": 22.826,
+        "end": 30.0,
+        "dur": 7.174
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.143",
+    "generatedAt": "2026-12-18T03:10:35+00:00"
+  },
+  "21": {
+    "duration": 30.0,
+    "audio": "audio/q21.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.295,
+        "end": 5.457,
+        "dur": 5.162
+      },
+      {
+        "key": "see",
+        "start": 5.457,
+        "end": 12.179,
+        "dur": 6.722
+      },
+      {
+        "key": "test",
+        "start": 12.179,
+        "end": 18.58,
+        "dur": 6.401
+      },
+      {
+        "key": "why",
+        "start": 18.58,
+        "end": 23.472,
+        "dur": 4.892
+      },
+      {
+        "key": "recap",
+        "start": 23.472,
+        "end": 30.0,
+        "dur": 6.528
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.186",
+    "generatedAt": "2026-12-18T03:10:37+00:00"
+  },
+  "22": {
+    "duration": 30.0,
+    "audio": "audio/q22.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.351,
+        "end": 4.641,
+        "dur": 4.29
+      },
+      {
+        "key": "see",
+        "start": 4.641,
+        "end": 9.693,
+        "dur": 5.052
+      },
+      {
+        "key": "test",
+        "start": 9.693,
+        "end": 16.769,
+        "dur": 7.077
+      },
+      {
+        "key": "why",
+        "start": 16.769,
+        "end": 22.984,
+        "dur": 6.215
+      },
+      {
+        "key": "recap",
+        "start": 22.984,
+        "end": 30.0,
+        "dur": 7.016
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x0.998",
+    "generatedAt": "2026-12-18T03:10:37+00:00"
+  },
+  "23": {
+    "duration": 30.0,
+    "audio": "audio/q23.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.3,
+        "end": 6.263,
+        "dur": 5.962
+      },
+      {
+        "key": "see",
+        "start": 6.263,
+        "end": 11.461,
+        "dur": 5.199
+      },
+      {
+        "key": "test",
+        "start": 11.461,
+        "end": 17.801,
+        "dur": 6.34
+      },
+      {
+        "key": "why",
+        "start": 17.801,
+        "end": 23.849,
+        "dur": 6.048
+      },
+      {
+        "key": "recap",
+        "start": 23.849,
+        "end": 30.0,
+        "dur": 6.151
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.166",
+    "generatedAt": "2026-12-18T03:10:38+00:00"
+  },
+  "24": {
+    "duration": 30.0,
+    "audio": "audio/q24.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.351,
+        "end": 5.418,
+        "dur": 5.067
+      },
+      {
+        "key": "see",
+        "start": 5.418,
+        "end": 11.197,
+        "dur": 5.779
+      },
+      {
+        "key": "test",
+        "start": 11.197,
+        "end": 17.98,
+        "dur": 6.783
+      },
+      {
+        "key": "why",
+        "start": 17.98,
+        "end": 24.371,
+        "dur": 6.391
+      },
+      {
+        "key": "recap",
+        "start": 24.371,
+        "end": 30.0,
+        "dur": 5.629
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x0.997",
+    "generatedAt": "2026-12-18T03:10:38+00:00"
+  },
+  "25": {
+    "duration": 30.0,
+    "audio": "audio/q25.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.343,
+        "end": 4.616,
+        "dur": 4.273
+      },
+      {
+        "key": "see",
+        "start": 4.616,
+        "end": 10.212,
+        "dur": 5.596
+      },
+      {
+        "key": "test",
+        "start": 10.212,
+        "end": 17.063,
+        "dur": 6.851
+      },
+      {
+        "key": "why",
+        "start": 17.063,
+        "end": 24.002,
+        "dur": 6.939
+      },
+      {
+        "key": "recap",
+        "start": 24.002,
+        "end": 30.0,
+        "dur": 5.998
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.020",
+    "generatedAt": "2026-12-18T03:10:38+00:00"
+  },
+  "26": {
+    "duration": 30.0,
+    "audio": "audio/q26.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.359,
+        "end": 5.145,
+        "dur": 4.786
+      },
+      {
+        "key": "see",
+        "start": 5.145,
+        "end": 12.074,
+        "dur": 6.929
+      },
+      {
+        "key": "test",
+        "start": 12.074,
+        "end": 18.705,
+        "dur": 6.631
+      },
+      {
+        "key": "why",
+        "start": 18.705,
+        "end": 23.83,
+        "dur": 5.125
+      },
+      {
+        "key": "recap",
+        "start": 23.83,
+        "end": 30.0,
+        "dur": 6.17
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x0.976",
+    "generatedAt": "2026-12-18T03:10:39+00:00"
+  },
+  "27": {
+    "duration": 30.0,
+    "audio": "audio/q27.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.296,
+        "end": 4.816,
+        "dur": 4.52
+      },
+      {
+        "key": "see",
+        "start": 4.816,
+        "end": 11.591,
+        "dur": 6.776
+      },
+      {
+        "key": "test",
+        "start": 11.591,
+        "end": 16.981,
+        "dur": 5.39
+      },
+      {
+        "key": "why",
+        "start": 16.981,
+        "end": 24.306,
+        "dur": 7.325
+      },
+      {
+        "key": "recap",
+        "start": 24.306,
+        "end": 30.0,
+        "dur": 5.694
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.184",
+    "generatedAt": "2026-12-18T03:10:39+00:00"
+  },
+  "28": {
+    "duration": 30.0,
+    "audio": "audio/q28.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.363,
+        "end": 5.501,
+        "dur": 5.138
+      },
+      {
+        "key": "see",
+        "start": 5.501,
+        "end": 12.628,
+        "dur": 7.127
+      },
+      {
+        "key": "test",
+        "start": 12.628,
+        "end": 18.543,
+        "dur": 5.915
+      },
+      {
+        "key": "why",
+        "start": 18.543,
+        "end": 24.738,
+        "dur": 6.195
+      },
+      {
+        "key": "recap",
+        "start": 24.738,
+        "end": 30.0,
+        "dur": 5.262
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x0.965",
+    "generatedAt": "2026-12-18T03:10:39+00:00"
+  },
+  "29": {
+    "duration": 30.0,
+    "audio": "audio/q29.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.303,
+        "end": 5.22,
+        "dur": 4.918
+      },
+      {
+        "key": "see",
+        "start": 5.22,
+        "end": 9.793,
+        "dur": 4.572
+      },
+      {
+        "key": "test",
+        "start": 9.793,
+        "end": 15.739,
+        "dur": 5.946
+      },
+      {
+        "key": "why",
+        "start": 15.739,
+        "end": 22.066,
+        "dur": 6.327
+      },
+      {
+        "key": "recap",
+        "start": 22.066,
+        "end": 30.0,
+        "dur": 7.934
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.157",
+    "generatedAt": "2026-12-18T03:10:39+00:00"
+  },
+  "30": {
+    "duration": 30.0,
+    "audio": "audio/q30.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.318,
+        "end": 4.674,
+        "dur": 4.356
+      },
+      {
+        "key": "see",
+        "start": 4.674,
+        "end": 10.167,
+        "dur": 5.493
+      },
+      {
+        "key": "test",
+        "start": 10.167,
+        "end": 17.769,
+        "dur": 7.602
+      },
+      {
+        "key": "why",
+        "start": 17.769,
+        "end": 24.507,
+        "dur": 6.738
+      },
+      {
+        "key": "recap",
+        "start": 24.507,
+        "end": 30.0,
+        "dur": 5.493
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.100",
+    "generatedAt": "2026-12-18T03:10:40+00:00"
+  },
+  "31": {
+    "duration": 30.0,
+    "audio": "audio/q31.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.307,
+        "end": 5.302,
+        "dur": 4.996
+      },
+      {
+        "key": "see",
+        "start": 5.302,
+        "end": 10.885,
+        "dur": 5.583
+      },
+      {
+        "key": "test",
+        "start": 10.885,
+        "end": 17.064,
+        "dur": 6.179
+      },
+      {
+        "key": "why",
+        "start": 17.064,
+        "end": 22.708,
+        "dur": 5.644
+      },
+      {
+        "key": "recap",
+        "start": 22.708,
+        "end": 30.0,
+        "dur": 7.292
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.141",
+    "generatedAt": "2026-12-18T03:10:40+00:00"
+  },
+  "32": {
+    "duration": 30.0,
+    "audio": "audio/q32.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.355,
+        "end": 5.522,
+        "dur": 5.167
+      },
+      {
+        "key": "see",
+        "start": 5.522,
+        "end": 11.824,
+        "dur": 6.302
+      },
+      {
+        "key": "test",
+        "start": 11.824,
+        "end": 17.214,
+        "dur": 5.39
+      },
+      {
+        "key": "why",
+        "start": 17.214,
+        "end": 23.283,
+        "dur": 6.069
+      },
+      {
+        "key": "recap",
+        "start": 23.283,
+        "end": 30.0,
+        "dur": 6.717
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x0.987",
+    "generatedAt": "2026-12-18T03:10:41+00:00"
+  },
+  "33": {
+    "duration": 30.0,
+    "audio": "audio/q33.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.36,
+        "end": 4.075,
+        "dur": 3.715
+      },
+      {
+        "key": "see",
+        "start": 4.075,
+        "end": 9.489,
+        "dur": 5.413
+      },
+      {
+        "key": "test",
+        "start": 9.489,
+        "end": 18.0,
+        "dur": 8.511
+      },
+      {
+        "key": "why",
+        "start": 18.0,
+        "end": 24.792,
+        "dur": 6.792
+      },
+      {
+        "key": "recap",
+        "start": 24.792,
+        "end": 30.0,
+        "dur": 5.208
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x0.972",
+    "generatedAt": "2026-12-18T03:10:41+00:00"
+  },
+  "34": {
+    "duration": 30.0,
+    "audio": "audio/q34.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.31,
+        "end": 6.236,
+        "dur": 5.926
+      },
+      {
+        "key": "see",
+        "start": 6.236,
+        "end": 12.578,
+        "dur": 6.342
+      },
+      {
+        "key": "test",
+        "start": 12.578,
+        "end": 19.708,
+        "dur": 7.13
+      },
+      {
+        "key": "why",
+        "start": 19.708,
+        "end": 24.411,
+        "dur": 4.703
+      },
+      {
+        "key": "recap",
+        "start": 24.411,
+        "end": 30.0,
+        "dur": 5.589
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.129",
+    "generatedAt": "2026-12-18T03:10:42+00:00"
+  },
+  "35": {
+    "duration": 30.0,
+    "audio": "audio/q35.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.318,
+        "end": 5.274,
+        "dur": 4.956
+      },
+      {
+        "key": "see",
+        "start": 5.274,
+        "end": 12.209,
+        "dur": 6.935
+      },
+      {
+        "key": "test",
+        "start": 12.209,
+        "end": 17.882,
+        "dur": 5.673
+      },
+      {
+        "key": "why",
+        "start": 17.882,
+        "end": 24.427,
+        "dur": 6.545
+      },
+      {
+        "key": "recap",
+        "start": 24.427,
+        "end": 30.0,
+        "dur": 5.573
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.102",
+    "generatedAt": "2026-12-18T03:10:42+00:00"
+  },
+  "36": {
+    "duration": 30.0,
+    "audio": "audio/q36.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.353,
+        "end": 5.124,
+        "dur": 4.771
+      },
+      {
+        "key": "see",
+        "start": 5.124,
+        "end": 11.631,
+        "dur": 6.506
+      },
+      {
+        "key": "test",
+        "start": 11.631,
+        "end": 17.946,
+        "dur": 6.315
+      },
+      {
+        "key": "why",
+        "start": 17.946,
+        "end": 23.403,
+        "dur": 5.457
+      },
+      {
+        "key": "recap",
+        "start": 23.403,
+        "end": 30.0,
+        "dur": 6.597
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x0.991",
+    "generatedAt": "2026-12-18T03:10:42+00:00"
+  },
+  "37": {
+    "duration": 30.0,
+    "audio": "audio/q37.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.299,
+        "end": 5.694,
+        "dur": 5.395
+      },
+      {
+        "key": "see",
+        "start": 5.694,
+        "end": 12.046,
+        "dur": 6.352
+      },
+      {
+        "key": "test",
+        "start": 12.046,
+        "end": 17.646,
+        "dur": 5.6
+      },
+      {
+        "key": "why",
+        "start": 17.646,
+        "end": 23.887,
+        "dur": 6.241
+      },
+      {
+        "key": "recap",
+        "start": 23.887,
+        "end": 30.0,
+        "dur": 6.113
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.170",
+    "generatedAt": "2026-12-18T03:10:43+00:00"
+  },
+  "38": {
+    "duration": 30.0,
+    "audio": "audio/q38.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.303,
+        "end": 5.169,
+        "dur": 4.866
+      },
+      {
+        "key": "see",
+        "start": 5.169,
+        "end": 10.847,
+        "dur": 5.678
+      },
+      {
+        "key": "test",
+        "start": 10.847,
+        "end": 17.468,
+        "dur": 6.621
+      },
+      {
+        "key": "why",
+        "start": 17.468,
+        "end": 24.607,
+        "dur": 7.139
+      },
+      {
+        "key": "recap",
+        "start": 24.607,
+        "end": 30.0,
+        "dur": 5.393
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.157",
+    "generatedAt": "2026-12-18T03:10:43+00:00"
+  },
+  "39": {
+    "duration": 30.0,
+    "audio": "audio/q39.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.338,
+        "end": 5.269,
+        "dur": 4.931
+      },
+      {
+        "key": "see",
+        "start": 5.269,
+        "end": 10.596,
+        "dur": 5.327
+      },
+      {
+        "key": "test",
+        "start": 10.596,
+        "end": 17.451,
+        "dur": 6.855
+      },
+      {
+        "key": "why",
+        "start": 17.451,
+        "end": 23.832,
+        "dur": 6.381
+      },
+      {
+        "key": "recap",
+        "start": 23.832,
+        "end": 30.0,
+        "dur": 6.168
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.034",
+    "generatedAt": "2026-12-18T03:10:43+00:00"
+  },
+  "41": {
+    "duration": 30.0,
+    "audio": "audio/q41.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.331,
+        "end": 4.515,
+        "dur": 4.185
+      },
+      {
+        "key": "see",
+        "start": 4.515,
+        "end": 10.268,
+        "dur": 5.753
+      },
+      {
+        "key": "test",
+        "start": 10.268,
+        "end": 17.55,
+        "dur": 7.283
+      },
+      {
+        "key": "why",
+        "start": 17.55,
+        "end": 23.511,
+        "dur": 5.96
+      },
+      {
+        "key": "recap",
+        "start": 23.511,
+        "end": 30.0,
+        "dur": 6.489
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.059",
+    "generatedAt": "2026-12-18T03:10:44+00:00"
+  },
+  "42": {
+    "duration": 30.0,
+    "audio": "audio/q42.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.344,
+        "end": 5.637,
+        "dur": 5.293
+      },
+      {
+        "key": "see",
+        "start": 5.637,
+        "end": 11.421,
+        "dur": 5.784
+      },
+      {
+        "key": "test",
+        "start": 11.421,
+        "end": 17.43,
+        "dur": 6.01
+      },
+      {
+        "key": "why",
+        "start": 17.43,
+        "end": 24.481,
+        "dur": 7.051
+      },
+      {
+        "key": "recap",
+        "start": 24.481,
+        "end": 30.0,
+        "dur": 5.519
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.018",
+    "generatedAt": "2026-12-18T03:10:44+00:00"
+  },
+  "43": {
+    "duration": 30.0,
+    "audio": "audio/q43.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.323,
+        "end": 5.801,
+        "dur": 5.478
+      },
+      {
+        "key": "see",
+        "start": 5.801,
+        "end": 11.712,
+        "dur": 5.911
+      },
+      {
+        "key": "test",
+        "start": 11.712,
+        "end": 18.417,
+        "dur": 6.705
+      },
+      {
+        "key": "why",
+        "start": 18.417,
+        "end": 23.498,
+        "dur": 5.081
+      },
+      {
+        "key": "recap",
+        "start": 23.498,
+        "end": 30.0,
+        "dur": 6.502
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.084",
+    "generatedAt": "2026-12-18T03:10:45+00:00"
+  },
+  "44": {
+    "duration": 30.0,
+    "audio": "audio/q44.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.337,
+        "end": 5.165,
+        "dur": 4.828
+      },
+      {
+        "key": "see",
+        "start": 5.165,
+        "end": 11.564,
+        "dur": 6.399
+      },
+      {
+        "key": "test",
+        "start": 11.564,
+        "end": 18.127,
+        "dur": 6.563
+      },
+      {
+        "key": "why",
+        "start": 18.127,
+        "end": 24.411,
+        "dur": 6.283
+      },
+      {
+        "key": "recap",
+        "start": 24.411,
+        "end": 30.0,
+        "dur": 5.589
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.038",
+    "generatedAt": "2026-12-18T03:10:47+00:00"
+  },
+  "45": {
+    "duration": 30.0,
+    "audio": "audio/q45.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.33,
+        "end": 4.744,
+        "dur": 4.414
+      },
+      {
+        "key": "see",
+        "start": 4.744,
+        "end": 10.28,
+        "dur": 5.536
+      },
+      {
+        "key": "test",
+        "start": 10.28,
+        "end": 17.806,
+        "dur": 7.526
+      },
+      {
+        "key": "why",
+        "start": 17.806,
+        "end": 23.992,
+        "dur": 6.187
+      },
+      {
+        "key": "recap",
+        "start": 23.992,
+        "end": 30.0,
+        "dur": 6.008
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.060",
+    "generatedAt": "2026-12-18T03:10:48+00:00"
+  },
+  "46": {
+    "duration": 30.0,
+    "audio": "audio/q46.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.339,
+        "end": 4.758,
+        "dur": 4.419
+      },
+      {
+        "key": "see",
+        "start": 4.758,
+        "end": 11.163,
+        "dur": 6.405
+      },
+      {
+        "key": "test",
+        "start": 11.163,
+        "end": 17.994,
+        "dur": 6.831
+      },
+      {
+        "key": "why",
+        "start": 17.994,
+        "end": 23.343,
+        "dur": 5.349
+      },
+      {
+        "key": "recap",
+        "start": 23.343,
+        "end": 30.0,
+        "dur": 6.657
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.032",
+    "generatedAt": "2026-12-18T03:10:52+00:00"
+  },
+  "47": {
+    "duration": 30.0,
+    "audio": "audio/q47.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.382,
+        "end": 5.129,
+        "dur": 4.747
+      },
+      {
+        "key": "see",
+        "start": 5.129,
+        "end": 12.343,
+        "dur": 7.214
+      },
+      {
+        "key": "test",
+        "start": 12.343,
+        "end": 18.039,
+        "dur": 5.697
+      },
+      {
+        "key": "why",
+        "start": 18.039,
+        "end": 23.43,
+        "dur": 5.391
+      },
+      {
+        "key": "recap",
+        "start": 23.43,
+        "end": 30.0,
+        "dur": 6.57
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x0.916",
+    "generatedAt": "2026-12-18T03:10:56+00:00"
+  },
+  "48": {
+    "duration": 30.0,
+    "audio": "audio/q48.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.31,
+        "end": 7.001,
+        "dur": 6.691
+      },
+      {
+        "key": "see",
+        "start": 7.001,
+        "end": 12.753,
+        "dur": 5.752
+      },
+      {
+        "key": "test",
+        "start": 12.753,
+        "end": 19.09,
+        "dur": 6.337
+      },
+      {
+        "key": "why",
+        "start": 19.09,
+        "end": 25.09,
+        "dur": 6.0
+      },
+      {
+        "key": "recap",
+        "start": 25.09,
+        "end": 30.0,
+        "dur": 4.91
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.128",
+    "generatedAt": "2026-12-18T03:10:57+00:00"
+  },
+  "49": {
+    "duration": 30.0,
+    "audio": "audio/q49.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.307,
+        "end": 3.841,
+        "dur": 3.534
+      },
+      {
+        "key": "see",
+        "start": 3.841,
+        "end": 10.015,
+        "dur": 6.174
+      },
+      {
+        "key": "test",
+        "start": 10.015,
+        "end": 17.609,
+        "dur": 7.594
+      },
+      {
+        "key": "why",
+        "start": 17.609,
+        "end": 24.054,
+        "dur": 6.445
+      },
+      {
+        "key": "recap",
+        "start": 24.054,
+        "end": 30.0,
+        "dur": 5.946
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.140",
+    "generatedAt": "2026-12-18T03:10:59+00:00"
+  },
+  "50": {
+    "duration": 30.0,
+    "audio": "audio/q50.wav",
+    "beats": [
+      {
+        "key": "hook",
+        "start": 0.326,
+        "end": 4.375,
+        "dur": 4.049
+      },
+      {
+        "key": "see",
+        "start": 4.375,
+        "end": 10.453,
+        "dur": 6.078
+      },
+      {
+        "key": "test",
+        "start": 10.453,
+        "end": 16.457,
+        "dur": 6.004
+      },
+      {
+        "key": "why",
+        "start": 16.457,
+        "end": 23.568,
+        "dur": 7.111
+      },
+      {
+        "key": "recap",
+        "start": 23.568,
+        "end": 30.0,
+        "dur": 6.432
+      }
+    ],
+    "voice": "Charon",
+    "model": "google/gemini-3.8-flash-lite-tts",
+    "mode": "tempo x1.074",
+    "generatedAt": "2026-12-18T03:11:04+00:00"
+  }
+}

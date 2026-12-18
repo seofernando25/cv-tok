@@ -1,0 +1,163 @@
+{
+  "id": 16,
+  "title": "I Kill Neurons",
+  "format": "confession",
+  "module": "backprop",
+  "accent": "amber",
+  "mood": "noir",
+  "captions": "karaoke",
+  "posterBeat": "dead",
+  "cast": {
+    "CONFESSOR": {
+      "voice": "Enceladus",
+      "style": "Breathy, hushed and nervous, ashamed but honest, like an anonymous confession. Slow, with small hesitations.",
+      "label": "ReLU",
+      "color": "amber"
+    },
+    "INTERVIEWER": {
+      "voice": "Achernar",
+      "style": "Soft, calm and kind, a gentle interviewer who never rushes.",
+      "label": "Interviewer",
+      "color": "sky"
+    }
+  },
+  "beats": [
+    {
+      "key": "secret",
+      "speaker": "CONFESSOR",
+      "narration": "I kill neurons. And nobody ever notices.",
+      "hold": 0.5
+    },
+    {
+      "key": "who",
+      "speaker": "INTERVIEWER",
+      "narration": "Take your time. Start with what you actually do."
+    },
+    {
+      "key": "relu",
+      "speaker": "CONFESSOR",
+      "narration": "Someone hands me a number. Positive, I pass it through. Negative? I output zero. Flat. Nothing."
+    },
+    {
+      "key": "back",
+      "speaker": "CONFESSOR",
+      "narration": "That's not the bad part. The bad part is the way back. Backprop asks for my slope, and for negative inputs, my slope is zero."
+    },
+    {
+      "key": "dead",
+      "speaker": "CONFESSOR",
+      "narration": "Zero times anything is zero. The error stops at me. The weights behind me never update again. That neuron is dead.",
+      "hold": 0.4
+    },
+    {
+      "key": "noticed",
+      "speaker": "INTERVIEWER",
+      "narration": "And nobody noticed?"
+    },
+    {
+      "key": "quiet",
+      "speaker": "CONFESSOR",
+      "narration": "The loss still goes down. Other neurons pick up the slack. A dead one just sits there, outputting zero."
+    },
+    {
+      "key": "prelu",
+      "speaker": "CONFESSOR",
+      "narration": "My cousin, Parametric ReLU. Positive side, identity. But on the negative side, it keeps a small slope. Point one in our course, and the network can learn it."
+    },
+    {
+      "key": "alive",
+      "speaker": "CONFESSOR",
+      "narration": "So the gradient is one when positive, and small when negative. Never zero. The error gets through, and the neuron can climb back."
+    },
+    {
+      "key": "myths",
+      "speaker": "INTERVIEWER",
+      "narration": "So it also bounds the outputs? Makes the loss convex?"
+    },
+    {
+      "key": "no",
+      "speaker": "CONFESSOR",
+      "narration": "No. Positive outputs still grow without limit, and deep networks stay non-convex. It fixes one thing. The gradient survives."
+    },
+    {
+      "key": "lesson",
+      "speaker": "CONFESSOR",
+      "narration": "Don't punish a neuron for being negative. Leave it a little slope to come back on.",
+      "hold": 0.4
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "ReLU confesses (it's not the neuron's fault, it's mine)",
+    "hashtags": "#relu #prelu #backprop #deeplearning #studytok #computervision",
+    "likes": 24300,
+    "saves": 6100,
+    "shares": 980,
+    "sound": "original sound · cv.tok · Enceladus, Achernar",
+    "comments": [
+      {
+        "user": "gradient.goblin",
+        "text": "ReLU's slope being zero for negatives is the most relatable villain arc",
+        "likes": 801,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "and PReLU is the redemption episode",
+            "likes": 112,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "dead_neuron_99",
+        "text": "i resent this video personally",
+        "likes": 640,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "sigmoid_stan",
+        "text": "so PReLU squashes big values under one right?",
+        "likes": 97,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "nope, positive side is still the identity. no ceiling at all",
+            "likes": 233,
+            "time": "6h"
+          }
+        ]
+      },
+      {
+        "user": "tired_ta",
+        "text": "exam note: PReLU derivative is 1 for v > 0 and the slope otherwise (0.1 in the course)",
+        "likes": 410,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "convex.cathy",
+        "text": "wait it doesn't make the loss convex?? 😭",
+        "likes": 66,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "deep nets are non-convex either way. it just keeps gradients flowing",
+            "likes": 90,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "leaky_enjoyer",
+        "text": "leaky ReLU fans in shambles",
+        "likes": 52,
+        "time": "2d",
+        "replies": []
+      }
+    ]
+  }
+}

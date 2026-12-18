@@ -1,0 +1,131 @@
+{
+  "id": 7,
+  "title": "Boundary vs full story",
+  "module": "learning",
+  "accent": "teal",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Two clouds. One model draws a boundary. The other learns the whole terrain."
+    },
+    {
+      "key": "see",
+      "narration": "Discriminative: P of y given x. Generative: P of x and y."
+    },
+    {
+      "key": "test",
+      "narration": "B is just PCA in disguise. Generative models sample data and use labels."
+    },
+    {
+      "key": "why",
+      "narration": "Answer A. Discriminative learns the boundary; generative learns the joint density."
+    },
+    {
+      "key": "recap",
+      "narration": "Boundary versus full story. P of y given x, or P of x and y."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "boundary vs full story: discriminative draws the line, generative learns the whole landscape 🌄 which one did you pick?",
+    "hashtags": "#computervision #machinelearning #examtok #gauntlet #learningtheory #csi5341",
+    "likes": 15200,
+    "saves": 1890,
+    "shares": 540,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "posterior_pat",
+        "text": "P(y|x) is the bouncer. P(x,y) owns the whole club",
+        "likes": 342,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "bouncer only checks IDs at the door. generative built the building.",
+            "likes": 95,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "gaussian_goblin",
+        "text": "the density hills rising over the clouds?? that is the joint and i felt that in my soul",
+        "likes": 287,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "bayes_babe",
+            "text": "and the dots dropping from the hills = sampling brand new data. chef's kiss",
+            "likes": 64,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "pca_pusher",
+        "text": "wait so option B is just PCA in a trench coat",
+        "likes": 198,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly. maximizing projected variance is not learning a posterior.",
+            "likes": 71,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "night_owl_nina",
+        "text": "generative models DO use labels?? my entire worldview just flipped at 2am",
+        "likes": 156,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "study_group_sam",
+            "text": "class-conditional P(x|y) needs labels bestie. naive bayes has been doing this forever",
+            "likes": 43,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "margin_mike",
+        "text": "wait generative models can invent NEW data points?? that feels like cheating",
+        "likes": 121,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "that's the whole point — they learned the data distribution, so they can sample from it 🎲",
+            "likes": 58,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "log_loss_larry",
+        "text": "discriminative = just the boundary. generative = the whole terrain. tattooing this on my arm",
+        "likes": 203,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "please do not actually tattoo it. a screenshot is fine.",
+            "likes": 112,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "softmax_steve",
+        "text": "sent this to my study group. we are so back for this exam",
+        "likes": 89,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

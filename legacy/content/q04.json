@@ -1,0 +1,123 @@
+{
+  "id": 4,
+  "title": "Fuse before you filter",
+  "module": "filtering",
+  "accent": "indigo",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Three tiny kernels, one huge image. Why fuse them before filtering?"
+    },
+    {
+      "key": "see",
+      "narration": "Three passes over the huge image cost three full sweeps. Fuse first, sweep once."
+    },
+    {
+      "key": "test",
+      "narration": "Weights aren't deleted, symmetry isn't forced, borders still need handling. Those traps fail."
+    },
+    {
+      "key": "why",
+      "narration": "Option C: fuse the small kernels first, then filter the image once. Same result."
+    },
+    {
+      "key": "recap",
+      "narration": "Fuse the small kernels first: one pass beats three full-image sweeps."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "fuse before you filter ⚡ three tiny kernels, one pass over the huge image",
+    "hashtags": "#computervision #imageprocessing #convolution #examtok #stem",
+    "likes": 15200,
+    "saves": 1870,
+    "shares": 540,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "kernelpanic",
+        "text": "me filtering the image three times like a maniac when the kernels could just hug first",
+        "likes": 389,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "let the tiny kernels hug. they are cheap to convolve 🫂",
+            "likes": 96,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "gradient_girl",
+        "text": "the path A vs path B race had my heart racing more than the exam will",
+        "likes": 264,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "softmaxxed",
+        "text": "wait so associativity just means doing the tiny math first?? that is the whole trick??",
+        "likes": 178,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "that is the whole trick. tiny kernels are cheap; huge images are not.",
+            "likes": 54,
+            "time": "3h"
+          },
+          {
+            "user": "night_before_crew",
+            "text": "and I still fall for option D every single time",
+            "likes": 21,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "night_before_crew",
+        "text": "watched this at 2am. understood it at 2:01am. exam at 9am. thank you",
+        "likes": 142,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "mira.studies",
+        "text": "professor said associativity and my brain heard abracadabra",
+        "likes": 98,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "close enough — same magic trick, better bookkeeping ✨",
+            "likes": 33,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "leaf_classifier",
+        "text": "so the fused 7x7 kernel still handles borders normally right? asking for option-D me",
+        "likes": 67,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "yep. bigger kernel, same border rules. D was bait 🎣",
+            "likes": 29,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "teapot_404",
+        "text": "path B gang. one pass only. we do not sweep three times here",
+        "likes": 45,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

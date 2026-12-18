@@ -1,0 +1,45 @@
+{
+  "id": 49,
+  "title": "Collapse-proof tier list",
+  "format": "tier-list",
+  "module": "transformers",
+  "accent": "amber",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "center",
+  "cast": {
+    "HOST": { "voice": "Sadachbia", "style": "Lively, opinionated tier-list creator. Fast, confident, a little theatrical. Punches the tier letters.", "label": "", "color": "amber" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "Ranking every way to stop self-supervised collapse. Some of these are cheating." },
+    { "key": "rules", "speaker": "HOST", "narration": "Collapse means the network outputs the same thing for every image. And the fix has to work with no negative pairs and no extra predictor." },
+    { "key": "neg", "speaker": "HOST", "narration": "Huge batches of negatives. That's SimCLR and MoCo. Solid, but DINO doesn't need them. B tier." },
+    { "key": "pred", "speaker": "HOST", "narration": "BYOL's extra predictor network. Clever, but it's machinery DINO skips. B tier too." },
+    { "key": "labels", "speaker": "HOST", "narration": "Supervised labels from ImageNet? That's not self-supervised at all. F tier." },
+    { "key": "mae", "speaker": "HOST", "narration": "Masked pixel regression. That's MAE, a completely different recipe. C tier." },
+    { "key": "ema", "speaker": "HOST", "narration": "Now DINO's own tools. A teacher that's a slow moving average of the student gives stable targets. A tier." },
+    { "key": "center", "speaker": "HOST", "narration": "Centering. Subtract a running mean from the teacher's outputs, so no single dimension can win everything. S tier." },
+    { "key": "sharpen", "speaker": "HOST", "narration": "Sharpening. A low temperature on the teacher makes its outputs peaky, so they can't melt into a flat, uniform blur. S tier." },
+    { "key": "take", "speaker": "HOST", "narration": "Controversial take: those two are one tier because they fight each other. Centering alone goes flat. Sharpening alone crowns one winner. Together, they hold.", "hold": 0.3 },
+    { "key": "lock", "speaker": "HOST", "narration": "Centering stops the winner. Sharpening stops the blur.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "DINO tier list, and yes the S tier is a duo",
+    "hashtags": "#dino #selfsupervised #vit #computervision #studytok",
+    "likes": 27300,
+    "saves": 7600,
+    "shares": 1730,
+    "sound": "original sound · cv.tok · Sadachbia",
+    "comments": [
+      { "user": "collapse_carl", "text": "EMA teacher in A and centering in S?? ranking my own stability trauma", "likes": 812, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "EMA gives stable targets, but it's centering plus sharpening that block the two collapse modes", "likes": 133, "time": "2h" } ] },
+      { "user": "byol_bro", "text": "B tier for the predictor?? it works, it's just extra machinery", "likes": 540, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "fair. the tier is about what DINO needs, not whether BYOL works", "likes": 98, "time": "4h" } ] },
+      { "user": "mae_mom", "text": "C tier for MAE is wild, it's a different game entirely", "likes": 377, "time": "8h", "replies": [] },
+      { "user": "tired_ta", "text": "exam tip: centering prevents one dimension dominating, sharpening prevents uniform output", "likes": 301, "time": "1d", "replies": [] },
+      { "user": "temperature_tim", "text": "the teacher temperature is lower than the student's, right?", "likes": 144, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "yes, the teacher is sharper", "likes": 52, "time": "1d" } ] }
+    ]
+  }
+}

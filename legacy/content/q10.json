@@ -1,0 +1,123 @@
+{
+  "id": 10,
+  "title": "Same bug, two splits",
+  "module": "learning",
+  "accent": "teal",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Same bug, two splits. Why not shuffle images randomly?"
+    },
+    {
+      "key": "see",
+      "narration": "Frames from one track share lighting and background. Random splits scatter near-duplicates across train and test."
+    },
+    {
+      "key": "test",
+      "narration": "Batch sizes? Cross-entropy? BatchNorm? None break. The real hazard is identity leakage."
+    },
+    {
+      "key": "why",
+      "narration": "Answer A: near-duplicates leak identity. Models memorize that bug instead of generalizing."
+    },
+    {
+      "key": "recap",
+      "narration": "Split by specimen or track ID. Whole groups stay together. No leakage."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "same bug, two splits. your val accuracy is lying to you 🐛",
+    "hashtags": "#computervision #machinelearning #dataleakage #examtok #gauntlet",
+    "likes": 24200,
+    "saves": 3100,
+    "shares": 890,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "stonefly_enjoyer",
+        "text": "assignments 2 and 3 both tried to catch me with this 💀",
+        "likes": 342,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the bug was never the problem. the split was.",
+            "likes": 95,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "gtsrb_survivor",
+        "text": "i randomly split my traffic sign data and got 99.2% val accuracy. my professor stared at me for a full 10 seconds",
+        "likes": 518,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "overfit_andy",
+            "text": "that's not accuracy that's a cry for help",
+            "likes": 203,
+            "time": "5h"
+          },
+          {
+            "user": "cv.gauntlet",
+            "text": "those 30 frames per track are basically the same photo in a trench coat",
+            "likes": 127,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "leak_detection",
+        "text": "the glowing arcs between train and test are basically a spider web of academic dishonesty 🕸️",
+        "likes": 276,
+        "time": "3h",
+        "replies": []
+      },
+      {
+        "user": "batchnorm_believer",
+        "text": "wait so option D is wrong because BatchNorm doesn't care about frame order?? i felt that in my soul",
+        "likes": 89,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "BatchNorm normalizes per mini-batch, not per timeline. it has no opinions about your frame ordering.",
+            "likes": 64,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "specimen_worshipper",
+        "text": "split by specimen ID gang rise up",
+        "likes": 156,
+        "time": "8h",
+        "replies": [
+          {
+            "user": "random_splitter",
+            "text": "my val accuracy was a lie and i accepted it",
+            "likes": 88,
+            "time": "7h"
+          }
+        ]
+      },
+      {
+        "user": "2am_study_crew",
+        "text": "watched this at 2am and finally understand why my stonefly classifier was 'too good'",
+        "likes": 191,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "prof_lang_fan",
+        "text": "he really said 'split by track ID' three times in one lecture and i finally know why",
+        "likes": 67,
+        "time": "5h",
+        "replies": []
+      }
+    ]
+  }
+}

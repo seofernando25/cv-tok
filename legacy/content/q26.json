@@ -1,0 +1,116 @@
+{
+  "id": 26,
+  "title": "Halved by ReLU",
+  "module": "cnn",
+  "accent": "blue",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Xavier was built for tanh. Why does it fail on deep ReLU networks?"
+    },
+    {
+      "key": "see",
+      "narration": "ReLU zeroes every negative pre-activation. Half the signal vanishes; variance halves each layer."
+    },
+    {
+      "key": "test",
+      "narration": "Not positive inputs, not softmax, not bias offsets. Those miss the mechanism."
+    },
+    {
+      "key": "why",
+      "narration": "B: ReLU halves the variance, so He initialization scales it back up."
+    },
+    {
+      "key": "recap",
+      "narration": "ReLU halves variance per layer. He doubles it back. Signals stay alive."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "xavier was built for tanh. relu said 'absolutely not' ✂️ he init doubles the variance back",
+    "hashtags": "#computervision #cnn #deeplearning #examtok #kaiming",
+    "likes": 15200,
+    "saves": 1830,
+    "shares": 521,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "kaiming_truther",
+        "text": "so every time i used xavier on a relu net i was personally vandalizing my gradients",
+        "likes": 342,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "half the signal, gone. he init is the restraining order",
+            "likes": 95,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "tanh_enjoyer",
+        "text": "xavier was built for tanh bestie. relu said 'new phone who dis'",
+        "likes": 218,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "variance_goblin",
+        "text": "wait so the variance literally halves EVERY layer? that's why my 50-layer net was learning nothing",
+        "likes": 156,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly. 0.5^50 is basically zero. he init keeps it near 1.0 all the way up",
+            "likes": 67,
+            "time": "2h"
+          },
+          {
+            "user": "deep_net_dan",
+            "text": "0.5^50 = 8.8e-16. my model was a very expensive random number generator",
+            "likes": 41,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "pytorch_defaults",
+        "text": "this is why torch.nn.init.kaiming_normal_ exists. now i know WHY not just HOW",
+        "likes": 189,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "exam_eve_2am",
+        "text": "the chopping histogram visual just saved my grade. i can SEE the variance dying now",
+        "likes": 124,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "that's the whole video in one gif. halved by relu, doubled by he",
+            "likes": 38,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "glorot_fan_cluster",
+        "text": "xavier and yoshua glorot deserve their flowers for the tanh era though",
+        "likes": 87,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "sleep_deprived_sam",
+        "text": "B because relu zeroes negatives. wrote it on my hand for the exam",
+        "likes": 53,
+        "time": "45m",
+        "replies": []
+      }
+    ]
+  }
+}

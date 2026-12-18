@@ -1,0 +1,123 @@
+{
+  "id": 8,
+  "title": "Lower the bar",
+  "module": "learning",
+  "accent": "teal",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Lower the bar on a classifier. What happens to recall and precision?"
+    },
+    {
+      "key": "see",
+      "narration": "Slide the threshold left. More scores pass the gate, so true positives grow."
+    },
+    {
+      "key": "test",
+      "narration": "Both drop? Fixed rate? Those traps ignore what the gate actually lets through."
+    },
+    {
+      "key": "why",
+      "narration": "D. Recall rises or holds; precision usually falls as false positives sneak in."
+    },
+    {
+      "key": "recap",
+      "narration": "Lower bar, wider net: recall up, precision down. That is the trade."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "lowering the threshold is just being less picky at the door 🎚️ recall up, precision down — the eternal trade",
+    "hashtags": "#computervision #machinelearning #precisionrecall #examtok #stem",
+    "likes": 15200,
+    "saves": 1980,
+    "shares": 543,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "threshold_thot",
+        "text": "the gate sliding left is literally my group project energy at 3am",
+        "likes": 389,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "lower bar, wider net, more chaos ✓",
+            "likes": 74,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "confusion_matrix_kid",
+        "text": "wait so lowering the threshold just means the model says yes to more things?? that's it??",
+        "likes": 156,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "that's exactly it. easier gate = more yeses = more TPs but also more FPs.",
+            "likes": 52,
+            "time": "3h"
+          },
+          {
+            "user": "softmax_enjoyer",
+            "text": "took me 2 years to realize this is just being less picky lol",
+            "likes": 31,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "pr_curve_pilled",
+        "text": "precision dropping while recall rises = me answering every single exam question even the ones I don't know",
+        "likes": 267,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "night_before_crew",
+        "text": "prof said 'the threshold is a hyperparameter' and i felt that in my soul",
+        "likes": 198,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "gradient_goblin",
+            "text": "and then he moves it during the exam and we all panic",
+            "likes": 45,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "leaf_classifier",
+        "text": "so option B is wrong because you can't create MORE false negatives by lowering the bar. that's actually obvious now that i see it",
+        "likes": 83,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly — lowering the gate can only catch more positives, never fewer. FN can only shrink.",
+            "likes": 29,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "mira.studies",
+        "text": "saving this before i walk into the exam and forget which way the arrows go",
+        "likes": 112,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "teapot_404",
+        "text": "recall up precision down. recall up precision down. chanting this in the exam hall",
+        "likes": 64,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": 18,
+  "title": "Peek ahead first",
+  "module": "backprop",
+  "accent": "coral",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Momentum rolls downhill. But where should it measure the slope?"
+    },
+    {
+      "key": "see",
+      "narration": "Classical momentum samples the gradient at current weights. Nesterov peeks ahead first."
+    },
+    {
+      "key": "test",
+      "narration": "Inverse Hessian? Second order. Reset velocity? Never. Per-weight scaling? That's Adam."
+    },
+    {
+      "key": "why",
+      "narration": "Option D: measure the gradient at a lookahead point down the velocity path."
+    },
+    {
+      "key": "recap",
+      "narration": "Peek ahead first. Gradient at theta plus mu v means less overshoot."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "nesterov momentum = peek ahead before you step. the ghost ball sees the wall coming 🎯",
+    "hashtags": "#computervision #optimization #nesterov #backprop #examtok",
+    "likes": 15200,
+    "saves": 1890,
+    "shares": 540,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "gradient_girl",
+        "text": "the ghost ball peeking ahead 😭 that's the whole trick",
+        "likes": 342,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "peek first, step second 🫡",
+            "likes": 56,
+            "time": "3h"
+          },
+          {
+            "user": "kernelpanic",
+            "text": "so it's basically momentum with a crystal ball",
+            "likes": 23,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "loss_curve_larry",
+        "text": "this is why my training loss was oscillating like a jump rope",
+        "likes": 189,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "nesterov brakes earlier — swap it in and watch the curve settle",
+            "likes": 44,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "hessian_hater",
+        "text": "wait so nesterov uses the inverse hessian??",
+        "likes": 67,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "softmaxxed",
+            "text": "no it's still first-order. just samples the gradient ahead",
+            "likes": 38,
+            "time": "4h"
+          },
+          {
+            "user": "cv.gauntlet",
+            "text": "first-order only. no hessians were harmed",
+            "likes": 29,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "night_before_crew",
+        "text": "0.75x speed + pause on the two-track race = free revision",
+        "likes": 91,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "mira.studies",
+        "text": "peek ahead first. sending this to my study group at 2am",
+        "likes": 124,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the 2am crew assembling 🧪",
+            "likes": 18,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "teapot_404",
+        "text": "so classical samples where you ARE, nesterov samples where you're GOING",
+        "likes": 76,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "prof_lang_cameo",
+        "text": "look before you leap. — the management",
+        "likes": 210,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "gradient_girl",
+            "text": "the lecturer is in the comments",
+            "likes": 45,
+            "time": "6h"
+          }
+        ]
+      }
+    ]
+  }
+}

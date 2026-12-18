@@ -1,0 +1,123 @@
+{
+  "id": 11,
+  "title": "Balance the two losses",
+  "module": "learning",
+  "accent": "teal",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Two losses, one network. Why does box regression need a volume knob?"
+    },
+    {
+      "key": "see",
+      "narration": "Cross-entropy sits near three point seven six. Box residuals? Barely zero point zero one."
+    },
+    {
+      "key": "test",
+      "narration": "Lambda does not convert labels, force positivity, or bound coordinates. Those jobs belong elsewhere."
+    },
+    {
+      "key": "why",
+      "narration": "Option A: cross-entropy drowns tiny box gradients. Lambda rescales them to match."
+    },
+    {
+      "key": "recap",
+      "narration": "L cls plus lambda times L box. Balance the scales, balance the gradients."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "when your classification loss is screaming and your box loss is whispering 🗣️🤫 lambda is the volume knob",
+    "hashtags": "#computervision #multitasklearning #lossfunctions #examtok #csi5341",
+    "likes": 22100,
+    "saves": 3400,
+    "shares": 891,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "lambda_legion",
+        "text": "the dial turning and the little teal stream widening?? weirdly satisfying ngl",
+        "likes": 487,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "that's λ=20 doing its job. tiny stream, big personality",
+            "likes": 92,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "gtsrb_survivor",
+        "text": "ln(43) ≈ 3.76 vs box residual ≈ 0.01. that's a 376x difference. no wonder the box head was learning nothing",
+        "likes": 356,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly. the gradients were never even in the same room",
+            "likes": 74,
+            "time": "4h"
+          },
+          {
+            "user": "night_before_crew",
+            "text": "I set lambda to 1 in my assignment and wondered why my boxes were garbage",
+            "likes": 128,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "softmax_and_chill",
+        "text": "option D got me. I thought lambda was squishing the outputs into [0,1] but that's the sigmoid's job lol",
+        "likes": 234,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "sigmoid bounds the coordinates. lambda just turns the volume up. different jobs!",
+            "likes": 61,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "prof_lang_stans",
+        "text": "'just add a lambda' — prof lang, probably, right before ruining your weekend",
+        "likes": 198,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "smoothl1_enjoyer",
+        "text": "smooth L1 is already non-negative so option C was never it. the man knows his loss functions",
+        "likes": 145,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "mira.studies",
+        "text": "saving every one of these before the exam like they're limited edition prints",
+        "likes": 167,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "50/50 incoming. the swarm is cooking 🧪",
+            "likes": 43,
+            "time": "6h"
+          }
+        ]
+      },
+      {
+        "user": "cross_entropy_maxxed",
+        "text": "cross-entropy over 43 classes is out here with a foghorn while smooth L1 is playing a triangle",
+        "likes": 289,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

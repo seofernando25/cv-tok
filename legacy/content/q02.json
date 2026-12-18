@@ -1,0 +1,117 @@
+{
+  "id": 2,
+  "title": "Median is a different beast",
+  "module": "filtering",
+  "accent": "indigo",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "The median filter sorts its window, keeps the middle. Why is it non-linear?"
+    },
+    {
+      "key": "see",
+      "narration": "Nine pixels enter a sorting tower, reorder, and the fifth drops into the center cell."
+    },
+    {
+      "key": "test",
+      "narration": "Border shifts, uneven weights, Fourier cutoffs? None decide linearity. Superposition does."
+    },
+    {
+      "key": "why",
+      "narration": "Option A: ranking breaks additivity. Median of a sum is not the sum of medians."
+    },
+    {
+      "key": "recap",
+      "narration": "Linear adds then filters. Median filters then ranks. Order changes everything."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "sorting breaks additivity. that's why the median filter is non-linear 📊",
+    "hashtags": "#computervision #imageprocessing #medianfilter #examtok #stem",
+    "likes": 15200,
+    "saves": 1890,
+    "shares": 534,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "sorting_goblin",
+        "text": "the tower reordering itself is weirdly satisfying",
+        "likes": 342,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "that 5th bar dropping into place? chef's kiss",
+            "likes": 56,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "kernelpanic",
+        "text": "prof: 'median is non-linear'. me: *nods like I know what that means*",
+        "likes": 289,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "fourier_fangirl",
+        "text": "option D tried to sneak Fourier in there. not today, D.",
+        "likes": 167,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "low-pass filtering is literally linear. nice try though",
+            "likes": 34,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "night_before_crew",
+        "text": "med(x+y) ≠ med(x)+med(y) just broke my brain at 2am. thank you?",
+        "likes": 198,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "gradient_girl",
+            "text": "the outliers said 'we rise together' and the median said 'lol no'",
+            "likes": 45,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "mira.studies",
+        "text": "saving this before the exam like it's a limited drop",
+        "likes": 121,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "leaf_classifier",
+        "text": "wait so unequal weights (option C) are still linear?? my whole understanding of weighted was wrong",
+        "likes": 89,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "any fixed weighted sum obeys superposition. the weights never change per pixel!",
+            "likes": 28,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "teapot_404",
+        "text": "the 100s in those signals are just out here living their best life",
+        "likes": 76,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

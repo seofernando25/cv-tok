@@ -1,0 +1,46 @@
+{
+  "id": 10,
+  "title": "The Test Score Heist",
+  "format": "heist",
+  "module": "learning",
+  "accent": "cyan",
+  "mood": "noir",
+  "captions": "karaoke",
+  "posterBeat": "plan",
+  "cast": {
+    "BOSS": { "voice": "Algieba", "style": "Smooth, low and confident heist leader. Unhurried, a hint of a smirk, every line sounds like a plan coming together.", "label": "THE BOSS", "color": "cyan" },
+    "NARRATOR": { "voice": "Zubenelgenubi", "style": "Casual and wry, like a noir narrator who has seen this job go wrong before. Dry delivery.", "label": "NARRATOR", "color": "amber" }
+  },
+  "beats": [
+    { "key": "vault", "speaker": "NARRATOR", "narration": "Tonight's vault holds one thing. A test score you can trust.", "hold": 0.4 },
+    { "key": "fake", "speaker": "BOSS", "narration": "Ninety-nine percent accuracy. Looks real. Let's see who forged it." },
+    { "key": "crew", "speaker": "NARRATOR", "narration": "Meet the crew. Four players. Every one of them is a problem.", "hold": 0.3 },
+    { "key": "specimen", "speaker": "BOSS", "narration": "First, the Specimen. One insect, photographed again and again. Same body, same markings, same lighting." },
+    { "key": "track", "speaker": "NARRATOR", "narration": "Then the Track. In the traffic sign data, one physical sign is filmed as a run of about thirty frames." },
+    { "key": "shuffle", "speaker": "BOSS", "narration": "The Random Shuffle. Charming. Deals every photo to train or test, and never asks who is related." },
+    { "key": "lookalike", "speaker": "NARRATOR", "narration": "And the Lookalike. A near duplicate frame. One copy trains the model. Its twin sits in the test." },
+    { "key": "plan", "speaker": "BOSS", "narration": "Here's the plan. Shuffle by image. Let the lookalikes slip across the wall.", "hold": 0.4 },
+    { "key": "job", "speaker": "NARRATOR", "narration": "The job goes perfectly. The model has seen this exact bug. It knows the lighting, the background, the individual. Test accuracy, ninety-nine percent." },
+    { "key": "twist", "speaker": "NARRATOR", "narration": "Then the complication. A brand new specimen walks in. Nobody it has met. The score falls through the floor." },
+    { "key": "empty", "speaker": "BOSS", "narration": "The vault was empty. That score measured memory, not skill.", "hold": 0.5 },
+    { "key": "fix", "speaker": "BOSS", "narration": "New plan. Lock each specimen to one side of the wall. All its photos train, or all of them test. Never both." },
+    { "key": "tracks", "speaker": "NARRATOR", "narration": "Same for the signs. Split by track I D. A whole run of frames travels together." },
+    { "key": "rule", "speaker": "BOSS", "narration": "Heist rule number one. Split by the group, never by the photo.", "hold": 0.8 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "your 99% test score might be a forgery",
+    "hashtags": "#dataleakage #traintestsplit #computervision #machinelearning #heist",
+    "likes": 21400,
+    "saves": 7800,
+    "shares": 1500,
+    "sound": "original sound · cv.tok · Algieba",
+    "comments": [
+      { "user": "leaky_leo", "text": "the Lookalike is the villain of every Kaggle notebook", "likes": 702, "time": "2h", "replies": [ { "user": "cv.tok", "text": "near-duplicates are exactly how identity leaks across the split", "likes": 190, "time": "2h" } ] },
+      { "user": "group_kfold", "text": "GroupKFold exists for this reason", "likes": 456, "time": "4h", "replies": [] },
+      { "user": "patient_pete", "text": "same thing with medical images, split by patient ID", "likes": 388, "time": "6h", "replies": [ { "user": "cv.tok", "text": "yes. patient, specimen, track, same idea", "likes": 150, "time": "5h" } ] },
+      { "user": "noir_nora", "text": "the narrator voice is unreasonably good", "likes": 190, "time": "1d", "replies": [] },
+      { "user": "val_vera", "text": "does the validation set need the same split rule?", "likes": 120, "time": "1d", "replies": [ { "user": "cv.tok", "text": "yes, group your validation split too, or tuning will overfit the leak", "likes": 99, "time": "1d" } ] }
+    ]
+  }
+}

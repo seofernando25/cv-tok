@@ -1,0 +1,41 @@
+{
+  "id": 9,
+  "title": "98% Accurate. Totally Useless.",
+  "format": "myth-buster",
+  "module": "learning",
+  "accent": "coral",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "busted",
+  "cast": {
+    "HOST": { "voice": "Fenrir", "style": "Energetic, sceptical lab-show host. Punchy, a little incredulous, with big energy on the stamp moments.", "label": "" }
+  },
+  "beats": [
+    { "key": "myth", "speaker": "HOST", "narration": "Ninety-eight percent accurate. So the segmentation must be great, right?", "hold": 0.3 },
+    { "key": "why", "speaker": "HOST", "narration": "Everyone believes it. Accuracy sounds fair. Count the pixels you got right, divide by all the pixels. Simple." },
+    { "key": "setup", "speaker": "HOST", "narration": "So here's the lab. A tiny image. Four hundred pixels. One small object, just eight of them. Everything else is background." },
+    { "key": "lazy", "speaker": "HOST", "narration": "Now meet the laziest model alive. It says background, everywhere. It never finds the object. Not once." },
+    { "key": "acc", "speaker": "HOST", "narration": "Pixel accuracy? Three hundred ninety-two right out of four hundred. Ninety-eight percent. A masterpiece." },
+    { "key": "iou", "speaker": "HOST", "narration": "Now score the object with IoU. True positives, over true positives plus false positives plus false negatives. Zero over eight. Zero." },
+    { "key": "busted", "speaker": "HOST", "narration": "Busted.", "hold": 0.5, "cap": "off" },
+    { "key": "real", "speaker": "HOST", "narration": "Now a real attempt. Six of the eight object pixels found, two extra by mistake. Accuracy barely moves. Ninety-nine percent. But IoU says point six, and means it." },
+    { "key": "truth", "speaker": "HOST", "narration": "Here's what's actually true. Background pixels flood accuracy with free wins. IoU never counts them. No true negatives in the formula, so nowhere to hide." },
+    { "key": "rule", "speaker": "HOST", "narration": "Accuracy rewards the background. IoU only cares about the object.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "98% accuracy, 0% IoU. the laziest model alive 🧪",
+    "hashtags": "#iou #segmentation #metrics #computervision #mythbusters",
+    "likes": 28900,
+    "saves": 9100,
+    "shares": 2100,
+    "sound": "original sound · cv.tok · Fenrir",
+    "comments": [
+      { "user": "tp_tessa", "text": "zero over eight 💀", "likes": 902, "time": "2h", "replies": [ { "user": "cv.tok", "text": "TP is 0, the union is TP + FP + FN = 0 + 0 + 8", "likes": 212, "time": "2h" } ] },
+      { "user": "dice_dan", "text": "does Dice fix this too?", "likes": 340, "time": "5h", "replies": [ { "user": "cv.tok", "text": "yes, Dice also ignores true negatives. same spirit as IoU", "likes": 188, "time": "4h" } ] },
+      { "user": "miou_mila", "text": "mean IoU averages over classes so a rare class still counts equally", "likes": 267, "time": "7h", "replies": [] },
+      { "user": "accuracy_andy", "text": "but accuracy is useful when classes are balanced", "likes": 140, "time": "1d", "replies": [ { "user": "cv.tok", "text": "totally fair. it's the imbalance that breaks it", "likes": 120, "time": "1d" } ] },
+      { "user": "lazy.model", "text": "I just predict background and go home", "likes": 604, "time": "2d", "replies": [] }
+    ]
+  }
+}

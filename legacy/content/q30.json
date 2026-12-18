@@ -1,0 +1,123 @@
+{
+  "id": 30,
+  "title": "ResNet gets a transformer-era facelift",
+  "module": "arch",
+  "accent": "violet",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "ResNet, meet the transformer era. What did ConvNeXt actually change?"
+    },
+    {
+      "key": "see",
+      "narration": "Watch the bottleneck flip inside out: three by three becomes seven by seven depthwise."
+    },
+    {
+      "key": "test",
+      "narration": "Eleven by eleven kernels? AlexNet. Hourglass decoders? CornerNet. Haar cascades? Viola-Jones."
+    },
+    {
+      "key": "why",
+      "narration": "Option A: inverted bottlenecks, GELU, and LayerNorm, with fewer activations and a patchify stem."
+    },
+    {
+      "key": "recap",
+      "narration": "Steal the transformer's tricks, keep the convolutions. That's ConvNeXt."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "ResNet walked into the transformer era and came out ConvNeXt. Q30, decoded 🛠️",
+    "hashtags": "#computervision #convnext #resnet #architectures #examtok",
+    "likes": 21500,
+    "saves": 3100,
+    "shares": 780,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "bottleneck_betty",
+        "text": "wide-narrow-wide becomes narrow-wide-narrow and my brain did a backflip",
+        "likes": 342,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "inverted bottleneck, say it with me 📣",
+            "likes": 96,
+            "time": "2h"
+          },
+          {
+            "user": "kernel_kid",
+            "text": "and the 3x3 grew up into a 7x7 depthwise slab",
+            "likes": 41,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "relu_retired",
+        "text": "pour one out for the three ReLUs that got laid off. one GELU kept its job",
+        "likes": 258,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "severance package: smooth gradients and fewer kinks",
+            "likes": 73,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "alexnet_anon",
+        "text": "picked B because 11x11 kernels sound powerful. it is 2012 in this house",
+        "likes": 187,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "studybuddy_ana",
+            "text": "local response norm!! we retired that with flip phones",
+            "likes": 52,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "hourglass_hank",
+        "text": "C looked so fancy. corner pooling sent me to CornerNet, not ConvNeXt",
+        "likes": 96,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "viola_jones_fan",
+        "text": "D is literally from 2001. I felt the Haar cascade in my soul",
+        "likes": 64,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "AdaBoost called, it wants its exam answer back",
+            "likes": 28,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "night_shift_nina",
+        "text": "the BatchNorm tile flipping into LayerNorm is weirdly satisfying",
+        "likes": 121,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "cram_session",
+        "text": "saved this at 2am before the architectures paper. flip, widen, smooth does the heavy lifting",
+        "likes": 83,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

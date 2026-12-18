@@ -1,0 +1,39 @@
+{
+  "id": 36,
+  "title": "A detector with no anchors",
+  "format": "thought-experiment",
+  "module": "detect",
+  "accent": "pink",
+  "mood": "dreamy",
+  "captions": "karaoke",
+  "posterBeat": "corners",
+  "cast": {
+    "NARRATOR": { "voice": "Despina", "style": "Soft, curious, slightly wondering thought-experiment narrator. Calm, intimate, unhurried, with small pauses at each new idea.", "label": "" }
+  },
+  "beats": [
+    { "key": "imagine", "speaker": "NARRATOR", "narration": "Imagine a detector that never draws a box." },
+    { "key": "rules", "speaker": "NARRATOR", "narration": "No anchors. No templates. No guessing sizes in advance. It only has to find two points on the object." },
+    { "key": "corners", "speaker": "NARRATOR", "narration": "A top left corner. A bottom right corner. Each one gets its own heatmap, glowing where a corner is likely." },
+    { "key": "blind", "speaker": "NARRATOR", "narration": "But here is the strange part. A corner often sits in empty air, outside the object. The pixel there shows nothing useful." },
+    { "key": "pool", "speaker": "NARRATOR", "narration": "So the network looks along the way. For a top left corner, it scans right and scans down, keeping the strongest signal. This is corner pooling." },
+    { "key": "pair", "speaker": "NARRATOR", "narration": "Now there are many corners. Which top left belongs to which bottom right? Each corner carries an embedding, and similar embeddings are grouped into one box." },
+    { "key": "box", "speaker": "NARRATOR", "narration": "Offsets nudge each corner to the exact pixel. A box appears, and no anchor was ever drawn." },
+    { "key": "back", "speaker": "NARRATOR", "narration": "Back in the real world, that is CornerNet. A Stacked Hourglass backbone, two prediction modules, one for each corner." },
+    { "key": "idea", "speaker": "NARRATOR", "narration": "Detection does not need boxes to start. Two corners are enough.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "what if the box was never the starting point",
+    "hashtags": "#cornernet #anchorfree #objectdetection #computervision #studytok",
+    "likes": 18900,
+    "saves": 5200,
+    "shares": 1300,
+    "sound": "original sound · cv.tok · Despina",
+    "comments": [
+      { "user": "hourglass.girl", "text": "corner pooling is such a clever fix for 'the corner isn't on the object'", "likes": 780, "time": "2h", "replies": [] },
+      { "user": "anchor_babe", "text": "no anchors?? who hurt you", "likes": 512, "time": "4h", "replies": [ { "user": "cv.tok", "text": "too many hyperparameters, honestly", "likes": 144, "time": "3h" } ] },
+      { "user": "exam_szn", "text": "embeddings group corners. top-left and bottom-right pairs. noted", "likes": 330, "time": "9h", "replies": [] },
+      { "user": "tired_ta", "text": "CornerNet = Stacked Hourglass + corner pooling + embeddings + offsets. put it on a flashcard", "likes": 401, "time": "1d", "replies": [] }
+    ]
+  }
+}

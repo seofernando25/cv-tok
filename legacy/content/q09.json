@@ -1,0 +1,123 @@
+{
+  "id": 9,
+  "title": "The background illusion",
+  "module": "learning",
+  "accent": "teal",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Ninety-nine percent accurate? That model just predicted background on every single pixel."
+    },
+    {
+      "key": "see",
+      "narration": "IoU divides intersection by union. Four intersection cells over fourteen union cells."
+    },
+    {
+      "key": "test",
+      "narration": "False positives stay in the denominator. Edge shifts barely move accuracy, and accuracy counts true positives."
+    },
+    {
+      "key": "why",
+      "narration": "Option B: background pixels inflate raw accuracy. IoU exposes the missing foreground."
+    },
+    {
+      "key": "recap",
+      "narration": "Accuracy hides behind majority background. IoU measures real overlap. Trust the union."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "99% accuracy and still failed the exam. background pixels are lying to you 👀",
+    "hashtags": "#computervision #iou #segmentation #examtok #stem",
+    "likes": 22100,
+    "saves": 3400,
+    "shares": 891,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "pixel_pusher",
+        "text": "my segmentation model got 99.2% accuracy and i was about to celebrate until i checked IoU",
+        "likes": 587,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the background said 'we carried you' 💀",
+            "likes": 124,
+            "time": "3h"
+          },
+          {
+            "user": "confusion_matrix",
+            "text": "IoU was 0.03 and you were vibing. we've all been there",
+            "likes": 89,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "night_before_crew",
+        "text": "predicting all background = 99% accuracy. the laziest A+ in history",
+        "likes": 432,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "and a foreground IoU of literally zero. accuracy participated, IoU graded.",
+            "likes": 67,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "tensor_tam",
+        "text": "wait so false positives ARE in the IoU denominator? option A tried to gaslight me",
+        "likes": 215,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "TP / (TP + FP + FN). FP is right there in the denominator. nice try, A.",
+            "likes": 53,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "gradient_girl",
+        "text": "the side-by-side bars destroyed me. accuracy bar chilling at 99% while IoU is down there like 'hello?'",
+        "likes": 298,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "mira.studies",
+        "text": "saved. my prof said 'always check per-class IoU' and now i finally understand why",
+        "likes": 156,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "majority class dominance is real. per-class metrics expose it.",
+            "likes": 31,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "softmaxxed",
+        "text": "accuracy counts true negatives. IoU ignores them. that's the whole trick right there",
+        "likes": 187,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "teapot_404",
+        "text": "me explaining to my study group why our '99% accurate' model found nothing",
+        "likes": 94,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

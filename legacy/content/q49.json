@@ -1,0 +1,129 @@
+{
+  "id": 49,
+  "title": "No negatives, no collapse",
+  "module": "transformers",
+  "accent": "amber",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "No negatives. No predictor. How does DINO stop collapse?"
+    },
+    {
+      "key": "see",
+      "narration": "Student sees two crops; teacher is a slow EMA copy. Centering and sharpening stop collapse."
+    },
+    {
+      "key": "test",
+      "narration": "Negatives are SimCLR. Predictors are BYOL. Masked pixels are MAE. Labels? Never seen."
+    },
+    {
+      "key": "why",
+      "narration": "Option C: centering subtracts a running mean; sharpening uses low temperature. Both collapses blocked."
+    },
+    {
+      "key": "recap",
+      "narration": "Center the teacher, sharpen the output, sync by EMA. Collapse prevented."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "DINO said 'no negatives, no predictor, no problem' and then invented centering + sharpening to prove it 😤 #49/50",
+    "hashtags": "#computervision #dino #selfsupervised #transformers #examtok #stem",
+    "likes": 24100,
+    "saves": 3820,
+    "shares": 1140,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "softmax_regret",
+        "text": "me writing 'uses negative samples' on the exam then watching this at 2am 😭",
+        "likes": 892,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the 2am rewatch is the real study method 📿",
+            "likes": 145,
+            "time": "3h"
+          },
+          {
+            "user": "gradient_goblin",
+            "text": "same. centering vs sharpening finally clicked when I saw the bars",
+            "likes": 67,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "vit_enjoyer",
+        "text": "centering stops one bar from eating everything, sharpening stops all bars being equal. it's literally two opposite disasters and DINO says 'not today' to both",
+        "likes": 456,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "winner-take-all vs flat-uniform. two collapse modes, two fixes. that's the whole trick 🎯",
+            "likes": 98,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "mocov3_stan",
+        "text": "byol really said 'just add a predictor' and dino said 'what if we just... didn't collapse'",
+        "likes": 334,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "sleep_deprived_sam",
+        "text": "wait so the teacher is just a slow-moving average of the student?? that's the EMA? that's so simple",
+        "likes": 201,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "yep — teacher = EMA of student weights. no gradients flow through the teacher. slow sync beam only 🐢",
+            "likes": 76,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "patch_masker",
+        "text": "came for the DINO explanation, stayed because 'no negatives no collapse' is going on my flashcards",
+        "likes": 178,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "dr_k_says",
+        "text": "reminder that 'self-supervised' means the labels are generated from the data itself, not handed to you",
+        "likes": 145,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "confused_first_year",
+            "text": "so option D is wrong because there are no ImageNet labels involved at all?",
+            "likes": 23,
+            "time": "5h"
+          },
+          {
+            "user": "dr_k_says",
+            "text": "exactly. DINO learns from augmented views of unlabeled images.",
+            "likes": 61,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "maa_xmain",
+        "text": "the way option B (MAE) and option A (SimCLR/BYOL) are just other papers cosplaying as DINO 😂",
+        "likes": 267,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": 26,
+  "title": "Twenty Layers, Half Gone",
+  "format": "slow-mo-replay",
+  "module": "cnn",
+  "accent": "coral",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "freeze",
+  "cast": {
+    "NARRATOR": { "voice": "Orus", "style": "Firm, calm sports analyst doing an instant-replay breakdown. Measured, precise, a little dramatic on the freeze frame. Slower when the replay slows down.", "label": "", "color": "coral" }
+  },
+  "beats": [
+    { "key": "real-time", "speaker": "NARRATOR", "narration": "Twenty layers. One blink. The signal's gone.", "hold": 0.4 },
+    { "key": "replay", "speaker": "NARRATOR", "narration": "Replay at quarter speed. Layer one. The values arrive as a bell curve, centered on zero. Plenty of positives. Plenty of negatives." },
+    { "key": "freeze", "speaker": "NARRATOR", "narration": "Freeze. There. ReLU. Every negative becomes zero. Half the distribution, flattened.", "hold": 0.4 },
+    { "key": "ultra-slow", "speaker": "NARRATOR", "narration": "Now at five percent speed. Half the energy is gone, so the variance halves. Next layer, half again. Then half again. Xavier assumed symmetric values, like tanh, where nothing gets zeroed. It never planned for this." },
+    { "key": "he", "speaker": "NARRATOR", "narration": "He initialization sees the halving and doubles the weight variance: two over fan-in. The loss and the boost cancel out.", "hold": 0.3 },
+    { "key": "real-again", "speaker": "NARRATOR", "narration": "Back to real time. Same twenty layers. Xavier fades to a millionth of its variance. He holds steady. Now you can see it." },
+    { "key": "rule", "speaker": "NARRATOR", "narration": "Training with ReLU? Use He. Xavier is for tanh." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "instant replay: the exact frame where Xavier init loses half your signal",
+    "hashtags": "#heinit #xavier #kaiming #relu #deeplearning #replay #studytok",
+    "likes": 33900,
+    "saves": 8800,
+    "shares": 2010,
+    "sound": "original sound · cv.tok · Orus",
+    "comments": [
+      { "user": "gradient_goat", "text": "the freeze frame on the ReLU is so clean, felt like a VAR check", "likes": 960, "time": "3h", "replies": [] },
+      { "user": "var_check_vince", "text": "ok but it halves the second moment, not exactly the variance of the output?", "likes": 502, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "fair. for zero-mean symmetric pre-activations E[relu(z)^2] is half of Var(z). that's the factor that matters", "likes": 340, "time": "4h" } ] },
+      { "user": "tired_ta", "text": "He = sqrt(2 / fan_in) for the std. exam loves this one", "likes": 411, "time": "6h", "replies": [] },
+      { "user": "tanh_forever", "text": "so Xavier is still fine for tanh and sigmoid?", "likes": 210, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "yep, that's what it was designed for: zero-centered symmetric activations", "likes": 129, "time": "1d" } ] },
+      { "user": "softmax_sam", "text": "I thought the problem was softmax exploding the weights lol", "likes": 77, "time": "2d",
+        "replies": [ { "user": "cv.tok", "text": "nope, the mismatch is in the ReLU hidden layers. biases start at zero either way", "likes": 88, "time": "2d" } ] }
+    ]
+  }
+}

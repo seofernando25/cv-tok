@@ -1,0 +1,130 @@
+{
+  "id": 28,
+  "title": "Bottleneck before the wide kernels",
+  "module": "arch",
+  "accent": "violet",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Why does Inception squeeze channels before its wide kernels?"
+    },
+    {
+      "key": "see",
+      "narration": "A five by five filter on hundreds of channels is expensive. Slim the depth first."
+    },
+    {
+      "key": "test",
+      "narration": "Rotation invariance? Removing ReLU? Upsampling? Those traps miss the point."
+    },
+    {
+      "key": "why",
+      "narration": "Option D: one by one convs bottleneck the channels, cutting cost before wide kernels."
+    },
+    {
+      "key": "recap",
+      "narration": "Slim channels first, then go wide. That is the Inception trick."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "inception said 'what if we just made the channels skinnier before the expensive part' and accidentally invented modern CNNs 🧠",
+    "hashtags": "#computervision #googlenet #inception #cnn #examtok #stem",
+    "likes": 24700,
+    "saves": 3890,
+    "shares": 1040,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "tensor_tamer",
+        "text": "the 1×1 neck squeezing the tensor like a tube of toothpaste 😭 oddly satisfying",
+        "likes": 487,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "channel toothpaste. that's going in the lecture notes",
+            "likes": 96,
+            "time": "2h"
+          },
+          {
+            "user": "kernelpanic",
+            "text": "squeeze the channels, save the compute",
+            "likes": 34,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "softmaxxed",
+        "text": "wait so a 1×1 conv is just a channel blender that doesn't look at neighbours?",
+        "likes": 312,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly — it mixes channels at a single pixel. no spatial reach at all.",
+            "likes": 88,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "night_before_crew",
+        "text": "prof wrote 'dimensionality reduction' and I wrote 'dimension destruction' on the exam 💀",
+        "likes": 265,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "grad_student_greg",
+        "text": "the cost meter going from 1.6M to 0.43M is weirdly cathartic. my GPU felt that",
+        "likes": 198,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "mira.studies",
+            "text": "nearly 4× cheaper just by making the tensor skinnier first. wild",
+            "likes": 52,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "inception_stan",
+        "text": "Szegedy really looked at a 5×5 conv on 500 channels and said 'that's a lot of multiplies'",
+        "likes": 354,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "and then changed the entire field with a neck. legend.",
+            "likes": 121,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "leaf_classifier",
+        "text": "option C tried to convince me 1×1 convs upsample. they keep H and W exactly the same!!",
+        "likes": 142,
+        "time": "3h",
+        "replies": []
+      },
+      {
+        "user": "teapot_404",
+        "text": "2am clarity: bottleneck = squeeze first, wide kernel second. tattooing this on my brain",
+        "likes": 89,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "slim → wide. that's the whole trick.",
+            "likes": 27,
+            "time": "1h"
+          }
+        ]
+      }
+    ]
+  }
+}

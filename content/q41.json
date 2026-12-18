@@ -1,0 +1,36 @@
+{
+  "id": 41,
+  "title": "The sliding windows",
+  "format": "hypnotic-loop",
+  "module": "transformers",
+  "accent": "violet",
+  "mood": "dreamy",
+  "captions": "top",
+  "posterBeat": "shift",
+  "cast": {
+    "NARRATOR": { "voice": "Sulafat", "style": "Warm, slow, calm and hushed, almost ASMR. Long gentle pauses between phrases, soft landing on each last word.", "label": "" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "NARRATOR", "narration": "Watch the windows breathe.", "hold": 0.4 },
+    { "key": "windows", "speaker": "NARRATOR", "narration": "Swin keeps attention inside small windows. Each token only talks to its neighbors. That keeps the cost linear in image size." },
+    { "key": "drift", "silent": 5, "cap": "off" },
+    { "key": "shift", "speaker": "NARRATOR", "narration": "Then the grid slides by half a window. New windows cover the old borders, so neighbors finally meet." },
+    { "key": "drift2", "silent": 6, "cap": "off" },
+    { "key": "lock", "speaker": "NARRATOR", "narration": "Fixed windows, then shifted windows. Local, cheap, and still connected." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "swin transformer shifted windows, on loop",
+    "hashtags": "#swin #transformers #computervision #asmr #loop",
+    "likes": 30800,
+    "saves": 9100,
+    "shares": 3400,
+    "sound": "original sound · cv.tok · Sulafat",
+    "comments": [
+      { "user": "loop_forever", "text": "i watched this nine times", "likes": 2100, "time": "3h", "replies": [] },
+      { "user": "linear_cost", "text": "fixed windows keep it linear, the shift is the connection. nice", "likes": 744, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "exactly, W-MSA then SW-MSA", "likes": 180, "time": "4h" } ] },
+      { "user": "calm_tensor", "text": "the voice though", "likes": 560, "time": "1d", "replies": [] }
+    ]
+  }
+}

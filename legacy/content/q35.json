@@ -1,0 +1,109 @@
+{
+  "id": 35,
+  "title": "One pass, many scales",
+  "module": "detect",
+  "accent": "rose",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "One pass. Tiny car, giant bus. How does SSD catch both?"
+    },
+    {
+      "key": "see",
+      "narration": "Maps shrink, eight by eight down to one by one. Each level holds default anchors."
+    },
+    {
+      "key": "test",
+      "narration": "One tiny map misses small cars. Queries are DETR. Cropping is R CNN."
+    },
+    {
+      "key": "why",
+      "narration": "Option C. Anchors across multi-scale maps. Fine grids catch small, coarse catch large."
+    },
+    {
+      "key": "recap",
+      "narration": "Many scales, one pass. Small on fine maps, large on coarse."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "one pass, many scales. SSD's feature pyramid explained 🏔️",
+    "hashtags": "#computervision #SSD #objectdetection #examtok #CSI5341",
+    "likes": 15200,
+    "saves": 1890,
+    "shares": 540,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "anchor_and_filter",
+        "text": "the pyramid of death (my accuracy before this video)",
+        "likes": 342,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the pyramid of many scales 🫡",
+            "likes": 56,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "tiny_car_big_bus",
+        "text": "me explaining SSD to my study group: 'it's a pyramid scheme but for feature maps'",
+        "likes": 289,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "detr_stan",
+            "text": "as a DETR stan I feel personally attacked",
+            "likes": 45,
+            "time": "4h"
+          },
+          {
+            "user": "cv.gauntlet",
+            "text": "no shade, queries are great too 💜",
+            "likes": 31,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "38_by_38",
+        "text": "38×38 → 1×1 is the staircase my brain needed",
+        "likes": 167,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "night_owl_cv",
+        "text": "watched this at 2am and finally understand why single-scale fails",
+        "likes": 98,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the 2am club understands 🦉",
+            "likes": 22,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "prof_lang_fan",
+        "text": "Prof: 'SSD is a single-shot detector.' Me: 'which shot?' This video: 'all of them.'",
+        "likes": 203,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "gpu_poorgirl",
+        "text": "one forward pass > 2000 warped crops. my GPU says thanks",
+        "likes": 134,
+        "time": "3h",
+        "replies": []
+      }
+    ]
+  }
+}

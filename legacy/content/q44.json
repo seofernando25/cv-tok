@@ -1,0 +1,117 @@
+{
+  "id": 44,
+  "title": "Near moves more",
+  "module": "geometry",
+  "accent": "emerald",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Two eyes, one world. Does a near point shift more than a far one?"
+    },
+    {
+      "key": "see",
+      "narration": "Two cameras, baseline b apart. Near points shift far between the two views."
+    },
+    {
+      "key": "test",
+      "narration": "Far bigger? Row height? Constant? All wrong. Disparity shrinks with distance."
+    },
+    {
+      "key": "why",
+      "narration": "Answer A: closer points show larger disparity. Z equals baseline times focal over d."
+    },
+    {
+      "key": "recap",
+      "narration": "Near moves more. Far barely shifts. Disparity is inverse depth."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "near moves more 📐 disparity is just inverse depth in a trench coat",
+    "hashtags": "#computervision #stereo #depth #examtok #csi5341",
+    "likes": 15200,
+    "saves": 1890,
+    "shares": 434,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "parallax_pete",
+        "text": "the finger trick actually works. tried it during the lecture 😂",
+        "likes": 342,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the oldest depth sensor in the book 🫡",
+            "likes": 45,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "disparity_dan",
+        "text": "me thinking far = big disparity because 'far' sounds 'big'",
+        "likes": 189,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "softmax_steve",
+            "text": "the exam loves this trap ngl",
+            "likes": 23,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "epipolar_ella",
+        "text": "Z = bf/d burned into my brain now. near = big d, far = tiny d",
+        "likes": 156,
+        "time": "3h",
+        "replies": []
+      },
+      {
+        "user": "stereo_stan",
+        "text": "baseline b and focal f are just disparity's parents ngl",
+        "likes": 98,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "and depth Z is their child. family physics.",
+            "likes": 31,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "night_owl_nina",
+        "text": "watched this at 2am before the practice exam. the coral vs teal spheres carried me",
+        "likes": 267,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "rectified_rick",
+        "text": "option C said 'row height' and I felt personally attacked",
+        "likes": 134,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "gradient_girl",
+            "text": "row index has nothing to do with it!! horizontal only",
+            "likes": 19,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "depth_first_dana",
+        "text": "near moves more. that's the whole video. that's the tweet.",
+        "likes": 221,
+        "time": "2h",
+        "replies": []
+      }
+    ]
+  }
+}

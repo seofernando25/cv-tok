@@ -1,0 +1,15 @@
+{
+  "name": "cv-gauntlet-tiktok",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gauntlet Tok — 50 live-canvas TikTok-style explainers for the CSI 5341 theory gauntlet",
+  "scripts": {
+    "start": "bun server.mjs",
+    "check": "bun tools/check_video.mjs",
+    "swarm": "bun tools/swarm.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.100"
+  }
+}

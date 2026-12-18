@@ -1,0 +1,130 @@
+{
+  "id": 14,
+  "title": "Push vs pull",
+  "module": "backprop",
+  "accent": "coral",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Forward mode or backprop? When does pushing forward beat pulling back?"
+    },
+    {
+      "key": "see",
+      "narration": "Two inputs, six outputs. Forward sweeps once per input. Reverse sweeps once per output."
+    },
+    {
+      "key": "test",
+      "narration": "Pooling? Skip connections? Neither flips the trade-off. Many weights, one loss favors reverse."
+    },
+    {
+      "key": "why",
+      "narration": "Option A: few inputs, many outputs. One Jacobian column per forward sweep."
+    },
+    {
+      "key": "recap",
+      "narration": "Few in, many out: push. Many in, one out: pull. Count dimensions."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "forward mode vs backprop: it's not about the layers, it's about the dimension count 📐",
+    "hashtags": "#computervision #backprop #autodiff #examtok #stem",
+    "likes": 19800,
+    "saves": 2650,
+    "shares": 743,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "jacobian_jules",
+        "text": "the push vs pull framing just made autodiff click for me at 2am. forward pushes derivatives through, reverse pulls them back",
+        "likes": 514,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "push vs pull is the whole intuition. count inputs vs outputs and you've got your answer",
+            "likes": 97,
+            "time": "2h"
+          },
+          {
+            "user": "tensor_tam",
+            "text": "wait so backprop IS reverse mode autodiff?? my whole life has been a lie",
+            "likes": 45,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "softmaxxed",
+        "text": "option C is literally describing every neural network ever and it's the WRONG answer. the audacity",
+        "likes": 388,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "many weights → one loss is exactly when reverse mode WINS. that's why backprop runs your training loop",
+            "likes": 112,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "night_before_crew",
+        "text": "prof said 'count your dimensions' three lectures in a row and i finally understand what he meant",
+        "likes": 267,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "pooling_goblin",
+        "text": "option B tried to make me think about pooling smoothness during an autodiff question. nice try though",
+        "likes": 191,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "smoothness has nothing to do with it. it's purely inputs vs outputs.",
+            "likes": 58,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "gradient_girl",
+        "text": "the 2-inputs-vs-6-outputs visual is going straight into my formula sheet. forward = 2 sweeps, reverse = 6 sweeps. forward wins",
+        "likes": 342,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "kernelpanic",
+            "text": "and then you flip to a neural net and reverse needs 1 sweep while forward needs millions. chef's kiss",
+            "likes": 83,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "mira.studies",
+        "text": "saved all 50 before the exam like they're limited edition. this one's going on the wall",
+        "likes": 128,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "50/50 incoming. the swarm is cooking.",
+            "likes": 34,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "teapot_404",
+        "text": "me explaining to my study group why 'just use forward mode everywhere' is wrong. anyway here's a 30 second video doing it better than me",
+        "likes": 89,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

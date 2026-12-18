@@ -1,0 +1,41 @@
+{
+  "id": 35,
+  "title": "One look, many scales",
+  "format": "nature-doc",
+  "module": "detect",
+  "accent": "emerald",
+  "mood": "dreamy",
+  "captions": "karaoke",
+  "posterBeat": "maps",
+  "cast": {
+    "NARRATOR": { "voice": "Sadaltager", "style": "Hushed British wildlife documentary whisper, reverent, slow, savouring each word, pauses before the reveal.", "label": "" }
+  },
+  "beats": [
+    { "key": "habitat", "speaker": "NARRATOR", "narration": "Deep inside the network, a single forward pass begins." },
+    { "key": "creature", "speaker": "NARRATOR", "narration": "Meet the Single Shot Detector. It does not crop. It does not circle back. It looks once." },
+    { "key": "maps", "speaker": "NARRATOR", "narration": "Its habitat is a ladder of feature maps. Thirty eight by thirty eight. Nineteen. Ten. Five. Three. And finally, one." },
+    { "key": "small", "speaker": "NARRATOR", "narration": "Down here, the maps are fine grained. A small car is noticed by a cell that sees only a few pixels." },
+    { "key": "anchors", "speaker": "NARRATOR", "narration": "On every cell, it lays default boxes, in several shapes. Each one whispers two things. What is inside. And how the box should shift." },
+    { "key": "large", "speaker": "NARRATOR", "narration": "Higher up, the maps are coarse. Each cell takes in a wide view, so this is where the bus is claimed." },
+    { "key": "hunt", "speaker": "NARRATOR", "narration": "Every sighting pours into one list. Duplicates are trimmed by non-max suppression." },
+    { "key": "adapt", "speaker": "NARRATOR", "narration": "The remarkable adaptation. It never resizes the image again and again. It simply reads different depths of the same pass." },
+    { "key": "rule", "speaker": "NARRATOR", "narration": "Small things live shallow. Large things live deep.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "observed in the wild: a detector that looks only once",
+    "hashtags": "#ssd #objectdetection #multiscale #computervision #studytok",
+    "likes": 21400,
+    "saves": 6100,
+    "shares": 1500,
+    "sound": "original sound · cv.tok · Sadaltager",
+    "comments": [
+      { "user": "david.attenborough.fan", "text": "he said 'the bus is claimed' and I felt that", "likes": 1320, "time": "3h", "replies": [] },
+      { "user": "anchor_babe", "text": "so small objects go to the early high-res maps and big ones to the deep ones?", "likes": 640, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "exactly. different default box scales per map", "likes": 211, "time": "4h" } ] },
+      { "user": "yolo_forever", "text": "SSD vs YOLO when", "likes": 288, "time": "8h", "replies": [ { "user": "cv.tok", "text": "both single shot. SSD adds multi-scale maps and default boxes. next season", "likes": 97, "time": "7h" } ] },
+      { "user": "tired_ta", "text": "SSD300 uses 38, 19, 10, 5, 3, 1. know the pyramid for the exam", "likes": 402, "time": "1d", "replies": [] },
+      { "user": "rcnn_survivor", "text": "no crop and re-run?? that's illegal in my lab", "likes": 190, "time": "2d", "replies": [] }
+    ]
+  }
+}

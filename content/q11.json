@@ -1,0 +1,44 @@
+{
+  "id": 11,
+  "title": "The Violin Problem",
+  "format": "podcast-clip",
+  "module": "learning",
+  "accent": "amber",
+  "mood": "lofi",
+  "captions": "karaoke",
+  "posterBeat": "numbers",
+  "cast": {
+    "HOST": { "voice": "Achird", "style": "Friendly, curious podcast host, warm and conversational, a little amused. Natural pauses.", "label": "HOST", "color": "amber" },
+    "GUEST": { "voice": "Sadaltager", "style": "Knowledgeable guest, relaxed and unhurried, explains like a patient friend. Smiles when making a point.", "label": "GUEST", "color": "teal" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "Your box loss is whispering. Nobody can hear it." },
+    { "key": "setup", "speaker": "HOST", "narration": "Assignment three. Classification loss, plus lambda times box loss. Why on earth does that lambda exist?" },
+    { "key": "band", "speaker": "GUEST", "narration": "Okay, picture a band in one room, one microphone. The drummer plays full blast. The violinist plays softly. Whose song is on the recording?" },
+    { "key": "numbers", "speaker": "GUEST", "narration": "Here's the drummer. With forty-three classes, a clueless network gets cross-entropy near three point seven six. That's the natural log of forty-three. The violin? Box residuals, normalized between zero and one, are around point zero one." },
+    { "key": "pushback", "speaker": "HOST", "narration": "But Smooth L one is supposed to be the gentle, well-behaved loss. Doesn't that fix the scale?" },
+    { "key": "smooth", "speaker": "GUEST", "narration": "It fixes outliers, not volume. Below one, it's half the residual squared. Be off by point one, and you pay point zero zero five. Even quieter." },
+    { "key": "grad", "speaker": "GUEST", "narration": "And the backbone only listens to gradients. Both heads pour gradients into the same shared layers. They add up, and the loud head steers." },
+    { "key": "knob", "speaker": "HOST", "narration": "So lambda is a mixing knob." },
+    { "key": "knob2", "speaker": "GUEST", "narration": "Exactly. Turn the violin up. Twenty works in the assignment. It doesn't turn labels into boxes, and it doesn't clamp anything. The sigmoid does that." },
+    { "key": "close", "speaker": "HOST", "narration": "Balance the mix, or the quiet task never gets heard.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "the violin problem (why lambda exists) · ep 112 clip",
+    "hashtags": "#multitasklearning #loss #boundingbox #computervision #studytok",
+    "likes": 18400,
+    "saves": 4100,
+    "shares": 860,
+    "sound": "original sound · cv.tok · Achird & Sadaltager",
+    "comments": [
+      { "user": "gradient.gabe", "text": "the violin bit is exactly how I'll remember this on the exam", "likes": 733, "time": "4h",
+        "replies": [ { "user": "cv.tok", "text": "the exam answer: cross-entropy drowns out tiny box gradients, lambda rebalances", "likes": 112, "time": "3h" } ] },
+      { "user": "sigmoid_sam", "text": "wait so lambda is what keeps boxes inside 0 to 1?", "likes": 214, "time": "6h",
+        "replies": [ { "user": "cv.tok", "text": "nope, that's the sigmoid on the box head. lambda only sets how loud the box loss is", "likes": 301, "time": "5h" } ] },
+      { "user": "ln43", "text": "ln(43) = 3.76 is such a good sanity check for your first training step", "likes": 402, "time": "9h", "replies": [] },
+      { "user": "lambda_twenty", "text": "my lambda was 1 and my boxes were vibes only", "likes": 580, "time": "1d", "replies": [] },
+      { "user": "mic_check_cv", "text": "guest voice is so calm I almost forgot there's a loss function involved", "likes": 96, "time": "2d", "replies": [] }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": 16,
+  "title": "A small slope saves the signal",
+  "module": "backprop",
+  "accent": "coral",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "When pre-activations go negative, ReLU kills the gradient dead. PReLU keeps it alive."
+    },
+    {
+      "key": "see",
+      "narration": "ReLU is flat below zero. PReLU keeps a learnable slope, a times v, down there."
+    },
+    {
+      "key": "test",
+      "narration": "Removes biases? Squashes positives? Guarantees convex loss? All three are wrong."
+    },
+    {
+      "key": "why",
+      "narration": "Option A. The non-zero negative slope passes a scaled gradient backward through."
+    },
+    {
+      "key": "recap",
+      "narration": "A small slope beats a zero slope. Gradients stay alive."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "ReLU said 'negative? never heard of her.' PReLU said 'what if we kept 10%?' and somehow that's a whole exam question",
+    "hashtags": "#computervision #backprop #relu #prelu #examtok #csi5341",
+    "likes": 18700,
+    "saves": 2400,
+    "shares": 720,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "gradient_goblin",
+        "text": "PReLU is just ReLU with a participation trophy and i mean that as the highest compliment",
+        "likes": 342,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the trophy is a learnable slope parameter and it carries the whole backward pass",
+            "likes": 89,
+            "time": "1h"
+          },
+          {
+            "user": "backprop_betty",
+            "text": "participation trophy that prevents vanishing gradients. iconique",
+            "likes": 41,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "convex_carol",
+        "text": "i picked D because 'guarantees convex' sounded so fancy. deep nets are not convex. i am not convex. we are all just doing our best",
+        "likes": 287,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "non-convex since day one. the loss surface has trust issues",
+            "likes": 76,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "2am_crammer",
+        "text": "a equals 0.1 is such a tiny number and yet it single-handedly saves the entire gradient. the little slope that could",
+        "likes": 205,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "tensor_tam",
+            "text": "0.1 is small but it's honest work",
+            "likes": 53,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "derivative_dan",
+        "text": "prof said 'the derivative is 1 for positive, a for negative' and i wrote '1 for positive, apple for negative'",
+        "likes": 198,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "apple is not a learnable parameter. unfortunately.",
+            "likes": 64,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "relu_hater",
+        "text": "ReLU be like: negative input? gradient? what gradient? never met her",
+        "likes": 156,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "bias_bandit",
+        "text": "option B said 'eliminates biases' and i felt that in my bones. wrong but felt right",
+        "likes": 123,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "PReLU adds a parameter, it doesn't remove one. the trap gets everyone",
+            "likes": 47,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "night_before_crew",
+        "text": "2am recap: small slope good, zero slope bad, a is learnable. see you all in the exam hall",
+        "likes": 87,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

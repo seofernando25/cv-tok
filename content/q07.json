@@ -1,0 +1,43 @@
+{
+  "id": 7,
+  "title": "Boundary vs. The World",
+  "format": "two-voice-argument",
+  "module": "learning",
+  "accent": "violet",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "joint",
+  "cast": {
+    "GEN": { "voice": "Puck", "style": "Upbeat, cocky, a bit theatrical. Grins while talking, loves to show off.", "label": "THE GENERATIVE", "color": "amber" },
+    "DISC": { "voice": "Kore", "style": "Firm, unimpressed, dry. Short sentences, calm confidence.", "label": "THE DISCRIMINATIVE", "color": "sky" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "GEN", "narration": "A discriminative model? It just draws a line. I model the whole world." },
+    { "key": "posterior", "speaker": "DISC", "narration": "Cute. But I learn P of y given x. For any input, straight to the label odds. No detours." },
+    { "key": "joint", "speaker": "GEN", "narration": "Mine is P of x and y together. The joint. How the data and the labels exist in the first place." },
+    { "key": "sample", "speaker": "GEN", "narration": "Which means I can sample. Brand new points that look like the real thing. Try that with a boundary." },
+    { "key": "weird", "speaker": "DISC", "narration": "Great party trick. Do I need the entire data distribution just to tell cat from dog?" },
+    { "key": "outlier", "speaker": "GEN", "narration": "When something strange shows up, I notice. Its likelihood is tiny. You'd just shrug and pick a side." },
+    { "key": "labels", "speaker": "GEN", "narration": "Plus I don't need labels. I'm the unsupervised one." },
+    { "key": "busted", "speaker": "DISC", "narration": "Wrong. Class-conditional generative models learn P of x given y, and P of y. They eat labels for breakfast.", "hold": 0.2 },
+    { "key": "bayes", "speaker": "DISC", "narration": "And we're not rivals. Bayes rule. P of y given x equals P of x given y, times P of y, over P of x. Your joint hands me my posterior." },
+    { "key": "truce", "speaker": "GEN", "narration": "Fine. So I model how the data is made. You model where the labels flip." },
+    { "key": "rule", "speaker": "DISC", "narration": "Posterior for the border. Joint for the world.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "P(y|x) vs P(x,y) but make it a fight",
+    "hashtags": "#generativemodels #discriminative #bayes #machinelearning #studytok",
+    "likes": 19400,
+    "saves": 7200,
+    "shares": 960,
+    "sound": "original sound · cv.tok · Puck & Kore",
+    "comments": [
+      { "user": "joint_jules", "text": "Kore sounding unimpressed is the whole bit and I love it", "likes": 640, "time": "3h", "replies": [ { "user": "cv.tok", "text": "she's been unimpressed since logistic regression", "likes": 120, "time": "2h" } ] },
+      { "user": "pca_pete", "text": "so discriminative = maximize variance, right?", "likes": 233, "time": "5h", "replies": [ { "user": "cv.tok", "text": "no, that's PCA. discriminative just means modeling P(y|x) directly", "likes": 189, "time": "4h" } ] },
+      { "user": "naive.bayes.nina", "text": "naive Bayes is generative btw, sneaky exam question", "likes": 512, "time": "8h", "replies": [] },
+      { "user": "sampler_sam", "text": "does 'generative' always mean it makes images?", "likes": 144, "time": "1d", "replies": [ { "user": "cv.tok", "text": "it just means it models P(x, y) or P(x), so in principle you can sample from it", "likes": 98, "time": "1d" } ] },
+      { "user": "logreg_larry", "text": "my logistic regression is shaking", "likes": 77, "time": "2d", "replies": [] }
+    ]
+  }
+}

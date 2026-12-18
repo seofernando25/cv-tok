@@ -1,0 +1,1215 @@
+{
+ "version": 2,
+ "lengthBands": {
+  "short": [
+   30,
+   55
+  ],
+  "mid": [
+   55,
+   110
+  ],
+  "long": [
+   110,
+   180
+  ]
+ },
+ "moods": [
+  "tense",
+  "epic",
+  "playful",
+  "noir",
+  "dreamy",
+  "hype",
+  "lofi",
+  "minimal"
+ ],
+ "formats": [
+  {
+   "slug": "cold-open",
+   "name": "Cold open",
+   "group": "story",
+   "seconds": [
+    90,
+    150
+   ],
+   "premise": "Open mid-disaster with no context, then rewind ('twelve hours earlier') and walk to the moment it breaks; the concept is the reason it broke.",
+   "structure": [
+    "impact: the failure already happening, alarming numbers",
+    "title-slam",
+    "rewind: 'twelve hours earlier'",
+    "build-up in 3-5 beats, tension rising",
+    "the moment: replay the opening, now understood",
+    "fix + aftertaste line"
+   ],
+   "cast": {
+    "NARRATOR": "Fenrir — 'tense, urgent, like a thriller trailer voice; clipped sentences'"
+   },
+   "visual": "Red alert HUD, timestamps in corner (T-minus), a rewind VHS-scrub effect between acts, glitch transitions.",
+   "mood": "tense",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "villain-origin",
+   "name": "Villain origin story",
+   "group": "story",
+   "seconds": [
+    100,
+    170
+   ],
+   "premise": "The problem is a villain with a backstory: where it was born, who it hurt, how heroes finally beat it.",
+   "structure": [
+    "the villain's silhouette + name",
+    "origin: the innocent design choice that created it",
+    "rampage: concrete damage, numbers",
+    "the heroes arrive (solutions), each partial",
+    "final blow: the real fix",
+    "post-credits tease"
+   ],
+   "cast": {
+    "NARRATOR": "Algenib — 'gravelly, dramatic, comic-book narrator, savouring every word'",
+    "VILLAIN": "Orus — 'menacing, slow, amused'"
+   },
+   "visual": "Comic-panel framing, halftone dots, hero/villain colour split, impact frames with radial speed lines.",
+   "mood": "epic",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "day-in-the-life",
+   "name": "A day in the life",
+   "group": "story",
+   "seconds": [
+    50,
+    90
+   ],
+   "premise": "Follow one tiny thing (a pixel, gradient, patch, token) through its day as a vlog, first person.",
+   "structure": [
+    "morning: 'hi it's me, a pixel'",
+    "commute: entering the operation",
+    "the main event: what happens to it",
+    "the twist only it notices",
+    "night: reflection = the rule"
+   ],
+   "cast": {
+    "VLOGGER": "Leda — 'youthful vlogger, chatty, bright, slightly breathless'"
+   },
+   "visual": "Vlog UI: REC dot, handheld camera wobble, cute character with face, timestamps 7:02 AM etc.",
+   "mood": "playful",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "confession",
+   "name": "Confession booth",
+   "group": "story",
+   "seconds": [
+    45,
+    90
+   ],
+   "premise": "A component confesses its sins (or its secret) in first person, anonymous-interview style, voice slightly shaky.",
+   "structure": [
+    "silhouette behind frosted glass",
+    "'I have to tell you something'",
+    "the secret explained from its POV",
+    "why nobody noticed",
+    "absolution: what to use instead / the lesson"
+   ],
+   "cast": {
+    "CONFESSOR": "Enceladus — 'breathy, hushed, nervous, ashamed but honest'",
+    "INTERVIEWER": "Achernar — 'soft, calm'"
+   },
+   "visual": "Backlit silhouette, warm practical light, rain on glass, frosted panel blur, subtitles in the confessional style.",
+   "mood": "noir",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "history-drama",
+   "name": "History drama",
+   "group": "story",
+   "seconds": [
+    120,
+    180
+   ],
+   "premise": "Docudrama of who invented it, the year, the rival idea, the moment of insight, the paper that changed things.",
+   "structure": [
+    "year card + setting",
+    "the status quo and its pain",
+    "the challenger and the insight",
+    "the showdown / benchmark",
+    "legacy: where it lives today",
+    "the one-line moral"
+   ],
+   "cast": {
+    "NARRATOR": "Gacrux — 'mature documentary narrator, warm gravitas'",
+    "QUOTE": "Iapetus — 'clear, as if reading a historical quote'"
+   },
+   "visual": "Sepia-to-colour grading, year slates, archival paper textures, timeline ruler moving left.",
+   "mood": "epic",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "heist",
+   "name": "Heist",
+   "group": "story",
+   "seconds": [
+    100,
+    160
+   ],
+   "premise": "A crew plans and pulls off a heist; each crew member is a component; the vault is the concept's core idea.",
+   "structure": [
+    "the target",
+    "meet the crew (3-4 lower thirds)",
+    "the plan on a blueprint",
+    "the job: execution, a complication",
+    "the getaway: why it worked",
+    "the lesson as a heist rule"
+   ],
+   "cast": {
+    "BOSS": "Algieba — 'smooth, confident heist leader'",
+    "NARRATOR": "Zubenelgenubi — 'casual, wry'"
+   },
+   "visual": "Blueprint lines in cyan on black, lower-third crew intros, laser grids, split screens.",
+   "mood": "noir",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "detective-noir",
+   "name": "Detective noir",
+   "group": "story",
+   "seconds": [
+    70,
+    120
+   ],
+   "premise": "Hard-boiled detective investigates a case; clues pinned with red string; the culprit is the misconception.",
+   "structure": [
+    "the crime scene",
+    "clue one",
+    "clue two",
+    "the false suspect",
+    "the reveal / the real culprit",
+    "case closed line"
+   ],
+   "cast": {
+    "DETECTIVE": "Charon — 'world-weary 1940s noir detective, low and dry'"
+   },
+   "visual": "Venetian-blind shadows, red string pinboard, smoke, monochrome with one accent colour for evidence.",
+   "mood": "noir",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "nature-doc",
+   "name": "Nature documentary",
+   "group": "story",
+   "seconds": [
+    60,
+    110
+   ],
+   "premise": "Hushed wildlife-documentary narration observing algorithms in the wild as if they were animals.",
+   "structure": [
+    "establishing shot of the habitat",
+    "the creature and its habit",
+    "the hunt / behaviour in action",
+    "the remarkable adaptation",
+    "the circle of life takeaway"
+   ],
+   "cast": {
+    "NARRATOR": "Sadaltager — 'hushed British-wildlife-documentary whisper, reverent'"
+   },
+   "visual": "Telephoto feel: shallow depth of field, slow pans, field-camera HUD, specimen labels in italic Latin-ish names.",
+   "mood": "dreamy",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "sports-commentary",
+   "name": "Sports commentary",
+   "group": "story",
+   "seconds": [
+    50,
+    90
+   ],
+   "premise": "Two commentators call a race or match between methods, play-by-play with replays.",
+   "structure": [
+    "the line-up",
+    "starting gun",
+    "mid-race drama",
+    "photo finish / replay",
+    "post-match analysis"
+   ],
+   "cast": {
+    "PLAY": "Puck — 'excited play-by-play commentator, fast'",
+    "COLOR": "Kore — 'calm analyst colour commentator'"
+   },
+   "visual": "Broadcast scorebug, lanes, live leaderboard, instant-replay wipe, slow-mo with telestrator circles.",
+   "mood": "hype",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "courtroom",
+   "name": "Courtroom",
+   "group": "story",
+   "seconds": [
+    80,
+    130
+   ],
+   "premise": "A method is on trial; prosecution and defence argue; evidence exhibits; verdict.",
+   "structure": [
+    "all rise: the charge",
+    "prosecution's case",
+    "exhibit A (a visual demonstration)",
+    "defence's rebuttal",
+    "the verdict + sentence"
+   ],
+   "cast": {
+    "JUDGE": "Gacrux — 'stern judge'",
+    "PROSECUTOR": "Alnilam — 'firm, cutting'",
+    "DEFENCE": "Aoede — 'breezy, persuasive'"
+   },
+   "visual": "Wood-panel dark room, exhibit cards, gavel impacts, courtroom sketch-style line drawings.",
+   "mood": "tense",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "myth-buster",
+   "name": "Myth buster",
+   "group": "thinking",
+   "seconds": [
+    45,
+    80
+   ],
+   "premise": "State a popular belief confidently, then dismantle it on screen with a demonstration.",
+   "structure": [
+    "the myth stamped on screen",
+    "why everyone believes it",
+    "the experiment",
+    "BUSTED stamp",
+    "what's actually true"
+   ],
+   "cast": {
+    "HOST": "Fenrir — 'energetic sceptical host'"
+   },
+   "visual": "Red BUSTED / CONFIRMED stamps, lab bench, before/after meters.",
+   "mood": "hype",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "pause-predict",
+   "name": "Pause and predict",
+   "group": "thinking",
+   "seconds": [
+    40,
+    70
+   ],
+   "premise": "Set up a situation, freeze the frame with a countdown, ask viewers to predict, then reveal.",
+   "structure": [
+    "setup",
+    "the question",
+    "freeze + 3-2-1 countdown (silent beat ok)",
+    "reveal",
+    "why your gut was wrong/right"
+   ],
+   "cast": {
+    "HOST": "Zephyr — 'bright, teasing, playful'"
+   },
+   "visual": "Freeze-frame with paused-film grain, huge countdown digits, a 'did you get it?' tally.",
+   "mood": "minimal",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "spot-the-bug",
+   "name": "Spot the bug",
+   "group": "thinking",
+   "seconds": [
+    40,
+    70
+   ],
+   "premise": "Show a broken pipeline or code/diagram; viewer hunts the bug; reveal with a highlight.",
+   "structure": [
+    "here's a pipeline that crashes",
+    "the stack trace / symptom",
+    "zoom in clue",
+    "the bug circled",
+    "the fix + why"
+   ],
+   "cast": {
+    "DEV": "Achird — 'friendly senior engineer, dry humour'"
+   },
+   "visual": "Dark IDE look, line numbers, red squiggles, terminal error output, diff-green fix.",
+   "mood": "lofi",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "counterfactual",
+   "name": "What if we deleted it?",
+   "group": "thinking",
+   "seconds": [
+    50,
+    90
+   ],
+   "premise": "Remove the key ingredient and watch the system fail; then restore it to see why it matters.",
+   "structure": [
+    "the working system",
+    "delete button pressed",
+    "chaos: what breaks, shown",
+    "put it back",
+    "the role it was playing all along"
+   ],
+   "cast": {
+    "NARRATOR": "Umbriel — 'curious, mischievous'"
+   },
+   "visual": "Glitch-on-delete, red X overlays, a mirrored 'with vs without' world.",
+   "mood": "tense",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "paradox",
+   "name": "The paradox",
+   "group": "thinking",
+   "seconds": [
+    45,
+    80
+   ],
+   "premise": "Two true-sounding statements that seem to contradict; resolve the tension.",
+   "structure": [
+    "statement one",
+    "statement two",
+    "'both are true. how?'",
+    "the hidden variable",
+    "resolution in one line"
+   ],
+   "cast": {
+    "NARRATOR": "Vindemiatrix — 'gentle, intrigued, philosophical'"
+   },
+   "visual": "Split mirror composition, Penrose/impossible-object motifs, slow rotation.",
+   "mood": "dreamy",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "socratic",
+   "name": "Socratic chain",
+   "group": "thinking",
+   "seconds": [
+    60,
+    100
+   ],
+   "premise": "A chain of increasingly sharp questions, each answered briefly, that walks the viewer to the insight themselves.",
+   "structure": [
+    "question 1 (easy)",
+    "answer 1",
+    "question 2",
+    "answer 2",
+    "question 3 (the crux)",
+    "the insight lands"
+   ],
+   "cast": {
+    "ASKER": "Autonoe — 'bright, curious questioner'",
+    "ANSWER": "Schedar — 'even, patient'"
+   },
+   "visual": "Each question as a huge ? card that flips; a breadcrumb trail of answered questions at the top.",
+   "mood": "minimal",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "thought-experiment",
+   "name": "Thought experiment",
+   "group": "thinking",
+   "seconds": [
+    50,
+    90
+   ],
+   "premise": "'Imagine...' build an impossible or simplified world in which the idea becomes obvious.",
+   "structure": [
+    "imagine a world where...",
+    "the rules of this world",
+    "what happens",
+    "now bring it back to reality",
+    "the idea, stated"
+   ],
+   "cast": {
+    "NARRATOR": "Despina — 'smooth, dreamy, inviting'"
+   },
+   "visual": "Soft floating 3D objects in void, pastel neon, dreamy depth fog.",
+   "mood": "dreamy",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "first-principles",
+   "name": "From first principles",
+   "group": "thinking",
+   "seconds": [
+    100,
+    160
+   ],
+   "premise": "Derive the design from scratch: start with the naive approach and fix its problems one by one until you've reinvented the method.",
+   "structure": [
+    "the goal",
+    "naive attempt",
+    "problem 1 → fix 1",
+    "problem 2 → fix 2",
+    "you just reinvented X",
+    "the name drop"
+   ],
+   "cast": {
+    "NARRATOR": "Rasalgethi — 'informative, confident engineer'"
+   },
+   "visual": "Blueprint that accumulates pieces; each fix bolts on with a satisfying snap; version tags v0, v1, v2.",
+   "mood": "lofi",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "the-number",
+   "name": "The number",
+   "group": "thinking",
+   "seconds": [
+    35,
+    60
+   ],
+   "premise": "One shocking number fills the screen; unpack exactly where it comes from.",
+   "structure": [
+    "THE NUMBER, huge",
+    "'where does this come from?'",
+    "the arithmetic, step by step",
+    "the comparison number",
+    "what it means"
+   ],
+   "cast": {
+    "HOST": "Kore — 'firm, punchy, numbers-person'"
+   },
+   "visual": "Giant numerals with odometer roll, arithmetic assembling like LEGO, ratios as bars.",
+   "mood": "hype",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "hidden-in-plain-sight",
+   "name": "Hidden in plain sight",
+   "group": "thinking",
+   "seconds": [
+    35,
+    60
+   ],
+   "premise": "Show something that looks identical twice; zoom into the one detail that differs.",
+   "structure": [
+    "two things that look the same",
+    "'look closer'",
+    "the zoom",
+    "the difference highlighted",
+    "why it matters"
+   ],
+   "cast": {
+    "NARRATOR": "Achernar — 'soft, almost whispering, detail-obsessed'"
+   },
+   "visual": "Magnifying loupe, macro-zoom, diff highlighter, slow push-ins.",
+   "mood": "minimal",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "hypnotic-loop",
+   "name": "Hypnotic loop",
+   "group": "visual",
+   "seconds": [
+    30,
+    50
+   ],
+   "premise": "A mesmerising seamless loop that shows the mechanism; sparse narration, mostly visual ASMR.",
+   "structure": [
+    "the loop begins (silent or one line)",
+    "narration one line",
+    "the loop reveals the structure",
+    "one line naming it",
+    "loop continues"
+   ],
+   "cast": {
+    "NARRATOR": "Sulafat — 'warm, slow, calm, ASMR-adjacent'"
+   },
+   "visual": "Perfect loop, symmetric geometry, smooth easing, soft glow, minimal text.",
+   "mood": "dreamy",
+   "captions": "minimal"
+  },
+  {
+   "slug": "infinite-zoom",
+   "name": "Infinite zoom",
+   "group": "visual",
+   "seconds": [
+    45,
+    80
+   ],
+   "premise": "Continuous zoom from the big picture into tiny detail (or out), each level revealing a layer of explanation.",
+   "structure": [
+    "wide shot",
+    "zoom level 1",
+    "zoom level 2",
+    "zoom level 3: the core",
+    "pull back out with new eyes"
+   ],
+   "cast": {
+    "NARRATOR": "Iapetus — 'clear, wonder-filled'"
+   },
+   "visual": "Seamless recursive zoom, depth labels (×10, ×100), scale bar.",
+   "mood": "dreamy",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "slow-mo-replay",
+   "name": "Slow-mo replay",
+   "group": "visual",
+   "seconds": [
+    50,
+    90
+   ],
+   "premise": "One operation shown at full speed, then replayed at 0.25x and 0.05x with telestrator annotations.",
+   "structure": [
+    "real time: blink and you miss it",
+    "replay ¼ speed",
+    "freeze, annotate",
+    "ultra slow",
+    "back to real time, now you can see it"
+   ],
+   "cast": {
+    "NARRATOR": "Orus — 'firm, sports-analyst calm'"
+   },
+   "visual": "Speed indicator (1x → 0.25x), motion trails, telestrator circles/arrows drawn live.",
+   "mood": "tense",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "before-after",
+   "name": "Before / after",
+   "group": "visual",
+   "seconds": [
+    35,
+    60
+   ],
+   "premise": "A draggable-looking slider wipes between two results; the difference is the lesson.",
+   "structure": [
+    "before",
+    "after",
+    "the slider sweeps",
+    "what changed and why",
+    "the rule"
+   ],
+   "cast": {
+    "HOST": "Laomedeia — 'upbeat, show-and-tell'"
+   },
+   "visual": "Vertical wipe slider with handle, BEFORE/AFTER tags, satisfying sweep.",
+   "mood": "playful",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "satisfying-build",
+   "name": "Satisfying build",
+   "group": "visual",
+   "seconds": [
+    50,
+    90
+   ],
+   "premise": "Construct the thing piece by piece from nothing, with snap-in animations, like an oddly-satisfying video.",
+   "structure": [
+    "empty canvas",
+    "piece 1 snaps",
+    "piece 2",
+    "piece 3",
+    "complete — admire it",
+    "one-line takeaway"
+   ],
+   "cast": {
+    "NARRATOR": "Callirrhoe — 'easy-going, satisfied'"
+   },
+   "visual": "Clean isometric blocks, magnetic snaps, counters ticking, ASMR click visuals.",
+   "mood": "lofi",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "x-ray",
+   "name": "X-ray",
+   "group": "visual",
+   "seconds": [
+    50,
+    90
+   ],
+   "premise": "Scan an object with an X-ray beam to reveal hidden internal layers one by one.",
+   "structure": [
+    "the exterior",
+    "scanner powers on",
+    "layer 1 revealed",
+    "layer 2",
+    "the hidden thing",
+    "diagnosis"
+   ],
+   "cast": {
+    "TECH": "Erinome — 'clear, clinical radiologist'"
+   },
+   "visual": "Cyan scan beam, inverted X-ray look, depth slices, medical HUD.",
+   "mood": "tense",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "map-journey",
+   "name": "Map journey",
+   "group": "visual",
+   "seconds": [
+    60,
+    100
+   ],
+   "premise": "The architecture is a metro map; ride a train through stations; express lines are shortcuts.",
+   "structure": [
+    "the map",
+    "boarding",
+    "station stops with what happens there",
+    "the express line",
+    "arrival and route summary"
+   ],
+   "cast": {
+    "CONDUCTOR": "Pulcherrima — 'forward, friendly announcer'"
+   },
+   "visual": "Metro map lines, station dots, a moving train, platform announcements.",
+   "mood": "lofi",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "split-race",
+   "name": "Split-screen race",
+   "group": "visual",
+   "seconds": [
+    45,
+    80
+   ],
+   "premise": "Two approaches race side-by-side on identical problems; counters show cost; one wins.",
+   "structure": [
+    "the challenge",
+    "on your marks",
+    "race in progress with live counters",
+    "the winner",
+    "why it won"
+   ],
+   "cast": {
+    "ANNOUNCER": "Puck — 'excited race announcer'"
+   },
+   "visual": "Hard vertical split, lane colours, live counters, finish-line flash.",
+   "mood": "hype",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "shadow-play",
+   "name": "Shadow play",
+   "group": "visual",
+   "seconds": [
+    50,
+    90
+   ],
+   "premise": "A 3D object casts shadows from different angles; projections, silhouettes and light reveal the math.",
+   "structure": [
+    "the object",
+    "light from one angle",
+    "the shadow",
+    "rotating the light",
+    "the best shadow = the answer"
+   ],
+   "cast": {
+    "NARRATOR": "Despina — 'smooth, contemplative'"
+   },
+   "visual": "Single hard light source, long shadows, wall projection, rotating 3D object.",
+   "mood": "dreamy",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "kinetic-type",
+   "name": "Kinetic typography",
+   "group": "visual",
+   "seconds": [
+    40,
+    70
+   ],
+   "premise": "The words ARE the visual: type flies, stacks, breaks and recombines to make the argument.",
+   "structure": [
+    "first phrase slams",
+    "phrase breaks apart",
+    "key words collide",
+    "the logic as moving words",
+    "the final phrase locks"
+   ],
+   "cast": {
+    "NARRATOR": "Alnilam — 'firm, rhythmic, spoken-word cadence'"
+   },
+   "visual": "Massive type, hard cuts on the beat, words as objects, inverted colours.",
+   "mood": "hype",
+   "captions": "off"
+  },
+  {
+   "slug": "pov",
+   "name": "POV",
+   "group": "social",
+   "seconds": [
+    30,
+    55
+   ],
+   "premise": "'POV: you are the ___' — second person, viewer is the thing experiencing the mechanism.",
+   "structure": [
+    "POV caption",
+    "what you see",
+    "what happens to you",
+    "the twist you feel",
+    "lesson"
+   ],
+   "cast": {
+    "NARRATOR": "Zephyr — 'bright, second-person, conspiratorial'"
+   },
+   "visual": "First-person camera, POV text at top, motion blur when 'you' move.",
+   "mood": "playful",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "two-voice-argument",
+   "name": "Two voices argue",
+   "group": "social",
+   "seconds": [
+    60,
+    110
+   ],
+   "premise": "Two characters argue; each has a real point; the truth emerges from the argument.",
+   "structure": [
+    "A states a take",
+    "B pushes back",
+    "A escalates",
+    "B's killer argument",
+    "truce: the synthesis"
+   ],
+   "cast": {
+    "A": "Puck — 'upbeat, cocky'",
+    "B": "Kore — 'firm, unimpressed'"
+   },
+   "visual": "Split avatars with speaking glow, versus bar that shifts, quote cards.",
+   "mood": "playful",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "podcast-clip",
+   "name": "Podcast clip",
+   "group": "social",
+   "seconds": [
+    80,
+    140
+   ],
+   "premise": "A clip from a nerdy podcast: host asks, guest explains with a great analogy; waveform UI.",
+   "structure": [
+    "host intro",
+    "the question",
+    "guest's analogy",
+    "host's pushback",
+    "guest's precise answer",
+    "host's 'wait that's wild'"
+   ],
+   "cast": {
+    "HOST": "Achird — 'friendly podcast host'",
+    "GUEST": "Sadaltager — 'knowledgeable guest, relaxed'"
+   },
+   "visual": "Two mic cards with live waveforms, episode title, captions in podcast-clip style.",
+   "mood": "lofi",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "interview",
+   "name": "Interview with a component",
+   "group": "social",
+   "seconds": [
+    60,
+    100
+   ],
+   "premise": "A journalist interviews the component itself, which speaks for itself.",
+   "structure": [
+    "introduce the guest",
+    "'what do you actually do?'",
+    "its answer with visual",
+    "the tough question",
+    "its honest answer",
+    "sign-off"
+   ],
+   "cast": {
+    "INTERVIEWER": "Aoede — 'breezy journalist'",
+    "GUEST": "Fenrir — 'excitable, proud component'"
+   },
+   "visual": "Talk-show set, lower thirds, guest as a glowing object in a chair.",
+   "mood": "playful",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "tier-list",
+   "name": "Tier list",
+   "group": "social",
+   "seconds": [
+    60,
+    100
+   ],
+   "premise": "Rank candidates S to F; each placement has a reason; the reasoning teaches.",
+   "structure": [
+    "the categories",
+    "candidate 1 placed",
+    "candidate 2",
+    "candidate 3",
+    "the S-tier and why",
+    "controversial take"
+   ],
+   "cast": {
+    "HOST": "Sadachbia — 'lively, opinionated'"
+   },
+   "visual": "Tier rows S-A-B-C-F, items flying into place, 'controversial' sticker.",
+   "mood": "hype",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "group-chat",
+   "name": "Group chat",
+   "group": "social",
+   "seconds": [
+    50,
+    90
+   ],
+   "premise": "Components text each other in a group chat; the drama explains the behaviour.",
+   "structure": [
+    "chat title + members",
+    "message wave 1",
+    "conflict",
+    "the explanation message",
+    "reactions / last message"
+   ],
+   "cast": {
+    "NARRATOR": "Leda — 'reads messages, youthful, amused'",
+    "A": "Puck — 'chaotic'",
+    "B": "Kore — 'sensible'"
+   },
+   "visual": "Phone-messenger UI, typing indicators, reactions, read receipts.",
+   "mood": "playful",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "stitch",
+   "name": "Stitch reaction",
+   "group": "social",
+   "seconds": [
+    40,
+    70
+   ],
+   "premise": "Stitch a (fake) video with a confidently wrong take; respond and correct.",
+   "structure": [
+    "the wrong take clip (another voice)",
+    "freeze: 'okay, no'",
+    "why it sounds right",
+    "what's really true",
+    "sign-off"
+   ],
+   "cast": {
+    "WRONG": "Laomedeia — 'overconfident influencer'",
+    "ME": "Charon — 'calm, amused correction'"
+   },
+   "visual": "Picture-in-picture clip with 'stitched from @...' tag, red underline on wrong words.",
+   "mood": "playful",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "street-interview",
+   "name": "Street interview",
+   "group": "social",
+   "seconds": [
+    50,
+    90
+   ],
+   "premise": "Ask 'people on the street' (different voices) a question; mixed answers; expert closes.",
+   "structure": [
+    "the question on a mic",
+    "answer 1 (wrong)",
+    "answer 2 (half-right)",
+    "answer 3 (very wrong, funny)",
+    "the real answer"
+   ],
+   "cast": {
+    "HOST": "Zubenelgenubi — 'casual street interviewer'",
+    "P1": "Puck — 'unsure'",
+    "P2": "Leda — 'confident'",
+    "P3": "Algenib — 'gruff'",
+    "EXPERT": "Rasalgethi — 'informative'"
+   },
+   "visual": "Mic flag, city-night bokeh, quick cuts with name/age-style tags ('Kernel, 3x3').",
+   "mood": "playful",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "dating-show",
+   "name": "Dating show",
+   "group": "social",
+   "seconds": [
+    60,
+    100
+   ],
+   "premise": "A contestant picks a match among suitors; compatibility is the concept.",
+   "structure": [
+    "meet the contestant",
+    "suitor 1 pitch",
+    "suitor 2 pitch",
+    "suitor 3 pitch",
+    "the choice and why"
+   ],
+   "cast": {
+    "HOST": "Pulcherrima — 'game-show host'",
+    "CONTESTANT": "Aoede — 'breezy'"
+   },
+   "visual": "Glossy game-show lights, heart meters, suitor cards behind doors.",
+   "mood": "playful",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "unboxing",
+   "name": "Unboxing",
+   "group": "social",
+   "seconds": [
+    50,
+    90
+   ],
+   "premise": "Unbox an architecture like a tech reviewer; parts come out of the box with weight specs.",
+   "structure": [
+    "the box",
+    "first layer of foam",
+    "component 1 + spec",
+    "component 2 + spec",
+    "the surprise heavy item",
+    "verdict"
+   ],
+   "cast": {
+    "REVIEWER": "Iapetus — 'clear tech reviewer'"
+   },
+   "visual": "Matte-black box, lid lift, spec cards, a scale weighing parts.",
+   "mood": "lofi",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "speedrun",
+   "name": "Speedrun",
+   "group": "game",
+   "seconds": [
+    35,
+    60
+   ],
+   "premise": "Explain it as a speedrun with splits; any% route; a skip that saves time is the insight.",
+   "structure": [
+    "timer starts",
+    "split 1",
+    "split 2",
+    "the glitch/skip",
+    "final split: PB",
+    "run summary"
+   ],
+   "cast": {
+    "RUNNER": "Fenrir — 'fast, hyped speedrunner'"
+   },
+   "visual": "Split timer HUD (green/red), route map, frame-perfect callouts.",
+   "mood": "hype",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "beat-the-clock",
+   "name": "Beat the clock",
+   "group": "game",
+   "seconds": [
+    35,
+    60
+   ],
+   "premise": "Viewer has N seconds to diagnose each case; timer runs; answer reveals.",
+   "structure": [
+    "rules",
+    "case 1 + timer",
+    "reveal",
+    "case 2 + timer",
+    "reveal",
+    "score"
+   ],
+   "cast": {
+    "HOST": "Sadachbia — 'lively quiz host'"
+   },
+   "visual": "Big circular timer, cases as cards, buzzer flash.",
+   "mood": "hype",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "odd-one-out",
+   "name": "Odd one out",
+   "group": "game",
+   "seconds": [
+    35,
+    60
+   ],
+   "premise": "Four things; three share a property; which one doesn't, and why.",
+   "structure": [
+    "four items appear",
+    "'one of these is not like the others'",
+    "hint",
+    "the odd one shakes out",
+    "the shared property"
+   ],
+   "cast": {
+    "HOST": "Autonoe — 'bright, playful'"
+   },
+   "visual": "2x2 grid of cards, the odd one slides off, connecting lines for the three.",
+   "mood": "playful",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "would-you-rather",
+   "name": "Would you rather",
+   "group": "game",
+   "seconds": [
+    40,
+    70
+   ],
+   "premise": "Two choices with tradeoffs; percentages; the 'right' choice depends on context.",
+   "structure": [
+    "option A vs option B",
+    "the hidden cost of A",
+    "the hidden cost of B",
+    "the twist",
+    "the answer depends on..."
+   ],
+   "cast": {
+    "HOST": "Laomedeia — 'upbeat'"
+   },
+   "visual": "Red vs blue halves, vote bars animating, VS badge.",
+   "mood": "playful",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "escape-room",
+   "name": "Escape room",
+   "group": "game",
+   "seconds": [
+    60,
+    100
+   ],
+   "premise": "Locked room; each puzzle lock needs one piece of the concept to open.",
+   "structure": [
+    "locked in",
+    "lock 1 clue and solution",
+    "lock 2",
+    "final lock: the core idea",
+    "door opens"
+   ],
+   "cast": {
+    "GAMEMASTER": "Umbriel — 'mysterious game master'"
+   },
+   "visual": "Dim room, padlocks, keypad, glowing clue, door crack of light.",
+   "mood": "tense",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "recipe",
+   "name": "Cooking show",
+   "group": "craft",
+   "seconds": [
+    50,
+    90
+   ],
+   "premise": "A recipe: ingredients, steps, chef tips; the dish is the result.",
+   "structure": [
+    "today we're making...",
+    "ingredients",
+    "step 1",
+    "step 2: the chef's secret",
+    "plating",
+    "taste test"
+   ],
+   "cast": {
+    "CHEF": "Algieba — 'smooth, warm TV chef'"
+   },
+   "visual": "Top-down kitchen counter, ingredient cards, mixing bowls, steam particles.",
+   "mood": "lofi",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "eli5-levels",
+   "name": "Explained at 3 levels",
+   "group": "craft",
+   "seconds": [
+    100,
+    170
+   ],
+   "premise": "Explain to a 5-year-old, a student, then an expert; each level adds precision.",
+   "structure": [
+    "level 1: kid",
+    "level 2: student",
+    "level 3: expert",
+    "the thread connecting all three"
+   ],
+   "cast": {
+    "NARRATOR": "Vindemiatrix — 'gentle'",
+    "KID": "Leda — 'youthful'",
+    "EXPERT": "Gacrux — 'mature'"
+   },
+   "visual": "Level badges 1/2/3, crayon → diagram → equations, chalk to blueprint transitions.",
+   "mood": "minimal",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "one-analogy",
+   "name": "One analogy",
+   "group": "craft",
+   "seconds": [
+    45,
+    80
+   ],
+   "premise": "One rich analogy carried all the way through, then mapped back term by term.",
+   "structure": [
+    "the analogy scene",
+    "how it works there",
+    "the tension in the analogy",
+    "map: each piece to the concept",
+    "where the analogy breaks"
+   ],
+   "cast": {
+    "NARRATOR": "Sulafat — 'warm storyteller'"
+   },
+   "visual": "Two-layer illustration: analogy world on top, technical diagram fading in underneath with mapping lines.",
+   "mood": "dreamy",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "cheat-code",
+   "name": "Cheat code",
+   "group": "craft",
+   "seconds": [
+    30,
+    50
+   ],
+   "premise": "A video-game cheat code / mnemonic that unlocks the exam answer instantly.",
+   "structure": [
+    "'cheat code unlocked'",
+    "the code",
+    "what it decodes to",
+    "proof it works",
+    "use it"
+   ],
+   "cast": {
+    "HOST": "Puck — 'hype gamer'"
+   },
+   "visual": "8-bit pixel UI, button combo, power-up sound bed, XP bar.",
+   "mood": "hype",
+   "captions": "karaoke"
+  },
+  {
+   "slug": "whiteboard",
+   "name": "Whiteboard ASMR",
+   "group": "craft",
+   "seconds": [
+    40,
+    80
+   ],
+   "premise": "Hand-drawn derivation on a dark board; marker strokes appear in sync; calm voice.",
+   "structure": [
+    "blank board",
+    "first sketch",
+    "the equation forms",
+    "the 'aha' underline",
+    "boxed result"
+   ],
+   "cast": {
+    "NARRATOR": "Achernar — 'soft, calm, close-mic'"
+   },
+   "visual": "Chalk/neon-marker strokes drawn progressively (neonPath with p), handwriting feel.",
+   "mood": "lofi",
+   "captions": "karaoke"
+  }
+ ]
+}

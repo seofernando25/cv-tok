@@ -1,0 +1,130 @@
+{
+  "id": 22,
+  "title": "Split space and depth",
+  "module": "cnn",
+  "accent": "blue",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Standard convolution mixes space and channels in one step. Can we split them?"
+    },
+    {
+      "key": "see",
+      "narration": "A five by five filter per channel, then one by one convolutions mix them."
+    },
+    {
+      "key": "test",
+      "narration": "Haar masks, pooling, one shared kernel. None of those factor space from depth."
+    },
+    {
+      "key": "why",
+      "narration": "Answer B: spatial filtering per channel, then one by one mixing across channels."
+    },
+    {
+      "key": "recap",
+      "narration": "Split space from depth: filter each channel, then mix. Seventeen times fewer parameters."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "one conv, split in two: filter space first, then mix depth. that's how mobilenet stays light ⚡",
+    "hashtags": "#computervision #cnn #mobilenet #examtok #deeplearning",
+    "likes": 24600,
+    "saves": 3400,
+    "shares": 940,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "tensor_tam",
+        "text": "wait so the 1x1 conv is basically a tiny dense layer applied at every pixel?",
+        "likes": 342,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly — same dense layer, shared across all spatial positions. tiny but mighty.",
+            "likes": 98,
+            "time": "3h"
+          },
+          {
+            "user": "kernelpanic",
+            "text": "two chapters of my notes just merged into one",
+            "likes": 44,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "pooling_pete",
+        "text": "i chose D because pooling 'reduces computation' 😭 it reduces resolution bestie",
+        "likes": 521,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "resolution is not parameters — pooling never touches the filter weights.",
+            "likes": 134,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "haar_hater",
+        "text": "fixed Haar masks would make the exam so much easier tho",
+        "likes": 187,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "softmax_sam",
+        "text": "depthwise = every channel minds its own business. pointwise = the group project",
+        "likes": 389,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "channel therapy, basically 🛋️",
+            "likes": 71,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "night_before_crew",
+        "text": "102,464 → 5,824. my parameter-counting homework finally makes sense",
+        "likes": 265,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "mira.studies",
+            "text": "the shrinking bar visual carried me ngl",
+            "likes": 59,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "xception_enjoyer",
+        "text": "prof said 'Xception' and I heard 'exception' for a full second",
+        "likes": 433,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "an exception that proves the rule 🃏",
+            "likes": 82,
+            "time": "6h"
+          }
+        ]
+      },
+      {
+        "user": "gradient_girl",
+        "text": "saving this before the 2am cram session, as is tradition",
+        "likes": 96,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

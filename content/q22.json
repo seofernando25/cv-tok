@@ -1,0 +1,42 @@
+{
+  "id": 22,
+  "title": "Build a Separable Conv",
+  "format": "satisfying-build",
+  "module": "cnn",
+  "accent": "teal",
+  "mood": "lofi",
+  "captions": "karaoke",
+  "posterBeat": "complete",
+  "cast": {
+    "NARRATOR": { "voice": "Callirrhoe", "style": "Easy-going, quietly satisfied, ASMR-adjacent. Soft and unhurried, savouring each click. Small smile in the voice.", "label": "", "color": "teal" }
+  },
+  "beats": [
+    { "key": "empty", "speaker": "NARRATOR", "narration": "Let's build a depthwise separable convolution. Piece by piece. From nothing.", "hold": 0.5 },
+    { "key": "input", "speaker": "NARRATOR", "narration": "First, the input. A stack of channels, like trays in a bakery. Four of them, to keep it tidy." },
+    { "key": "depthwise", "speaker": "NARRATOR", "narration": "Piece one. A small three by three filter for every channel. Each one only looks at its own tray. Click. Click. Click. Click. No mixing yet.", "hold": 0.3 },
+    { "key": "pointwise", "speaker": "NARRATOR", "narration": "Piece two. A one by one filter, drilled straight down through every channel. This is where the channels finally mix." },
+    { "key": "output", "speaker": "NARRATOR", "narration": "Use several of those, and each one lays down a fresh output channel. Six new trays, each its own blend." },
+    { "key": "complete", "speaker": "NARRATOR", "narration": "There. Space first, then depth. Two cheap steps, instead of one fat one.", "hold": 0.6 },
+    { "key": "count", "speaker": "NARRATOR", "narration": "Now count, ignoring biases. A standard three by three conv, sixty-four channels in, one twenty-eight out, needs seventy-three thousand weights. This build needs under nine thousand. About eight times fewer." },
+    { "key": "rule", "speaker": "NARRATOR", "narration": "That's the trick inside MobileNet and Xception. Same job, a fraction of the weights. Filter space, then mix depth. Never both in one step." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "building a depthwise separable conv until it clicks (literally)",
+    "hashtags": "#mobilenet #xception #depthwiseseparable #cnn #oddlysatisfying #studytok",
+    "likes": 52300,
+    "saves": 11900,
+    "shares": 3400,
+    "sound": "original sound · cv.tok · Callirrhoe",
+    "comments": [
+      { "user": "kernel.kween", "text": "the click on the third tray... I watched this 6 times", "likes": 1420, "time": "3h", "replies": [] },
+      { "user": "mobilenet_stan", "text": "so the 1x1 is basically a per-pixel linear layer across channels?", "likes": 788, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "exactly. same weights at every pixel, mixing only depth", "likes": 301, "time": "4h" } ] },
+      { "user": "tired_ta", "text": "exam tip: formula is (K*K + 1)*Cin + (Cin + 1)*Cout WITH biases", "likes": 640, "time": "6h",
+        "replies": [ { "user": "cv.tok", "text": "yes! I dropped the biases here to keep the picture clean", "likes": 150, "time": "5h" } ] },
+      { "user": "fixed_haar_guy", "text": "wait are the kernels fixed or learned?", "likes": 211, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "all learned, both the depthwise and the 1x1 ones", "likes": 99, "time": "1d" } ] },
+      { "user": "asmr_but_make_it_math", "text": "more of this pls, my brain is finally quiet", "likes": 534, "time": "2d", "replies": [] }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": 6,
+  "title": "The Open Half-Space Trap",
+  "format": "cold-open",
+  "module": "learning",
+  "accent": "rose",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "impact",
+  "cast": {
+    "NARRATOR": { "voice": "Fenrir", "style": "Tense, urgent, like a thriller trailer voice. Clipped sentences, low and fast, with a beat of silence before the big reveals.", "label": "" }
+  },
+  "beats": [
+    { "key": "impact", "speaker": "NARRATOR", "narration": "Forty-eight of fifty. Every stranger, flagged positive.", "hold": 0.4 },
+    { "key": "aced", "speaker": "NARRATOR", "narration": "The model had aced the lab. Near-perfect accuracy. And nobody touched a single weight.", "hold": 0.3 },
+    { "key": "title", "speaker": "NARRATOR", "narration": "The open half-space trap.", "hold": 0.5, "cap": "off" },
+    { "key": "rewind", "speaker": "NARRATOR", "narration": "Twelve hours earlier.", "hold": 0.3, "cap": "off" },
+    { "key": "setup", "speaker": "NARRATOR", "narration": "Assignment one. Two kinds of leaf, sitting in a feature plane. Positive up here. Negative down there." },
+    { "key": "train", "speaker": "NARRATOR", "narration": "Training goes beautifully. The line slides, tilts, and settles right between the two clouds." },
+    { "key": "closed", "speaker": "NARRATOR", "narration": "Look at what that line really is. W transpose x plus b equals zero. One straight cut through the entire plane." },
+    { "key": "halfspace", "speaker": "NARRATOR", "narration": "Not just through the data. Through everything. And the positive side doesn't stop where the data stops. It runs off forever." },
+    { "key": "margin", "speaker": "NARRATOR", "narration": "Worse, it gets surer the further out you go. The score doesn't fade. It grows, in a straight line, with distance." },
+    { "key": "stranger", "speaker": "NARRATOR", "narration": "Now a new species walks in. A leaf the model has never seen. Different shape, different texture, nowhere near either cloud." },
+    { "key": "land", "speaker": "NARRATOR", "narration": "So where does it land? Wherever the geometry says. And the line has no idea it's a stranger." },
+    { "key": "frozen", "speaker": "NARRATOR", "narration": "No bug in training. Nothing was even learning. At test time the weights are frozen. This is pure geometry." },
+    { "key": "replay", "speaker": "NARRATOR", "narration": "Run it again. Fifty strangers. Forty-eight on the positive side. Flagged, with full confidence.", "hold": 0.3 },
+    { "key": "reject", "speaker": "NARRATOR", "narration": "And it never rejected anyone. A binary classifier picks a side. There is no none of the above." },
+    { "key": "fix", "speaker": "NARRATOR", "narration": "So give strangers somewhere to go. Measure distance from the training data. Add a reject threshold. Or an extra other class." },
+    { "key": "rule", "speaker": "NARRATOR", "narration": "A straight line answers every question. Even the ones it should refuse.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "48 of 50 unseen leaves = positive. the line never said 'idk' #opensetrecognition",
+    "hashtags": "#linearclassifier #machinelearning #computervision #openset #studytok",
+    "likes": 24600,
+    "saves": 6100,
+    "shares": 1840,
+    "sound": "original sound · cv.tok · Fenrir",
+    "comments": [
+      { "user": "leafpile_lena", "text": "the 'twelve hours earlier' rewind got me every time lol", "likes": 733, "time": "4h", "replies": [ { "user": "cv.tok", "text": "thriller trailer energy for a hyperplane. worth it", "likes": 98, "time": "3h" } ] },
+      { "user": "overfit_olly", "text": "so it's overfitting right?", "likes": 412, "time": "6h", "replies": [ { "user": "cv.tok", "text": "nope. training was fine and the weights were frozen. the problem is the geometry itself: half-spaces are unbounded", "likes": 301, "time": "5h" } ] },
+      { "user": "sigmoid.sam", "text": "even a sigmoid on top won't save you, it just saturates to 1 far out", "likes": 288, "time": "9h", "replies": [] },
+      { "user": "tired_ta", "text": "exam tip: closed world assumption + unbounded half-space. write both", "likes": 521, "time": "1d", "replies": [] },
+      { "user": "knn_kyle", "text": "my kNN would at least say the neighbours are far away", "likes": 164, "time": "1d", "replies": [ { "user": "cv.tok", "text": "exactly, distance is the missing signal", "likes": 77, "time": "1d" } ] },
+      { "user": "photosynthesis_pat", "text": "poor leaves never stood a chance", "likes": 90, "time": "2d", "replies": [] }
+    ]
+  }
+}

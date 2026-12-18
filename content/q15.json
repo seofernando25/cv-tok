@@ -1,0 +1,189 @@
+{
+  "id": 15,
+  "title": "The Vanisher",
+  "format": "villain-origin",
+  "module": "backprop",
+  "accent": "rose",
+  "mood": "epic",
+  "captions": "karaoke",
+  "posterBeat": "rampage",
+  "cast": {
+    "NARRATOR": {
+      "voice": "Algenib",
+      "style": "Gravelly, dramatic comic-book narrator savouring every word, like a movie trailer. Slow and weighty on villain lines, rising for the heroes.",
+      "label": "NARRATOR",
+      "color": "amber",
+      "rate": 0.97
+    },
+    "VILLAIN": {
+      "voice": "Orus",
+      "style": "Menacing, slow, amused and silky. A villain who enjoys his own cleverness. Low and deliberate.",
+      "label": "THE VANISHER",
+      "color": "rose",
+      "rate": 0.92
+    }
+  },
+  "beats": [
+    {
+      "key": "silhouette",
+      "speaker": "NARRATOR",
+      "narration": "He's smooth, friendly, and he erased your gradients."
+    },
+    {
+      "key": "name",
+      "speaker": "NARRATOR",
+      "narration": "They call him the Vanisher. His real name? Sigmoid.",
+      "hold": 0.3
+    },
+    {
+      "key": "origin",
+      "speaker": "NARRATOR",
+      "narration": "He started with good intentions. Early neurons used a hard step. Zero, then one. No slope, so nothing for backprop to learn from. So someone smoothed the step into a gentle S-curve."
+    },
+    {
+      "key": "smooth",
+      "speaker": "NARRATOR",
+      "narration": "Differentiable. Bounded between zero and one. It looked perfect."
+    },
+    {
+      "key": "flaw",
+      "speaker": "VILLAIN",
+      "narration": "Look at my slope. Never more than one quarter. And out in my tails? Flat. Practically zero."
+    },
+    {
+      "key": "chain",
+      "speaker": "NARRATOR",
+      "narration": "Here's why it hurts. Each layer's gradient is the gradient above it, times its own local slope."
+    },
+    {
+      "key": "rampage",
+      "speaker": "NARRATOR",
+      "narration": "Backprop multiplies one local slope per layer. A quarter, times a quarter, times a quarter. Ten layers deep, that's about one in a million."
+    },
+    {
+      "key": "quiet",
+      "speaker": "VILLAIN",
+      "narration": "By layer twenty, nothing is left. I do enjoy the quiet."
+    },
+    {
+      "key": "victims",
+      "speaker": "NARRATOR",
+      "narration": "His victims? The first layers. The ones learning edges and textures barely move. The loss creeps down, and the part that mattered most is frozen."
+    },
+    {
+      "key": "heroes",
+      "speaker": "NARRATOR",
+      "narration": "Then the heroes arrived. One at a time. Each one only partly right."
+    },
+    {
+      "key": "relu",
+      "speaker": "NARRATOR",
+      "narration": "First, ReLU. For positive inputs, his slope is exactly one. Nothing to shrink."
+    },
+    {
+      "key": "init",
+      "speaker": "NARRATOR",
+      "narration": "Second, careful initialization. Start the values where the slope is healthy, away from the flat tails."
+    },
+    {
+      "key": "norm",
+      "speaker": "NARRATOR",
+      "narration": "Third, batch norm. Keep each layer's inputs centered, right where the curve is steepest."
+    },
+    {
+      "key": "blow",
+      "speaker": "NARRATOR",
+      "narration": "But the final blow was the residual connection. A shortcut where the gradient takes an identity path. Multiplied by one, not by a quarter."
+    },
+    {
+      "key": "defeat",
+      "speaker": "VILLAIN",
+      "narration": "Impossible. I was so smooth."
+    },
+    {
+      "key": "rule",
+      "speaker": "NARRATOR",
+      "narration": "Small slopes, multiplied, become silence.",
+      "hold": 0.5
+    },
+    {
+      "key": "post",
+      "speaker": "NARRATOR",
+      "narration": "Post-credits scene. ReLU has a dark side too. Below zero, his slope is exactly zero, and neurons can die. Same lesson. Watch the slopes."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "villain origin: how sigmoid vanished your gradients",
+    "hashtags": "#vanishinggradient #sigmoid #backprop #relu #studytok",
+    "likes": 34200,
+    "saves": 11900,
+    "shares": 2600,
+    "sound": "original sound · cv.tok · Algenib & Orus",
+    "comments": [
+      {
+        "user": "quarter_pounder",
+        "text": "a quarter times a quarter times a quarter, I felt that in my soul",
+        "likes": 1502,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "max slope of sigmoid is 0.25 at zero. 0.25 to the tenth is about 1e-6",
+            "likes": 420,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "unbounded_ub",
+        "text": "so the problem is sigmoid outputs grow without bound?",
+        "likes": 233,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "opposite: outputs stay between 0 and 1. the flat tails are the problem, not unbounded growth",
+            "likes": 611,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "deadrelu99",
+        "text": "post credits scene is dead neurons, I love and hate it",
+        "likes": 890,
+        "time": "7h",
+        "replies": []
+      },
+      {
+        "user": "skipconn_stan",
+        "text": "residual connections carrying the whole field again",
+        "likes": 702,
+        "time": "11h",
+        "replies": []
+      },
+      {
+        "user": "deriv_negative",
+        "text": "does the derivative flip sign for negative inputs?",
+        "likes": 119,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "never. sigmoid slope is positive everywhere, just tiny in the tails",
+            "likes": 275,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "orus_stan",
+        "text": "the villain voice going I DO ENJOY THE QUIET over a gradient chart",
+        "likes": 1280,
+        "time": "2d",
+        "replies": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": 33,
+  "title": "High plateau = underfitting",
+  "module": "arch",
+  "accent": "violet",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "What do loss curves look like when your model cannot even learn?"
+    },
+    {
+      "key": "see",
+      "narration": "Training and validation losses both drop a little, then flatline high above zero."
+    },
+    {
+      "key": "test",
+      "narration": "Validation below training? Dropout territory. Rising validation? Overfitting. Diverging? Broken."
+    },
+    {
+      "key": "why",
+      "narration": "Option A: both plateau high. The model lacks capacity to fit even the training data."
+    },
+    {
+      "key": "recap",
+      "narration": "High flat curves signal underfitting. Add capacity or train longer."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "both losses stuck high? that's not a plateau, that's a cry for help 📉 #underfitting",
+    "hashtags": "#computervision #machinelearning #examtok #underfitting #losscurves #csi5341",
+    "likes": 24200,
+    "saves": 3800,
+    "shares": 920,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "loss.goes.down",
+        "text": "my model be like: i tried my best and my best was 0.53 loss 😭",
+        "likes": 891,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "0.53 and flatlining. we've all been there. add layers my friend 🫡",
+            "likes": 204,
+            "time": "2h"
+          },
+          {
+            "user": "gradient_goblin",
+            "text": "0.53 is so real. my training loss has been the same value for 40 epochs",
+            "likes": 67,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "prima.ballerina",
+        "text": "prof: 'sketch the underfitting curves'. me: *draws two straight lines at the top of the page*",
+        "likes": 456,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "two flat lines high up. that's literally the whole answer 😂",
+            "likes": 133,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "overfitting_victim",
+        "text": "wait so if BOTH losses are high it's underfitting but if only validation is high it's overfitting?? my brain just buffering",
+        "likes": 322,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly. both high = can't learn. train low + val high = memorized too hard.",
+            "likes": 189,
+            "time": "3h"
+          },
+          {
+            "user": "softmax_shawty",
+            "text": "the tattoo explanation we needed",
+            "likes": 44,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "linear_line_enjoyer",
+        "text": "the straight line trying its best on a parabola and failing everywhere is my entire personality",
+        "likes": 278,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "night_before_crew",
+        "text": "2am discovery: my 'diverging training loss' was just a learning rate of 10. oops.",
+        "likes": 198,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "lr = 10 is a cry for help, not a curve pattern 😅",
+            "likes": 91,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "mira.studies",
+        "text": "saving this before the exam like it's a limited edition drop",
+        "likes": 145,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "kernelpanic",
+        "text": "both high = underfit. train low val high = overfit. writing this on my hand for the exam ✍️",
+        "likes": 167,
+        "time": "2h",
+        "replies": []
+      }
+    ]
+  }
+}

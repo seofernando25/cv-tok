@@ -1,0 +1,43 @@
+{
+  "id": 38,
+  "title": "The U line",
+  "format": "map-journey",
+  "module": "detect",
+  "accent": "rose",
+  "mood": "lofi",
+  "captions": "karaoke",
+  "posterBeat": "express",
+  "cast": {
+    "CONDUCTOR": { "voice": "Pulcherrima", "style": "Forward, friendly metro announcer. Clear platform-announcement cadence, warm, a little playful. Slight pause before each station name.", "label": "" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "CONDUCTOR", "narration": "This train loses the map at every station.", "hold": 0.3 },
+    { "key": "map", "speaker": "CONDUCTOR", "narration": "Welcome aboard the U Net line. Heading down, the picture gets smaller. Heading back up, it grows again. Same city, two directions." },
+    { "key": "down", "speaker": "CONDUCTOR", "narration": "Station one, full resolution. Every edge is sharp. Next stop, pooling halves the map. The features get smarter, but blurrier. Two more stops, smaller still." },
+    { "key": "bottom", "speaker": "CONDUCTOR", "narration": "Bottom of the line. A tiny map, with deep understanding. It knows a cell is somewhere here. It has no idea where the boundary is." },
+    { "key": "up", "speaker": "CONDUCTOR", "narration": "Now we climb. Transposed convolutions blow the map back up, stop by stop. But the sharp detail we dropped on the way down? Gone. Just blocky mush." },
+    { "key": "express", "speaker": "CONDUCTOR", "narration": "Enter the express line. A skip connection carries the high resolution map from the matching early station, straight across, and stacks it onto the upsampled one.", "hold": 0.3 },
+    { "key": "mix", "speaker": "CONDUCTOR", "narration": "Now every decoder stop holds both. Deep context for what it is. Early detail for exactly where." },
+    { "key": "arrive", "speaker": "CONDUCTOR", "narration": "Arrival. A full resolution mask, with crisp boundaries. Skip the express, and the edges go soft." },
+    { "key": "lock", "speaker": "CONDUCTOR", "narration": "Context from below. Detail from across. That's the U." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "all aboard the U-Net line, express service to sharp edges",
+    "hashtags": "#unet #segmentation #skipconnections #computervision #studytok",
+    "likes": 19700,
+    "saves": 5200,
+    "shares": 1010,
+    "sound": "original sound · cv.tok · Pulcherrima",
+    "comments": [
+      { "user": "metro_nerd", "text": "the tiles going blocky on the way up is the best explanation of why skips matter", "likes": 701, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "that's exactly what a decoder without skips has to work with", "likes": 96, "time": "2h" } ] },
+      { "user": "resnet_rosie", "text": "is this the same as the ResNet skip? the one that adds?", "likes": 466, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "different job. ResNet adds the input to the output of a block. U-Net concatenates encoder maps into the decoder", "likes": 211, "time": "4h" } ] },
+      { "user": "pool_party", "text": "mind the gap between encoder and decoder", "likes": 388, "time": "8h", "replies": [] },
+      { "user": "tired_ta", "text": "exam: skip connections restore fine boundaries lost to downsampling. they do NOT make the output shift invariant", "likes": 342, "time": "1d", "replies": [] },
+      { "user": "mask_maxi", "text": "so the bottom of the U is basically all semantics, no location", "likes": 150, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "mostly, yes. coarse location, deep meaning", "likes": 52, "time": "1d" } ] }
+    ]
+  }
+}

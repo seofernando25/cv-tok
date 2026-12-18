@@ -1,0 +1,123 @@
+{
+  "id": 38,
+  "title": "The U that keeps the edges",
+  "module": "detect",
+  "accent": "rose",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "U-Net squeezes images down, then back up. What do skip connections actually do?"
+    },
+    {
+      "key": "see",
+      "narration": "Encoder shrinks going down. Decoder grows back up. Skip bridges carry sharp features across."
+    },
+    {
+      "key": "test",
+      "narration": "Not invariance, not smoothing, not compression. Skips deliver detail alongside upsampling."
+    },
+    {
+      "key": "why",
+      "narration": "Option C: skips restore fine boundaries. High-resolution encoder features concatenate with deep decoder context."
+    },
+    {
+      "key": "recap",
+      "narration": "Downsample loses edges. Skips paste them back. Sharp masks need both paths."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "the U that keeps the edges 🏗️ u-net skip connections explained in 30s",
+    "hashtags": "#computervision #unet #segmentation #examtok #deeplearning",
+    "likes": 24700,
+    "saves": 3180,
+    "shares": 892,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "mask_rCNN",
+        "text": "the skip bridges arcing across the U like little fiber optic cables 😭 finally get it",
+        "likes": 518,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "high-res details taking the express lane while the deep features take the scenic route 🛣️",
+            "likes": 94,
+            "time": "2h"
+          },
+          {
+            "user": "gradient_goblin",
+            "text": "wait so the encoder's early layers are basically sending notes to the decoder?",
+            "likes": 31,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "softmax_and_chill",
+        "text": "prof said 'it's just concatenation' and I thought he was joking. he was not joking.",
+        "likes": 287,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "concatenation along the channel dimension — the decoder gets both the upsampled context AND the crisp encoder slice 📋",
+            "likes": 67,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "blurry_mask_enjoyer",
+        "text": "me: without skip connections\nalso me: why is my segmentation mask looking like a watercolor painting",
+        "likes": 342,
+        "time": "3h",
+        "replies": []
+      },
+      {
+        "user": "night_owl_cv",
+        "text": "the blurry vs sharp comparison at the end should be printed and hung in the exam hall",
+        "likes": 156,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "pixel_pusher",
+            "text": "framed next to the confusion matrix poster ngl",
+            "likes": 44,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "dilated_thoughts",
+        "text": "so option B is wrong because skips don't REPLACE upsampling, they feed it extra info?? that's the trap",
+        "likes": 89,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly — transposed convs still do the upsampling, skips just hand them the cheat sheet ✏️",
+            "likes": 52,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "study_group_survivor",
+        "text": "sent this to my study group at 2am. we are all better people now",
+        "likes": 203,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "equivariant_enjoyer",
+        "text": "option A says shift INVARIANCE but segmentation needs shift EQUIvariance. the exam loves that distinction",
+        "likes": 127,
+        "time": "2h",
+        "replies": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": 1,
+  "title": "A pixel's day",
+  "format": "day-in-the-life",
+  "module": "filtering",
+  "accent": "amber",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "main",
+  "cast": {
+    "PIXEL": { "voice": "Leda", "style": "Youthful vlogger, chatty, bright, slightly breathless, smiling while talking. Talks to the camera like a best friend.", "label": "", "color": "amber" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "PIXEL", "narration": "Hi guys! It's me, a pixel. Brightness sixty-four.", "hold": 0.2 },
+    { "key": "morning", "speaker": "PIXEL", "narration": "Seven AM. Row three, column four. Thirty-six of us live in this grid. Cozy." },
+    { "key": "commute", "speaker": "PIXEL", "narration": "Eight AM, the commute. Everybody gets sent through the same function. We just call it T." },
+    { "key": "main", "speaker": "PIXEL", "narration": "Nine AM. T looks at me. Only me. Gamma point five, a square root. Sixty-four becomes one twenty-eight. I'm glowing.", "hold": 0.2 },
+    { "key": "twist", "speaker": "PIXEL", "narration": "Noon. Twist. T never asked about my neighbors. Never looked left, never looked right. They got their own appointments." },
+    { "key": "alt", "speaker": "PIXEL", "narration": "A hard threshold would've sent me to pure black. Different curve, same rule." },
+    { "key": "night", "speaker": "PIXEL", "narration": "Night. Dear diary: my output depends only on my own input. One pixel in, one pixel out.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "a day in the life of pixel (3,4) · gamma 0.5 edition",
+    "hashtags": "#pointprocessing #gamma #imageprocessing #computervision #studytok",
+    "likes": 18400,
+    "saves": 4100,
+    "shares": 960,
+    "sound": "original sound · cv.tok · Leda",
+    "comments": [
+      { "user": "px.lover", "text": "pixel 3,4 is more relatable than most of my classmates", "likes": 733, "time": "2h",
+        "replies": [ { "user": "cv.tok", "text": "he has a very stable schedule: s = T(r), nothing else matters", "likes": 98, "time": "1h" } ] },
+      { "user": "gamma_ray_gal", "text": "so gamma below one brightens the dark pixels the most?", "likes": 402, "time": "4h",
+        "replies": [ { "user": "cv.tok", "text": "yes. the curve rises steeply near zero so darks get lifted", "likes": 77, "time": "3h" } ] },
+      { "user": "median_matt", "text": "wait so blur isn't point processing? it looks at neighbors", "likes": 311, "time": "6h",
+        "replies": [ { "user": "cv.tok", "text": "exactly, blur is a neighborhood operation. different club", "likes": 64, "time": "5h" } ] },
+      { "user": "sleepy_ta", "text": "thresholding is also point processing, it only needs the pixel's own value", "likes": 190, "time": "1d", "replies": [] },
+      { "user": "lut_enjoyer", "text": "this is why a lookup table works. 256 entries and done", "likes": 144, "time": "1d", "replies": [] }
+    ]
+  }
+}

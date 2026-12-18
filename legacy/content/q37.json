@@ -1,0 +1,130 @@
+{
+  "id": 37,
+  "title": "No anchors, no NMS",
+  "module": "detect",
+  "accent": "rose",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Old-school detectors lean on two hand-designed crutches. DETR kicks both away."
+    },
+    {
+      "key": "see",
+      "narration": "CNN features feed a transformer; learned queries exit, and matching pairs each object with one query."
+    },
+    {
+      "key": "test",
+      "narration": "Box regression? CNN backbones? Positional encodings? DETR keeps all three."
+    },
+    {
+      "key": "why",
+      "narration": "Answer B: anchors and NMS. Bipartite matching pairs one prediction per object, so both vanish."
+    },
+    {
+      "key": "recap",
+      "narration": "No anchors, no NMS. Learned queries plus one-to-one matching predict the set directly."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "DETR looked at anchors and NMS and said 'not today' 🗑️",
+    "hashtags": "#computervision #detr #objectdetection #examtok #transformers",
+    "likes": 24700,
+    "saves": 3800,
+    "shares": 1200,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "anchor_enjoyer",
+        "text": "my whole childhood was anchor boxes and NMS thresholds 😭",
+        "likes": 892,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "and now it's just queries and vibes. progress.",
+            "likes": 145,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "hungarian_honey",
+        "text": "the bipartite matching visual actually made the Hungarian algorithm click for me",
+        "likes": 567,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "matrix_enjoyer",
+            "text": "wait we needed linear algebra for this??",
+            "likes": 89,
+            "time": "4h"
+          },
+          {
+            "user": "cv.gauntlet",
+            "text": "set prediction is an assignment problem. everything is linear algebra.",
+            "likes": 203,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "nms_survivor",
+        "text": "I still have nightmares about tuning the NMS threshold at 2am",
+        "likes": 434,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "query_qeen",
+        "text": "100 learned queries walk into a transformer...",
+        "likes": 321,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "and 97 of them say 'no object' 😂",
+            "likes": 178,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "backbone_stan",
+        "text": "option C tricked me — DETR still uses a CNN backbone!!",
+        "likes": 256,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "yep, ResNet feature maps go in, queries come out.",
+            "likes": 92,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "detr_defended",
+        "text": "one prediction per ground truth. no duplicates. no NMS. clean.",
+        "likes": 198,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "exam_zombie",
+        "text": "watching this at 3am before the theory gauntlet, send help",
+        "likes": 145,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "you're not alone. the swarm sees you.",
+            "likes": 67,
+            "time": "1h"
+          }
+        ]
+      }
+    ]
+  }
+}

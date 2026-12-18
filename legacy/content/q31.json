@@ -1,0 +1,130 @@
+{
+  "id": 31,
+  "title": "Linear autoencoder = PCA",
+  "module": "arch",
+  "accent": "violet",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "A linear autoencoder with a tiny bottleneck. What classical method is it secretly?"
+    },
+    {
+      "key": "see",
+      "narration": "Points drop onto the best-fit plane. The encoder squeezes through a narrow linear bottleneck."
+    },
+    {
+      "key": "test",
+      "narration": "t-SNE, variational KL, k-means? Those chase neighborhoods, distributions, or clusters, not subspaces."
+    },
+    {
+      "key": "why",
+      "narration": "Option C: PCA. Squared error on a linear bottleneck spans the top principal directions."
+    },
+    {
+      "key": "recap",
+      "narration": "Linear autoencoder, squared loss. Same subspace as PCA. Bottleneck width picks the rank."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "your linear autoencoder is just PCA in a trench coat. bottleneck dim = number of principal components 🧠",
+    "hashtags": "#computervision #pca #autoencoder #examtok #learningsystems",
+    "likes": 24700,
+    "saves": 3800,
+    "shares": 1100,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "latent_space_cadet",
+        "text": "wait so my entire autoencoder assignment was PCA with extra steps and a loss curve",
+        "likes": 891,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "with extra steps and a GPU bill. welcome to the club.",
+            "likes": 234,
+            "time": "2h"
+          },
+          {
+            "user": "gradient_goblin",
+            "text": "the GPU bill is the real teacher here",
+            "likes": 67,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "kmeans_stan",
+        "text": "k-means girlies we love you but we do NOT cluster in this economy",
+        "likes": 445,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "pca_pilled",
+            "text": "we project onto subspaces here bestie",
+            "likes": 89,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "orthogonal_thoughts",
+        "text": "the residuals dropping perpendicularly onto the plane actually made me tear up a little",
+        "likes": 312,
+        "time": "3h",
+        "replies": []
+      },
+      {
+        "user": "2am_crammer",
+        "text": "bottleneck width = number of principal components. writing that on my hand for the exam.",
+        "likes": 567,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "write it on the desk too. and the ceiling. manifest the subspace.",
+            "likes": 145,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "vae_enjoyer",
+        "text": "as a VAE stan I feel seen and also slightly attacked by option B",
+        "likes": 203,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "deterministic_dan",
+            "text": "no KL divergence in this household",
+            "likes": 54,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "svd_and_chill",
+        "text": "prof: 'think of the SVD' me: 'i think of nothing, i am running on fumes and cold brew'",
+        "likes": 378,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "subspace_sage",
+        "text": "linear encoder + linear decoder + MSE = PCA. it's not a coincidence it's a theorem.",
+        "likes": 189,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "a theorem we can all get behind. especially at 2am before the exam.",
+            "likes": 62,
+            "time": "6h"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": 36,
+  "title": "Two corners are enough",
+  "module": "detect",
+  "accent": "rose",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Detect objects with zero anchor boxes. How does CornerNet pull that off?"
+    },
+    {
+      "key": "see",
+      "narration": "It predicts top-left and bottom-right corner heatmaps, then pairs them with matching embeddings."
+    },
+    {
+      "key": "test",
+      "narration": "Anchor boxes, optical flow, U-Net masks. Those belong to other models entirely."
+    },
+    {
+      "key": "why",
+      "narration": "Option D: paired corner keypoints via corner pooling, no anchors needed at all."
+    },
+    {
+      "key": "recap",
+      "narration": "Two corners, one box. Corner pooling plus embeddings, completely anchor-free."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "no anchors, no problem. just two corners and a dream 🔺🔻",
+    "hashtags": "#computervision #objectdetection #cornernet #examtok #csi5341",
+    "likes": 24700,
+    "saves": 3100,
+    "shares": 890,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "bbox_begone",
+        "text": "wait so it just looks at two corners and says 'that's a box'? 😭",
+        "likes": 842,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "pretty much! top-left + bottom-right, paired by embedding. that's the whole trick",
+            "likes": 156,
+            "time": "3h"
+          },
+          {
+            "user": "anchor_free_andy",
+            "text": "the simplicity is terrifying",
+            "likes": 43,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "gradient_gremlin",
+        "text": "i literally drew 47 anchor boxes on my practice exam before watching this",
+        "likes": 519,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "softmax_sam",
+            "text": "we've all been there bestie 🤝",
+            "likes": 89,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "pooling_pete",
+        "text": "corner pooling = max pool along rows AND columns toward the corner. so clean",
+        "likes": 267,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly — horizontal beam + vertical beam, zero anchors in sight",
+            "likes": 72,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "exam_goblin_42",
+        "text": "prof said 'know the network list' and CornerNet was NOT on my list 💀",
+        "likes": 388,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "night_owl_nina",
+        "text": "the embedding thread visual actually made pairing click. 2am club checking in",
+        "likes": 194,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "caffeine_carol",
+            "text": "the 2am club is the real mvp",
+            "likes": 56,
+            "time": "6h"
+          }
+        ]
+      },
+      {
+        "user": "dot_connector",
+        "text": "so it's basically connect the dots but make it deep learning",
+        "likes": 145,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "connect the corners, precisely 😌",
+            "likes": 61,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "anchorfree_forever",
+        "text": "anchor-free gang rise up 📈",
+        "likes": 98,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

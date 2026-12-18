@@ -1,0 +1,130 @@
+{
+  "id": 12,
+  "title": "Freeze, drop, train",
+  "module": "arch",
+  "accent": "violet",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "New task, tiny dataset. Retrain everything, or reuse what's already learned?"
+    },
+    {
+      "key": "see",
+      "narration": "The backbone holds reusable features. Freeze it, drop the old head, attach a fresh one."
+    },
+    {
+      "key": "test",
+      "narration": "High learning rates erase features. Random early layers lose edges. Old logits lock old classes."
+    },
+    {
+      "key": "why",
+      "narration": "Option A. Freeze the backbone, drop the old head, train only the new head."
+    },
+    {
+      "key": "recap",
+      "narration": "Freeze what's general, retrain what's specific. That's the transfer recipe."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "the transfer recipe 🧊➡️🔥 freeze the backbone, drop the old head, train the new one",
+    "hashtags": "#computervision #transferlearning #cnn #examtok #csi5341",
+    "likes": 24100,
+    "saves": 3800,
+    "shares": 940,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "froze_my_gradients",
+        "text": "me freezing the backbone like it owes me money 🧊",
+        "likes": 512,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "locked tighter than the group chat 🔒",
+            "likes": 94,
+            "time": "3h"
+          },
+          {
+            "user": "sgd_enjoyer",
+            "text": "then unfreezing at epoch 40 like 'just one more layer'",
+            "likes": 45,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "vgg_enjoyer",
+        "text": "assignment flashback: freeze base, add flatten + dense, pray to the loss gods",
+        "likes": 287,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "loss_landscape",
+        "text": "option B is exactly what I did at 2am and my loss curve said 'who are you'",
+        "likes": 341,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the loss always knows 😭",
+            "likes": 76,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "keras_kid",
+        "text": "model.summary() before and after freezing hits different",
+        "likes": 158,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "torch_tinkerer",
+            "text": "requires_grad false and suddenly 2M trainable params instead of 20M",
+            "likes": 52,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "exam_gremlin",
+        "text": "wait the old head just gets thrown away?? what if the new task is similar",
+        "likes": 89,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "old head = old classes. new task needs a head sized to your labels.",
+            "likes": 63,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "night_owl_nina",
+        "text": "watched at 1.5x while my own backbone pretrained 😴",
+        "likes": 203,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "prof_cameo",
+        "text": "no high learning rate on a small dataset. we discussed this.",
+        "likes": 421,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the syllabus has entered the chat 📜",
+            "likes": 120,
+            "time": "6h"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": 15,
+  "title": "The vanishing product",
+  "module": "backprop",
+  "accent": "coral",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Deep nets stacked with sigmoid. Why do early layers stop learning?"
+    },
+    {
+      "key": "see",
+      "narration": "Sigmoid's slope peaks at zero point two five, then flattens toward its tails."
+    },
+    {
+      "key": "test",
+      "narration": "Unbounded growth, bias cancellation, sign flips? All three fail against the math."
+    },
+    {
+      "key": "why",
+      "narration": "Option D. Flat tails give near zero derivatives, multiplied layer by layer."
+    },
+    {
+      "key": "recap",
+      "narration": "At most a quarter per layer: zero point two five to the six. Almost nothing survives."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "sigmoid's slope maxes out at 0.25 and backprop multiplies it once per layer. early layers, we barely knew ye 🕯️",
+    "hashtags": "#computervision #backprop #deeplearning #examtok #stem",
+    "likes": 24200,
+    "saves": 3300,
+    "shares": 910,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "sigma_szn",
+        "text": "watching the gradient shrink to 2.4e-4 and feeling personally attacked by layer 1",
+        "likes": 486,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "layer 1: 'we'll catch up next epoch' (it will not)",
+            "likes": 102,
+            "time": "2h"
+          },
+          {
+            "user": "backprop_betty",
+            "text": "the little spark at the end broke me",
+            "likes": 44,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "epoch_eternal",
+        "text": "0.25 max slope?? I thought 'small' meant like 0.9",
+        "likes": 351,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "sigmoid's derivative tops out at exactly 0.25, right at z = 0",
+            "likes": 87,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "chain_rule_kid",
+        "text": "the six ×0.25 tiles live in my head rent free now",
+        "likes": 203,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "loss.landscape.larry",
+        "text": "so ReLU exists because sigmoid said 'what if gradients, but optional'",
+        "likes": 274,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "tensor_tam",
+            "text": "and residuals said 'what if layers, but skipped'",
+            "likes": 58,
+            "time": "5h"
+          },
+          {
+            "user": "cv.gauntlet",
+            "text": "both are on the exam. you're welcome",
+            "likes": 39,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "mira.studies",
+        "text": "confidently picked C because 'flip sign' sounded fancy. it is not fancy",
+        "likes": 167,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the derivative is positive everywhere — no flips on this dance floor",
+            "likes": 61,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "prof_energy",
+        "text": "'as I said in lecture' (he did not say it in lecture)",
+        "likes": 229,
+        "time": "7h",
+        "replies": []
+      },
+      {
+        "user": "night_before_crew",
+        "text": "2am recap: flat tails, tiny slopes, sad early layers",
+        "likes": 98,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

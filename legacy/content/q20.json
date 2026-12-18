@@ -1,0 +1,117 @@
+{
+  "id": 20,
+  "title": "Tiles, not snowflakes",
+  "module": "cnn",
+  "accent": "blue",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Share every kernel, or each pixel its own? There's a middle ground."
+    },
+    {
+      "key": "see",
+      "narration": "Locally connected: every position gets unique weights. Tiled conv cycles kernels modulo t."
+    },
+    {
+      "key": "test",
+      "narration": "No sharing kills shift equivariance. Global sharing is plain conv. Flipping? Irrelevant."
+    },
+    {
+      "key": "why",
+      "narration": "Answer C: tiled conv reuses t kernels repeating periodically, between shared and unshared."
+    },
+    {
+      "key": "recap",
+      "narration": "Tiles, not snowflakes: kernel index equals position modulo t. t equals one gives standard conv."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "tiled conv = the compromise between sharing everything and sharing nothing 🧱",
+    "hashtags": "#computervision #cnn #examtok #deeplearning",
+    "likes": 15200,
+    "saves": 1830,
+    "shares": 494,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "kernel_kate",
+        "text": "wait so tiled conv is just regular conv with commitment issues",
+        "likes": 342,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly — shares some weights, keeps some local identity 😌",
+            "likes": 95,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "modulo_mike",
+        "text": "p mod t. that's it. that's the whole answer. why did i overthink this",
+        "likes": 267,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "gradient_girl",
+            "text": "because the exam loves making simple things sound scary",
+            "likes": 41,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "snowflake_sam",
+        "text": "the title alone carried me through question 20 on the practice exam",
+        "likes": 189,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "equivariance_enjoyer",
+        "text": "so locally connected loses shift equivariance because no two positions share weights. got it",
+        "likes": 156,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "nailed it. sharing is what buys you equivariance 🧠",
+            "likes": 63,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "t_minus_one",
+        "text": "t=1 is just regular conv?? the special case inside the special case",
+        "likes": 98,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "2am_study_crew",
+        "text": "watched this at 2am before the exam. the colored tiles actually stuck",
+        "likes": 74,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "prof_lang_fan",
+        "text": "slide 27 special cases of convolution coming in clutch again",
+        "likes": 51,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "slide 27 supremacy 🫡",
+            "likes": 28,
+            "time": "1h"
+          }
+        ]
+      }
+    ]
+  }
+}

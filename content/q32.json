@@ -1,0 +1,48 @@
+{
+  "id": 32,
+  "title": "Train mode vs eval mode",
+  "format": "group-chat",
+  "module": "arch",
+  "accent": "violet",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "dropout-wakes",
+  "cast": {
+    "NARRATOR": { "voice": "Leda", "style": "Youthful, amused, reading a chat's system notices like gossip.", "label": "" },
+    "DROPOUT": { "voice": "Puck", "style": "Chaotic, giddy, a little unhinged, talks fast.", "label": "dropout", "color": "coral" },
+    "BATCHNORM": { "voice": "Kore", "style": "Firm, sensible, dry, slightly exhausted by the other one.", "label": "batchnorm", "color": "teal" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "NARRATOR", "narration": "Dropout and BatchNorm are fighting in the group chat." },
+    { "key": "dropout-brags", "speaker": "DROPOUT", "narration": "Guys. Every single batch, I delete a random bunch of neurons. Different ones every time. It's so fun." },
+    { "key": "bn-sighs", "speaker": "BATCHNORM", "narration": "You're a menace. I just normalize in peace, using the mean and variance of whatever batch shows up." },
+    { "key": "mode-train", "speaker": "NARRATOR", "narration": "That's train mode. Both of them are random, or batch dependent. Then somebody calls model dot eval.", "hold": 0.3 },
+    { "key": "dropout-wakes", "speaker": "DROPOUT", "narration": "Wait. Why is everyone alive? Oh no. At test time I switch off. No masks, no noise. And I never rescale, because the survivors got scaled up during training." },
+    { "key": "bn-locks", "speaker": "BATCHNORM", "narration": "Same here. One test image can't give me a batch mean. So I use the running mean and variance I collected all through training. Frozen." },
+    { "key": "dropout-stays", "speaker": "DROPOUT", "narration": "But what if I just stay on? Be spicy at test time?" },
+    { "key": "runs", "speaker": "NARRATOR", "narration": "Then the same photo gets a different answer every run. Seventy one percent cat. Then forty. Then ninety." },
+    { "key": "bn-per-image", "speaker": "BATCHNORM", "narration": "And if I recomputed stats per image, each picture would be normalized by itself. That erases exactly what makes it different." },
+    { "key": "gamma", "speaker": "BATCHNORM", "narration": "Also, I keep my learned scale and shift. Gamma and beta aren't going anywhere." },
+    { "key": "rude", "speaker": "DROPOUT", "narration": "Rude. Respectfully.", "hold": 0.2 },
+    { "key": "rule", "speaker": "NARRATOR", "narration": "Train mode is random and batch dependent. Eval mode is the same input, the same output, every single time." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "dropout really said 'chaos is my love language' and then got muted at test time",
+    "hashtags": "#dropout #batchnorm #deeplearning #pytorch #studytok",
+    "likes": 24100,
+    "saves": 6900,
+    "shares": 1840,
+    "sound": "original sound · cv.tok · Leda, Puck, Kore",
+    "comments": [
+      { "user": "forgot.model.eval", "text": "this is literally why my test accuracy was jumping around lol", "likes": 1204, "time": "4h",
+        "replies": [ { "user": "cv.tok", "text": "classic. model.eval() before you evaluate, every time", "likes": 322, "time": "3h" } ] },
+      { "user": "relu_or_lose", "text": "dropout is the friend that cancels plans on random people", "likes": 877, "time": "5h", "replies": [] },
+      { "user": "batch_size_one", "text": "so running mean is basically an average of all the batch means?", "likes": 301, "time": "7h",
+        "replies": [ { "user": "cv.tok", "text": "a moving average of them, updated with a momentum each training step. close enough!", "likes": 129, "time": "6h" } ] },
+      { "user": "gradient_goblin", "text": "wait so nothing gets multiplied by 1 over 1 minus p at test time?", "likes": 188, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "not in the usual inverted dropout. the scaling happens during training", "likes": 96, "time": "1d" } ] },
+      { "user": "tired_ta", "text": "gamma and beta stay. running stats are not trained by gradient. exam favorite", "likes": 412, "time": "2d", "replies": [] }
+    ]
+  }
+}

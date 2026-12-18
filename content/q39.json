@@ -1,0 +1,176 @@
+{
+  "id": 39,
+  "title": "Encode once, prompt fast",
+  "format": "eli5-levels",
+  "module": "detect",
+  "accent": "emerald",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "student-split",
+  "cast": {
+    "NARRATOR": {
+      "voice": "Vindemiatrix",
+      "style": "Gentle, warm teacher. Unhurried, clear, smiling. Short pauses between ideas.",
+      "label": ""
+    },
+    "KID": {
+      "voice": "Leda",
+      "style": "Bright, excited five year old explaining something proudly. Youthful, bouncy, a little breathless.",
+      "label": "LEVEL 1 · KID",
+      "color": "amber"
+    },
+    "EXPERT": {
+      "voice": "Gacrux",
+      "style": "Mature, precise researcher. Dry, economical, quietly authoritative. No filler.",
+      "label": "LEVEL 3 · EXPERT",
+      "color": "sky"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "NARRATOR",
+      "narration": "Click a cat. Instant outline. How is that so fast?",
+      "hold": 0.3
+    },
+    {
+      "key": "level1",
+      "silent": 1.6,
+      "cap": "off"
+    },
+    {
+      "key": "kid-look",
+      "speaker": "KID",
+      "narration": "I look at the picture for a really long time. Just one time. Then you point, and I go, that one! Super fast!"
+    },
+    {
+      "key": "kid-rule",
+      "speaker": "NARRATOR",
+      "narration": "Looking is slow. Pointing is quick. So look once, and point as much as you like."
+    },
+    {
+      "key": "level2",
+      "silent": 1.6,
+      "cap": "off"
+    },
+    {
+      "key": "student-split",
+      "speaker": "NARRATOR",
+      "narration": "S A M splits into two parts. A big image encoder, a vision transformer, turns the photo into an embedding, one time."
+    },
+    {
+      "key": "student-light",
+      "speaker": "NARRATOR",
+      "narration": "Then a small prompt encoder and a light mask decoder take your clicks or boxes, plus that stored embedding, and return masks."
+    },
+    {
+      "key": "student-clicks",
+      "speaker": "NARRATOR",
+      "narration": "Add another click? Only the small part runs again. The photo is never re-encoded."
+    },
+    {
+      "key": "level3",
+      "silent": 1.6,
+      "cap": "off"
+    },
+    {
+      "key": "expert-encoder",
+      "speaker": "EXPERT",
+      "narration": "The image encoder is an M A E pretrained V i T, run once per image. It outputs a sixty-four by sixty-four grid of two hundred fifty-six channel features."
+    },
+    {
+      "key": "expert-decoder",
+      "speaker": "EXPERT",
+      "narration": "The decoder is a small transformer, just two layers. Prompt tokens and image features attend to each other, and it predicts several candidate masks with confidence scores, to handle ambiguity. In the paper, about fifty milliseconds, on a browser C P U."
+    },
+    {
+      "key": "expert-frozen",
+      "speaker": "EXPERT",
+      "narration": "Weights stay frozen. Zero-shot. Nothing is retrained for each user or each click."
+    },
+    {
+      "key": "thread",
+      "speaker": "NARRATOR",
+      "narration": "Same idea, three costumes. Pay the heavy cost once. Make every question after that cheap."
+    },
+    {
+      "key": "lock",
+      "speaker": "NARRATOR",
+      "narration": "Encode once. Prompt forever."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "SAM explained to a kid, a student and an expert (the thread is the same)",
+    "hashtags": "#segmentanything #sam #computervision #eli5 #studytok",
+    "likes": 28300,
+    "saves": 8100,
+    "shares": 1960,
+    "sound": "original sound · cv.tok · Vindemiatrix, Leda, Gacrux",
+    "comments": [
+      {
+        "user": "crayon_kernel",
+        "text": "the kid version is actually the whole exam answer",
+        "likes": 1204,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "that was the plan. look once, point often",
+            "likes": 189,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "vit_victor",
+        "text": "wait so the decoder never sees the raw pixels? only the embedding?",
+        "likes": 640,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "right. it works from the cached image features plus the prompt tokens",
+            "likes": 133,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "fifty_ms_fan",
+        "text": "50 ms in a browser is wild",
+        "likes": 412,
+        "time": "7h",
+        "replies": []
+      },
+      {
+        "user": "tired_ta",
+        "text": "careful: the heavy part is the encoder. the decoder is the light one. people flip it on exams",
+        "likes": 377,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "mask_maxi",
+        "text": "why 3 masks per click?",
+        "likes": 240,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "a click is ambiguous: could mean the part, the whole object, or the group. it outputs a few with scores",
+            "likes": 160,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "retrain_rick",
+        "text": "level 3 voice is so deadpan lol",
+        "likes": 98,
+        "time": "2d",
+        "replies": []
+      }
+    ]
+  }
+}

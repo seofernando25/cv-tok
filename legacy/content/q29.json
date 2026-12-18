@@ -1,0 +1,129 @@
+{
+  "id": 29,
+  "title": "When shapes refuse to add",
+  "module": "arch",
+  "accent": "violet",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "ResNet adds F of x plus x. What if shapes refuse to add?"
+    },
+    {
+      "key": "see",
+      "narration": "Same shapes? Identity skip clicks into the sum. Different size? It bounces off."
+    },
+    {
+      "key": "test",
+      "narration": "Softmax? BatchNorm? ReLU zeros? None decide the shortcut. Shape mismatch does."
+    },
+    {
+      "key": "why",
+      "narration": "Option B: when size or channel depth changes, a one by one strided conv matches shapes."
+    },
+    {
+      "key": "recap",
+      "narration": "Shapes must match to add. Same shape, identity skip. Changed shape, projection shortcut."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "when resnet shapes refuse to add: the 1×1 projection shortcut, in 30 seconds",
+    "hashtags": "#computervision #resnet #cnn #architectures #examtok",
+    "likes": 24600,
+    "saves": 3120,
+    "shares": 845,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "tensor_tam",
+        "text": "the identity tensor physically bouncing off the sum 😭 accurate",
+        "likes": 512,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "shape mismatch is personal 🫡",
+            "likes": 96,
+            "time": "2h"
+          },
+          {
+            "user": "kernel_kid",
+            "text": "me irl seeing 56×56 next to 28×28",
+            "likes": 44,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "stride_patrol",
+        "text": "1×1 conv stride 2 out here doing unpaid labor",
+        "likes": 287,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "batchnorm_betty",
+        "text": "i picked C in the quiz. batchnorm has NOTHING to do with it 😭",
+        "likes": 198,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "BatchNorm normalizes values, not shapes — identity skip is fine with it",
+            "likes": 73,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "resnet_rui",
+        "text": "F(x) + x is just 'only add if the puzzle pieces fit'",
+        "likes": 154,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "shape_shifter",
+            "text": "puzzle pieces going straight into my notes",
+            "likes": 31,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "night_owl_nina",
+        "text": "watched at 2am before the architectures exam. the bounce sold it",
+        "likes": 121,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "prof_cameo",
+        "text": "lecturer here — the bouncing tensor is now in the lecture slides",
+        "likes": 342,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "please credit the swarm 🙏",
+            "likes": 58,
+            "time": "6h"
+          },
+          {
+            "user": "tensor_tam",
+            "text": "famous",
+            "likes": 12,
+            "time": "6h"
+          }
+        ]
+      },
+      {
+        "user": "gradient_goblin",
+        "text": "softmax block? relu zeros? those options were chaos bait",
+        "likes": 88,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

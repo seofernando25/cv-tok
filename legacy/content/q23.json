@@ -1,0 +1,130 @@
+{
+  "id": 23,
+  "title": "See wider, stay sharp",
+  "module": "cnn",
+  "accent": "blue",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Pooling shrinks the map. Segmentation needs every pixel. What sees wider without shrinking?"
+    },
+    {
+      "key": "see",
+      "narration": "Spaced taps cover five by five, then seven by seven, grid stays full resolution."
+    },
+    {
+      "key": "test",
+      "narration": "Fewer weights? Same nine. Less padding? It needs more. Rotation invariance? Nope."
+    },
+    {
+      "key": "why",
+      "narration": "Option C: dilated convolutions widen receptive fields at full resolution, so mask edges stay sharp."
+    },
+    {
+      "key": "recap",
+      "narration": "Wide context, full resolution, zero extra weights. That is why DeepLab dilates."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "pooling shrinks the map but your mask needs every pixel. atrous convs see wider without losing a single one",
+    "hashtags": "#computervision #cnn #segmentation #examtok #deeplearning",
+    "likes": 15200,
+    "saves": 1980,
+    "shares": 540,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "pooling_gremlin",
+        "text": "me: just pool it bro. the segmentation mask: absolutely not",
+        "likes": 342,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the mask has trust issues and honestly they are valid",
+            "likes": 96,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "confused_fresher",
+        "text": "wait dilation adds gaps between taps but NOT weights? my brain assumed wider kernel = more params",
+        "likes": 158,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "same nine weights, just spaced out. the gaps are free real estate",
+            "likes": 71,
+            "time": "2h"
+          },
+          {
+            "user": "kernel_panic",
+            "text": "free real estate in feature map space",
+            "likes": 23,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "deeplab_stan",
+        "text": "rates 6, 12, 18, 24 in ASPP and I feel something",
+        "likes": 287,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "aspp_enjoyer",
+            "text": "parallel dilated branches go brrr",
+            "likes": 44,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "masked_and_confused",
+        "text": "the sharp vs blurry mask edge visual lives in my head rent free",
+        "likes": 203,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "stride_two_survivor",
+        "text": "pooling destroyed my spatial coordinates and I felt it in my bones",
+        "likes": 121,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "night_owl_study",
+        "text": "watched this at 2am before the exam. the same nine weights line carried me",
+        "likes": 89,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "2am club unity. go get that C",
+            "likes": 35,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "prof_cameo",
+        "text": "reminder that just add more pooling is not a segmentation strategy",
+        "likes": 410,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the lecturer has entered the comments",
+            "likes": 88,
+            "time": "6h"
+          }
+        ]
+      }
+    ]
+  }
+}

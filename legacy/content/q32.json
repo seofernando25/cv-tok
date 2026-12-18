@@ -1,0 +1,136 @@
+{
+  "id": 32,
+  "title": "Train vs inference switch",
+  "module": "arch",
+  "accent": "violet",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Dropout and BatchNorm change at inference. What happens when you flip the switch?"
+    },
+    {
+      "key": "see",
+      "narration": "Training masks neurons, reads live batch stats. Inference unmasks all, locks running stats."
+    },
+    {
+      "key": "test",
+      "narration": "A, C, D keep noise, drop affine scales, or recompute per image. All wrong."
+    },
+    {
+      "key": "why",
+      "narration": "Option B: Dropout turns off; BatchNorm uses stored running stats."
+    },
+    {
+      "key": "recap",
+      "narration": "Same weights, two modes. Eval means deterministic: dropout off, stats locked."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "model.eval() is not optional. dropout gremlins at inference are NOT a feature",
+    "hashtags": "#computervision #deeplearning #batchnorm #dropout #examtok #csi5341",
+    "likes": 31200,
+    "saves": 8400,
+    "shares": 2100,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "eval_mode_enjoyer",
+        "text": "i forgot model.eval() once and my test accuracy was different every run. i thought i was going crazy. i was just in train mode.",
+        "likes": 1204,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the dropout gremlins got you too. we've all been there.",
+            "likes": 356,
+            "time": "2h"
+          },
+          {
+            "user": "tensor_tam",
+            "text": "wait so your model was literally rolling dice on every forward pass?",
+            "likes": 89,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "batchnorm_babe",
+        "text": "running mean and running variance are such a glow up from batch statistics. consistency is everything bestie",
+        "likes": 567,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "locked and loaded. no batch dependence at inference.",
+            "likes": 123,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "2am_crammer",
+        "text": "train mode = chaos gremlin mode. inference mode = everything locked down and deterministic. me irl during exam week vs summer break",
+        "likes": 892,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "gradient_goblin",
+        "text": "option D said 'recompute stats per single image' and i felt that in my bones. one image is NOT a batch bestie",
+        "likes": 345,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "sigma_sq",
+            "text": "a batch of one is just a cry for help",
+            "likes": 167,
+            "time": "2h"
+          },
+          {
+            "user": "cv.gauntlet",
+            "text": "exactly. BN needs the batch. at inference it falls back on what it learned during training.",
+            "likes": 94,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "dropout_dani",
+        "text": "dropout turning OFF at inference is so counterintuitive. you spend all of training randomly killing neurons and then at test time you're like 'jk everyone's back'",
+        "likes": 678,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "the neurons throw a party when eval mode hits. full capacity, no mask.",
+            "likes": 201,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "kernel_panel",
+        "text": "prof lang: 'dropout is off at prediction time.' me: writes it down. immediately forgets. watches this tiktok. remembers forever.",
+        "likes": 423,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "affine_apologist",
+        "text": "BN keeps gamma and beta at inference!! option C tried to make us think the affine scales get dropped and i almost fell for it",
+        "likes": 256,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "gamma_ray",
+            "text": "gamma and beta stay employed. no layoffs at inference.",
+            "likes": 78,
+            "time": "6h"
+          }
+        ]
+      }
+    ]
+  }
+}

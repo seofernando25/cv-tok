@@ -1,0 +1,123 @@
+{
+  "id": 3,
+  "title": "Flip the kernel",
+  "module": "filtering",
+  "accent": "indigo",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Same sliding window, same sums. So what separates convolution from cross-correlation?"
+    },
+    {
+      "key": "see",
+      "narration": "A three by three kernel slides over the image. Formal convolution flips it first."
+    },
+    {
+      "key": "test",
+      "narration": "Padding, separable passes, patch norms. Tempting, but none define the difference."
+    },
+    {
+      "key": "why",
+      "narration": "Option C. Formal convolution flips the kernel on both axes. Plus offsets become minus."
+    },
+    {
+      "key": "recap",
+      "narration": "Flip both axes for convolution; slide as-is for cross-correlation. CNNs skip the flip."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "your cnn has been cross-correlating this whole time and calling it convolution 🔁 Q03: flip the kernel",
+    "hashtags": "#computervision #cnn #filtering #examtok #stemtok",
+    "likes": 24300,
+    "saves": 3870,
+    "shares": 1120,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "kernelpanic",
+        "text": "wait so pytorch conv2d is NOT actually convolution??",
+        "likes": 512,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "correct — it's cross-correlation. the flip gets learned away, so nobody notices 🫡",
+            "likes": 204,
+            "time": "2h"
+          },
+          {
+            "user": "gradient_girl",
+            "text": "my whole degree was a lie",
+            "likes": 87,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "mira.studies",
+        "text": "the chip doing a little 180 before my 2am revision session 😭",
+        "likes": 341,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "sobel_enjoyer",
+        "text": "i picked A because it's always padding. it's always padding.",
+        "likes": 198,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "padding is a border choice — the flip lives in the index signs, not the edges 🔁",
+            "likes": 96,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "dr.lang.cameo",
+        "text": "look at the sign inside the index offsets. that is all. that is the question.",
+        "likes": 427,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "night_before_crew",
+            "text": "the lecturer has entered the chat",
+            "likes": 143,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "leaf_classifier",
+        "text": "plus becomes minus. putting that on a sticky note above my desk",
+        "likes": 156,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "fnord_42",
+        "text": "so why do we still call it convolution in deep learning then",
+        "likes": 89,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "history, mostly — a flipped kernel is just different weights, so learned cross-correlation spans the same functions 🎓",
+            "likes": 78,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "teapot_404",
+        "text": "flipped kernel = commutative. unflipped = template matching. finally get it",
+        "likes": 64,
+        "time": "1h",
+        "replies": []
+      }
+    ]
+  }
+}

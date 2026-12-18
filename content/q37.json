@@ -1,0 +1,49 @@
+{
+  "id": 37,
+  "title": "No anchors, no NMS",
+  "format": "first-principles",
+  "module": "detect",
+  "accent": "blue",
+  "mood": "lofi",
+  "captions": "karaoke",
+  "posterBeat": "payoff",
+  "cast": {
+    "NARRATOR": { "voice": "Rasalgethi", "style": "Confident engineer thinking out loud at a whiteboard. Calm, curious, a little dry. Slight emphasis on each Problem and Fix, and a satisfied beat when something clicks.", "label": "" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "NARRATOR", "narration": "Delete anchors. Delete N M S. Detection still works.", "hold": 0.4 },
+    { "key": "goal", "speaker": "NARRATOR", "narration": "Let's rebuild it from nothing. Image goes in. A set of boxes comes out. A set. Each box with one label." },
+    { "key": "naive", "speaker": "NARRATOR", "narration": "Version zero. A network that spits out a fixed list of boxes, say a hundred slots. Train each slot against the answer list." },
+    { "key": "swap", "speaker": "NARRATOR", "narration": "Problem. The answer is a set. It has no order. Swap two objects in the list, and the loss explodes, even though the prediction was perfect.", "hold": 0.3 },
+    { "key": "match", "speaker": "NARRATOR", "narration": "Fix one. Stop comparing by position. Try every pairing of predictions and real objects, and keep the cheapest. Each object gets exactly one prediction. That's bipartite matching, solved with the Hungarian algorithm." },
+    { "key": "surplus", "speaker": "NARRATOR", "narration": "Problem. A hundred slots, three objects. Ninety-seven slots have nothing to match." },
+    { "key": "nothing", "speaker": "NARRATOR", "narration": "Fix two. Add a no-object class. Leftover slots are trained to say, nothing here. And they fade." },
+    { "key": "twins", "speaker": "NARRATOR", "narration": "Problem. Every slot sees the same image, so every slot would shout the same answer. They need different jobs." },
+    { "key": "queries", "speaker": "NARRATOR", "narration": "Fix three. Give each slot its own learned vector. An object query. A transformer decoder lets each query look at the image and ask, is there something for me?" },
+    { "key": "encoder", "speaker": "NARRATOR", "narration": "Last piece. The image features need context. A CNN backbone makes the feature map. Positional encodings stamp every location. A transformer encoder lets all of it talk." },
+    { "key": "payoff", "speaker": "NARRATOR", "narration": "Now look at what's missing. No anchor boxes, because queries predict boxes directly. No N M S, because matching gives each object one winner. Duplicates get punished in training.", "hold": 0.3 },
+    { "key": "name", "speaker": "NARRATOR", "narration": "Congratulations. You just reinvented DETR. The DEtection TRansformer.", "hold": 0.2 },
+    { "key": "lock", "speaker": "NARRATOR", "narration": "Make the loss one to one, and the cleanup crew goes home." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "reinventing DETR from a blank page (v0 to v4)",
+    "hashtags": "#detr #objectdetection #transformers #computervision #studytok",
+    "likes": 24100,
+    "saves": 6900,
+    "shares": 1480,
+    "sound": "original sound · cv.tok · Rasalgethi",
+    "comments": [
+      { "user": "anchor_free_andy", "text": "the 97 empty slots moment is exactly where it clicked for me", "likes": 804, "time": "4h",
+        "replies": [ { "user": "cv.tok", "text": "yep, that's what the no-object class is for", "likes": 112, "time": "3h" } ] },
+      { "user": "nms_survivor", "text": "so NMS is just gone at inference? like gone gone?", "likes": 590, "time": "6h",
+        "replies": [ { "user": "cv.tok", "text": "gone. you read the hundred outputs, drop the no-object ones, done", "likes": 140, "time": "5h" } ] },
+      { "user": "hungarian_hotdog", "text": "Hungarian matching is only used during training right?", "likes": 322, "time": "8h",
+        "replies": [ { "user": "cv.tok", "text": "correct, it defines the loss. inference just reads the outputs", "likes": 98, "time": "7h" } ] },
+      { "user": "yolo_or_bust", "text": "fine but does it converge fast", "likes": 281, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "honestly no, original DETR trains slowly and is weaker on small objects", "likes": 133, "time": "1d" } ] },
+      { "user": "resnet_rosie", "text": "v0 to v4 version tags are so satisfying", "likes": 167, "time": "1d", "replies": [] },
+      { "user": "sleepy_ta", "text": "exam tip: DETR removes anchors and NMS, it does NOT remove box regression, it uses L1 and GIoU", "likes": 455, "time": "2d", "replies": [] }
+    ]
+  }
+}

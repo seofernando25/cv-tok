@@ -1,0 +1,124 @@
+{
+  "id": 5,
+  "title": "Angle, not distance",
+  "module": "filtering",
+  "accent": "indigo",
+  "posterBeat": "why",
+  "beats": [
+    {
+      "key": "hook",
+      "narration": "Why does NCC beat SSD? Double the brightness and watch what breaks."
+    },
+    {
+      "key": "see",
+      "narration": "Patches are arrows. Brightness stretches length; the angle keeps the pattern."
+    },
+    {
+      "key": "test",
+      "narration": "Raw errors, corner padding, rotations? Those traps miss what normalization fixes."
+    },
+    {
+      "key": "why",
+      "narration": "Answer B: NCC is cosine similarity. Scaling stretches the arrow, not the angle."
+    },
+    {
+      "key": "recap",
+      "narration": "Angle, not distance. NCC compares direction, so lighting shifts cannot fool it."
+    }
+  ],
+  "social": {
+    "handle": "cv.gauntlet",
+    "caption": "NCC vs SSD in template matching: it's the angle, not the distance. double the brightness and SSD falls apart while NCC shrugs 📐",
+    "hashtags": "#computervision #templatematching #examtok #csi5341 #filtering",
+    "likes": 15200,
+    "saves": 1830,
+    "shares": 470,
+    "sound": "original sound · Charon · Gemini 3.8 Flash Lite TTS",
+    "comments": [
+      {
+        "user": "pixel_pusher",
+        "text": "SSD is just mad that someone turned the lights on",
+        "likes": 342,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "SSD punishes every brightness change. NCC shrugs 😌",
+            "likes": 96,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "cosine_enjoyer",
+        "text": "cosine similarity in a trench coat. iconic",
+        "likes": 518,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "theta_theta",
+            "text": "the angle always wins",
+            "likes": 44,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "exam_gremlin",
+        "text": "picked A because 'raw pixel errors' sounded rigorous. picked wrong.",
+        "likes": 267,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "raw errors are SSD's whole personality — NCC normalizes them away",
+            "likes": 73,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "night_owl_nina",
+        "text": "watched the brightness slider hit 2x and my SSD score just filed for bankruptcy",
+        "likes": 189,
+        "time": "1h",
+        "replies": []
+      },
+      {
+        "user": "kernel_kid",
+        "text": "so doubling every pixel = longer arrow, same direction?? that's the entire video and I feel seen",
+        "likes": 98,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "longer arrow, same ray. angle unchanged, distance explodes.",
+            "likes": 51,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "study_sesh_sam",
+        "text": "saved. rewatching the slider bit at 2am before the exam as usual",
+        "likes": 64,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "dr_lang_stan",
+        "text": "the hint 'what if every pixel doubles' is literally the whole answer",
+        "likes": 121,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.gauntlet",
+            "text": "that hint carries the whole question honestly",
+            "likes": 29,
+            "time": "6h"
+          }
+        ]
+      }
+    ]
+  }
+}
