@@ -37,11 +37,11 @@ function slideHtml(entry) {
       <div class="handle">@${escapeHtml(social.handle || 'cv.tok')} <span class="fmt">${escapeHtml(fmt)}</span></div>
       <div class="cap">${escapeHtml(social.caption || entry.title)}</div>
       <div class="tags">${escapeHtml(social.hashtags || '#computervision')}</div>
-      <div class="sound">${icon('music', 14)}<span>${escapeHtml(social.sound || `original sound · ${entry.title}`)}</span></div>
+      <div class="sound">${icon('music', 14)}<div class="marq"><span>${escapeHtml(social.sound || `original sound · ${entry.title}`)}</span></div></div>
     </div>
     <div class="pause-icon"></div>
     <span class="time"></span>
-    <div class="progress"><i><b></b></i></div>
+    <div class="progress" role="slider" aria-label="Seek (drag or scroll)"><i><b></b><u></u></i><span class="tip"></span></div>
   </div>
   <aside class="rail" style="--a:${a}">
     <div class="avatar">cv</div>
@@ -99,16 +99,7 @@ function wireSlide(slide) {
       if (lastTap && performance.now() - lastTap >= 270) togglePlay(slide);
     }, 290);
   });
-  $('.progress', el).addEventListener('pointerdown', (event) => {
-    const seek = (e) => {
-      const r = $('.progress', el).getBoundingClientRect();
-      setTime(slide, Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * entry.duration);
-    };
-    seek(event);
-    const up = () => { window.removeEventListener('pointermove', seek); window.removeEventListener('pointerup', up); };
-    window.addEventListener('pointermove', seek);
-    window.addEventListener('pointerup', up);
-  });
+  wireScrubber(slide);
   $('.like', el).addEventListener('click', () => like(slide));
   $('.saved', el).addEventListener('click', (e) => e.currentTarget.classList.toggle('on', state.toggle('saved', entry.id)));
   $('.talk', el).addEventListener('click', () => openComments(entry));
@@ -117,6 +108,59 @@ function wireSlide(slide) {
     toast('Link copied');
   });
   $('.music', el).addEventListener('click', (e) => e.currentTarget.classList.toggle('on', !bed.toggle()));
+}
+
+/** Timeline: click or drag to seek (with a time bubble), mouse wheel / trackpad to scrub. */
+function wireScrubber(slide) {
+  const bar = $('.progress', slide.el);
+  const tip = $('.tip', bar);
+  const ghost = $('u', bar);
+  const fraction = (e) => {
+    const r = bar.getBoundingClientRect();
+    return Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+  };
+  const show = (f) => {
+    tip.textContent = formatTime(f * slide.entry.duration);
+    tip.style.left = `${f * 100}%`;
+    ghost.style.width = `${f * 100}%`;
+  };
+  bar.addEventListener('pointermove', (e) => show(fraction(e)));
+  bar.addEventListener('pointerdown', (e) => {
+    e.preventDefault();
+    bar.setPointerCapture(e.pointerId);
+    bar.classList.add('dragging');
+    const wasPlaying = slide.playing;
+    if (wasPlaying) pause(slide);
+    const seek = (ev) => {
+      const f = fraction(ev);
+      show(f);
+      setTime(slide, f * slide.entry.duration);
+    };
+    seek(e);
+    const up = () => {
+      bar.classList.remove('dragging');
+      bar.removeEventListener('pointermove', seek);
+      bar.removeEventListener('pointerup', up);
+      bar.removeEventListener('pointercancel', up);
+      if (wasPlaying) play(slide);
+    };
+    bar.addEventListener('pointermove', seek);
+    bar.addEventListener('pointerup', up);
+    bar.addEventListener('pointercancel', up);
+  });
+  let wheelTimer = 0;
+  bar.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    const delta = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+    const step = slide.entry.duration / 400;
+    const t = Math.max(0, Math.min(slide.entry.duration, now(slide) + delta * step * 0.25));
+    setTime(slide, t);
+    bar.classList.add('dragging');
+    show(t / slide.entry.duration);
+    clearTimeout(wheelTimer);
+    wheelTimer = setTimeout(() => bar.classList.remove('dragging'), 700);
+  }, { passive: false });
 }
 
 function like(slide, burst = false, event = null) {
