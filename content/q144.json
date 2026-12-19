@@ -1,0 +1,165 @@
+{
+  "id": 144,
+  "title": "The Fourth Coordinate",
+  "format": "homogeneous-coords",
+  "module": "g-exam",
+  "accent": "sky",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "rodrigues-formula",
+  "cast": {
+    "MATH": {
+      "voice": "Sadaltager",
+      "style": "Warm, precise, unhurried mathematician. Loves a clean derivation and lets it breathe.",
+      "label": "VOSS",
+      "color": "sky",
+      "rate": 1.05
+    },
+    "PIP": {
+      "voice": "Leda",
+      "style": "Curious student. Asks the naive question everyone else is afraid to ask.",
+      "label": "PIP",
+      "color": "pink",
+      "rate": 1.05
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "MATH",
+      "narration": "One extra coordinate makes every transform a matrix."
+    },
+    {
+      "key": "not-linear",
+      "speaker": "PIP",
+      "narration": "But sliding the whole plane sideways is just adding a vector. Matrices multiply. How?"
+    },
+    {
+      "key": "holdouts",
+      "speaker": "MATH",
+      "narration": "Scale and shear were matrices already. Translation was the only holdout."
+    },
+    {
+      "key": "add-w",
+      "speaker": "MATH",
+      "narration": "Add a fourth coordinate, w. Points get w equals one. Directions get w equals zero."
+    },
+    {
+      "key": "read-back",
+      "speaker": "MATH",
+      "narration": "Read the point back by dividing by w. That is homogenization: a 2D point is a ray through the origin."
+    },
+    {
+      "key": "translate-shear",
+      "speaker": "PIP",
+      "narration": "Translate the world: the points move. The direction arrows do not."
+    },
+    {
+      "key": "ray-scale",
+      "speaker": "MATH",
+      "narration": "Every point on the ray is the same 2D point, up to nonzero scale."
+    },
+    {
+      "key": "rot-2d",
+      "speaker": "MATH",
+      "narration": "Rotation was always a matrix. In 2D it falls out of the sine and cosine addition identities."
+    },
+    {
+      "key": "rot-2d-worked",
+      "speaker": "MATH",
+      "narration": "Cos of a plus b, sin of a plus b. Expand, collect, and the matrix writes itself."
+    },
+    {
+      "key": "rot-3d",
+      "speaker": "MATH",
+      "narration": "In 3D, same idea around each axis: three by three grids of sines and cosines."
+    },
+    {
+      "key": "rodrigues-setup",
+      "speaker": "PIP",
+      "narration": "And around an arbitrary axis? Any unit axis k?"
+    },
+    {
+      "key": "rodrigues-formula",
+      "speaker": "MATH",
+      "narration": "Rodrigues: v cos theta, plus k cross v sin theta, plus k times k dot v, times one minus cos theta."
+    },
+    {
+      "key": "rodrigues-check",
+      "speaker": "MATH",
+      "narration": "At theta zero you get v back. At theta pi, v flips through the axis."
+    },
+    {
+      "key": "recap",
+      "speaker": "MATH",
+      "narration": "Points carry a one, directions a zero, and any rotation is three terms."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "one extra coordinate and every transform becomes a matrix (homogeneous coords + Rodrigues)",
+    "hashtags": "#computervision #homogeneouscoordinates #rodrigues #rotationmatrices #studytok #examprep",
+    "likes": 15400,
+    "saves": 5200,
+    "shares": 890,
+    "sound": "original sound · cv.tok · Sadaltager + Leda",
+    "comments": [
+      {
+        "user": "w_equal_one",
+        "text": "points get w=1 directions get w=0 why did nobody explain it like this",
+        "likes": 521,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "because directions have no position to translate. the zero is the whole trick",
+            "likes": 167,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "matrix_mike",
+        "text": "translation as a shear of the w=1 plane just broke my brain in a good way",
+        "likes": 344,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "rodrigues_rita",
+        "text": "v cos theta plus k cross v sin theta plus k(k dot v)(1 minus cos theta) tattooed on my arm now",
+        "likes": 289,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "three terms, any axis. exam safe",
+            "likes": 92,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "confused_carl",
+        "text": "wait so why is w=0 unchanged by translation??",
+        "likes": 198,
+        "time": "8h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "translate adds tx*w to x. w=0 means nothing gets added. that is the whole point",
+            "likes": 140,
+            "time": "7h"
+          }
+        ]
+      },
+      {
+        "user": "lecture09_goblin",
+        "text": "lecture 9 pages 25-31 delivering again",
+        "likes": 121,
+        "time": "1d",
+        "replies": []
+      }
+    ]
+  }
+}

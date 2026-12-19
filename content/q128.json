@@ -8,21 +8,75 @@
   "captions": "karaoke",
   "posterBeat": "deform",
   "cast": {
-    "TECH": { "voice": "Iapetus", "style": "Clear, precise lab technician. Calm and exact, lets the demonstration do the talking. Slight excitement when the rubber wins.", "label": "TECHNICIAN" },
-    "METAL": { "voice": "Algenib", "style": "Gravelly, rigid monotone — the metal grid itself. Proud of being fixed. Deeply unimpressed by rubber.", "label": "METAL GRID" }
+    "TECH": {
+      "voice": "Iapetus",
+      "style": "Clear, precise lab technician. Calm and exact, lets the demonstration do the talking. Slight excitement when the rubber wins.",
+      "label": "TECHNICIAN"
+    },
+    "METAL": {
+      "voice": "Algenib",
+      "style": "warm and clear, rigid engaging — the metal grid itself. Proud of being fixed. Deeply unimpressed by rubber.",
+      "label": "METAL GRID"
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "TECH", "narration": "This grid is rubber. That one is metal. Watch what changes.", "hold": 0.3 },
-    { "key": "rigid", "speaker": "METAL", "narration": "I am metal. I sample the same nine spots every time. Fixed. Rigid." },
-    { "key": "swap", "speaker": "TECH", "narration": "Metal cannot bend. Swap it for the rubber sheet." },
-    { "key": "deform", "speaker": "TECH", "narration": "The sheet drapes over the object. Every pin slides to the feature." },
-    { "key": "arrows", "speaker": "TECH", "narration": "Each slide is a learned offset, from where the pin was to where it went." },
-    { "key": "offset-conv", "speaker": "TECH", "narration": "A separate conv layer predicts all eighteen offsets from the input features." },
-    { "key": "numbers", "speaker": "TECH", "narration": "Three by three kernel: nine positions, plus two offset values each. Eighteen learned numbers." },
-    { "key": "bilinear", "speaker": "TECH", "narration": "A pin can land between pixels. Bilinear interpolation blends the four neighbors." },
-    { "key": "adapt", "speaker": "TECH", "narration": "So the receptive field stretches to the object's shape, scale, and pose." },
-    { "key": "uses", "speaker": "TECH", "narration": "Deformable DETR. Deformable ResNet. Dai and colleagues, twenty seventeen." },
-    { "key": "lock", "speaker": "TECH", "narration": "Standard conv is rigid. This grid bends to the object.", "hold": 0.5 }
+    {
+      "key": "hook",
+      "speaker": "TECH",
+      "narration": "This grid is rubber. That one is metal. Watch what changes.",
+      "hold": 0.3
+    },
+    {
+      "key": "rigid",
+      "speaker": "METAL",
+      "narration": "I am metal. I sample the same nine spots every time. Fixed. Rigid."
+    },
+    {
+      "key": "swap",
+      "speaker": "TECH",
+      "narration": "Metal cannot bend. Swap it for the rubber sheet."
+    },
+    {
+      "key": "deform",
+      "speaker": "TECH",
+      "narration": "The sheet drapes over the object. Every pin slides to the feature."
+    },
+    {
+      "key": "arrows",
+      "speaker": "TECH",
+      "narration": "Each slide is a learned offset, from where the pin was to where it went."
+    },
+    {
+      "key": "offset-conv",
+      "speaker": "TECH",
+      "narration": "A separate conv layer predicts all eighteen offsets from the input features."
+    },
+    {
+      "key": "numbers",
+      "speaker": "TECH",
+      "narration": "Three by three kernel: nine positions, plus two offset values each. Eighteen learned numbers."
+    },
+    {
+      "key": "bilinear",
+      "speaker": "TECH",
+      "narration": "A pin can land between pixels. Bilinear interpolation blends the four neighbors."
+    },
+    {
+      "key": "adapt",
+      "speaker": "TECH",
+      "narration": "So the receptive field stretches to the object's shape, scale, and pose."
+    },
+    {
+      "key": "uses",
+      "speaker": "TECH",
+      "narration": "Deformable DETR. Deformable ResNet. Dai and colleagues, twenty seventeen."
+    },
+    {
+      "key": "lock",
+      "speaker": "TECH",
+      "narration": "Standard conv is rigid. This grid bends to the object.",
+      "hold": 0.5
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -33,12 +87,76 @@
     "shares": 1100,
     "sound": "original sound · cv.tok · Iapetus, Algenib",
     "comments": [
-      { "user": "offset_olivia", "text": "nine positions plus eighteen offsets finally stuck. the arrows from old to new spot did it", "likes": 930, "time": "4h", "replies": [ { "user": "cv.tok", "text": "two coordinates per position, that is where the 18 comes from", "likes": 210, "time": "3h" } ] },
-      { "user": "rigid_ray", "text": "wait the offsets are predicted by another conv layer? so it is convs all the way down", "likes": 614, "time": "6h", "replies": [ { "user": "cv.tok", "text": "yep. a small conv reads the input features and outputs the offset field", "likes": 157, "time": "5h" } ] },
-      { "user": "bilinear_ben", "text": "pretty sure deformable conv uses nearest neighbor sampling not bilinear", "likes": 288, "time": "8h", "replies": [ { "user": "cv.tok", "text": "bilinear. that is how it can sample at fractional positions between pixels", "likes": 102, "time": "7h" } ] },
-      { "user": "detr_dana", "text": "Deformable DETR is such a good paper, this explains the whole trick in 50 seconds", "likes": 445, "time": "1d", "replies": [] },
-      { "user": "metal_grid_stan", "text": "the metal grid voice was unnecessarily personal", "likes": 1502, "time": "2h", "replies": [ { "user": "cv.tok", "text": "he has been through a lot. fixed positions, fixed mindset", "likes": 388, "time": "1h" } ] },
-      { "user": "receptive_rhea", "text": "receptive field adapting to pose is the part I never got until the rubber sheet", "likes": 356, "time": "1d", "replies": [] }
+      {
+        "user": "offset_olivia",
+        "text": "nine positions plus eighteen offsets finally stuck. the arrows from old to new spot did it",
+        "likes": 930,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "two coordinates per position, that is where the 18 comes from",
+            "likes": 210,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "rigid_ray",
+        "text": "wait the offsets are predicted by another conv layer? so it is convs all the way down",
+        "likes": 614,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yep. a small conv reads the input features and outputs the offset field",
+            "likes": 157,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "bilinear_ben",
+        "text": "pretty sure deformable conv uses nearest neighbor sampling not bilinear",
+        "likes": 288,
+        "time": "8h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "bilinear. that is how it can sample at fractional positions between pixels",
+            "likes": 102,
+            "time": "7h"
+          }
+        ]
+      },
+      {
+        "user": "detr_dana",
+        "text": "Deformable DETR is such a good paper, this explains the whole trick in 50 seconds",
+        "likes": 445,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "metal_grid_stan",
+        "text": "the metal grid voice was unnecessarily personal",
+        "likes": 1502,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "he has been through a lot. fixed positions, fixed mindset",
+            "likes": 388,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "receptive_rhea",
+        "text": "receptive field adapting to pose is the part I never got until the rubber sheet",
+        "likes": 356,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

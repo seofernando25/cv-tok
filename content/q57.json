@@ -8,19 +8,69 @@
   "captions": "karaoke",
   "posterBeat": "solution",
   "cast": {
-    "FOUNDER": { "voice": "Puck", "style": "Upbeat startup founder on demo day, confident, fast, punchy, a bit of showman energy. Pauses before big numbers.", "label": "FOUNDER", "color": "violet" },
-    "INVESTOR": { "voice": "Gacrux", "style": "Skeptical, dry, mature venture capitalist. Slow, a little bored until convinced.", "label": "INVESTOR", "color": "amber", "rate": 0.95 }
+    "FOUNDER": {
+      "voice": "Puck",
+      "style": "Upbeat startup founder on demo day, confident, fast, punchy, a bit of showman energy. Pauses before big numbers.",
+      "label": "FOUNDER",
+      "color": "violet"
+    },
+    "INVESTOR": {
+      "voice": "Gacrux",
+      "style": "Skeptical, dry, mature venture capitalist. clear, a little casual until convinced.",
+      "label": "INVESTOR",
+      "color": "amber",
+      "rate": 1.05
+    }
   },
   "beats": [
-    { "key": "problem", "speaker": "FOUNDER", "narration": "Our problem: forty-nine C squared. That's what one seven by seven filter costs you.", "hold": 0.3 },
-    { "key": "solution", "speaker": "FOUNDER", "narration": "Our solution: three by three, stacked three times. Twenty-seven C squared. About fifty-five percent of the cost." },
-    { "key": "same", "speaker": "INVESTOR", "narration": "Cheaper, sure. But do you see less of the image?" },
-    { "key": "answer", "speaker": "FOUNDER", "narration": "Great question. One plus two, plus two, plus two. Seven. Same field of view, zero compromise." },
-    { "key": "traction", "speaker": "FOUNDER", "narration": "Traction? VGG sixteen. Built almost entirely from three by three convolutions." },
-    { "key": "objection", "speaker": "INVESTOR", "narration": "Fine. The savings are real. But is that all I get?" },
-    { "key": "bonus", "speaker": "FOUNDER", "narration": "Three ReLUs instead of one. The stack can bend three times, so it learns richer functions." },
-    { "key": "ask", "speaker": "INVESTOR", "narration": "Same view. Fewer weights. More expressive. I'm in.", "hold": 0.3 },
-    { "key": "close", "speaker": "FOUNDER", "narration": "The ask: stop using big kernels. Stack small ones instead.", "hold": 0.4 }
+    {
+      "key": "problem",
+      "speaker": "FOUNDER",
+      "narration": "Our problem: forty-nine C squared. That's what one seven by seven filter costs you.",
+      "hold": 0.3
+    },
+    {
+      "key": "solution",
+      "speaker": "FOUNDER",
+      "narration": "Our solution: three by three, stacked three times. Twenty-seven C squared. About fifty-five percent of the cost."
+    },
+    {
+      "key": "same",
+      "speaker": "INVESTOR",
+      "narration": "Cheaper, sure. But do you see less of the image?"
+    },
+    {
+      "key": "answer",
+      "speaker": "FOUNDER",
+      "narration": "Great question. One plus two, plus two, plus two. Seven. Same field of view, zero compromise."
+    },
+    {
+      "key": "traction",
+      "speaker": "FOUNDER",
+      "narration": "Traction? VGG sixteen. Built almost entirely from three by three convolutions."
+    },
+    {
+      "key": "objection",
+      "speaker": "INVESTOR",
+      "narration": "Fine. The savings are real. But is that all I get?"
+    },
+    {
+      "key": "bonus",
+      "speaker": "FOUNDER",
+      "narration": "Three ReLUs instead of one. The stack can bend three times, so it learns richer functions."
+    },
+    {
+      "key": "ask",
+      "speaker": "INVESTOR",
+      "narration": "Same view. Fewer weights. More expressive. I'm in.",
+      "hold": 0.3
+    },
+    {
+      "key": "close",
+      "speaker": "FOUNDER",
+      "narration": "The ask: stop using big kernels. Stack small ones instead.",
+      "hold": 0.4
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -31,13 +81,55 @@
     "shares": 860,
     "sound": "original sound · cv.tok · Puck & Gacrux",
     "comments": [
-      { "user": "kernel.kween", "text": "the investor asking the exact exam trap question", "likes": 640, "time": "3h",
-        "replies": [ { "user": "cv.tok", "text": "he always asks that. same 7 by 7 view, fewer parameters", "likes": 99, "time": "2h" } ] },
-      { "user": "relu_or_lose", "text": "3 ReLUs is the part everyone forgets", "likes": 421, "time": "6h", "replies": [] },
-      { "user": "tired_ta", "text": "27C² vs 49C²: ignoring bias, and assuming C in and C out", "likes": 305, "time": "9h", "replies": [] },
-      { "user": "seed_round_sam", "text": "I would fund this", "likes": 210, "time": "1d",
-        "replies": [ { "user": "alexnet_enjoyer", "text": "valuation: 27 C squared", "likes": 88, "time": "1d" } ] },
-      { "user": "stridequeen", "text": "pivot to 1x1 conv next", "likes": 144, "time": "2d", "replies": [] }
+      {
+        "user": "kernel.kween",
+        "text": "the investor asking the exact exam trap question",
+        "likes": 640,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "he always asks that. same 7 by 7 view, fewer parameters",
+            "likes": 99,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "relu_or_lose",
+        "text": "3 ReLUs is the part everyone forgets",
+        "likes": 421,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "tired_ta",
+        "text": "27C² vs 49C²: ignoring bias, and assuming C in and C out",
+        "likes": 305,
+        "time": "9h",
+        "replies": []
+      },
+      {
+        "user": "seed_round_sam",
+        "text": "I would fund this",
+        "likes": 210,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "alexnet_enjoyer",
+            "text": "valuation: 27 C squared",
+            "likes": 88,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "stridequeen",
+        "text": "pivot to 1x1 conv next",
+        "likes": 144,
+        "time": "2d",
+        "replies": []
+      }
     ]
   }
 }

@@ -10,14 +10,14 @@
   "cast": {
     "NARRATOR": {
       "voice": "Algenib",
-      "style": "Gravelly, dramatic comic-book narrator savouring every word, like a movie trailer. Slow and weighty on villain lines, rising for the heroes.",
+      "style": "warm and clear, dramatic comic-book narrator savouring every word, like a movie trailer. clear and weighty on villain lines, rising for the heroes.",
       "label": "NARRATOR",
       "color": "amber",
       "rate": 1.2
     },
     "VILLAIN": {
       "voice": "Orus",
-      "style": "Menacing, slow, amused and silky. A villain who enjoys his own cleverness. Low and deliberate.",
+      "style": "dramatic but clear, clear, amused and silky. A villain who enjoys his own cleverness. Low and deliberate.",
       "label": "THE VANISHER",
       "color": "rose",
       "rate": 1.2

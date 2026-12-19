@@ -8,18 +8,65 @@
   "captions": "karaoke",
   "posterBeat": "relax",
   "cast": {
-    "NOIR": { "voice": "Algenib", "style": "Gravelly film-noir narrator, slow and low, dry menace. Short sentences with weight, pauses before the numbers.", "label": "", "color": "rose" },
-    "MASTER": { "voice": "Gacrux", "style": "Mature, calm old puppet master. Patient, precise, slightly amused.", "label": "THE PUPPETEER", "color": "amber" }
+    "NOIR": {
+      "voice": "Algenib",
+      "style": "warm and clear film-noir narrator, clear and low, dry menace. Short sentences with weight, pauses before the numbers.",
+      "label": "",
+      "color": "rose",
+      "rate": 1.15
+    },
+    "MASTER": {
+      "voice": "Gacrux",
+      "style": "Mature, calm old puppet master. Patient, precise, slightly amused.",
+      "label": "THE PUPPETEER",
+      "color": "amber",
+      "rate": 1.15
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "NOIR", "narration": "Every string on this stage is a measurement.", "cap": "off", "hold": 0.3 },
-    { "key": "stage", "speaker": "NOIR", "narration": "The crossbars are cameras. The joints are three-D points. Each string is one observation: camera i saw point j, right there." },
-    { "key": "tension", "speaker": "NOIR", "narration": "Take a point at zero point two, zero point one, two. Project it with focal five hundred and it lands at three seventy, two sixty-five. The camera saw it at three seventy-two, two sixty-four. Residual: two, minus one. Squared length, five." },
-    { "key": "pull", "speaker": "MASTER", "narration": "Now the catch. Tug one joint, and every camera that sees it twitches. Nudge a camera, and every point it sees shifts. Nothing moves alone." },
-    { "key": "robust", "speaker": "NOIR", "narration": "And one rotten string can wreck the show. So each pull goes through a robust loss, rho, that caps how hard a liar can yank." },
-    { "key": "relax", "speaker": "MASTER", "narration": "So the puppeteer relaxes the whole rig. Cameras and points together, until the strings go slack.", "hold": 0.3 },
-    { "key": "why", "speaker": "MASTER", "narration": "Why together? Each point sits where the cameras that see it say. Each camera stands where the points it sees say. Fix one side and you inherit its mistakes." },
-    { "key": "lock", "speaker": "NOIR", "narration": "Bundle adjustment. The last polish in COLMAP. Pull everything until nothing pulls back." }
+    {
+      "key": "hook",
+      "speaker": "NOIR",
+      "narration": "Every string on this stage is a measurement.",
+      "cap": "off",
+      "hold": 0.3
+    },
+    {
+      "key": "stage",
+      "speaker": "NOIR",
+      "narration": "The crossbars are cameras. The joints are three-D points. Each string is one observation: camera i saw point j, right there."
+    },
+    {
+      "key": "tension",
+      "speaker": "NOIR",
+      "narration": "Take a point at zero point two, zero point one, two. Project it with focal five hundred and it lands at three seventy, two sixty-five. The camera saw it at three seventy-two, two sixty-four. Residual: two, minus one. Squared length, five."
+    },
+    {
+      "key": "pull",
+      "speaker": "MASTER",
+      "narration": "Now the catch. Tug one joint, and every camera that sees it twitches. Nudge a camera, and every point it sees shifts. Nothing moves alone."
+    },
+    {
+      "key": "robust",
+      "speaker": "NOIR",
+      "narration": "And one rotten string can wreck the show. So each pull goes through a robust loss, rho, that caps how hard a liar can yank."
+    },
+    {
+      "key": "relax",
+      "speaker": "MASTER",
+      "narration": "So the puppeteer relaxes the whole rig. Cameras and points together, until the strings go slack.",
+      "hold": 0.3
+    },
+    {
+      "key": "why",
+      "speaker": "MASTER",
+      "narration": "Why together? Each point sits where the cameras that see it say. Each camera stands where the points it sees say. Fix one side and you inherit its mistakes."
+    },
+    {
+      "key": "lock",
+      "speaker": "NOIR",
+      "narration": "Bundle adjustment. The last polish in COLMAP. Pull everything until nothing pulls back."
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -30,12 +77,62 @@
     "shares": 1390,
     "sound": "original sound · cv.tok · Algenib, Gacrux",
     "comments": [
-      { "user": "reprojection_rhea", "text": "tension = reprojection error is the cleanest analogy I've seen for BA", "likes": 1120, "time": "3h", "replies": [ { "user": "cv.tok", "text": "and the optimiser is just the puppeteer relaxing the rig", "likes": 201, "time": "2h" } ] },
-      { "user": "pose_graph_pete", "text": "so (2, -1) residual has squared norm 5, not sqrt 5?", "likes": 388, "time": "6h", "replies": [ { "user": "cv.tok", "text": "squared norm is 5. the length itself is root five. the loss uses the squared one", "likes": 130, "time": "5h" } ] },
-      { "user": "levenberg_larry", "text": "the red string that never goes slack is my outlier and I feel seen", "likes": 502, "time": "10h", "replies": [] },
-      { "user": "sfm_steve", "text": "Jointly optimising cameras AND points is the whole point. fixing cameras = inheriting their errors", "likes": 290, "time": "1d", "replies": [] },
-      { "user": "tired_ta", "text": "reminder: rho is the robust loss, it limits outlier influence", "likes": 244, "time": "1d", "replies": [] },
-      { "user": "marionette_mel", "text": "this was oddly cinematic for a least-squares video", "likes": 177, "time": "2d", "replies": [] }
+      {
+        "user": "reprojection_rhea",
+        "text": "tension = reprojection error is the cleanest analogy I've seen for BA",
+        "likes": 1120,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "and the optimiser is just the puppeteer relaxing the rig",
+            "likes": 201,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "pose_graph_pete",
+        "text": "so (2, -1) residual has squared norm 5, not sqrt 5?",
+        "likes": 388,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "squared norm is 5. the length itself is root five. the loss uses the squared one",
+            "likes": 130,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "levenberg_larry",
+        "text": "the red string that never goes slack is my outlier and I feel seen",
+        "likes": 502,
+        "time": "10h",
+        "replies": []
+      },
+      {
+        "user": "sfm_steve",
+        "text": "Jointly optimising cameras AND points is the whole point. fixing cameras = inheriting their errors",
+        "likes": 290,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "tired_ta",
+        "text": "reminder: rho is the robust loss, it limits outlier influence",
+        "likes": 244,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "marionette_mel",
+        "text": "this was oddly cinematic for a least-squares video",
+        "likes": 177,
+        "time": "2d",
+        "replies": []
+      }
     ]
   }
 }

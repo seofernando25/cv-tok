@@ -8,16 +8,53 @@
   "captions": "karaoke",
   "posterBeat": "match",
   "cast": {
-    "CHEF": { "voice": "Sulafat", "style": "Warm, unhurried sushi chef. Speaks like he has all night. Soft consonants, genuine pride in the craft.", "label": "", "color": "amber", "rate": 0.95 }
+    "CHEF": {
+      "voice": "Sulafat",
+      "style": "Warm, unhurried sushi chef. Speaks like he has all night. Soft consonants, genuine pride in the craft.",
+      "label": "",
+      "color": "amber",
+      "rate": 1.15
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "CHEF", "narration": "This sushi bar never forgets a single plate.", "hold": 0.4 },
-    { "key": "belt", "speaker": "CHEF", "narration": "The belt carries fresh orders. The chef is the query encoder, training on what's in front of him right now." },
-    { "key": "case", "speaker": "CHEF", "narration": "Behind glass, a slow display case holds every past plate. That's the momentum encoder and its queue of keys." },
-    { "key": "match", "speaker": "CHEF", "narration": "Each new order is compared against everything in the case. The loss picks out the one plate that matches.", "hold": 0.3 },
-    { "key": "momentum", "speaker": "CHEF", "narration": "The case updates slowly. An exponential moving average of the chef. So old plates stay consistent with new ones." },
-    { "key": "decouple", "speaker": "CHEF", "narration": "SimCLR needs a giant batch for negatives. MoCo just keeps a queue. Batch size and negative count are decoupled." },
-    { "key": "lock", "speaker": "CHEF", "narration": "Many negatives, bounded memory, no giant batch. The bar remembers, so the chef doesn't have to.", "hold": 0.5 }
+    {
+      "key": "hook",
+      "speaker": "CHEF",
+      "narration": "This sushi bar never forgets a single plate.",
+      "hold": 0.4
+    },
+    {
+      "key": "belt",
+      "speaker": "CHEF",
+      "narration": "The belt carries fresh orders. The chef is the query encoder, training on what's in front of him right now."
+    },
+    {
+      "key": "case",
+      "speaker": "CHEF",
+      "narration": "Behind glass, a slow display case holds every past plate. That's the momentum encoder and its queue of keys."
+    },
+    {
+      "key": "match",
+      "speaker": "CHEF",
+      "narration": "Each new order is compared against everything in the case. The loss picks out the one plate that matches.",
+      "hold": 0.3
+    },
+    {
+      "key": "momentum",
+      "speaker": "CHEF",
+      "narration": "The case updates slowly. An exponential moving average of the chef. So old plates stay consistent with new ones."
+    },
+    {
+      "key": "decouple",
+      "speaker": "CHEF",
+      "narration": "SimCLR needs a giant batch for negatives. MoCo just keeps a queue. Batch size and negative count are decoupled."
+    },
+    {
+      "key": "lock",
+      "speaker": "CHEF",
+      "narration": "Many negatives, bounded memory, no giant batch. The bar remembers, so the chef doesn't have to.",
+      "hold": 0.5
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -28,12 +65,69 @@
     "shares": 890,
     "sound": "original sound · cv.tok · Sulafat",
     "comments": [
-      { "user": "queue_theory_queenie", "text": "the display case being an EMA of the chef is such a clean way to think about momentum encoders", "likes": 542, "time": "3h", "replies": [ { "user": "cv.tok", "text": "right? slow update means old keys don't drift out of sync", "likes": 127, "time": "2h" } ] },
-      { "user": "simclr_sam", "text": "wait so moco doesn't need batch size 4096??", "likes": 891, "time": "5h", "replies": [ { "user": "cv.tok", "text": "nope. the queue gives you thousands of negatives with a tiny batch", "likes": 234, "time": "4h" } ] },
-      { "user": "sushi_and_stats", "text": "i'm now emotionally invested in this sushi bar", "likes": 1203, "time": "7h", "replies": [] },
-      { "user": "contrastive_carl", "text": "just watched this to understand the queue and stayed for the chef's voice", "likes": 445, "time": "1d", "replies": [ { "user": "cv.tok", "text": "Sulafat could read a phone book and i'd learn something", "likes": 98, "time": "1d" } ] },
-      { "user": "batch_size_betty", "text": "decoupling negatives from batch size is the whole trick and they made it click in 40 seconds", "likes": 367, "time": "1d", "replies": [] },
-      { "user": "moco_mike", "text": "he et al 2020 represent", "likes": 156, "time": "2d", "replies": [] }
+      {
+        "user": "queue_theory_queenie",
+        "text": "the display case being an EMA of the chef is such a clean way to think about momentum encoders",
+        "likes": 542,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "right? slow update means old keys don't drift out of sync",
+            "likes": 127,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "simclr_sam",
+        "text": "wait so moco doesn't need batch size 4096??",
+        "likes": 891,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "nope. the queue gives you thousands of negatives with a tiny batch",
+            "likes": 234,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "sushi_and_stats",
+        "text": "i'm now emotionally invested in this sushi bar",
+        "likes": 1203,
+        "time": "7h",
+        "replies": []
+      },
+      {
+        "user": "contrastive_carl",
+        "text": "just watched this to understand the queue and stayed for the chef's voice",
+        "likes": 445,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "Sulafat could read a phone book and i'd learn something",
+            "likes": 98,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "batch_size_betty",
+        "text": "decoupling negatives from batch size is the whole trick and they made it click in 40 seconds",
+        "likes": 367,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "moco_mike",
+        "text": "he et al 2020 represent",
+        "likes": 156,
+        "time": "2d",
+        "replies": []
+      }
     ]
   }
 }

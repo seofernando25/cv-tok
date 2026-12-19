@@ -1,0 +1,43 @@
+{
+  "id": 149,
+  "title": "Fake Flow From Depth",
+  "format": "pseudo-gt-flow",
+  "module": "g-exam",
+  "accent": "sky",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "field",
+  "cast": {
+    "ARTIST": { "voice": "Iapetus", "style": "Clear, precise 3D artist. Calm technical delivery with tension rising underneath.", "label": "ARTIST" },
+    "RIG": { "voice": "Kore", "style": "Firm warning voice of the 3D software. Clipped, urgent, no patience for assumptions.", "label": "RIG" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "ARTIST", "narration": "Two frames, one moving camera. How did each pixel move? All we have is depth.", "hold": 0.3 },
+    { "key": "moge", "speaker": "ARTIST", "narration": "A foundation model like MoGe gives single image depth, and the focal length. Nothing else." },
+    { "key": "backproject", "speaker": "ARTIST", "narration": "Step one, back-project. A pixel with depth d lifts into 3D along its ray: X equals d times K inverse, times u, v, one." },
+    { "key": "pose", "speaker": "RIG", "narration": "Step two, the relative camera pose, R and t. Careful: MoGe does not supply pose. Estimate it separately.", "hold": 0.2 },
+    { "key": "reproject", "speaker": "ARTIST", "narration": "Step three, reproject into frame two: p prime equals K times R X plus t, divided by z prime." },
+    { "key": "flow", "speaker": "ARTIST", "narration": "Flow is p prime minus p. The scene is static, so this flow is pure ego-motion." },
+    { "key": "field", "speaker": "ARTIST", "narration": "Repeat for every pixel that has depth, and a full flow field appears.", "hold": 0.2 },
+    { "key": "fail", "speaker": "RIG", "narration": "But a car driving through moves independently. Its flow is object motion, not camera motion. The assumption breaks.", "hold": 0.3 },
+    { "key": "partial", "speaker": "ARTIST", "narration": "And it is only partial ground truth: holes in the depth map get no flow at all." },
+    { "key": "lock", "speaker": "ARTIST", "narration": "Depth plus pose, reprojected. Pseudo ground truth, valid only where the world stands still." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "pseudo-GT flow from monocular depth: back-project, get the pose, reproject — and pray the scene is static",
+    "hashtags": "#opticalflow #depth #moge #computervision #examprep #studytok",
+    "likes": 15700,
+    "saves": 6800,
+    "shares": 940,
+    "sound": "original sound · cv.tok · Iapetus, Kore",
+    "comments": [
+      { "user": "flow_field_finn", "text": "back-project with depth and K, reproject with R and t, flow = p prime minus p. writing this on my hand for the exam", "likes": 488, "time": "3h", "replies": [ { "user": "cv.tok", "text": "and remember the errata: MoGe gives depth and focal length, NOT the relative pose", "likes": 176, "time": "2h" } ] },
+      { "user": "moge_max", "text": "wait so MoGe gives me the camera pose too?", "likes": 402, "time": "5h", "replies": [ { "user": "cv.tok", "text": "no! depth + focal length only. the relative pose R,t must be estimated or assumed separately — that was the 2026 Q8.3 trap", "likes": 231, "time": "4h" } ] },
+      { "user": "static_scene_sue", "text": "the moving car breaking the whole assumption is such a good way to remember the limitation", "likes": 265, "time": "7h", "replies": [] },
+      { "user": "hole_puncher", "text": "partial because holes in the depth map get no flow. missed that in my notes", "likes": 187, "time": "9h", "replies": [ { "user": "cv.tok", "text": "partial = missing depth pixels. no depth, no pseudo-GT for that pixel", "likes": 92, "time": "8h" } ] },
+      { "user": "ego_motion_ed", "text": "static scene means all flow is ego-motion. one independent mover and the label is wrong", "likes": 158, "time": "1d", "replies": [] },
+      { "user": "threemarks", "text": "3 marks for this pipeline on the exam and I originally forgot the pose step", "likes": 134, "time": "1d", "replies": [] }
+    ]
+  }
+}

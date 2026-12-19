@@ -1,0 +1,40 @@
+{
+  "id": 156,
+  "title": "The Stiffest Spring",
+  "format": "lr-stability",
+  "module": "g-exam",
+  "accent": "rose",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "red",
+  "cast": {
+    "PHYSICIST": { "voice": "Iapetus", "style": "Clipped, precise lab instructor. Tense and exact, but fair.", "label": "PHYSICIST" },
+    "ALARM": { "voice": "Fenrir", "style": "Startled lab alarm. One short panicked line, then quiet.", "label": "ALARM" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "PHYSICIST", "narration": "Turn the dial too far, and gradient descent explodes.", "hold": 0.3 },
+    { "key": "springs", "speaker": "PHYSICIST", "narration": "Two springs, two stiffnesses: eigenvalues one, and six seventeenths. The stiff spring sets the safety limit." },
+    { "key": "bound", "speaker": "PHYSICIST", "narration": "Each step multiplies the error by one minus eta lambda. Stay under eta equals two over lambda max, or it diverges." },
+    { "key": "dial", "speaker": "PHYSICIST", "narration": "At eta zero point five, the stiff direction halves its error every step. The soft one keeps fourteen seventeenths, about eighty two percent." },
+    { "key": "slow", "speaker": "PHYSICIST", "narration": "So the slow spring sets your iteration count, not the stiff one. Condition number: two point eight three." },
+    { "key": "red", "speaker": "ALARM", "narration": "Past two, the trace flips sign and grows. Divergence, live!", "hold": 0.3 },
+    { "key": "lock", "speaker": "PHYSICIST", "narration": "Tune for the stiffest spring. Everything else follows.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "your learning rate is a spring tuner and the stiff spring is the boss",
+    "hashtags": "#learningrate #gradientdescent #optimization #deeplearning #examprep #studyshort",
+    "likes": 15400,
+    "saves": 4900,
+    "shares": 620,
+    "sound": "original sound · cv.tok · Iapetus + Fenrir",
+    "comments": [
+      { "user": "lr_0.0001_larry", "text": "me with eta = 0.0001 watching paint dry for 4 epochs", "likes": 623, "time": "3h", "replies": [ { "user": "cv.tok", "text": "the soft spring feels you", "likes": 201, "time": "2h" } ] },
+      { "user": "diverged_dana", "text": "loss went to NaN and so did my will to live", "likes": 488, "time": "5h", "replies": [ { "user": "cv.tok", "text": "eta past 2 over lambda max does that. check the stiffest direction first", "likes": 156, "time": "4h" } ] },
+      { "user": "condition_number_carl", "text": "condition number 2.83 and my model still takes 300 epochs. anyway", "likes": 274, "time": "7h", "replies": [] },
+      { "user": "spring_semester", "text": "the oscilloscope going zigzag instead of decaying is genuinely terrifying", "likes": 198, "time": "9h", "replies": [] },
+      { "user": "exam_at_8am", "text": "0 < eta < 2/lambda_max is going on the formula sheet in ink", "likes": 167, "time": "12h", "replies": [ { "user": "cv.tok", "text": "in ink. respected", "likes": 59, "time": "11h" } ] },
+      { "user": "soft_spring_sam", "text": "the slow component controls the iteration count. wrote that down twice", "likes": 102, "time": "1d", "replies": [] }
+    ]
+  }
+}

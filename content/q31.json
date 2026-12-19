@@ -8,16 +8,52 @@
   "captions": "karaoke",
   "posterBeat": "best",
   "cast": {
-    "NARRATOR": { "voice": "Despina", "style": "Smooth, contemplative, slow and dreamy, soft pauses.", "label": "" }
+    "NARRATOR": {
+      "voice": "Despina",
+      "style": "Smooth, contemplative, clear and dreamy, soft pauses.",
+      "label": "",
+      "rate": 1.15
+    }
   },
   "beats": [
-    { "key": "object", "speaker": "NARRATOR", "narration": "A cloud of data, floating in the dark.", "hold": 0.5 },
-    { "key": "light", "speaker": "NARRATOR", "narration": "Switch on one hard light. The cloud throws a flat shadow on the wall. Three dimensions, squeezed into two." },
-    { "key": "shadow", "speaker": "NARRATOR", "narration": "From this angle the shadow is a thin smear. Points land on top of each other, and most of the information is lost." },
-    { "key": "rotate", "speaker": "NARRATOR", "narration": "So turn the light. The shadow stretches, then collapses, then stretches again. Each angle keeps a different amount of the spread." },
-    { "key": "best", "speaker": "NARRATOR", "narration": "One angle keeps the most. The widest shadow. The smallest reconstruction error. That plane is the span of the top principal components.", "hold": 0.4 },
-    { "key": "encoder", "speaker": "NARRATOR", "narration": "Now build a network with a narrow middle. A linear encoder, a linear decoder, and a squared error loss. Training slowly turns the light for you." },
-    { "key": "moral", "speaker": "NARRATOR", "narration": "It lands on the same plane as PCA. Not the same weights, but the same shadow.", "hold": 0.6 }
+    {
+      "key": "object",
+      "speaker": "NARRATOR",
+      "narration": "A cloud of data, floating in the dark.",
+      "hold": 0.5
+    },
+    {
+      "key": "light",
+      "speaker": "NARRATOR",
+      "narration": "Switch on one hard light. The cloud throws a flat shadow on the wall. Three dimensions, squeezed into two."
+    },
+    {
+      "key": "shadow",
+      "speaker": "NARRATOR",
+      "narration": "From this angle the shadow is a thin smear. Points land on top of each other, and most of the information is lost."
+    },
+    {
+      "key": "rotate",
+      "speaker": "NARRATOR",
+      "narration": "So turn the light. The shadow stretches, then collapses, then stretches again. Each angle keeps a different amount of the spread."
+    },
+    {
+      "key": "best",
+      "speaker": "NARRATOR",
+      "narration": "One angle keeps the most. The widest shadow. The smallest reconstruction error. That plane is the span of the top principal components.",
+      "hold": 0.4
+    },
+    {
+      "key": "encoder",
+      "speaker": "NARRATOR",
+      "narration": "Now build a network with a narrow middle. A linear encoder, a linear decoder, and a squared error loss. Training slowly turns the light for you."
+    },
+    {
+      "key": "moral",
+      "speaker": "NARRATOR",
+      "narration": "It lands on the same plane as PCA. Not the same weights, but the same shadow.",
+      "hold": 0.6
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -28,12 +64,48 @@
     "shares": 1800,
     "sound": "original sound · cv.tok · Despina",
     "comments": [
-      { "user": "eigen.vibes", "text": "so the weights ARE the eigenvectors?", "likes": 612, "time": "3h",
-        "replies": [ { "user": "cv.tok", "text": "not exactly. they span the same subspace, but can differ by a rotation or scaling inside it", "likes": 288, "time": "2h" } ] },
-      { "user": "tsne_stan", "text": "pretty sure it matches t-SNE, that's the nonlinear one right", "likes": 140, "time": "6h",
-        "replies": [ { "user": "cv.tok", "text": "close, but t-SNE is nonlinear and not an autoencoder. the linear case with squared loss matches PCA", "likes": 97, "time": "5h" } ] },
-      { "user": "lowrank_lover", "text": "bottleneck smaller than input is the key detail", "likes": 330, "time": "9h", "replies": [] },
-      { "user": "wall_of_shadows", "text": "this one is so pretty", "likes": 205, "time": "1d", "replies": [] }
+      {
+        "user": "eigen.vibes",
+        "text": "so the weights ARE the eigenvectors?",
+        "likes": 612,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "not exactly. they span the same subspace, but can differ by a rotation or scaling inside it",
+            "likes": 288,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "tsne_stan",
+        "text": "pretty sure it matches t-SNE, that's the nonlinear one right",
+        "likes": 140,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "close, but t-SNE is nonlinear and not an autoencoder. the linear case with squared loss matches PCA",
+            "likes": 97,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "lowrank_lover",
+        "text": "bottleneck smaller than input is the key detail",
+        "likes": 330,
+        "time": "9h",
+        "replies": []
+      },
+      {
+        "user": "wall_of_shadows",
+        "text": "this one is so pretty",
+        "likes": 205,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

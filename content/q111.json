@@ -13,32 +13,95 @@
       "style": "Smooth noir theater director. Low, velvety, dramatic pauses. Blocks the loss function like a scene.",
       "label": "THE DIRECTOR",
       "color": "rose",
-      "rate": 0.95
+      "rate": 1.15
     },
     "OP": {
       "voice": "Enceladus",
       "style": "Breathy spotlight operator. Quiet and technical, whispers the numbers like cue calls from the booth.",
       "label": "SPOT OP",
       "color": "amber",
-      "rate": 1.0
+      "rate": 1.15
     }
   },
   "beats": [
-    { "key": "hook", "speaker": "DIRECTOR", "narration": "Hundreds of extras. Three stars. The loss was drowning.", "hold": 0.5 },
-    { "key": "anchors", "speaker": "DIRECTOR", "narration": "One-stage detectors scatter anchors across the whole image. Most of them are background." },
-    { "key": "floor", "speaker": "OP", "narration": "Look at the floor. Every silhouette down there is an anchor." },
-    { "key": "ce", "speaker": "DIRECTOR", "narration": "Plain cross-entropy charges full price for every easy negative. The easy ones swamp the hard ones." },
-    { "key": "dimmer", "speaker": "OP", "narration": "So I rigged a dimmer. Focal loss.", "hold": 0.4 },
-    { "key": "formula", "speaker": "DIRECTOR", "narration": "Focal loss: alpha, times one minus p to the gamma, times minus log p." },
-    { "key": "pt", "speaker": "OP", "narration": "P is the probability of the correct class. Gamma is the focusing knob." },
-    { "key": "factor", "speaker": "DIRECTOR", "narration": "That focusing factor shrinks the loss when a prediction is already confidently correct." },
-    { "key": "numbers", "speaker": "OP", "narration": "Gamma two. Confidence point nine: factor point zero one. Point five: point two five. Point one: point eight one." },
-    { "key": "demo", "speaker": "OP", "narration": "Watch the floor. Confident background fades to near dark. The uncertain stay lit." },
-    { "key": "hard", "speaker": "DIRECTOR", "narration": "Hard examples keep their light. Easy ones now contribute almost nothing." },
-    { "key": "gamma0", "speaker": "DIRECTOR", "narration": "Turn gamma to zero and you are back to weighted cross-entropy." },
-    { "key": "arch", "speaker": "DIRECTOR", "narration": "RetinaNet wraps it up: ResNet backbone, pyramid levels P three to P seven, class and box subnets sharing weights at every level." },
-    { "key": "alpha", "speaker": "OP", "narration": "Course slides run alpha point five, gamma two. The paper used alpha point two five." },
-    { "key": "lock", "speaker": "DIRECTOR", "narration": "Focal loss never discards an anchor. It whispers to the easy ones. Reweight, don't remove.", "hold": 0.6 }
+    {
+      "key": "hook",
+      "speaker": "DIRECTOR",
+      "narration": "Hundreds of extras. Three stars. The loss was drowning.",
+      "hold": 0.5
+    },
+    {
+      "key": "anchors",
+      "speaker": "DIRECTOR",
+      "narration": "One-stage detectors scatter anchors across the whole image. Most of them are background."
+    },
+    {
+      "key": "floor",
+      "speaker": "OP",
+      "narration": "Look at the floor. Every silhouette down there is an anchor."
+    },
+    {
+      "key": "ce",
+      "speaker": "DIRECTOR",
+      "narration": "Plain cross-entropy charges full price for every easy negative. The easy ones swamp the hard ones."
+    },
+    {
+      "key": "dimmer",
+      "speaker": "OP",
+      "narration": "So I rigged a dimmer. Focal loss.",
+      "hold": 0.4
+    },
+    {
+      "key": "formula",
+      "speaker": "DIRECTOR",
+      "narration": "Focal loss: alpha, times one minus p to the gamma, times minus log p."
+    },
+    {
+      "key": "pt",
+      "speaker": "OP",
+      "narration": "P is the probability of the correct class. Gamma is the focusing knob."
+    },
+    {
+      "key": "factor",
+      "speaker": "DIRECTOR",
+      "narration": "That focusing factor shrinks the loss when a prediction is already confidently correct."
+    },
+    {
+      "key": "numbers",
+      "speaker": "OP",
+      "narration": "Gamma two. Confidence point nine: factor point zero one. Point five: point two five. Point one: point eight one."
+    },
+    {
+      "key": "demo",
+      "speaker": "OP",
+      "narration": "Watch the floor. Confident background fades to near dark. The uncertain stay lit."
+    },
+    {
+      "key": "hard",
+      "speaker": "DIRECTOR",
+      "narration": "Hard examples keep their light. Easy ones now contribute almost nothing."
+    },
+    {
+      "key": "gamma0",
+      "speaker": "DIRECTOR",
+      "narration": "Turn gamma to zero and you are back to weighted cross-entropy."
+    },
+    {
+      "key": "arch",
+      "speaker": "DIRECTOR",
+      "narration": "RetinaNet wraps it up: ResNet backbone, pyramid levels P three to P seven, class and box subnets sharing weights at every level."
+    },
+    {
+      "key": "alpha",
+      "speaker": "OP",
+      "narration": "Course slides run alpha point five, gamma two. The paper used alpha point two five."
+    },
+    {
+      "key": "lock",
+      "speaker": "DIRECTOR",
+      "narration": "Focal loss never discards an anchor. It whispers to the easy ones. Reweight, don't remove.",
+      "hold": 0.6
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -49,18 +112,75 @@
     "shares": 1700,
     "sound": "original sound · cv.tok · Algieba, Enceladus",
     "comments": [
-      { "user": "anchor_andy", "text": "gamma two, p point nine, factor point zero one. the whisper is REAL", "likes": 1210, "time": "2h",
-        "replies": [ { "user": "cv.tok", "text": "confident and correct means almost no loss. that is the focusing factor", "likes": 240, "time": "1h" } ] },
-      { "user": "noir_nina", "text": "the theater floor with hundreds of silhouettes dimming one by one?? cinematography", "likes": 934, "time": "4h", "replies": [] },
-      { "user": "ce_carl", "text": "so focal loss does not delete easy anchors, just turns their volume down", "likes": 488, "time": "6h",
-        "replies": [ { "user": "cv.tok", "text": "reweights, never discards. gamma zero brings back plain weighted cross-entropy", "likes": 176, "time": "5h" } ] },
-      { "user": "pyramid_pete", "text": "P three to P seven, shared subnets at every level. RetinaNet architecture secured", "likes": 265, "time": "8h", "replies": [] },
-      { "user": "alpha_bet", "text": "course says alpha point five but the paper says point two five??", "likes": 342, "time": "10h",
+      {
+        "user": "anchor_andy",
+        "text": "gamma two, p point nine, factor point zero one. the whisper is REAL",
+        "likes": 1210,
+        "time": "2h",
         "replies": [
-          { "user": "cv.tok", "text": "both gamma two. know which one your exam uses", "likes": 198, "time": "9h" },
-          { "user": "alpha_bet", "text": "course slide. obviously", "likes": 84, "time": "8h" }
-        ] },
-      { "user": "dimmer_dan", "text": "the loss meter needle dropping when the dimmer comes on felt physical", "likes": 407, "time": "1d", "replies": [] }
+          {
+            "user": "cv.tok",
+            "text": "confident and correct means almost no loss. that is the focusing factor",
+            "likes": 240,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "noir_nina",
+        "text": "the theater floor with hundreds of silhouettes dimming one by one?? cinematography",
+        "likes": 934,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "ce_carl",
+        "text": "so focal loss does not delete easy anchors, just turns their volume down",
+        "likes": 488,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "reweights, never discards. gamma zero brings back plain weighted cross-entropy",
+            "likes": 176,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "pyramid_pete",
+        "text": "P three to P seven, shared subnets at every level. RetinaNet architecture secured",
+        "likes": 265,
+        "time": "8h",
+        "replies": []
+      },
+      {
+        "user": "alpha_bet",
+        "text": "course says alpha point five but the paper says point two five??",
+        "likes": 342,
+        "time": "10h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "both gamma two. know which one your exam uses",
+            "likes": 198,
+            "time": "9h"
+          },
+          {
+            "user": "alpha_bet",
+            "text": "course slide. obviously",
+            "likes": 84,
+            "time": "8h"
+          }
+        ]
+      },
+      {
+        "user": "dimmer_dan",
+        "text": "the loss meter needle dropping when the dimmer comes on felt physical",
+        "likes": 407,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

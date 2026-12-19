@@ -8,23 +8,91 @@
   "captions": "karaoke",
   "posterBeat": "showdown",
   "cast": {
-    "NARRATOR": { "voice": "Gacrux", "style": "Mature documentary narrator, warm gravitas, unhurried, a hint of drama on turning points.", "label": "" },
-    "QUOTE": { "voice": "Iapetus", "style": "Clear and deliberate, as if reading a title aloud from an old document.", "label": "THE PAPER" }
+    "NARRATOR": {
+      "voice": "Gacrux",
+      "style": "Mature documentary narrator, warm gravitas, unhurried, a hint of drama on turning points.",
+      "label": "",
+      "rate": 1.15
+    },
+    "QUOTE": {
+      "voice": "Iapetus",
+      "style": "Clear and deliberate, as if reading a title aloud from an old document.",
+      "label": "THE PAPER",
+      "rate": 1.15
+    }
   },
   "beats": [
-    { "key": "slate-2015", "speaker": "NARRATOR", "narration": "Twenty fifteen. ResNet owns computer vision.", "hold": 0.4 },
-    { "key": "status-quo", "speaker": "NARRATOR", "narration": "Skip connections, bottleneck blocks, batch norm, ReLU. Stack them a hundred layers deep and the leaderboards bow. Nothing in vision seems to need replacing." },
-    { "key": "challenger", "speaker": "NARRATOR", "narration": "Then, in twenty twenty, a stranger arrives. The Vision Transformer. No convolutions at all. Chop the image into patches, and let attention connect every patch to every other." },
-    { "key": "swin", "speaker": "NARRATOR", "narration": "A year later, Swin made transformers practical for detection and segmentation, with shifted windows and a pyramid of stages. The headlines wrote the obituary: convolutions are finished." },
-    { "key": "doubt", "speaker": "NARRATOR", "narration": "But a few researchers had a nagging question. Was it really attention? Or was it everything else? The training recipe. The patchify stem. The normalization.", "hold": 0.3 },
-    { "key": "paper", "speaker": "NARRATOR", "narration": "January twenty twenty-two. Researchers at Facebook AI Research and Berkeley publish a paper with a calm, confident title." },
-    { "key": "title", "speaker": "QUOTE", "narration": "A ConvNet for the twenty twenties.", "hold": 0.6, "cap": "off" },
-    { "key": "method", "speaker": "NARRATOR", "narration": "Their method was almost boring. Start with a plain ResNet fifty. Change one thing at a time. Keep it only if accuracy goes up." },
-    { "key": "macro", "speaker": "NARRATOR", "narration": "Step one: just train it like a transformer. Same network, modern recipe, and seventy-six climbs to nearly seventy-nine. Then a patchify stem, and an inverted bottleneck: narrow, wide, narrow. ResNet's shape, flipped." },
-    { "key": "micro", "speaker": "NARRATOR", "narration": "Then the small stuff. A big seven by seven depthwise filter. GELU instead of ReLU, used once per block. And layer norm instead of batch norm." },
-    { "key": "showdown", "speaker": "NARRATOR", "narration": "The showdown. ConvNeXt tiny, eighty-two percent on ImageNet. Swin tiny, eighty-one point three. A pure convolutional network, with no attention, had caught the transformer.", "hold": 0.4 },
-    { "key": "legacy", "speaker": "NARRATOR", "narration": "ConvNeXt became a standard backbone for classification, detection and segmentation, and a second version followed in twenty twenty-three. Convolutions never died. They just got better habits." },
-    { "key": "moral", "speaker": "NARRATOR", "narration": "The moral? Modern isn't one magic layer. It's a hundred small decisions, and the courage to test each one.", "hold": 0.5 }
+    {
+      "key": "slate-2015",
+      "speaker": "NARRATOR",
+      "narration": "Twenty fifteen. ResNet owns computer vision.",
+      "hold": 0.4
+    },
+    {
+      "key": "status-quo",
+      "speaker": "NARRATOR",
+      "narration": "Skip connections, bottleneck blocks, batch norm, ReLU. Stack them a hundred layers deep and the leaderboards bow. Nothing in vision seems to need replacing."
+    },
+    {
+      "key": "challenger",
+      "speaker": "NARRATOR",
+      "narration": "Then, in twenty twenty, a stranger arrives. The Vision Transformer. No convolutions at all. Chop the image into patches, and let attention connect every patch to every other."
+    },
+    {
+      "key": "swin",
+      "speaker": "NARRATOR",
+      "narration": "A year later, Swin made transformers practical for detection and segmentation, with shifted windows and a pyramid of stages. The headlines wrote the obituary: convolutions are finished."
+    },
+    {
+      "key": "doubt",
+      "speaker": "NARRATOR",
+      "narration": "But a few researchers had a nagging question. Was it really attention? Or was it everything else? The training recipe. The patchify stem. The normalization.",
+      "hold": 0.3
+    },
+    {
+      "key": "paper",
+      "speaker": "NARRATOR",
+      "narration": "January twenty twenty-two. Researchers at Facebook AI Research and Berkeley publish a paper with a calm, confident title."
+    },
+    {
+      "key": "title",
+      "speaker": "QUOTE",
+      "narration": "A ConvNet for the twenty twenties.",
+      "hold": 0.6,
+      "cap": "off"
+    },
+    {
+      "key": "method",
+      "speaker": "NARRATOR",
+      "narration": "Their method was almost boring. Start with a plain ResNet fifty. Change one thing at a time. Keep it only if accuracy goes up."
+    },
+    {
+      "key": "macro",
+      "speaker": "NARRATOR",
+      "narration": "Step one: just train it like a transformer. Same network, modern recipe, and seventy-six climbs to nearly seventy-nine. Then a patchify stem, and an inverted bottleneck: narrow, wide, narrow. ResNet's shape, flipped."
+    },
+    {
+      "key": "micro",
+      "speaker": "NARRATOR",
+      "narration": "Then the small stuff. A big seven by seven depthwise filter. GELU instead of ReLU, used once per block. And layer norm instead of batch norm."
+    },
+    {
+      "key": "showdown",
+      "speaker": "NARRATOR",
+      "narration": "The showdown. ConvNeXt tiny, eighty-two percent on ImageNet. Swin tiny, eighty-one point three. A pure convolutional network, with no attention, had caught the transformer.",
+      "hold": 0.4
+    },
+    {
+      "key": "legacy",
+      "speaker": "NARRATOR",
+      "narration": "ConvNeXt became a standard backbone for classification, detection and segmentation, and a second version followed in twenty twenty-three. Convolutions never died. They just got better habits."
+    },
+    {
+      "key": "moral",
+      "speaker": "NARRATOR",
+      "narration": "The moral? Modern isn't one magic layer. It's a hundred small decisions, and the courage to test each one.",
+      "hold": 0.5
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -35,14 +103,62 @@
     "shares": 2950,
     "sound": "original sound · cv.tok · Gacrux & Iapetus",
     "comments": [
-      { "user": "kernel.kween", "text": "'change one thing at a time and keep it if it helps' is the best research advice I've heard all year", "likes": 1420, "time": "5h",
-        "replies": [ { "user": "cv.tok", "text": "the whole paper is basically one long ablation table", "likes": 310, "time": "4h" } ] },
-      { "user": "attn_is_all_u_need", "text": "ok but ConvNeXt copied half of Swin", "likes": 804, "time": "8h",
-        "replies": [ { "user": "cv.tok", "text": "that's the point! it borrowed the design choices and kept convolution as the spatial operator", "likes": 402, "time": "7h" } ] },
-      { "user": "relu_or_lose", "text": "exam tip: inverted bottleneck + GELU + LayerNorm. burned into my brain now", "likes": 960, "time": "12h", "replies": [] },
-      { "user": "stridequeen", "text": "the patchify stem is just a 4x4 conv with stride 4, right?", "likes": 241, "time": "1d",
-        "replies": [ { "user": "cv.tok", "text": "yes. same idea as ViT patch embedding, done with a convolution", "likes": 133, "time": "1d" } ] },
-      { "user": "sepia_filter_simp", "text": "the black and white turning into colour when the paper drops 😭", "likes": 307, "time": "2d", "replies": [] }
+      {
+        "user": "kernel.kween",
+        "text": "'change one thing at a time and keep it if it helps' is the best research advice I've heard all year",
+        "likes": 1420,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the whole paper is basically one long ablation table",
+            "likes": 310,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "attn_is_all_u_need",
+        "text": "ok but ConvNeXt copied half of Swin",
+        "likes": 804,
+        "time": "8h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "that's the point! it borrowed the design choices and kept convolution as the spatial operator",
+            "likes": 402,
+            "time": "7h"
+          }
+        ]
+      },
+      {
+        "user": "relu_or_lose",
+        "text": "exam tip: inverted bottleneck + GELU + LayerNorm. burned into my brain now",
+        "likes": 960,
+        "time": "12h",
+        "replies": []
+      },
+      {
+        "user": "stridequeen",
+        "text": "the patchify stem is just a 4x4 conv with stride 4, right?",
+        "likes": 241,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yes. same idea as ViT patch embedding, done with a convolution",
+            "likes": 133,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "sepia_filter_simp",
+        "text": "the black and white turning into colour when the paper drops 😭",
+        "likes": 307,
+        "time": "2d",
+        "replies": []
+      }
     ]
   }
 }

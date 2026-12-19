@@ -13,14 +13,14 @@
       "style": "Fast, playful race-caller treating the math like a whiteboard derby. Quick and teasing, lands hard on every number, tiny pause before each result.",
       "label": "",
       "color": "blue",
-      "rate": 0.85
+      "rate": 0.8
     },
     "GHOST": {
       "voice": "Algenib",
-      "style": "Gravelly, defeated villain monotone — the ghost of plain ReLU. Slow, flat, menacing little pauses between words.",
+      "style": "warm and clear, defeated villain engaging — the ghost of plain ReLU. clear, flat, dramatic but clear little pauses between words.",
       "label": "PLAIN ReLU",
       "color": "rose",
-      "rate": 0.85
+      "rate": 0.8
     }
   },
   "beats": [

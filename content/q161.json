@@ -1,0 +1,136 @@
+{
+  "id": 161,
+  "title": "Widen The Gaps",
+  "format": "atrous-effective-kernel",
+  "module": "g-exam",
+  "accent": "emerald",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "widen",
+  "cast": {
+    "LANDSCAPER": {
+      "voice": "Achernar",
+      "style": "Calm, unhurried landscaper. Short sentences, lets the picture do the talking, warm clear and natural about money.",
+      "label": "LANDSCAPER",
+      "color": "emerald",
+      "rate": 1.05
+    },
+    "CLIENT": {
+      "voice": "Callirrhoe",
+      "style": "Easy-going client. Asks the obvious question, genuinely impressed.",
+      "label": "CLIENT",
+      "color": "amber",
+      "rate": 1.0
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "LANDSCAPER",
+      "narration": "Three posts. Same coverage as five. Watch the gaps."
+    },
+    {
+      "key": "base",
+      "speaker": "LANDSCAPER",
+      "narration": "A three by three kernel. Nine weights. Rate one: taps touch, coverage three."
+    },
+    {
+      "key": "widen",
+      "speaker": "LANDSCAPER",
+      "narration": "Rate two. One gap between taps. Effective kernel: three, plus two times one. Five."
+    },
+    {
+      "key": "compare",
+      "speaker": "CLIENT",
+      "narration": "That spans like a five by five. Twenty-five weights?"
+    },
+    {
+      "key": "answer",
+      "speaker": "LANDSCAPER",
+      "narration": "Same span. We still hold nine. Bigger receptive field, no new weights, no lost resolution."
+    },
+    {
+      "key": "formula",
+      "speaker": "LANDSCAPER",
+      "narration": "K effective equals k, plus k minus one, times r minus one."
+    },
+    {
+      "key": "aspp",
+      "speaker": "LANDSCAPER",
+      "narration": "DeepLab runs parallel rates, plus one by one, plus global pooling. A S P P."
+    },
+    {
+      "key": "lock",
+      "speaker": "LANDSCAPER",
+      "narration": "Widen the gaps, not the wallet.",
+      "hold": 0.4
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "k_eff = k + (k-1)(r-1). a 3x3 at rate 2 covers like a 5x5 on 9 weights.",
+    "hashtags": "#dilatedconv #deeplab #segmentation #computervision #examprep #studytok",
+    "likes": 13100,
+    "saves": 5900,
+    "shares": 870,
+    "sound": "original sound · cv.tok · Achernar, Callirrhoe",
+    "comments": [
+      {
+        "user": "param_pat",
+        "text": "9 weights covering a 5x5 span. my parameter count just filed a complaint",
+        "likes": 342,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "that is the whole point of atrous conv. receptive field without new params",
+            "likes": 87,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "rubric_rachel",
+        "text": "exam trap answered: bigger receptive field, no extra params, no resolution loss. one to three sentences. got it",
+        "likes": 295,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "nailed the 1-3 sentence purpose. that is the marks",
+            "likes": 76,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "lawn_larry",
+        "text": "the fence guy understands DeepLab better than my lecturer",
+        "likes": 231,
+        "time": "7h",
+        "replies": []
+      },
+      {
+        "user": "concat_carl",
+        "text": "ASPP = parallel rates plus 1x1 plus global pool, concatenated. saying it out loud helped",
+        "likes": 184,
+        "time": "9h",
+        "replies": []
+      },
+      {
+        "user": "gap_gary",
+        "text": "rate 3 gives k_eff 7. the fence keeps winning",
+        "likes": 122,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "minimal_mike",
+        "text": "this is the calmest video in my feed and somehow the most useful",
+        "likes": 98,
+        "time": "1d",
+        "replies": []
+      }
+    ]
+  }
+}

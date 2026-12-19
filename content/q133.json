@@ -10,30 +10,72 @@
   "cast": {
     "CHIEF": {
       "voice": "Orus",
-      "style": "Gravelly chief engineer, proud and loud over the factory floor. Hype delivery, lands hard on every number and machine name.",
+      "style": "warm and clear chief engineer, proud and loud over the factory floor. Hype delivery, lands hard on every number and machine name.",
       "label": "CHIEF ENGINEER",
       "color": "amber",
-      "rate": 0.95
+      "rate": 1.15
     },
     "WORKER": {
       "voice": "Fenrir",
       "style": "Excitable floor worker rattling off specs at double speed, barely containing enthusiasm.",
       "label": "FLOOR WORKER",
       "color": "coral",
-      "rate": 1.1
+      "rate": 1.15
     }
   },
   "beats": [
-    { "key": "hook", "speaker": "CHIEF", "narration": "Two images go in. Dense flow comes out. Not one hand-tuned knob.", "hold": 0.4 },
-    { "key": "era", "speaker": "CHIEF", "narration": "Before FlowNet, 2015, optical flow was hand-crafted. Windows, penalties, pyramids. Years of tuning per dataset." },
-    { "key": "flows", "speaker": "CHIEF", "narration": "FlowNet S: stack both frames into one input. A single encoder sees everything at once." },
-    { "key": "flowc", "speaker": "CHIEF", "narration": "FlowNet C: separate siamese encoders for each frame, then a correlation layer on the encoded features." },
-    { "key": "corr", "speaker": "CHIEF", "narration": "The correlation layer compares every feature patch against every patch within a limited search range." },
-    { "key": "cost", "speaker": "CHIEF", "narration": "Each comparison drops a score into the cost volume: a grid of match scores over candidate motions." },
-    { "key": "decoder", "speaker": "CHIEF", "narration": "Coarse flow is regressed at low resolution. The decoder upsamples and fuses encoder features through skip connections." },
-    { "key": "refine", "speaker": "CHIEF", "narration": "An optional variational refinement step then improves accuracy at the motion boundaries." },
-    { "key": "data", "speaker": "WORKER", "narration": "Training labels come from Flying Chairs and other synthetic sets: dense ground-truth flow for every pixel." },
-    { "key": "lock", "speaker": "CHIEF", "narration": "The first end-to-end flow network. PWC-Net, RAFT, FlowFormer: they all stand on this machine.", "hold": 0.6 }
+    {
+      "key": "hook",
+      "speaker": "CHIEF",
+      "narration": "Two images go in. Dense flow comes out. Not one hand-tuned knob.",
+      "hold": 0.4
+    },
+    {
+      "key": "era",
+      "speaker": "CHIEF",
+      "narration": "Before FlowNet, 2015, optical flow was hand-crafted. Windows, penalties, pyramids. Years of tuning per dataset."
+    },
+    {
+      "key": "flows",
+      "speaker": "CHIEF",
+      "narration": "FlowNet S: stack both frames into one input. A single encoder sees everything at once."
+    },
+    {
+      "key": "flowc",
+      "speaker": "CHIEF",
+      "narration": "FlowNet C: separate siamese encoders for each frame, then a correlation layer on the encoded features."
+    },
+    {
+      "key": "corr",
+      "speaker": "CHIEF",
+      "narration": "The correlation layer compares every feature patch against every patch within a limited search range."
+    },
+    {
+      "key": "cost",
+      "speaker": "CHIEF",
+      "narration": "Each comparison drops a score into the cost volume: a grid of match scores over candidate motions."
+    },
+    {
+      "key": "decoder",
+      "speaker": "CHIEF",
+      "narration": "Coarse flow is regressed at low resolution. The decoder upsamples and fuses encoder features through skip connections."
+    },
+    {
+      "key": "refine",
+      "speaker": "CHIEF",
+      "narration": "An optional variational refinement step then improves accuracy at the motion boundaries."
+    },
+    {
+      "key": "data",
+      "speaker": "WORKER",
+      "narration": "Training labels come from Flying Chairs and other synthetic sets: dense ground-truth flow for every pixel."
+    },
+    {
+      "key": "lock",
+      "speaker": "CHIEF",
+      "narration": "The first end-to-end flow network. PWC-Net, RAFT, FlowFormer: they all stand on this machine.",
+      "hold": 0.6
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -44,21 +86,95 @@
     "shares": 1400,
     "sound": "original sound · cv.tok · Orus, Fenrir",
     "comments": [
-      { "user": "brass_and_steam", "text": "sepia factory core when the correlation drum spins up", "likes": 1204, "time": "2h",
-        "replies": [ { "user": "cv.tok", "text": "the drum really compares every patch, frame by frame", "likes": 233, "time": "1h" } ] },
-      { "user": "handcrafted_hank", "text": "years of tuning per dataset is painfully accurate", "likes": 631, "time": "4h",
-        "replies": [ { "user": "cv.tok", "text": "every window size, every penalty weight, hand-picked. FlowNet learned them all", "likes": 158, "time": "3h" } ] },
-      { "user": "cost_volume_cathy", "text": "wait the cost volume is just a grid of match scores??", "likes": 455, "time": "6h",
+      {
+        "user": "brass_and_steam",
+        "text": "sepia factory core when the correlation drum spins up",
+        "likes": 1204,
+        "time": "2h",
         "replies": [
-          { "user": "cv.tok", "text": "exactly. every candidate motion gets a score, the best one wins", "likes": 121, "time": "5h" },
-          { "user": "cost_volume_cathy", "text": "so the drum is an argmax machine", "likes": 87, "time": "5h" },
-          { "user": "cv.tok", "text": "with steam", "likes": 64, "time": "4h" }
-        ] },
-      { "user": "flows_vs_flowc", "text": "S stacks the frames, C correlates features. removing this comment to study", "likes": 312, "time": "8h", "replies": [] },
-      { "user": "exam_cram_2026", "text": "flying chairs as training data is the funniest real sentence in CV", "likes": 289, "time": "1d",
-        "replies": [ { "user": "cv.tok", "text": "synthetic chairs, dense labels, zero annotation cost", "likes": 92, "time": "1d" } ] },
-      { "user": "punchcard_pete", "text": "pretty sure FlowNetC came first, no?", "likes": 150, "time": "1d",
-        "replies": [ { "user": "cv.tok", "text": "both in the same 2015 paper! S is the stack, C is the correlation", "likes": 71, "time": "1d" } ] }
+          {
+            "user": "cv.tok",
+            "text": "the drum really compares every patch, frame by frame",
+            "likes": 233,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "handcrafted_hank",
+        "text": "years of tuning per dataset is painfully accurate",
+        "likes": 631,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "every window size, every penalty weight, hand-picked. FlowNet learned them all",
+            "likes": 158,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "cost_volume_cathy",
+        "text": "wait the cost volume is just a grid of match scores??",
+        "likes": 455,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "exactly. every candidate motion gets a score, the best one wins",
+            "likes": 121,
+            "time": "5h"
+          },
+          {
+            "user": "cost_volume_cathy",
+            "text": "so the drum is an argmax machine",
+            "likes": 87,
+            "time": "5h"
+          },
+          {
+            "user": "cv.tok",
+            "text": "with steam",
+            "likes": 64,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "flows_vs_flowc",
+        "text": "S stacks the frames, C correlates features. removing this comment to study",
+        "likes": 312,
+        "time": "8h",
+        "replies": []
+      },
+      {
+        "user": "exam_cram_2026",
+        "text": "flying chairs as training data is the funniest real sentence in CV",
+        "likes": 289,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "synthetic chairs, dense labels, zero annotation cost",
+            "likes": 92,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "punchcard_pete",
+        "text": "pretty sure FlowNetC came first, no?",
+        "likes": 150,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "both in the same 2015 paper! S is the stack, C is the correlation",
+            "likes": 71,
+            "time": "1d"
+          }
+        ]
+      }
     ]
   }
 }

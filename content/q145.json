@@ -1,0 +1,44 @@
+{
+  "id": 145,
+  "title": "Warp, Compare, Mask",
+  "format": "photometric-loss",
+  "module": "g-exam",
+  "accent": "coral",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "mask",
+  "cast": {
+    "ED": { "voice": "Callirrhoe", "style": "Wry, easy-going film editor. Talks like the footage owes them money.", "label": "ED · EDITOR", "color": "coral", "rate": 1.0 },
+    "PROD": { "voice": "Kore", "style": "Firm, impatient producer. Cuts to the chase and doubts everything.", "label": "PROD · PRODUCER", "color": "amber", "rate": 1.0 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "ED", "narration": "No tracking data. Just two frames that should match." },
+    { "key": "setup", "speaker": "ED", "narration": "Frame zero, frame one. The ball moved right, the crate moved up. Nobody labeled the motion." },
+    { "key": "warp", "speaker": "ED", "narration": "So warp frame one by the predicted flow, and compare it to frame zero, pixel by pixel." },
+    { "key": "direction", "speaker": "PROD", "narration": "Careful with direction: flow zero to one maps frame zero into frame one. So warp frame one back and compare against frame zero." },
+    { "key": "photometric", "speaker": "ED", "narration": "That difference is the photometric loss: a robust penalty on the intensity gap, summed over pixels." },
+    { "key": "robust", "speaker": "ED", "narration": "Robust means Charbonnier, or S-S-I-M, so one bad pixel cannot blow up the sum." },
+    { "key": "occlusion", "speaker": "PROD", "narration": "But the pole hides the ball in frame one. That comparison is meaningless." },
+    { "key": "mask", "speaker": "ED", "narration": "So mask them out. Occlusions, and pixels that flow off the edge. The loss only counts valid pixels." },
+    { "key": "smoothness", "speaker": "ED", "narration": "Flow also needs edge-aware smoothness: penalize flow gradients, but less where the image has edges." },
+    { "key": "smooth-why", "speaker": "ED", "narration": "In flat regions, neighboring flow vectors are dragged into agreement. At an image edge, they may differ." },
+    { "key": "methods", "speaker": "ED", "narration": "U Flow, A R Flow, Smurf, Depth Stillation, Real Flow. Photometric, smoothness, occlusion masks." },
+    { "key": "recap", "speaker": "ED", "narration": "Warp, compare, mask what cannot match, and smooth only where the image is flat." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "self-supervised flow: warp, compare, mask what cannot match (photometric loss + occlusion masking)",
+    "hashtags": "#computervision #opticalflow #selfsupervised #photometricloss #studytok #examprep",
+    "likes": 13800,
+    "saves": 4600,
+    "shares": 720,
+    "sound": "original sound · cv.tok · Callirrhoe + Kore",
+    "comments": [
+      { "user": "flow_state_flo", "text": "the pole hiding the ball is such a clean occlusion demo", "likes": 388, "time": "3h", "replies": [ { "user": "cv.tok", "text": "and the loss just ignores those pixels. masking is the whole trick", "likes": 121, "time": "2h" } ] },
+      { "user": "warp_speed_wanda", "text": "wait so we warp frame 1 BACK by the flow? direction always gets me", "likes": 265, "time": "5h", "replies": [ { "user": "cv.tok", "text": "O01 maps 0 to 1, so to compare against frame 0 you sample frame 1 at p plus flow. warp back", "likes": 98, "time": "4h" } ] },
+      { "user": "charbonnier_carl", "text": "robust penalty so one bad pixel cannot blow up the sum. noted", "likes": 187, "time": "7h", "replies": [] },
+      { "user": "smurf_stan", "text": "SMURF full resolution self supervision lets go", "likes": 154, "time": "9h", "replies": [ { "user": "cv.tok", "text": "occlusion-aware photometric plus edge-aware smoothness. exam-safe", "likes": 47, "time": "8h" } ] },
+      { "user": "lecture10_goblin", "text": "lecture 10 pages 59-67 and exam 2026 Q8.2 forever", "likes": 103, "time": "1d", "replies": [] }
+    ]
+  }
+}

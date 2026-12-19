@@ -1,36 +1,169 @@
 {
-  "id": 97, "title": "Final Wager: bet on your pixel", "format": "final-wager", "module": "g-3d",
-  "accent": "blue", "mood": "tense", "captions": "karaoke", "posterBeat": "why-log",
+  "id": 97,
+  "title": "Final Wager: bet on your pixel",
+  "format": "final-wager",
+  "module": "g-3d",
+  "accent": "blue",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "why-log",
   "cast": {
-    "HOST": { "voice": "Orus", "style": "Big-voiced game show host, dramatic pauses before numbers, warm showman energy, builds tension then releases it.", "label": "THE HOST", "color": "amber" },
-    "PIXEL": { "voice": "Puck", "style": "Eager, cocky contestant, quick and a bit breathless.", "label": "PIXEL SEVEN", "color": "teal" },
-    "SKY": { "voice": "Enceladus", "style": "Dreamy, sleepy, drifting. Slightly lost. Soft breathy.", "label": "SKY", "color": "sky" }
+    "HOST": {
+      "voice": "Orus",
+      "style": "Big-voiced game show host, dramatic pauses before numbers, warm showman energy, builds tension then releases it.",
+      "label": "THE HOST",
+      "color": "amber"
+    },
+    "PIXEL": {
+      "voice": "Puck",
+      "style": "Eager, cocky contestant, quick and a bit breathless.",
+      "label": "PIXEL SEVEN",
+      "color": "teal"
+    },
+    "SKY": {
+      "voice": "Enceladus",
+      "style": "Dreamy, soft and clear, drifting. Slightly lost. Soft breathy.",
+      "label": "SKY",
+      "color": "sky"
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "HOST", "narration": "Every pixel in this picture is gambling. And the loss function is the house.", "hold": 0.4 },
-    { "key": "rules", "speaker": "HOST", "narration": "Welcome to Final Wager. Each contestant predicts a three D point. Then bets a confidence, C, that can never drop below one. Errors are scale normalised, so nobody games the units." },
-    { "key": "score", "speaker": "HOST", "narration": "Your penalty? C times your error, minus alpha times the natural log of C. Alpha is point two. Lowest penalty wins." },
-    { "key": "brag", "speaker": "PIXEL", "narration": "Pixel seven here. Corner of the table, perfect texture. My error is point oh five. I'm betting big." },
-    { "key": "win", "speaker": "HOST", "narration": "Confidence one costs point oh five. Confidence two? One tenth, minus point one four. Negative point oh four. Confidence four? Negative point oh eight. The bigger bet pays.", "hold": 0.3 },
-    { "key": "lose", "speaker": "HOST", "narration": "But a pixel that's usually wrong, error three? Confidence one costs three. Confidence two costs six, minus point one four. Five point eight six. The multiplier eats you." },
-    { "key": "middle", "speaker": "HOST", "narration": "Even a middling error of point five. Confidence one, point five. Confidence two, point eight six one. So the model stays humble." },
-    { "key": "sky", "speaker": "SKY", "narration": "I'm the sky. No texture. Nobody can say where I am. So I'm sitting this one out, confidence one." },
-    { "key": "sitout", "speaker": "HOST", "narration": "Sky, reflections, blurry edges. The network learns low confidence exactly where the answers are ambiguous." },
-    { "key": "why-log", "speaker": "HOST", "narration": "So why the minus alpha log C? Because without it, the cheapest strategy is obvious. Drive confidence to the floor, everywhere. The log term pays a bonus for being confident when you're right.", "hold": 0.3 },
-    { "key": "sweet", "speaker": "HOST", "narration": "Do the calculus and the best bet is alpha divided by the error. Tiny error, big wager. Big error, stay at one." },
-    { "key": "lock", "speaker": "HOST", "narration": "Confident where it's right. Humble where it's not. Honesty, learned from a loss function." }
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Every pixel in this picture is gambling. And the loss function is the house.",
+      "hold": 0.4
+    },
+    {
+      "key": "rules",
+      "speaker": "HOST",
+      "narration": "Welcome to Final Wager. Each contestant predicts a three D point. Then bets a confidence, C, that can never drop below one. Errors are scale normalised, so nobody games the units."
+    },
+    {
+      "key": "score",
+      "speaker": "HOST",
+      "narration": "Your penalty? C times your error, minus alpha times the natural log of C. Alpha is point two. Lowest penalty wins."
+    },
+    {
+      "key": "brag",
+      "speaker": "PIXEL",
+      "narration": "Pixel seven here. Corner of the table, perfect texture. My error is point oh five. I'm betting big."
+    },
+    {
+      "key": "win",
+      "speaker": "HOST",
+      "narration": "Confidence one costs point oh five. Confidence two? One tenth, minus point one four. Negative point oh four. Confidence four? Negative point oh eight. The bigger bet pays.",
+      "hold": 0.3
+    },
+    {
+      "key": "lose",
+      "speaker": "HOST",
+      "narration": "But a pixel that's usually wrong, error three? Confidence one costs three. Confidence two costs six, minus point one four. Five point eight six. The multiplier eats you."
+    },
+    {
+      "key": "middle",
+      "speaker": "HOST",
+      "narration": "Even a middling error of point five. Confidence one, point five. Confidence two, point eight six one. So the model stays humble."
+    },
+    {
+      "key": "sky",
+      "speaker": "SKY",
+      "narration": "I'm the sky. No texture. Nobody can say where I am. So I'm sitting this one out, confidence one."
+    },
+    {
+      "key": "sitout",
+      "speaker": "HOST",
+      "narration": "Sky, reflections, blurry edges. The network learns low confidence exactly where the answers are ambiguous."
+    },
+    {
+      "key": "why-log",
+      "speaker": "HOST",
+      "narration": "So why the minus alpha log C? Because without it, the cheapest strategy is obvious. Drive confidence to the floor, everywhere. The log term pays a bonus for being confident when you're right.",
+      "hold": 0.3
+    },
+    {
+      "key": "sweet",
+      "speaker": "HOST",
+      "narration": "Do the calculus and the best bet is alpha divided by the error. Tiny error, big wager. Big error, stay at one."
+    },
+    {
+      "key": "lock",
+      "speaker": "HOST",
+      "narration": "Confident where it's right. Humble where it's not. Honesty, learned from a loss function."
+    }
   ],
   "social": {
-    "handle": "cv.tok", "caption": "DUSt3R's confidence loss, but make it a game show",
+    "handle": "cv.tok",
+    "caption": "DUSt3R's confidence loss, but make it a game show",
     "hashtags": "#dust3r #lossfunction #confidence #computervision #studytok",
-    "likes": 41200, "saves": 9800, "shares": 2600, "sound": "original sound · cv.tok · Orus, Puck, Enceladus",
+    "likes": 41200,
+    "saves": 9800,
+    "shares": 2600,
+    "sound": "original sound · cv.tok · Orus, Puck, Enceladus",
     "comments": [
-      { "user": "calibrated.cal", "text": "sky pixel sitting out the round is the most relatable thing I've seen all week", "likes": 2210, "time": "5h", "replies": [ { "user": "cv.tok", "text": "low confidence on sky, mirrors and blur. that's the whole point", "likes": 340, "time": "4h" } ] },
-      { "user": "alpha_beta_pruner", "text": "wait C = alpha / l is the optimum? so C stays at 1 whenever l is bigger than 0.2", "likes": 890, "time": "7h", "replies": [ { "user": "cv.tok", "text": "exactly. with alpha 0.2 the floor of 1 wins for any error above 0.2", "likes": 301, "time": "6h" } ] },
-      { "user": "log_enjoyer", "text": "I always forget WHY the log term exists. bonus for being right. got it", "likes": 612, "time": "1d", "replies": [] },
-      { "user": "gradientgoblin", "text": "if you drop the log, C just goes to 1 everywhere?", "likes": 455, "time": "1d", "replies": [ { "user": "cv.tok", "text": "yes. the cheapest way to cut C times l is to shrink C", "likes": 122, "time": "1d" } ] },
-      { "user": "scale_inv_sam", "text": "the 'nobody games the units' line", "likes": 301, "time": "2d", "replies": [] },
-      { "user": "bookie_bot", "text": "the house always wins but here the house is honest", "likes": 777, "time": "3d", "replies": [] }
+      {
+        "user": "calibrated.cal",
+        "text": "sky pixel sitting out the round is the most relatable thing I've seen all week",
+        "likes": 2210,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "low confidence on sky, mirrors and blur. that's the whole point",
+            "likes": 340,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "alpha_beta_pruner",
+        "text": "wait C = alpha / l is the optimum? so C stays at 1 whenever l is bigger than 0.2",
+        "likes": 890,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "exactly. with alpha 0.2 the floor of 1 wins for any error above 0.2",
+            "likes": 301,
+            "time": "6h"
+          }
+        ]
+      },
+      {
+        "user": "log_enjoyer",
+        "text": "I always forget WHY the log term exists. bonus for being right. got it",
+        "likes": 612,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "gradientgoblin",
+        "text": "if you drop the log, C just goes to 1 everywhere?",
+        "likes": 455,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yes. the cheapest way to cut C times l is to shrink C",
+            "likes": 122,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "scale_inv_sam",
+        "text": "the 'nobody games the units' line",
+        "likes": 301,
+        "time": "2d",
+        "replies": []
+      },
+      {
+        "user": "bookie_bot",
+        "text": "the house always wins but here the house is honest",
+        "likes": 777,
+        "time": "3d",
+        "replies": []
+      }
     ]
   }
 }

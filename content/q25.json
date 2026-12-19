@@ -10,7 +10,7 @@
   "cast": {
     "GAMEMASTER": {
       "voice": "Umbriel",
-      "style": "Low, mysterious game master in a dim escape room. Measured, ominous but playful. Lets clues hang in the air. Slows down on the code numbers.",
+      "style": "Low, mysterious game master in a dim escape room. Measured, ominous but playful. Lets clues hang in the air. clears down on the code numbers.",
       "label": "",
       "color": "amber",
       "rate": 1.15

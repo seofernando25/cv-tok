@@ -8,15 +8,47 @@
   "captions": "karaoke",
   "posterBeat": "prestige",
   "cast": {
-    "MAGICIAN": { "voice": "Algenib", "style": "Theatrical, low gravelly stage magician. Dramatic pauses, a wink in the voice, a showman's flourish on the reveal.", "label": "", "rate": 0.98 }
+    "MAGICIAN": {
+      "voice": "Algenib",
+      "style": "Theatrical, low warm and clear stage magician. Dramatic pauses, a wink in the voice, a showman's flourish on the reveal.",
+      "label": "",
+      "rate": 1.15
+    }
   },
   "beats": [
-    { "key": "pick", "speaker": "MAGICIAN", "narration": "Pick a kernel. Any kernel. Don't tell me which.", "hold": 0.3 },
-    { "key": "pledge", "speaker": "MAGICIAN", "narration": "True convolution has a secret. Before it slides, it flips the kernel backwards, left to right and top to bottom." },
-    { "key": "turn", "speaker": "MAGICIAN", "narration": "Now the turn. Your library, PyTorch, doesn't flip anything. It just slides the kernel as it is. That's cross-correlation.", "hold": 0.2 },
-    { "key": "why", "speaker": "MAGICIAN", "narration": "But the kernel is learned. If a flip was needed, training would simply learn the flipped one. Nobody can tell." },
-    { "key": "backprop", "speaker": "MAGICIAN", "narration": "And in backprop, the input gradient really is a true convolution, with the flipped kernel. The flip hides there." },
-    { "key": "prestige", "speaker": "MAGICIAN", "narration": "The prestige? It's a naming scandal. Everyone says convolution. We all compute cross-correlation.", "hold": 0.5 }
+    {
+      "key": "pick",
+      "speaker": "MAGICIAN",
+      "narration": "Pick a kernel. Any kernel. Don't tell me which.",
+      "hold": 0.3
+    },
+    {
+      "key": "pledge",
+      "speaker": "MAGICIAN",
+      "narration": "True convolution has a secret. Before it slides, it flips the kernel backwards, left to right and top to bottom."
+    },
+    {
+      "key": "turn",
+      "speaker": "MAGICIAN",
+      "narration": "Now the turn. Your library, PyTorch, doesn't flip anything. It just slides the kernel as it is. That's cross-correlation.",
+      "hold": 0.2
+    },
+    {
+      "key": "why",
+      "speaker": "MAGICIAN",
+      "narration": "But the kernel is learned. If a flip was needed, training would simply learn the flipped one. Nobody can tell."
+    },
+    {
+      "key": "backprop",
+      "speaker": "MAGICIAN",
+      "narration": "And in backprop, the input gradient really is a true convolution, with the flipped kernel. The flip hides there."
+    },
+    {
+      "key": "prestige",
+      "speaker": "MAGICIAN",
+      "narration": "The prestige? It's a naming scandal. Everyone says convolution. We all compute cross-correlation.",
+      "hold": 0.5
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -27,13 +59,55 @@
     "shares": 1500,
     "sound": "original sound · cv.tok · Algenib",
     "comments": [
-      { "user": "kernel.kween", "text": "a whole career built on a naming scandal", "likes": 1203, "time": "2h",
-        "replies": [ { "user": "cv.tok", "text": "cross-correlation, doing convolution's job since forever", "likes": 201, "time": "1h" } ] },
-      { "user": "tired_ta", "text": "conv2d in PyTorch = cross-correlation, say it with me", "likes": 612, "time": "5h", "replies": [] },
-      { "user": "relu_or_lose", "text": "so the kernel gradient is a cross-correlation too?", "likes": 340, "time": "7h",
-        "replies": [ { "user": "cv.tok", "text": "yes: input with output gradient. the input gradient is the true convolution with the flipped kernel", "likes": 87, "time": "6h" } ] },
-      { "user": "top_hat_tensor", "text": "ta-da but make it linear algebra", "likes": 255, "time": "1d", "replies": [] },
-      { "user": "alexnet_enjoyer", "text": "I flipped my kernels by hand for a week. a week.", "likes": 176, "time": "2d", "replies": [] }
+      {
+        "user": "kernel.kween",
+        "text": "a whole career built on a naming scandal",
+        "likes": 1203,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "cross-correlation, doing convolution's job since forever",
+            "likes": 201,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "tired_ta",
+        "text": "conv2d in PyTorch = cross-correlation, say it with me",
+        "likes": 612,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "relu_or_lose",
+        "text": "so the kernel gradient is a cross-correlation too?",
+        "likes": 340,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yes: input with output gradient. the input gradient is the true convolution with the flipped kernel",
+            "likes": 87,
+            "time": "6h"
+          }
+        ]
+      },
+      {
+        "user": "top_hat_tensor",
+        "text": "ta-da but make it linear algebra",
+        "likes": 255,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "alexnet_enjoyer",
+        "text": "I flipped my kernels by hand for a week. a week.",
+        "likes": 176,
+        "time": "2d",
+        "replies": []
+      }
     ]
   }
 }

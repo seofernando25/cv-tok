@@ -10,10 +10,10 @@
   "cast": {
     "NARRATOR": {
       "voice": "Achernar",
-      "style": "Soft, almost whispering, detail-obsessed. Slow, hushed, with tiny pauses before the thing you are meant to notice.",
+      "style": "Soft, almost whispering, detail-obsessed. clear, hushed, with tiny pauses before the thing you are meant to notice.",
       "label": "",
       "color": "indigo",
-      "rate": 1.12
+      "rate": 1.15
     }
   },
   "beats": [

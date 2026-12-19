@@ -1,35 +1,136 @@
 {
-  "id": 42, "title": "Delete the position tags", "format": "counterfactual", "module": "transformers",
-  "accent": "rose", "mood": "tense", "captions": "karaoke", "posterBeat": "shuffle",
+  "id": 42,
+  "title": "Delete the position tags",
+  "format": "counterfactual",
+  "module": "transformers",
+  "accent": "rose",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "shuffle",
   "cast": {
-    "NARRATOR": { "voice": "Umbriel", "rate": 1.12, "style": "Curious and mischievous, like someone about to press a forbidden button. Low, conspiratorial, a grin in the voice. Slows down before reveals.", "label": "" }
+    "NARRATOR": {
+      "voice": "Umbriel",
+      "rate": 1.12,
+      "style": "Curious and mischievous, like someone about to press a forbidden button. Low, conspiratorial, a grin in the voice. clears down before reveals.",
+      "label": ""
+    }
   },
   "beats": [
-    { "key": "cold-open", "speaker": "NARRATOR", "narration": "Watch me delete one thing from a transformer.", "hold": 0.3 },
-    { "key": "working", "speaker": "NARRATOR", "narration": "Here's a stop sign, cut into a nine by nine grid of tokens. Every token carries a little tag saying where it lives. Attention reads both. It finds the sign, and it boxes it tightly." },
-    { "key": "delete", "speaker": "NARRATOR", "narration": "Now delete the tags. No crash. No error. The loss curve even keeps going down.", "hold": 0.4 },
-    { "key": "shuffle", "speaker": "NARRATOR", "narration": "So shuffle the tokens. Scramble the whole map. Self-attention doesn't care. The same tokens go in, the same answer comes out. It never knew where anything was." },
-    { "key": "class-good", "speaker": "NARRATOR", "narration": "For classification, that's almost fine. The pictogram inside the sign is a bag of cues. Mix them globally and the class lights up. Accuracy goes up." },
-    { "key": "box-bad", "speaker": "NARRATOR", "narration": "But a box is all about where. Which token sits on the edge? Which is left of which? Attention smears everything together, and the boundary blurs. I O U slips.", "hold": 0.3 },
-    { "key": "restore", "speaker": "NARRATOR", "narration": "Put the tags back. Every token gets its row and its column. Order exists again, and the box snaps sharp." },
-    { "key": "role", "speaker": "NARRATOR", "narration": "Positional encodings were never decoration. They're the only thing telling attention where a token sits." },
-    { "key": "lock", "speaker": "NARRATOR", "narration": "Attention sees what. Position says where.", "hold": 0.6 }
+    {
+      "key": "cold-open",
+      "speaker": "NARRATOR",
+      "narration": "Watch me delete one thing from a transformer.",
+      "hold": 0.3
+    },
+    {
+      "key": "working",
+      "speaker": "NARRATOR",
+      "narration": "Here's a stop sign, cut into a nine by nine grid of tokens. Every token carries a little tag saying where it lives. Attention reads both. It finds the sign, and it boxes it tightly."
+    },
+    {
+      "key": "delete",
+      "speaker": "NARRATOR",
+      "narration": "Now delete the tags. No crash. No error. The loss curve even keeps going down.",
+      "hold": 0.4
+    },
+    {
+      "key": "shuffle",
+      "speaker": "NARRATOR",
+      "narration": "So shuffle the tokens. Scramble the whole map. Self-attention doesn't care. The same tokens go in, the same answer comes out. It never knew where anything was."
+    },
+    {
+      "key": "class-good",
+      "speaker": "NARRATOR",
+      "narration": "For classification, that's almost fine. The pictogram inside the sign is a bag of cues. Mix them globally and the class lights up. Accuracy goes up."
+    },
+    {
+      "key": "box-bad",
+      "speaker": "NARRATOR",
+      "narration": "But a box is all about where. Which token sits on the edge? Which is left of which? Attention smears everything together, and the boundary blurs. I O U slips.",
+      "hold": 0.3
+    },
+    {
+      "key": "restore",
+      "speaker": "NARRATOR",
+      "narration": "Put the tags back. Every token gets its row and its column. Order exists again, and the box snaps sharp."
+    },
+    {
+      "key": "role",
+      "speaker": "NARRATOR",
+      "narration": "Positional encodings were never decoration. They're the only thing telling attention where a token sits."
+    },
+    {
+      "key": "lock",
+      "speaker": "NARRATOR",
+      "narration": "Attention sees what. Position says where.",
+      "hold": 0.6
+    }
   ],
   "social": {
     "handle": "cv.tok",
     "caption": "I deleted the position tags so you don't have to (assignment 3 pain)",
     "hashtags": "#transformers #selfattention #positionalencoding #computervision #studytok",
-    "likes": 24100, "saves": 6900, "shares": 1480,
+    "likes": 24100,
+    "saves": 6900,
+    "shares": 1480,
     "sound": "original sound · cv.tok · Umbriel",
     "comments": [
-      { "user": "tokenfreak", "text": "the shuffle part broke my brain. same answer?? it really doesn't know order", "likes": 1290, "time": "4h",
-        "replies": [ { "user": "cv.tok", "text": "pooled outputs are identical, per-token outputs just get shuffled along with the inputs. that's permutation equivariance", "likes": 311, "time": "3h" } ] },
-      { "user": "iou_enjoyer", "text": "so my box IoU dropped because attention forgot the corners", "likes": 677, "time": "6h", "replies": [] },
-      { "user": "softmax_sam", "text": "wait but the CNN features already had position?", "likes": 402, "time": "9h",
-        "replies": [ { "user": "cv.tok", "text": "conv features keep some, but once you flatten into tokens and attend globally you need to give it back", "likes": 156, "time": "8h" } ] },
-      { "user": "sleepy_ta", "text": "exam tip: no positional encoding = permutation invariant. write that sentence", "likes": 598, "time": "1d", "replies": [] },
-      { "user": "gradient_goblin", "text": "pressing delete on things is my entire research method", "likes": 233, "time": "2d", "replies": [] },
-      { "user": "patch_pete", "text": "81 tokens and none of them know where they live. relatable", "likes": 351, "time": "2d", "replies": [] }
+      {
+        "user": "tokenfreak",
+        "text": "the shuffle part broke my brain. same answer?? it really doesn't know order",
+        "likes": 1290,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "pooled outputs are identical, per-token outputs just get shuffled along with the inputs. that's permutation equivariance",
+            "likes": 311,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "iou_enjoyer",
+        "text": "so my box IoU dropped because attention forgot the corners",
+        "likes": 677,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "softmax_sam",
+        "text": "wait but the CNN features already had position?",
+        "likes": 402,
+        "time": "9h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "conv features keep some, but once you flatten into tokens and attend globally you need to give it back",
+            "likes": 156,
+            "time": "8h"
+          }
+        ]
+      },
+      {
+        "user": "sleepy_ta",
+        "text": "exam tip: no positional encoding = permutation invariant. write that sentence",
+        "likes": 598,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "gradient_goblin",
+        "text": "pressing delete on things is my entire research method",
+        "likes": 233,
+        "time": "2d",
+        "replies": []
+      },
+      {
+        "user": "patch_pete",
+        "text": "81 tokens and none of them know where they live. relatable",
+        "likes": 351,
+        "time": "2d",
+        "replies": []
+      }
     ]
   }
 }

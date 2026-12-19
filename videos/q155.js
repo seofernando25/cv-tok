@@ -52,7 +52,7 @@ function l2opt(s) {
 }
 
 // Budget sweep, precomputed once: solution path + touching contour level per budget.
-const S_TOP = 2.5, S_BOT = 1.6, N_S = 48;
+const S_TOP = 2.2, S_BOT = 1.6, N_S = 48;
 const SWEEP = [];
 for (let i = 0; i <= N_S; i++) {
   const s = lerp(S_TOP, S_BOT, i / N_S);
@@ -76,12 +76,11 @@ function sampleSweep(s) {
 }
 
 // ── screen mapping ───────────────────────────────────────────────────────────
-const SC = 256;                       // px per data unit (uniform, so circles stay circles)
-const CX = 540, CY = 640;             // screen anchor of data point (1.15, 0.35)
-const X = (t1) => CX + (t1 - 1.15) * SC;
-const Y = (t2) => CY - (t2 - 0.35) * SC;
+const SC = 175;                       // px per data unit (uniform, so circles stay circles)
+const X = (t1) => 540 + (t1 - 0.4) * SC;
+const Y = (t2) => 639.5 - t2 * SC;
 const MAP = { x: 64, y: 170, w: 952, h: 950 };
-const FRAME = { x: 130, y: 410, w: 820, h: 460 };
+const FRAME = { x: 130, y: 300, w: 820, h: 680 };
 const ORIGIN = [X(0), Y(0)];
 
 // Contour ellipse (t-m)'A(t-m) = k sampled as a polyline in screen space.
@@ -116,32 +115,31 @@ function state(env) {
     st.rings = easeOut(clamp((ph('map').local - 0.4) / 1.2));
   } else if (k === 'diamond') {
     st.treasure = 1; st.axes = 1; st.rings = 1;
-    st.s1 = 2.3; st.dAlpha = 1;
+    st.s1 = S_TOP; st.dAlpha = 1;
     st.dProg = easeOut(clamp(ph('diamond').local / 1.3));
   } else if (k === 'corner') {
     st.treasure = 1; st.axes = 1; st.rings = 1; st.dAlpha = 1; st.dProg = 1;
     const p = easeInOut(ph('corner').p);
-    st.s1 = lerp(2.3, S_BOT, p);
+    st.s1 = lerp(S_TOP, S_BOT, p);
     const smp = sampleSweep(st.s1);
     st.waves = [{ k: smp.k1, color: RUST, alpha: 1 }];
     st.trail1 = clamp(smp.f / N_S);
     st.head1 = smp.o1;
-    const c = env.cue('corner', 'zero');
-    st.touch1 = c >= 0 ? easeOutBack(clamp(c / 0.45)) : (ph('corner').p > 0.85 ? 1 : 0);
+    // the X pops as the solution dot arrives at the corner
+    st.touch1 = easeOutBack(clamp((p - 0.82) / 0.12));
     st.ro1 = easeOut(clamp((ph('corner').p - 0.5) / 0.3));
   } else if (k === 'circle') {
     st.treasure = 1; st.axes = 1; st.rings = 1;
     st.s1 = S_BOT; st.dAlpha = 0.4; st.dProg = 1; st.trail1 = 1; st.head1 = O1_BOT; st.touch1 = 1; st.ro1 = 1;
     const p = easeInOut(ph('circle').p);
-    st.s2 = lerp(2.3, S_BOT, p);
+    st.s2 = lerp(S_TOP, S_BOT, p);
     st.cAlpha = 1;
     st.cProg = easeOut(clamp(ph('circle').local / 1.1));
     const smp = sampleSweep(st.s2);
     st.waves = [{ k: smp.k2, color: TEAL, alpha: 1 }, { k: K1_BOT, color: RUST, alpha: 0.3 }];
     st.trail2 = clamp(smp.f / N_S);
     st.head2 = smp.o2;
-    const c = env.cue('circle', 'edge');
-    st.touch2 = c >= 0 ? easeOutBack(clamp(c / 0.45)) : (ph('circle').p > 0.8 ? 1 : 0);
+    st.touch2 = easeOutBack(clamp((p - 0.82) / 0.12));
     st.ro2 = easeOut(clamp((ph('circle').p - 0.5) / 0.3));
   } else {
     // why + lock: everything settled at the final budget
@@ -231,22 +229,22 @@ function drawSheet(ctx, t) {
   ctx.roundRect(MAP.x + 20, MAP.y + 20, MAP.w - 40, MAP.h - 40, 10);
   ctx.stroke();
   // title block
-  text(ctx, 'THE COEFFICIENT ISLES', MAP.x + 46, MAP.y + 78, { size: 46, weight: 700, family: SERIF, color: INK, letterSpacing: 2 });
-  text(ctx, 'chart 7 · ridge versus lasso', MAP.x + 46, MAP.y + 128, { size: 36, weight: 400, family: SERIF, color: SEPIA, style: 'italic' });
+  text(ctx, 'THE COEFFICIENT ISLES', MAP.x + 46, MAP.y + 62, { size: 44, weight: 700, family: SERIF, color: INK, letterSpacing: 2 });
+  text(ctx, 'chart 7 - ridge versus lasso', MAP.x + 46, MAP.y + 106, { size: 36, weight: 400, family: SERIF, color: SEPIA, style: 'italic' });
   // compass rose
-  const cx = 902, cy = 268;
-  circle(ctx, cx, cy, 50, { stroke: SEPIA, width: 3, alpha: 0.8 });
-  circle(ctx, cx, cy, 30, { stroke: SEPIA, width: 2, alpha: 0.5 });
+  const cx = 902, cy = 252;
+  circle(ctx, cx, cy, 44, { stroke: SEPIA, width: 3, alpha: 0.8 });
+  circle(ctx, cx, cy, 26, { stroke: SEPIA, width: 2, alpha: 0.5 });
   for (let i = 0; i < 4; i++) {
     const a = (i / 4) * Math.PI * 2 - Math.PI / 2;
     const a2 = a + Math.PI / 4;
     polygon(ctx, [
-      [cx + Math.cos(a) * 46, cy + Math.sin(a) * 46],
-      [cx + Math.cos(a2) * 12, cy + Math.sin(a2) * 12],
-      [cx + Math.cos(a - Math.PI / 4) * 12, cy + Math.sin(a - Math.PI / 4) * 12],
+      [cx + Math.cos(a) * 40, cy + Math.sin(a) * 40],
+      [cx + Math.cos(a2) * 11, cy + Math.sin(a2) * 11],
+      [cx + Math.cos(a - Math.PI / 4) * 11, cy + Math.sin(a - Math.PI / 4) * 11],
     ], { fill: i === 0 ? RUST : SEPIA, alpha: i === 0 ? 0.9 : 0.55 });
   }
-  text(ctx, 'N', cx, cy - 62, { size: 36, weight: 700, family: SERIF, color: INK, align: 'center' });
+  text(ctx, 'N', cx, cy - 54, { size: 36, weight: 700, family: SERIF, color: INK, align: 'center' });
 }
 
 // ── plot (clipped to the neat-line frame) ────────────────────────────────────
@@ -256,33 +254,23 @@ function drawPlot(ctx, t, env, st) {
   ctx.rect(FRAME.x, FRAME.y, FRAME.w, FRAME.h);
   ctx.clip();
   // faint chart grid every half unit
-  ctx.strokeStyle = 'rgba(107,86,54,0.13)';
-  ctx.lineWidth = 1.5;
-  for (let t1 = -0.5; t1 <= 3; t1 += 0.5) line(ctx, X(t1), FRAME.y, X(t1), FRAME.y + FRAME.h, { color: 'rgba(107,86,54,0.13)', width: 1.5 });
-  for (let t2 = -1; t2 <= 1.5; t2 += 0.5) line(ctx, FRAME.x, Y(t2), FRAME.x + FRAME.w, Y(t2), { color: 'rgba(107,86,54,0.13)', width: 1.5 });
+  for (let t1 = -2; t1 <= 2.5; t1 += 0.5) line(ctx, X(t1), FRAME.y, X(t1), FRAME.y + FRAME.h, { color: 'rgba(107,86,54,0.13)', width: 1.5 });
+  for (let t2 = -2; t2 <= 2; t2 += 0.5) line(ctx, FRAME.x, Y(t2), FRAME.x + FRAME.w, Y(t2), { color: 'rgba(107,86,54,0.13)', width: 1.5 });
 
   // static error contours
   if (st.rings > 0) {
     for (const pts of RINGS) polyline(ctx, pts, { color: SEPIA, width: 2.5, alpha: 0.3 * st.rings, closed: true });
   }
 
-  // axes
+  // axes (labels are drawn last so they stay on top of every stroke)
   if (st.axes > 0) {
     const ap = st.axes;
-    arrow(ctx, X(-0.45), Y(0), lerp(X(-0.45), X(2.75), ap), Y(0), { color: INK, width: 4, head: 22, alpha: 0.9 });
-    arrow(ctx, X(0), Y(-0.55), X(0), lerp(Y(-0.55), Y(1.25), ap), { color: INK, width: 4, head: 22, alpha: 0.9 });
+    arrow(ctx, X(-1.95), Y(0), lerp(X(-1.95), X(2.75), ap), Y(0), { color: INK, width: 4, head: 22, alpha: 0.9 });
+    arrow(ctx, X(0), Y(-1.94), X(0), lerp(Y(-1.94), Y(1.94), ap), { color: INK, width: 4, head: 22, alpha: 0.9 });
     if (ap > 0.6) {
       const la = (ap - 0.6) / 0.4;
-      text(ctx, 'theta 1', X(2.75) - 8, Y(0) + 52, { size: 40, weight: 700, family: SERIF, color: INK, align: 'right', alpha: la });
-      text(ctx, 'theta 2', X(0) + 18, Y(1.25) + 14, { size: 40, weight: 700, family: SERIF, color: INK, alpha: la });
-      for (const v of [0, 1, 2]) {
-        line(ctx, X(v), Y(0) - 9, X(v), Y(0) + 9, { color: INK, width: 3, alpha: la });
-        text(ctx, String(v), X(v), Y(0) + 46, { size: 36, weight: 400, family: SERIF, color: SEPIA, align: 'center', alpha: la });
-      }
-      for (const v of [0.5, 1]) {
-        line(ctx, X(0) - 9, Y(v), X(0) + 9, Y(v), { color: INK, width: 3, alpha: la });
-        text(ctx, v.toFixed(1), X(0) - 16, Y(v) + 12, { size: 36, weight: 400, family: SERIF, color: SEPIA, align: 'right', alpha: la });
-      }
+      for (const v of [-1, 0, 1, 2]) line(ctx, X(v), Y(0) - 9, X(v), Y(0) + 9, { color: INK, width: 3, alpha: la });
+      for (const v of [-1, -0.5, 0.5, 1, 1.5]) line(ctx, X(0) - 9, Y(v), X(0) + 9, Y(v), { color: INK, width: 3, alpha: la });
     }
   }
 
@@ -294,13 +282,14 @@ function drawPlot(ctx, t, env, st) {
     polyline(ctx, verts, { color: RUST, width: 5, alpha: st.dAlpha, closed: true, progress: st.dProg });
     if (st.dProg > 0.95) {
       for (const v of verts) circle(ctx, v[0], v[1], 8, { fill: RUST, alpha: st.dAlpha });
-      text(ctx, 'L1 budget', X(s) - 14, Y(0) - 26, { size: 38, weight: 700, family: SERIF, color: RUST, align: 'right', alpha: st.dAlpha });
+      // the corner on the theta1 axis gets a pulsing emphasis ring
+      const pulse = 0.5 + 0.5 * Math.sin(t * 5);
+      circle(ctx, X(s), Y(0), 22 + 8 * pulse, { stroke: RUST, width: 4, alpha: 0.7 * st.dAlpha * (0.4 + 0.6 * pulse) });
     }
   }
   // L2 circle at budget s2
   if (st.cAlpha > 0) {
-    const s = st.s2;
-    const r = s * SC;
+    const r = st.s2 * SC;
     circle(ctx, ORIGIN[0], ORIGIN[1], r, { fill: withAlpha(TEAL, 0.05 * st.cAlpha) });
     ctx.save();
     ctx.globalAlpha *= st.cAlpha;
@@ -310,14 +299,11 @@ function drawPlot(ctx, t, env, st) {
     ctx.arc(ORIGIN[0], ORIGIN[1], r, 0, -Math.PI * 2 * st.cProg, true);
     ctx.stroke();
     ctx.restore();
-    if (st.cProg > 0.95) {
-      text(ctx, 'L2 budget', ORIGIN[0] + r * 0.72, ORIGIN[1] - r * 0.72 - 18, { size: 38, weight: 700, family: SERIF, color: TEAL, align: 'center', alpha: st.cAlpha });
-    }
   }
 
   // growing wavefront contours (level = loss at the current constrained solution)
   for (const wv of st.waves) {
-    polyline(ctx, contourPts(wv.k), { color: wv.color, width: 5, alpha: 0.9 * wv.alpha, closed: true });
+    if (wv.k > 0.0005) polyline(ctx, contourPts(wv.k), { color: wv.color, width: 5, alpha: 0.9 * wv.alpha, closed: true });
   }
 
   // solution trails (regularization paths) + riding head dots
@@ -358,7 +344,7 @@ function drawPlot(ctx, t, env, st) {
       line(ctx, Math.cos(a) * 34, Math.sin(a) * 34, Math.cos(a) * 48, Math.sin(a) * 48, { color: RED, width: 5 });
     }
     ctx.restore();
-    text(ctx, 'theta2 = 0', cx, cy + 92, { size: 40, weight: 700, family: SERIF, color: RED, align: 'center', alpha: clamp(st.touch1) });
+    text(ctx, 'theta2 = 0', cx, cy + 100, { size: 40, weight: 700, family: SERIF, color: RED, align: 'center', alpha: clamp(st.touch1) });
   }
   // edge contact: teal dot floats off the axis, dashed drop line shows the gap
   if (st.touch2 > 0) {
@@ -367,14 +353,13 @@ function drawPlot(ctx, t, env, st) {
     line(ctx, ex, ey, ex, Y(0), { color: TEAL, width: 4, dash: [10, 8], alpha: a });
     circle(ctx, ex, ey, 15 * Math.max(0.01, st.touch2), { fill: TEAL });
     circle(ctx, ex, ey, 15 * Math.max(0.01, st.touch2), { stroke: '#f3e9d2', width: 3, alpha: a });
-    text(ctx, 'theta2 = 0.22', ex + 26, ey - 18, { size: 38, weight: 700, family: SERIF, color: TEAL, alpha: a });
+    text(ctx, 'theta2 = 0.22', ex - 24, ey - 16, { size: 38, weight: 700, family: SERIF, color: TEAL, align: 'right', alpha: a });
   }
 
   // why-beat emphasis: the axis itself holds the zero; the circle edge stays smooth
   if (st.axisHi > 0) {
     const pulse = 0.65 + 0.35 * Math.sin(t * 5);
     line(ctx, ORIGIN[0], Y(0), X(O1_BOT[0]), Y(0), { color: RUST, width: 14, alpha: 0.5 * st.axisHi * pulse });
-    text(ctx, 'theta2 = 0 all along this axis', (ORIGIN[0] + X(O1_BOT[0])) / 2, Y(0) - 34, { size: 38, weight: 700, family: SERIF, color: RUST, align: 'center', alpha: st.axisHi });
   }
   if (st.edgeHi > 0) {
     const pulse = 0.65 + 0.35 * Math.sin(t * 5 + 2);
@@ -405,8 +390,21 @@ function drawPlot(ctx, t, env, st) {
     ctx.moveTo(tx + 26, ty - 26); ctx.lineTo(tx - 26, ty + 26);
     ctx.stroke();
     ctx.restore();
-    if (st.axes > 0.6) {
-      text(ctx, 'best fit (2, 0.5)', tx + 44, ty - 30, { size: 40, weight: 700, family: SERIF, color: INK, alpha: (st.axes - 0.6) / 0.4 });
+  }
+
+  // axis + treasure labels last, so no stroke ever crosses the type
+  if (st.axes > 0.6) {
+    const la = (st.axes - 0.6) / 0.4;
+    text(ctx, 'theta 1', X(2.75) - 8, Y(0) - 12, { size: 40, weight: 700, family: SERIF, color: INK, align: 'right', alpha: la });
+    text(ctx, 'theta 2', X(0) + 20, Y(1.94) + 52, { size: 40, weight: 700, family: SERIF, color: INK, alpha: la });
+    for (const v of [-1, 0, 1, 2]) {
+      text(ctx, String(v), X(v), Y(0) + 46, { size: 36, weight: 400, family: SERIF, color: SEPIA, align: 'center', alpha: la });
+    }
+    for (const v of [-1, -0.5, 0.5, 1, 1.5]) {
+      text(ctx, v.toFixed(1), X(0) - 16, Y(v) + 12, { size: 36, weight: 400, family: SERIF, color: SEPIA, align: 'right', alpha: la });
+    }
+    if (st.treasure > 0) {
+      text(ctx, 'best fit (2, 0.5)', X(M[0]) - 46, Y(M[1]) - 40, { size: 40, weight: 700, family: SERIF, color: INK, align: 'right', alpha: la });
     }
   }
   ctx.restore();
@@ -422,7 +420,11 @@ function drawPlot(ctx, t, env, st) {
 
 // ── readout panel + margin note ──────────────────────────────────────────────
 function drawReadout(ctx, st) {
-  const px = 110, py = 895, pw = 860, phh = 190;
+  const panelA = Math.max(st.ro1, st.ro2);
+  if (panelA <= 0) return;
+  const px = 110, py = 995, pw = 860, phh = 110;
+  ctx.save();
+  ctx.globalAlpha *= panelA;
   ctx.fillStyle = 'rgba(58,44,24,0.08)';
   ctx.beginPath();
   ctx.roundRect(px, py, pw, phh, 14);
@@ -430,43 +432,46 @@ function drawReadout(ctx, st) {
   ctx.strokeStyle = 'rgba(58,44,24,0.35)';
   ctx.lineWidth = 2;
   ctx.stroke();
+  ctx.restore();
   if (st.ro1 > 0) {
     const smp = sampleSweep(st.s1);
-    text(ctx, 'L1 LASSO', px + 24, py + 78, { size: 40, weight: 700, family: SERIF, color: RUST, alpha: st.ro1, letterSpacing: 2 });
-    text(ctx, `theta1 = ${smp.o1[0].toFixed(2)}   theta2 = ${smp.o1[1].toFixed(2)}`, px + pw - 24, py + 78, { size: 40, weight: 500, family: MONO, color: RUST, align: 'right', alpha: st.ro1 });
+    text(ctx, `L1 LASSO   theta1=${smp.o1[0].toFixed(2)}   theta2=${smp.o1[1].toFixed(2)}`, px + 24, py + 44, { size: 36, weight: 700, family: MONO, color: RUST, alpha: st.ro1 });
   }
   if (st.ro2 > 0) {
     const smp = sampleSweep(st.s2);
-    text(ctx, 'L2 RIDGE', px + 24, py + 152, { size: 40, weight: 700, family: SERIF, color: TEAL, alpha: st.ro2, letterSpacing: 2 });
-    text(ctx, `theta1 = ${smp.o2[0].toFixed(2)}   theta2 = ${smp.o2[1].toFixed(2)}`, px + pw - 24, py + 152, { size: 40, weight: 500, family: MONO, color: TEAL, align: 'right', alpha: st.ro2 });
+    text(ctx, `L2 RIDGE   theta1=${smp.o2[0].toFixed(2)}   theta2=${smp.o2[1].toFixed(2)}`, px + 24, py + 92, { size: 36, weight: 700, family: MONO, color: TEAL, alpha: st.ro2 });
   }
 }
 
 function drawNote(ctx, st) {
   if (st.note <= 0) return;
-  text(ctx, 'margin note: the intercept is never penalized', MAP.x + MAP.w - 46, MAP.y + 190, { size: 36, weight: 400, family: SERIF, color: SEPIA, align: 'right', style: 'italic', alpha: 0.85 * st.note });
+  ctx.save();
+  ctx.translate(MAP.x + MAP.w - 22, 640);
+  ctx.rotate(-Math.PI / 2);
+  text(ctx, 'margin note: the intercept is never penalized', 0, 0, { size: 36, weight: 400, family: SERIF, color: SEPIA, align: 'center', style: 'italic', alpha: 0.85 * st.note });
+  ctx.restore();
 }
 
 // ── end stamp ────────────────────────────────────────────────────────────────
 function drawStamp(ctx, st) {
   if (st.stamp <= 0) return;
-  const k = Math.max(0.01, st.stamp);
   ctx.save();
-  ctx.translate(540, 630);
+  ctx.translate(540, 600);
   ctx.rotate(-0.1);
-  ctx.scale(lerp(1.5, 1, clamp(st.stamp)), lerp(1.5, 1, clamp(st.stamp)));
+  const k = lerp(1.5, 1, clamp(st.stamp));
+  ctx.scale(k, k);
   ctx.globalAlpha *= clamp(st.stamp * 1.4);
-  ctx.fillStyle = 'rgba(201,183,141,0.92)';
+  ctx.fillStyle = 'rgba(201,183,141,0.94)';
   ctx.beginPath();
-  ctx.roundRect(-430, -92, 860, 184, 16);
+  ctx.roundRect(-440, -85, 880, 170, 16);
   ctx.fill();
   ctx.strokeStyle = withAlpha(RUST, 0.8);
   ctx.lineWidth = 6;
   ctx.setLineDash([26, 12]);
-  ctx.strokeRect(-430, -92, 860, 184);
+  ctx.strokeRect(-440, -85, 880, 170);
   ctx.setLineDash([]);
-  text(ctx, 'CORNERS MAKE ZEROS', 0, 22, { size: 80, weight: 700, family: SERIF, color: RUST, align: 'center', letterSpacing: 2 });
-  text(ctx, 'L1 selects features, L2 shrinks them', 0, 74, { size: 38, weight: 400, family: SERIF, color: INK, align: 'center', style: 'italic' });
+  text(ctx, 'CORNERS MAKE ZEROS', 0, 14, { size: 66, weight: 700, family: SERIF, color: RUST, align: 'center', letterSpacing: 2 });
+  text(ctx, 'L1 selects features, L2 shrinks them', 0, 62, { size: 36, weight: 400, family: SERIF, color: INK, align: 'center', style: 'italic' });
   ctx.restore();
 }
 

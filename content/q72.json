@@ -10,9 +10,9 @@
   "cast": {
     "NARRATOR": {
       "voice": "Charon",
-      "style": "Calm, deadpan assembly-manual narrator. Even and patient, slightly dry, like reading instructions for a bookshelf.",
+      "style": "Calm, clear and natural assembly-manual narrator. Even and patient, slightly dry, like reading instructions for a bookshelf.",
       "label": "",
-      "rate": 1.0
+      "rate": 1.15
     }
   },
   "beats": [

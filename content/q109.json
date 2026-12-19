@@ -20,23 +20,80 @@
       "style": "Old-school instructor, low and gravelled, explaining the legacy method with weary authority.",
       "label": "INSTRUCTOR",
       "color": "sky",
-      "rate": 0.95
+      "rate": 1.05
     }
   },
   "beats": [
-    { "key": "hook", "speaker": "OPERATOR", "narration": "One sweep. Every target at once. Watch the grid.", "hold": 0.5 },
-    { "key": "old", "speaker": "VETERAN", "narration": "The old way: aim a camera at each suspicious region, one by one. Sequential. Slow." },
-    { "key": "old2", "speaker": "OPERATOR", "narration": "Region by region, the clock bleeds." },
-    { "key": "yolo", "speaker": "VETERAN", "narration": "YOLO sees the whole image in one pass. You only look once.", "hold": 0.3 },
-    { "key": "grid", "speaker": "OPERATOR", "narration": "The image becomes an S by S grid. Each cell predicts B boxes, plus C class scores." },
-    { "key": "voc", "speaker": "VETERAN", "narration": "The Pascal VOC example: seven by seven grid, two boxes per cell, twenty classes." },
-    { "key": "math", "speaker": "OPERATOR", "narration": "Each box carries x, y, w, h and a confidence. Two times five plus twenty. Seven by seven by thirty outputs.", "hold": 0.3 },
-    { "key": "scores", "speaker": "VETERAN", "narration": "Confidence times class probability gives class-specific scores. Threshold, then N M S, and duplicates drop." },
-    { "key": "sweep", "speaker": "OPERATOR", "narration": "One radar sweep, and every blip resolves into a box with a label.", "hold": 0.3 },
-    { "key": "nms", "speaker": "OPERATOR", "narration": "Two boxes on one target? The weaker one gets suppressed." },
-    { "key": "tradeoff", "speaker": "VETERAN", "narration": "Fast, yes. But grid assignment makes small or crowded objects harder." },
-    { "key": "later", "speaker": "VETERAN", "narration": "Later versions swap the backbone and the head. The one-pass idea stays." },
-    { "key": "lock", "speaker": "OPERATOR", "narration": "One pass. Whole image. Boxes and classes together. That is YOLO.", "hold": 0.6 }
+    {
+      "key": "hook",
+      "speaker": "OPERATOR",
+      "narration": "One sweep. Every target at once. Watch the grid.",
+      "hold": 0.5
+    },
+    {
+      "key": "old",
+      "speaker": "VETERAN",
+      "narration": "The old way: aim a camera at each suspicious region, one by one. Sequential. Slow."
+    },
+    {
+      "key": "old2",
+      "speaker": "OPERATOR",
+      "narration": "Region by region, the clock bleeds."
+    },
+    {
+      "key": "yolo",
+      "speaker": "VETERAN",
+      "narration": "YOLO sees the whole image in one pass. You only look once.",
+      "hold": 0.3
+    },
+    {
+      "key": "grid",
+      "speaker": "OPERATOR",
+      "narration": "The image becomes an S by S grid. Each cell predicts B boxes, plus C class scores."
+    },
+    {
+      "key": "voc",
+      "speaker": "VETERAN",
+      "narration": "The Pascal VOC example: seven by seven grid, two boxes per cell, twenty classes."
+    },
+    {
+      "key": "math",
+      "speaker": "OPERATOR",
+      "narration": "Each box carries x, y, w, h and a confidence. Two times five plus twenty. Seven by seven by thirty outputs.",
+      "hold": 0.3
+    },
+    {
+      "key": "scores",
+      "speaker": "VETERAN",
+      "narration": "Confidence times class probability gives class-specific scores. Threshold, then N M S, and duplicates drop."
+    },
+    {
+      "key": "sweep",
+      "speaker": "OPERATOR",
+      "narration": "One radar sweep, and every blip resolves into a box with a label.",
+      "hold": 0.3
+    },
+    {
+      "key": "nms",
+      "speaker": "OPERATOR",
+      "narration": "Two boxes on one target? The weaker one gets suppressed."
+    },
+    {
+      "key": "tradeoff",
+      "speaker": "VETERAN",
+      "narration": "Fast, yes. But grid assignment makes small or crowded objects harder."
+    },
+    {
+      "key": "later",
+      "speaker": "VETERAN",
+      "narration": "Later versions swap the backbone and the head. The one-pass idea stays."
+    },
+    {
+      "key": "lock",
+      "speaker": "OPERATOR",
+      "narration": "One pass. Whole image. Boxes and classes together. That is YOLO.",
+      "hold": 0.6
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -47,19 +104,82 @@
     "shares": 2600,
     "sound": "original sound · cv.tok · Kore, Charon",
     "comments": [
-      { "user": "radar_ruth", "text": "one sweep versus pointing a camera at every region one by one. the clock bleeding sold it", "likes": 1877, "time": "4h",
-        "replies": [ { "user": "cv.tok", "text": "that is the whole pitch of yolo v1", "likes": 512, "time": "3h" } ] },
-      { "user": "grid_greg", "text": "seven by seven, two boxes, twenty classes. seven by seven by thirty. got it", "likes": 1204, "time": "6h",
-        "replies": [ { "user": "cv.tok", "text": "two times five plus twenty is thirty per cell. that is the output depth", "likes": 433, "time": "5h" } ] },
-      { "user": "bigger_grid_ben", "text": "wait why not just use a bigger grid then, small objects solved", "likes": 689, "time": "8h",
+      {
+        "user": "radar_ruth",
+        "text": "one sweep versus pointing a camera at every region one by one. the clock bleeding sold it",
+        "likes": 1877,
+        "time": "4h",
         "replies": [
-          { "user": "cv.tok", "text": "grid assignment is exactly the trade-off. small or crowded objects get harder, which is why later versions change the head", "likes": 401, "time": "7h" },
-          { "user": "bigger_grid_ben", "text": "fair, the crowded cell looked painful", "likes": 128, "time": "6h" }
-        ] },
-      { "user": "nms_nina", "text": "the weaker box getting suppressed felt personal", "likes": 822, "time": "2h",
-        "replies": [ { "user": "cv.tok", "text": "threshold, then nms. duplicates drop", "likes": 240, "time": "1h" } ] },
-      { "user": "voc_vic", "text": "pascal voc worked example, this is literally my exam", "likes": 545, "time": "1d", "replies": [] },
-      { "user": "sweep_sam", "text": "green phosphor and red alerts, the control room aesthetic is unmatched", "likes": 731, "time": "1d", "replies": [] }
+          {
+            "user": "cv.tok",
+            "text": "that is the whole pitch of yolo v1",
+            "likes": 512,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "grid_greg",
+        "text": "seven by seven, two boxes, twenty classes. seven by seven by thirty. got it",
+        "likes": 1204,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "two times five plus twenty is thirty per cell. that is the output depth",
+            "likes": 433,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "bigger_grid_ben",
+        "text": "wait why not just use a bigger grid then, small objects solved",
+        "likes": 689,
+        "time": "8h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "grid assignment is exactly the trade-off. small or crowded objects get harder, which is why later versions change the head",
+            "likes": 401,
+            "time": "7h"
+          },
+          {
+            "user": "bigger_grid_ben",
+            "text": "fair, the crowded cell looked painful",
+            "likes": 128,
+            "time": "6h"
+          }
+        ]
+      },
+      {
+        "user": "nms_nina",
+        "text": "the weaker box getting suppressed felt personal",
+        "likes": 822,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "threshold, then nms. duplicates drop",
+            "likes": 240,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "voc_vic",
+        "text": "pascal voc worked example, this is literally my exam",
+        "likes": 545,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "sweep_sam",
+        "text": "green phosphor and red alerts, the control room aesthetic is unmatched",
+        "likes": 731,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

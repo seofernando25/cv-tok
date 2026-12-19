@@ -8,21 +8,79 @@
   "captions": "karaoke",
   "posterBeat": "aspp",
   "cast": {
-    "PHOTOGRAPHER": { "voice": "Orus", "style": "Epic, unhurried professional photographer. Deep and confident, lands hard on every technical term, tiny pause before each reveal.", "label": "THE PHOTOGRAPHER", "color": "sky", "rate": 0.95 },
-    "TECHNICIAN": { "voice": "Iapetus", "style": "Precise lens technician. Clear, clipped, explains optics like a spec sheet, no fluff.", "label": "LENS TECH", "color": "teal", "rate": 1.05 }
+    "PHOTOGRAPHER": {
+      "voice": "Orus",
+      "style": "Epic, unhurried professional photographer. Deep and confident, lands hard on every technical term, tiny pause before each reveal.",
+      "label": "THE PHOTOGRAPHER",
+      "color": "sky",
+      "rate": 1.15
+    },
+    "TECHNICIAN": {
+      "voice": "Iapetus",
+      "style": "Precise lens technician. Clear, clipped, explains optics like a spec sheet, no fluff.",
+      "label": "LENS TECH",
+      "color": "teal",
+      "rate": 1.15
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "PHOTOGRAPHER", "narration": "Five focal lengths. One exposure. Zero blur.", "hold": 0.5 },
-    { "key": "enter", "speaker": "PHOTOGRAPHER", "narration": "Light enters the barrel. One image, about to be read at five scales at once." },
-    { "key": "atrous", "speaker": "TECHNICIAN", "narration": "First trick: atrous convolution. Space the filter taps apart. Same nine weights, much bigger reach." },
-    { "key": "aspp", "speaker": "PHOTOGRAPHER", "narration": "ASPP fires five branches in parallel: one by one, three by three, dilated at rate six, rate twelve, and one global average pool." },
-    { "key": "concat", "speaker": "TECHNICIAN", "narration": "Each branch sees a different focal length. Fine detail here, whole-scene context there. Then they concatenate into one feature map." },
-    { "key": "coarse", "speaker": "PHOTOGRAPHER", "narration": "The encoder output is rich in meaning but coarse. Boundaries turn to mush. Watch what the decoder does." },
-    { "key": "decoder", "speaker": "TECHNICIAN", "narration": "It upsamples that map and fuses it with low-level features from the early layers. The edges come back." },
-    { "key": "refine", "speaker": "TECHNICIAN", "narration": "Atrous depthwise-separable convolution refines the fusion. The boundary snaps sharp." },
-    { "key": "history", "speaker": "PHOTOGRAPHER", "narration": "Version one bolted on a CRF. Version two added multi-rate ASPP. Version three dropped the CRF entirely." },
-    { "key": "v3plus", "speaker": "PHOTOGRAPHER", "narration": "Version three plus marries them: ASPP encoder, decoder with a low-level skip. Chen and colleagues, twenty eighteen." },
-    { "key": "lock", "speaker": "PHOTOGRAPHER", "narration": "Multi-scale context finds the object. The decoder draws its outline. That is DeepLab v three plus.", "hold": 0.8 }
+    {
+      "key": "hook",
+      "speaker": "PHOTOGRAPHER",
+      "narration": "Five focal lengths. One exposure. Zero blur.",
+      "hold": 0.5
+    },
+    {
+      "key": "enter",
+      "speaker": "PHOTOGRAPHER",
+      "narration": "Light enters the barrel. One image, about to be read at five scales at once."
+    },
+    {
+      "key": "atrous",
+      "speaker": "TECHNICIAN",
+      "narration": "First trick: atrous convolution. Space the filter taps apart. Same nine weights, much bigger reach."
+    },
+    {
+      "key": "aspp",
+      "speaker": "PHOTOGRAPHER",
+      "narration": "ASPP fires five branches in parallel: one by one, three by three, dilated at rate six, rate twelve, and one global average pool."
+    },
+    {
+      "key": "concat",
+      "speaker": "TECHNICIAN",
+      "narration": "Each branch sees a different focal length. Fine detail here, whole-scene context there. Then they concatenate into one feature map."
+    },
+    {
+      "key": "coarse",
+      "speaker": "PHOTOGRAPHER",
+      "narration": "The encoder output is rich in meaning but coarse. Boundaries turn to mush. Watch what the decoder does."
+    },
+    {
+      "key": "decoder",
+      "speaker": "TECHNICIAN",
+      "narration": "It upsamples that map and fuses it with low-level features from the early layers. The edges come back."
+    },
+    {
+      "key": "refine",
+      "speaker": "TECHNICIAN",
+      "narration": "Atrous depthwise-separable convolution refines the fusion. The boundary snaps sharp."
+    },
+    {
+      "key": "history",
+      "speaker": "PHOTOGRAPHER",
+      "narration": "Version one bolted on a CRF. Version two added multi-rate ASPP. Version three dropped the CRF entirely."
+    },
+    {
+      "key": "v3plus",
+      "speaker": "PHOTOGRAPHER",
+      "narration": "Version three plus marries them: ASPP encoder, decoder with a low-level skip. Chen and colleagues, twenty eighteen."
+    },
+    {
+      "key": "lock",
+      "speaker": "PHOTOGRAPHER",
+      "narration": "Multi-scale context finds the object. The decoder draws its outline. That is DeepLab v three plus.",
+      "hold": 0.8
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -33,19 +91,82 @@
     "shares": 2100,
     "sound": "original sound · cv.tok · Orus, Iapetus",
     "comments": [
-      { "user": "aperture_andy", "text": "the iris snapping open on 'five focal lengths' got me", "likes": 1204, "time": "3h",
-        "replies": [ { "user": "cv.tok", "text": "that is the hook doing its job. five branches, one barrel", "likes": 231, "time": "2h" } ] },
-      { "user": "dilation_dana", "text": "wait so dilated conv uses the SAME weights but spaced out??", "likes": 876, "time": "5h",
-        "replies": [ { "user": "cv.tok", "text": "exactly. same nine taps, bigger receptive field, zero extra params", "likes": 190, "time": "4h" } ] },
-      { "user": "crf_carl", "text": "pretty sure deeplab still needs the CRF to work", "likes": 402, "time": "7h",
+      {
+        "user": "aperture_andy",
+        "text": "the iris snapping open on 'five focal lengths' got me",
+        "likes": 1204,
+        "time": "3h",
         "replies": [
-          { "user": "cv.tok", "text": "v1 did. v3 dropped it and v3+ keeps it dropped, the decoder does the boundary work now", "likes": 233, "time": "6h" },
-          { "user": "crf_carl", "text": "ok that actually makes sense", "likes": 88, "time": "5h" }
-        ] },
-      { "user": "bokeh_beth", "text": "coarse map vs sharp boundaries split screen is so satisfying", "likes": 655, "time": "9h", "replies": [] },
-      { "user": "stride_pete", "text": "aspp = five zoom lenses at once. never forgetting this", "likes": 511, "time": "1d",
-        "replies": [ { "user": "cv.tok", "text": "the photographer would be proud", "likes": 97, "time": "1d" } ] },
-      { "user": "exam_cram_2026", "text": "encoder finds WHAT it is, decoder draws WHERE it ends. writing that on my hand", "likes": 733, "time": "1d", "replies": [] }
+          {
+            "user": "cv.tok",
+            "text": "that is the hook doing its job. five branches, one barrel",
+            "likes": 231,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "dilation_dana",
+        "text": "wait so dilated conv uses the SAME weights but spaced out??",
+        "likes": 876,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "exactly. same nine taps, bigger receptive field, zero extra params",
+            "likes": 190,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "crf_carl",
+        "text": "pretty sure deeplab still needs the CRF to work",
+        "likes": 402,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "v1 did. v3 dropped it and v3+ keeps it dropped, the decoder does the boundary work now",
+            "likes": 233,
+            "time": "6h"
+          },
+          {
+            "user": "crf_carl",
+            "text": "ok that actually makes sense",
+            "likes": 88,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "bokeh_beth",
+        "text": "coarse map vs sharp boundaries split screen is so satisfying",
+        "likes": 655,
+        "time": "9h",
+        "replies": []
+      },
+      {
+        "user": "stride_pete",
+        "text": "aspp = five zoom lenses at once. never forgetting this",
+        "likes": 511,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the photographer would be proud",
+            "likes": 97,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "exam_cram_2026",
+        "text": "encoder finds WHAT it is, decoder draws WHERE it ends. writing that on my hand",
+        "likes": 733,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

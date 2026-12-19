@@ -1,0 +1,42 @@
+{
+  "id": 162,
+  "title": "The Slide Misprint",
+  "format": "depthwise-count",
+  "module": "g-exam",
+  "accent": "rose",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "misprint",
+  "cast": {
+    "PROF": { "voice": "Kore", "style": "Precise, dry-witted professor. Delighted to catch the typo. Clipped sentences, lands hard on numbers.", "label": "PROFESSOR", "color": "rose", "rate": 1.0 },
+    "STUDENT": { "voice": "Autonoe", "style": "Bright student. Defensively cites the slide, then quietly gets it.", "label": "STUDENT", "color": "sky", "rate": 1.05 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "PROF", "narration": "Slide twenty-eight has a typo. It costs people marks." },
+    { "key": "misprint", "speaker": "PROF", "narration": "It reads: separable costs N K squared, plus M. Circle the plus M." },
+    { "key": "catch", "speaker": "STUDENT", "narration": "But the slide says plus M." },
+    { "key": "correct", "speaker": "PROF", "narration": "Each pointwise filter spans all N input channels. M filters, so M times N. Not M." },
+    { "key": "derive", "speaker": "PROF", "narration": "Depthwise: N K squared. Pointwise: M N. Total: N K squared plus M N." },
+    { "key": "nums", "speaker": "PROF", "narration": "K three, N and M two hundred fifty-six. Standard: five hundred eighty-nine thousand eight hundred twenty-four." },
+    { "key": "nums2", "speaker": "PROF", "narration": "Separable: two thousand three hundred four, plus sixty-five thousand five hundred thirty-six. Sixty-seven thousand eight hundred forty." },
+    { "key": "ratio", "speaker": "PROF", "narration": "Eight point seven times fewer. Ratio: one over M, plus one over K squared." },
+    { "key": "lock", "speaker": "PROF", "narration": "Know the formula. Spot the misprint. MobileNet and Xception run on it.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "lecture 06 p.28 misprint: separable is N*K^2 + M*N, not N*K^2 + M. each pointwise filter spans N channels.",
+    "hashtags": "#mobilenet #xception #computervision #examprep #studytok #cnn",
+    "likes": 16800,
+    "saves": 8200,
+    "shares": 1100,
+    "sound": "original sound · cv.tok · Kore, Autonoe",
+    "comments": [
+      { "user": "citations_claire", "text": "i cited the misprint in my assignment. the prof wrote see slide 28 and i felt seen", "likes": 456, "time": "2h", "replies": [ { "user": "cv.tok", "text": "the dimensionally consistent count is N*K^2 + M*N. each pointwise filter spans N channels", "likes": 130, "time": "1h" } ] },
+      { "user": "counting_carl", "text": "589824 vs 67840. 8.7x. doing this math in the exam hall now", "likes": 389, "time": "4h", "replies": [] },
+      { "user": "ratio_ravi", "text": "one over M plus one over K squared is such an elegant ratio", "likes": 267, "time": "6h", "replies": [] },
+      { "user": "laserpointer_lou", "text": "the red circle around plus M gave me flashbacks to every lecture ever", "likes": 198, "time": "8h", "replies": [] },
+      { "user": "edge_device_eda", "text": "MobileNet and Xception out here running on the corrected formula", "likes": 145, "time": "1d", "replies": [] },
+      { "user": "typo_hunter", "text": "prof catching a typo mid-lecture is the most tense cinema has ever been", "likes": 112, "time": "1d", "replies": [] }
+    ]
+  }
+}

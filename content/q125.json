@@ -8,24 +8,94 @@
   "captions": "karaoke",
   "posterBeat": "hourglass",
   "cast": {
-    "TECH": { "voice": "Charon", "style": "Lab technician in a stereo vision lab. Informative, low, awed — explains the rig like a nature documentarian.", "label": "TECH", "color": "sky" },
-    "SYS": { "voice": "Schedar", "style": "Flat facility system voice for readouts and warnings. Even, precise, no emotion.", "label": "", "color": "blue" }
+    "TECH": {
+      "voice": "Charon",
+      "style": "Lab technician in a stereo vision lab. Informative, low, awed — explains the rig like a nature documentarian.",
+      "label": "TECH",
+      "color": "sky",
+      "rate": 1.15
+    },
+    "SYS": {
+      "voice": "Schedar",
+      "style": "Flat facility system voice for readouts and warnings. Even, precise, no emotion.",
+      "label": "",
+      "color": "blue",
+      "rate": 1.15
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "TECH", "narration": "Two cameras. One matching grid so big it needs its own machinery.", "hold": 0.3 },
-    { "key": "pair", "speaker": "TECH", "narration": "Rectified left and right images. The same scene, shifted sideways by disparity." },
-    { "key": "shift", "speaker": "TECH", "narration": "Disparity is the shift. Near objects shift more than far ones." },
-    { "key": "encode", "speaker": "TECH", "narration": "A Siamese encoder with shared weights extracts features from both views." },
-    { "key": "spp", "speaker": "TECH", "narration": "Spatial pyramid pooling fuses context at several scales, for ambiguous matches." },
-    { "key": "ambiguous", "speaker": "TECH", "narration": "Where matches look ambiguous, scene-level context breaks the tie." },
-    { "key": "volume", "speaker": "TECH", "narration": "Candidate right features are concatenated across every disparity, building a three dimensional cost volume." },
-    { "key": "memory", "speaker": "SYS", "narration": "The volume spans height, width and disparity. Expressive, and memory intensive." },
-    { "key": "hourglass", "speaker": "TECH", "narration": "Stacked three dimensional hourglass modules squeeze the volume down, then expand it back up." },
-    { "key": "stack", "speaker": "TECH", "narration": "Each hourglass encodes down and decodes up, with skip connections across." },
-    { "key": "supervise", "speaker": "SYS", "narration": "Intermediate stages can be supervised." },
-    { "key": "regress", "speaker": "TECH", "narration": "Soft argmin over the disparity axis regresses the final disparity map, pixel by pixel." },
-    { "key": "caveat", "speaker": "SYS", "narration": "Rectified pairs, bounded disparity range. The price is memory." },
-    { "key": "lock", "speaker": "TECH", "narration": "PSMNet. Match in three D, refine in hourglasses, read out disparity.", "hold": 0.5 }
+    {
+      "key": "hook",
+      "speaker": "TECH",
+      "narration": "Two cameras. One matching grid so big it needs its own machinery.",
+      "hold": 0.3
+    },
+    {
+      "key": "pair",
+      "speaker": "TECH",
+      "narration": "Rectified left and right images. The same scene, shifted sideways by disparity."
+    },
+    {
+      "key": "shift",
+      "speaker": "TECH",
+      "narration": "Disparity is the shift. Near objects shift more than far ones."
+    },
+    {
+      "key": "encode",
+      "speaker": "TECH",
+      "narration": "A Siamese encoder with shared weights extracts features from both views."
+    },
+    {
+      "key": "spp",
+      "speaker": "TECH",
+      "narration": "Spatial pyramid pooling fuses context at several scales, for ambiguous matches."
+    },
+    {
+      "key": "ambiguous",
+      "speaker": "TECH",
+      "narration": "Where matches look ambiguous, scene-level context breaks the tie."
+    },
+    {
+      "key": "volume",
+      "speaker": "TECH",
+      "narration": "Candidate right features are concatenated across every disparity, building a three dimensional cost volume."
+    },
+    {
+      "key": "memory",
+      "speaker": "SYS",
+      "narration": "The volume spans height, width and disparity. Expressive, and memory intensive."
+    },
+    {
+      "key": "hourglass",
+      "speaker": "TECH",
+      "narration": "Stacked three dimensional hourglass modules squeeze the volume down, then expand it back up."
+    },
+    {
+      "key": "stack",
+      "speaker": "TECH",
+      "narration": "Each hourglass encodes down and decodes up, with skip connections across."
+    },
+    {
+      "key": "supervise",
+      "speaker": "SYS",
+      "narration": "Intermediate stages can be supervised."
+    },
+    {
+      "key": "regress",
+      "speaker": "TECH",
+      "narration": "Soft argmin over the disparity axis regresses the final disparity map, pixel by pixel."
+    },
+    {
+      "key": "caveat",
+      "speaker": "SYS",
+      "narration": "Rectified pairs, bounded disparity range. The price is memory."
+    },
+    {
+      "key": "lock",
+      "speaker": "TECH",
+      "narration": "PSMNet. Match in three D, refine in hourglasses, read out disparity.",
+      "hold": 0.5
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -36,12 +106,76 @@
     "shares": 2400,
     "sound": "original sound · cv.tok · Charon, Schedar",
     "comments": [
-      { "user": "disparity_dan", "text": "cost volume = height times width times disparity. my GPU felt that in its soul", "likes": 1240, "time": "3h", "replies": [ { "user": "cv.tok", "text": "that's why the hourglasses exist", "likes": 260, "time": "2h" } ] },
-      { "user": "hourglass_hana", "text": "the hourglass squeezing the volume down and back up is so satisfying to watch", "likes": 870, "time": "5h", "replies": [] },
-      { "user": "rectified_ray", "text": "wait it needs rectified pairs? so no random phone photos", "likes": 520, "time": "7h", "replies": [ { "user": "cv.tok", "text": "right. rectified stereo pairs and a bounded disparity range", "likes": 180, "time": "6h" } ] },
-      { "user": "softargmin_sam", "text": "soft argmin instead of argmax so it stays differentiable. clever", "likes": 410, "time": "9h", "replies": [ { "user": "cv.tok", "text": "weighted average over disparities, that's the regression", "likes": 150, "time": "8h" } ] },
-      { "user": "wrong_will", "text": "PSMNet is just a bigger CNN on two images", "likes": 330, "time": "1d", "replies": [ { "user": "cv.tok", "text": "the 3D cost volume plus hourglass regularization is the whole point", "likes": 210, "time": "1d" } ] },
-      { "user": "exam_cram_2026", "text": "Chang and Chen 2018. cited.", "likes": 240, "time": "1d", "replies": [] }
+      {
+        "user": "disparity_dan",
+        "text": "cost volume = height times width times disparity. my GPU felt that in its soul",
+        "likes": 1240,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "that's why the hourglasses exist",
+            "likes": 260,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "hourglass_hana",
+        "text": "the hourglass squeezing the volume down and back up is so satisfying to watch",
+        "likes": 870,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "rectified_ray",
+        "text": "wait it needs rectified pairs? so no random phone photos",
+        "likes": 520,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "right. rectified stereo pairs and a bounded disparity range",
+            "likes": 180,
+            "time": "6h"
+          }
+        ]
+      },
+      {
+        "user": "softargmin_sam",
+        "text": "soft argmin instead of argmax so it stays differentiable. clever",
+        "likes": 410,
+        "time": "9h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "weighted average over disparities, that's the regression",
+            "likes": 150,
+            "time": "8h"
+          }
+        ]
+      },
+      {
+        "user": "wrong_will",
+        "text": "PSMNet is just a bigger CNN on two images",
+        "likes": 330,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the 3D cost volume plus hourglass regularization is the whole point",
+            "likes": 210,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "exam_cram_2026",
+        "text": "Chang and Chen 2018. cited.",
+        "likes": 240,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

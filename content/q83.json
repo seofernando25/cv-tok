@@ -8,19 +8,65 @@
   "captions": "karaoke",
   "posterBeat": "count",
   "cast": {
-    "HOST": { "voice": "Puck", "style": "Upbeat, quick game-show host walking the audience through a puzzle machine. Energetic, clear, leaning on the numbers.", "label": "" },
-    "SHREDDER": { "voice": "Algenib", "style": "Gravelly, dry, deadpan industrial machine voice. Slow and heavy, as if announcing a verdict.", "label": "THE SHREDDER" }
+    "HOST": {
+      "voice": "Puck",
+      "style": "Upbeat, quick game-show host walking the audience through a puzzle machine. Energetic, clear, leaning on the numbers.",
+      "label": ""
+    },
+    "SHREDDER": {
+      "voice": "Algenib",
+      "style": "warm and clear, dry, clear and natural industrial machine voice. clear and heavy, as if announcing a verdict.",
+      "label": "THE SHREDDER"
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "SHREDDER", "narration": "Feed me a photo. I'll give you one hundred ninety six pieces.", "hold": 0.3 },
-    { "key": "shred", "speaker": "HOST", "narration": "A two twenty four by two twenty four photo goes in. Sixteen by sixteen squares come out. Fourteen across, fourteen down." },
-    { "key": "flatten", "speaker": "HOST", "narration": "Each square is sixteen by sixteen by three. Flatten it into seven hundred sixty eight numbers, and one linear layer turns that into a token. It's exactly a sixteen by sixteen convolution with stride sixteen." },
-    { "key": "tags", "speaker": "HOST", "narration": "But a shredder forgets where each piece came from. So every token gets a learned position tag. And one special guest joins the party: the CLS token." },
-    { "key": "count", "speaker": "HOST", "narration": "One ninety six plus one makes one ninety seven tokens. Each one can look at all the others. That's a one ninety seven by one ninety seven grid: about thirty eight thousand eight hundred entries, per head." },
-    { "key": "block", "speaker": "HOST", "narration": "Then twelve encoder blocks. Layer norm, multi head attention, add. Layer norm, a small MLP, add. At the end, the CLS token alone goes to a linear layer for the class scores." },
-    { "key": "halve", "speaker": "HOST", "narration": "Now cut finer. Eight by eight pieces. Twice as many per side, so seven hundred eighty four patches, four times as many. And sixteen times the attention entries." },
-    { "key": "check", "speaker": "HOST", "narration": "Quick check. A three eighty four photo with sixteen pixel pieces is twenty four by twenty four. Five seventy six, plus CLS. Five seventy seven." },
-    { "key": "lock", "speaker": "SHREDDER", "narration": "Halve the piece. Quadruple the tokens. Sixteen times the pairs.", "hold": 0.3 }
+    {
+      "key": "hook",
+      "speaker": "SHREDDER",
+      "narration": "Feed me a photo. I'll give you one hundred ninety six pieces.",
+      "hold": 0.3
+    },
+    {
+      "key": "shred",
+      "speaker": "HOST",
+      "narration": "A two twenty four by two twenty four photo goes in. Sixteen by sixteen squares come out. Fourteen across, fourteen down."
+    },
+    {
+      "key": "flatten",
+      "speaker": "HOST",
+      "narration": "Each square is sixteen by sixteen by three. Flatten it into seven hundred sixty eight numbers, and one linear layer turns that into a token. It's exactly a sixteen by sixteen convolution with stride sixteen."
+    },
+    {
+      "key": "tags",
+      "speaker": "HOST",
+      "narration": "But a shredder forgets where each piece came from. So every token gets a learned position tag. And one special guest joins the party: the CLS token."
+    },
+    {
+      "key": "count",
+      "speaker": "HOST",
+      "narration": "One ninety six plus one makes one ninety seven tokens. Each one can look at all the others. That's a one ninety seven by one ninety seven grid: about thirty eight thousand eight hundred entries, per head."
+    },
+    {
+      "key": "block",
+      "speaker": "HOST",
+      "narration": "Then twelve encoder blocks. Layer norm, multi head attention, add. Layer norm, a small MLP, add. At the end, the CLS token alone goes to a linear layer for the class scores."
+    },
+    {
+      "key": "halve",
+      "speaker": "HOST",
+      "narration": "Now cut finer. Eight by eight pieces. Twice as many per side, so seven hundred eighty four patches, four times as many. And sixteen times the attention entries."
+    },
+    {
+      "key": "check",
+      "speaker": "HOST",
+      "narration": "Quick check. A three eighty four photo with sixteen pixel pieces is twenty four by twenty four. Five seventy six, plus CLS. Five seventy seven."
+    },
+    {
+      "key": "lock",
+      "speaker": "SHREDDER",
+      "narration": "Halve the piece. Quadruple the tokens. Sixteen times the pairs.",
+      "hold": 0.3
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -31,15 +77,69 @@
     "shares": 2010,
     "sound": "original sound · cv.tok · Algenib, Puck",
     "comments": [
-      { "user": "patchwork_pam", "text": "CLS token as the guest of honour 😭 I will never forget it", "likes": 1890, "time": "2h",
-        "replies": [ { "user": "cv.tok", "text": "and it only goes through the same blocks as everyone else, its final vector is what the classifier reads", "likes": 340, "time": "1h" } ] },
-      { "user": "n_equals_HW_over_P2", "text": "N = HW / P squared. halve P, N times 4, attention times 16", "likes": 1204, "time": "4h", "replies": [] },
-      { "user": "conv_kid", "text": "wait the patch embedding is literally a conv with stride 16??", "likes": 877, "time": "5h",
-        "replies": [ { "user": "cv.tok", "text": "yes: a 16 by 16 kernel with stride 16, 768 output channels. 590,592 parameters with bias", "likes": 402, "time": "5h" } ] },
-      { "user": "tired_ta", "text": "384 by 384 at patch 16 gives 576 + 1 = 577. it WILL be on the exam", "likes": 566, "time": "9h", "replies": [] },
-      { "user": "inductive_bias_ian", "text": "so why does it need so much more data than a CNN?", "likes": 301, "time": "1d",
-        "replies": [ { "user": "cv.tok", "text": "almost no built-in image prior. convs bake in locality, a ViT has to learn it", "likes": 188, "time": "1d" } ] },
-      { "user": "shred_fan", "text": "the gravelly shredder voice owes me therapy", "likes": 142, "time": "2d", "replies": [] }
+      {
+        "user": "patchwork_pam",
+        "text": "CLS token as the guest of honour 😭 I will never forget it",
+        "likes": 1890,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "and it only goes through the same blocks as everyone else, its final vector is what the classifier reads",
+            "likes": 340,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "n_equals_HW_over_P2",
+        "text": "N = HW / P squared. halve P, N times 4, attention times 16",
+        "likes": 1204,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "conv_kid",
+        "text": "wait the patch embedding is literally a conv with stride 16??",
+        "likes": 877,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yes: a 16 by 16 kernel with stride 16, 768 output channels. 590,592 parameters with bias",
+            "likes": 402,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "tired_ta",
+        "text": "384 by 384 at patch 16 gives 576 + 1 = 577. it WILL be on the exam",
+        "likes": 566,
+        "time": "9h",
+        "replies": []
+      },
+      {
+        "user": "inductive_bias_ian",
+        "text": "so why does it need so much more data than a CNN?",
+        "likes": 301,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "almost no built-in image prior. convs bake in locality, a ViT has to learn it",
+            "likes": 188,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "shred_fan",
+        "text": "the gravelly shredder voice owes me therapy",
+        "likes": 142,
+        "time": "2d",
+        "replies": []
+      }
     ]
   }
 }

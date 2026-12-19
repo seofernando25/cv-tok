@@ -1,0 +1,142 @@
+{
+  "id": 153,
+  "title": "Three Tracks, One Bowl",
+  "format": "newton-contours",
+  "module": "g-exam",
+  "accent": "sky",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "newton",
+  "cast": {
+    "INSTRUCTOR": {
+      "voice": "Orus",
+      "style": "Ski instructor. Firm, deep, unhurried. Calls the mountain like he owns it. Short declarative sentences.",
+      "label": "INSTRUCTOR",
+      "rate": 1.05
+    },
+    "STUDENT": {
+      "voice": "Leda",
+      "style": "Youthful student skier. Curious, quick, slightly out of breath. Asks the question everyone is thinking.",
+      "label": "STUDENT"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "STUDENT",
+      "narration": "Three tracks, same start. Which skier is which?",
+      "hold": 0.3
+    },
+    {
+      "key": "setup",
+      "speaker": "INSTRUCTOR",
+      "narration": "A quadratic bowl, drawn as a topo map. Contours ring the minimum at the center."
+    },
+    {
+      "key": "gd",
+      "speaker": "INSTRUCTOR",
+      "narration": "This one steps perpendicular to every contour. Slow, steady, no overshoot. Gradient descent."
+    },
+    {
+      "key": "momentum",
+      "speaker": "INSTRUCTOR",
+      "narration": "This one zigzags across the valley, overshooting, building speed. Momentum. Nesterov looks ahead to damp the swing."
+    },
+    {
+      "key": "newton",
+      "speaker": "INSTRUCTOR",
+      "narration": "This one jumps straight to the minimum in a single step. Newton's method. Exact for a quadratic.",
+      "hold": 0.2
+    },
+    {
+      "key": "numbers",
+      "speaker": "INSTRUCTOR",
+      "narration": "With step zero point five, one error halves each step; the other shrinks by fourteen seventeenths."
+    },
+    {
+      "key": "bound",
+      "speaker": "INSTRUCTOR",
+      "narration": "Keep the step under two over the largest eigenvalue, or the path diverges."
+    },
+    {
+      "key": "end",
+      "speaker": "INSTRUCTOR",
+      "narration": "Read the tracks. Slow crawl is gradient. Zigzag is momentum. One jump is Newton.",
+      "hold": 0.4
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "exam 2019 gave three optimization paths on a contour plot. here is how to read them like a ski instructor",
+    "hashtags": "#optimization #gradientdescent #momentum #newton #computervision #studytok",
+    "likes": 19700,
+    "saves": 6800,
+    "shares": 940,
+    "sound": "original sound · cv.tok · Orus + Leda",
+    "comments": [
+      {
+        "user": "contour_carl",
+        "text": "Newton jumping to the minimum in ONE step on a quadratic still feels illegal",
+        "likes": 587,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "exact for quadratics. one step, from anywhere. the exam loves this",
+            "likes": 156,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "momentum_maya",
+        "text": "the zigzag one is momentum and i will die on this hill",
+        "likes": 342,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "gd_greg",
+        "text": "wait so gradient descent is the boring straight one??",
+        "likes": 268,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "slow and steady, perpendicular to every contour. no overshoot. that is how you spot it",
+            "likes": 102,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "eta_enjoyer",
+        "text": "0 < eta < 2/lambda_max tattooed on my arm at this point",
+        "likes": 211,
+        "time": "8h",
+        "replies": []
+      },
+      {
+        "user": "nesterov_nina",
+        "text": "nesterov looking ahead to damp the overshoot is such a good detail, professor actually covered this",
+        "likes": 149,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "look-ahead gradient. same downhill, less swing",
+            "likes": 57,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "ski_slope_sam",
+        "text": "learning optimizers through ski tracks is genuinely the best framing i have seen",
+        "likes": 88,
+        "time": "2d",
+        "replies": []
+      }
+    ]
+  }
+}

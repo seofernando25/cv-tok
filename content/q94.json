@@ -8,19 +8,67 @@
   "captions": "karaoke",
   "posterBeat": "plug",
   "cast": {
-    "HOST": { "voice": "Puck", "style": "Slick, upbeat TV lottery host. Showman energy, drops into a stage whisper on the big numbers.", "label": "THE HOST", "color": "amber" },
-    "ODDS": { "voice": "Kore", "style": "Dry, firm statistician doing the odds commentary. Calm, exact, a little deadpan.", "label": "THE ODDS", "color": "emerald" }
+    "HOST": {
+      "voice": "Puck",
+      "style": "Slick, upbeat TV lottery host. Showman energy, drops into a stage whisper on the big numbers.",
+      "label": "THE HOST",
+      "color": "amber"
+    },
+    "ODDS": {
+      "voice": "Kore",
+      "style": "Dry, firm statistician doing the odds commentary. Calm, exact, a little clear and natural.",
+      "label": "THE ODDS",
+      "color": "emerald"
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "HOST", "narration": "Five balls. All green. That's the jackpot, and it's rare.", "cap": "off" },
-    { "key": "setup", "speaker": "HOST", "narration": "Green balls are inliers, good matches. Red are outliers, garbage. RANSAC draws five at random, fits an essential matrix, and hopes they're all green. COLMAP does this for every image pair." },
-    { "key": "odds", "speaker": "ODDS", "narration": "Half the drum is green. Each ball is green with probability w, so five in a row is w to the fifth. One in thirty-two. About three percent." },
-    { "key": "fail", "speaker": "ODDS", "narration": "So a draw fails ninety-seven percent of the time. N draws all fail with one minus w to the s, to the power N." },
-    { "key": "derive", "speaker": "ODDS", "narration": "Want ninety-nine percent confidence of at least one jackpot? Set that failure chance equal to one minus p, take logs, solve for N." },
-    { "key": "plug", "speaker": "HOST", "narration": "Log of point oh one is minus four point six. Log of point nine six nine is minus point oh three two. That's one forty-five point one. Round up: one hundred forty-six draws.", "hold": 0.3 },
-    { "key": "better", "speaker": "HOST", "narration": "Now clean the drum. Seventy percent green. Seventy percent to the fifth is point one seven, and you need only twenty-six draws." },
-    { "key": "tickets", "speaker": "ODDS", "narration": "And size matters. A linear fundamental matrix needs eight balls, not five. At half green, that's over eleven hundred draws." },
-    { "key": "lock", "speaker": "HOST", "narration": "Dirty matches cost you draws. Big tickets cost you even more. Keep the sample small." }
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Five balls. All green. That's the jackpot, and it's rare.",
+      "cap": "off"
+    },
+    {
+      "key": "setup",
+      "speaker": "HOST",
+      "narration": "Green balls are inliers, good matches. Red are outliers, garbage. RANSAC draws five at random, fits an essential matrix, and hopes they're all green. COLMAP does this for every image pair."
+    },
+    {
+      "key": "odds",
+      "speaker": "ODDS",
+      "narration": "Half the drum is green. Each ball is green with probability w, so five in a row is w to the fifth. One in thirty-two. About three percent."
+    },
+    {
+      "key": "fail",
+      "speaker": "ODDS",
+      "narration": "So a draw fails ninety-seven percent of the time. N draws all fail with one minus w to the s, to the power N."
+    },
+    {
+      "key": "derive",
+      "speaker": "ODDS",
+      "narration": "Want ninety-nine percent confidence of at least one jackpot? Set that failure chance equal to one minus p, take logs, solve for N."
+    },
+    {
+      "key": "plug",
+      "speaker": "HOST",
+      "narration": "Log of point oh one is minus four point six. Log of point nine six nine is minus point oh three two. That's one forty-five point one. Round up: one hundred forty-six draws.",
+      "hold": 0.3
+    },
+    {
+      "key": "better",
+      "speaker": "HOST",
+      "narration": "Now clean the drum. Seventy percent green. Seventy percent to the fifth is point one seven, and you need only twenty-six draws."
+    },
+    {
+      "key": "tickets",
+      "speaker": "ODDS",
+      "narration": "And size matters. A linear fundamental matrix needs eight balls, not five. At half green, that's over eleven hundred draws."
+    },
+    {
+      "key": "lock",
+      "speaker": "HOST",
+      "narration": "Dirty matches cost you draws. Big tickets cost you even more. Keep the sample small."
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -31,11 +79,62 @@
     "shares": 1650,
     "sound": "original sound · cv.tok · Puck, Kore",
     "comments": [
-      { "user": "inlier_ian", "text": "w to the s is the only part I always forget. the 5 balls in a row made it stick", "likes": 977, "time": "2h", "replies": [ { "user": "cv.tok", "text": "and N grows fast as s grows. that's why minimal samples matter", "likes": 188, "time": "1h" } ] },
-      { "user": "outlier_olga", "text": "why round UP to 146?", "likes": 402, "time": "5h", "replies": [ { "user": "cv.tok", "text": "N has to be a whole number of draws, and 145.1 would fall just short of 99%", "likes": 156, "time": "4h" } ] },
-      { "user": "log_lover", "text": "ln(0.01) / ln(0.96875) my beloved", "likes": 301, "time": "9h", "replies": [] },
-      { "user": "sfm_steve", "text": "COLMAP geometric verification arc 🔥", "likes": 244, "time": "1d", "replies": [] },
-      { "user": "confidently_wrong", "text": "so at 99% you're guaranteed a good sample?", "likes": 33, "time": "1d", "replies": [ { "user": "kernel.kween", "text": "99% probability, not a guarantee. 1% of the time you still lose", "likes": 119, "time": "1d" } ] }
+      {
+        "user": "inlier_ian",
+        "text": "w to the s is the only part I always forget. the 5 balls in a row made it stick",
+        "likes": 977,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "and N grows fast as s grows. that's why minimal samples matter",
+            "likes": 188,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "outlier_olga",
+        "text": "why round UP to 146?",
+        "likes": 402,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "N has to be a whole number of draws, and 145.1 would fall just short of 99%",
+            "likes": 156,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "log_lover",
+        "text": "ln(0.01) / ln(0.96875) my beloved",
+        "likes": 301,
+        "time": "9h",
+        "replies": []
+      },
+      {
+        "user": "sfm_steve",
+        "text": "COLMAP geometric verification arc 🔥",
+        "likes": 244,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "confidently_wrong",
+        "text": "so at 99% you're guaranteed a good sample?",
+        "likes": 33,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "kernel.kween",
+            "text": "99% probability, not a guarantee. 1% of the time you still lose",
+            "likes": 119,
+            "time": "1d"
+          }
+        ]
+      }
     ]
   }
 }

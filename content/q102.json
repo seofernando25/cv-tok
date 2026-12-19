@@ -8,23 +8,90 @@
   "captions": "karaoke",
   "posterBeat": "win",
   "cast": {
-    "OWNER": { "voice": "Fenrir", "style": "Excitable 1950s roadside-stand owner selling the story like a championship run. Fast, warm, lands hard on every number.", "label": "", "color": "amber", "rate": 1.05 },
-    "JUDGE": { "voice": "Gacrux", "style": "Mature city bake-off announcer. Slow, full of gravitas, one dramatic pause before naming the winner.", "label": "THE JUDGE", "color": "teal", "rate": 0.92 }
+    "OWNER": {
+      "voice": "Fenrir",
+      "style": "Excitable 1950s roadside-stand owner selling the story like a championship run. Fast, warm, lands hard on every number.",
+      "label": "",
+      "color": "amber",
+      "rate": 1.05
+    },
+    "JUDGE": {
+      "voice": "Gacrux",
+      "style": "Mature city bake-off announcer. clear, full of gravitas, one dramatic pause before naming the winner.",
+      "label": "THE JUDGE",
+      "color": "teal",
+      "rate": 1.05
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "OWNER", "narration": "This roadside stand won the whole city bake-off.", "hold": 0.5 },
-    { "key": "tiny-start", "speaker": "OWNER", "narration": "It started tiny. One image card at a time, rung up by hand at a single register." },
-    { "key": "deep-menu", "speaker": "OWNER", "narration": "Then the menu went deep. Five conv stages with max pooling, then flatten, three dense layers, softmax over one thousand classes." },
-    { "key": "first-bite", "speaker": "OWNER", "narration": "The first conv takes an eleven by eleven bite at stride four, shrinking the image fast. Later convs go three by three." },
-    { "key": "relu-pool", "speaker": "OWNER", "narration": "ReLU follows every learned layer, and max pooling shrinks the spatial size." },
-    { "key": "lrn", "speaker": "OWNER", "narration": "Local response normalization makes neighboring channels inhibit each other. Bio-inspired regularization." },
-    { "key": "dropout", "speaker": "OWNER", "narration": "Dropout in the classifier, so no single neuron memorizes the whole menu." },
-    { "key": "two-gpus", "speaker": "OWNER", "narration": "Training split across two G P U s. Both registers ring in parallel now." },
-    { "key": "augment", "speaker": "OWNER", "narration": "Random crops and flips for augmentation. The queue of images never ends." },
-    { "key": "win", "speaker": "JUDGE", "narration": "And the winner of ImageNet twenty twelve... is AlexNet.", "hold": 0.5 },
-    { "key": "beat-hand", "speaker": "OWNER", "narration": "Beating every hand-designed feature on the board." },
-    { "key": "legacy", "speaker": "OWNER", "narration": "AlexNet became the feature extractor in the original R C N N, and Z F Net was a modified AlexNet built to visualize features." },
-    { "key": "lock", "speaker": "OWNER", "narration": "Go deep. Ring both registers. Snowball all the way to the trophy.", "hold": 0.8 }
+    {
+      "key": "hook",
+      "speaker": "OWNER",
+      "narration": "This roadside stand won the whole city bake-off.",
+      "hold": 0.5
+    },
+    {
+      "key": "tiny-start",
+      "speaker": "OWNER",
+      "narration": "It started tiny. One image card at a time, rung up by hand at a single register."
+    },
+    {
+      "key": "deep-menu",
+      "speaker": "OWNER",
+      "narration": "Then the menu went deep. Five conv stages with max pooling, then flatten, three dense layers, softmax over one thousand classes."
+    },
+    {
+      "key": "first-bite",
+      "speaker": "OWNER",
+      "narration": "The first conv takes an eleven by eleven bite at stride four, shrinking the image fast. Later convs go three by three."
+    },
+    {
+      "key": "relu-pool",
+      "speaker": "OWNER",
+      "narration": "ReLU follows every learned layer, and max pooling shrinks the spatial size."
+    },
+    {
+      "key": "lrn",
+      "speaker": "OWNER",
+      "narration": "Local response normalization makes neighboring channels inhibit each other. Bio-inspired regularization."
+    },
+    {
+      "key": "dropout",
+      "speaker": "OWNER",
+      "narration": "Dropout in the classifier, so no single neuron memorizes the whole menu."
+    },
+    {
+      "key": "two-gpus",
+      "speaker": "OWNER",
+      "narration": "Training split across two G P U s. Both registers ring in parallel now."
+    },
+    {
+      "key": "augment",
+      "speaker": "OWNER",
+      "narration": "Random crops and flips for augmentation. The queue of images never ends."
+    },
+    {
+      "key": "win",
+      "speaker": "JUDGE",
+      "narration": "And the winner of ImageNet twenty twelve... is AlexNet.",
+      "hold": 0.5
+    },
+    {
+      "key": "beat-hand",
+      "speaker": "OWNER",
+      "narration": "Beating every hand-designed feature on the board."
+    },
+    {
+      "key": "legacy",
+      "speaker": "OWNER",
+      "narration": "AlexNet became the feature extractor in the original R C N N, and Z F Net was a modified AlexNet built to visualize features."
+    },
+    {
+      "key": "lock",
+      "speaker": "OWNER",
+      "narration": "Go deep. Ring both registers. Snowball all the way to the trophy.",
+      "hold": 0.8
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -35,12 +102,82 @@
     "shares": 1900,
     "sound": "original sound · cv.tok · Fenrir, Gacrux",
     "comments": [
-      { "user": "gpu_greg", "text": "two cash registers = two GPUs is the best analogy I have heard all semester", "likes": 812, "time": "5h", "replies": [ { "user": "cv.tok", "text": "and they still ring in parallel in the homework", "likes": 190, "time": "4h" } ] },
-      { "user": "handcrafted_hank", "text": "wait so hand-designed features just... lost??", "likes": 640, "time": "7h", "replies": [ { "user": "cv.tok", "text": "in 2012, yes. learned features won by a landslide", "likes": 233, "time": "6h" } ] },
-      { "user": "lrn_larry", "text": "local response normalization sounds made up but it is literally in the paper", "likes": 301, "time": "9h", "replies": [] },
-      { "user": "dropout_deb", "text": "the bulbs switching off one by one broke me", "likes": 458, "time": "2h", "replies": [ { "user": "cv.tok", "text": "training only. at test time every bulb is on", "likes": 121, "time": "1h" } ] },
-      { "user": "deep_net_dan", "text": "alexnet won because it had the most layers ever built, right?", "likes": 275, "time": "1d", "replies": [ { "user": "cv.tok", "text": "not the most ever. eight learned layers, but deep enough in 2012 to beat every hand-designed pipeline", "likes": 402, "time": "23h" }, { "user": "deep_net_dan", "text": "ok that actually makes sense now", "likes": 88, "time": "22h" } ] },
-      { "user": "snowball_sam", "text": "the snowball growing every beat is weirdly motivating", "likes": 190, "time": "3h", "replies": [] }
+      {
+        "user": "gpu_greg",
+        "text": "two cash registers = two GPUs is the best analogy I have heard all semester",
+        "likes": 812,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "and they still ring in parallel in the homework",
+            "likes": 190,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "handcrafted_hank",
+        "text": "wait so hand-designed features just... lost??",
+        "likes": 640,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "in 2012, yes. learned features won by a landslide",
+            "likes": 233,
+            "time": "6h"
+          }
+        ]
+      },
+      {
+        "user": "lrn_larry",
+        "text": "local response normalization sounds made up but it is literally in the paper",
+        "likes": 301,
+        "time": "9h",
+        "replies": []
+      },
+      {
+        "user": "dropout_deb",
+        "text": "the bulbs switching off one by one broke me",
+        "likes": 458,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "training only. at test time every bulb is on",
+            "likes": 121,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "deep_net_dan",
+        "text": "alexnet won because it had the most layers ever built, right?",
+        "likes": 275,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "not the most ever. eight learned layers, but deep enough in 2012 to beat every hand-designed pipeline",
+            "likes": 402,
+            "time": "23h"
+          },
+          {
+            "user": "deep_net_dan",
+            "text": "ok that actually makes sense now",
+            "likes": 88,
+            "time": "22h"
+          }
+        ]
+      },
+      {
+        "user": "snowball_sam",
+        "text": "the snowball growing every beat is weirdly motivating",
+        "likes": 190,
+        "time": "3h",
+        "replies": []
+      }
     ]
   }
 }

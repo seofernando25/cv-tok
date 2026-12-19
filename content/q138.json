@@ -8,18 +8,62 @@
   "captions": "karaoke",
   "posterBeat": "savings",
   "cast": {
-    "PLANNER": { "voice": "Sadaltager", "style": "Measured, knowledgeable city planner presenting two plans on a model table. Dry, precise, quietly proud of the savings.", "label": "PLANNER" },
-    "RESIDENT": { "voice": "Leda", "style": "Youthful resident of the old city, overwhelmed by the noise, slowly relieved by the new plan. Light and quick.", "label": "RESIDENT", "rate": 1.05 }
+    "PLANNER": {
+      "voice": "Sadaltager",
+      "style": "Measured, knowledgeable city planner presenting two plans on a model table. Dry, precise, quietly proud of the savings.",
+      "label": "PLANNER"
+    },
+    "RESIDENT": {
+      "voice": "Leda",
+      "style": "Youthful resident of the old city, overwhelmed by the noise, clearly relieved by the new plan. Light and quick.",
+      "label": "RESIDENT",
+      "rate": 1.05
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "RESIDENT", "narration": "Four thousand neighbours. Every one talking to every other. Listen to that roar.", "hold": 0.3 },
-    { "key": "old-city", "speaker": "PLANNER", "narration": "The old city is global attention. Every token pairs with every token. N times N." },
-    { "key": "count", "speaker": "PLANNER", "narration": "Four thousand and ninety-six tokens, squared. Sixteen million, seven hundred seventy-seven thousand, two hundred and sixteen pairs." },
-    { "key": "new-city", "speaker": "PLANNER", "narration": "The new city is Swin. Neighbourhoods of forty-nine tokens. You only talk inside your window." },
-    { "key": "savings", "speaker": "PLANNER", "narration": "Four thousand and ninety-six times forty-nine. Two hundred thousand, seven hundred and four pairs. About eighty-four times fewer.", "hold": 0.3 },
-    { "key": "mixer-q", "speaker": "RESIDENT", "narration": "But how does news cross the street?" },
-    { "key": "mixer", "speaker": "PLANNER", "narration": "Shifted windows. The monthly mixer moves the boundaries, so adjacent neighbourhoods exchange visitors. Blocks alternate." },
-    { "key": "lock", "speaker": "PLANNER", "narration": "Same tokens. Same city. Eighty-four times fewer conversations. That is the whole trick.", "hold": 0.5 }
+    {
+      "key": "hook",
+      "speaker": "RESIDENT",
+      "narration": "Four thousand neighbours. Every one talking to every other. Listen to that roar.",
+      "hold": 0.3
+    },
+    {
+      "key": "old-city",
+      "speaker": "PLANNER",
+      "narration": "The old city is global attention. Every token pairs with every token. N times N."
+    },
+    {
+      "key": "count",
+      "speaker": "PLANNER",
+      "narration": "Four thousand and ninety-six tokens, squared. Sixteen million, seven hundred seventy-seven thousand, two hundred and sixteen pairs."
+    },
+    {
+      "key": "new-city",
+      "speaker": "PLANNER",
+      "narration": "The new city is Swin. Neighbourhoods of forty-nine tokens. You only talk inside your window."
+    },
+    {
+      "key": "savings",
+      "speaker": "PLANNER",
+      "narration": "Four thousand and ninety-six times forty-nine. Two hundred thousand, seven hundred and four pairs. About eighty-four times fewer.",
+      "hold": 0.3
+    },
+    {
+      "key": "mixer-q",
+      "speaker": "RESIDENT",
+      "narration": "But how does news cross the street?"
+    },
+    {
+      "key": "mixer",
+      "speaker": "PLANNER",
+      "narration": "Shifted windows. The monthly mixer moves the boundaries, so adjacent neighbourhoods exchange visitors. Blocks alternate."
+    },
+    {
+      "key": "lock",
+      "speaker": "PLANNER",
+      "narration": "Same tokens. Same city. Eighty-four times fewer conversations. That is the whole trick.",
+      "hold": 0.5
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -30,15 +74,69 @@
     "shares": 1100,
     "sound": "original sound · cv.tok · Sadaltager, Leda",
     "comments": [
-      { "user": "urban_planner_irl", "text": "the monthly mixer metaphor for shifted windows is genuinely the best explanation ive seen", "likes": 921, "time": "2h",
-        "replies": [ { "user": "cv.tok", "text": "credit to the Swin authors. we just gave them a zoning board", "likes": 203, "time": "1h" } ] },
-      { "user": "token_tina", "text": "wait so a single window block cant pass info across boundaries at all??", "likes": 654, "time": "4h",
-        "replies": [ { "user": "cv.tok", "text": "correct. information only crosses over successive blocks, which is why they alternate regular and shifted", "likes": 287, "time": "3h" } ] },
-      { "user": "quadratic_q", "text": "i thought the savings were like 10x not 84x", "likes": 310, "time": "6h",
-        "replies": [ { "user": "cv.tok", "text": "4096 squared is 16.7 million, 4096 times 49 is 200 thousand. divide them: about 84", "likes": 158, "time": "5h" } ] },
-      { "user": "minimalism_mike", "text": "the split screen with the two counters did something to my brain", "likes": 480, "time": "8h", "replies": [] },
-      { "user": "receptive_field_ray", "text": "local windows bounding interactions spatially, just like a convolution receptive field. chef's kiss", "likes": 355, "time": "1d", "replies": [] },
-      { "user": "exam_cram_2026", "text": "the 2026 paper asks for the exact pair counts. this video is the answer key", "likes": 290, "time": "1d", "replies": [] }
+      {
+        "user": "urban_planner_irl",
+        "text": "the monthly mixer metaphor for shifted windows is genuinely the best explanation ive seen",
+        "likes": 921,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "credit to the Swin authors. we just gave them a zoning board",
+            "likes": 203,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "token_tina",
+        "text": "wait so a single window block cant pass info across boundaries at all??",
+        "likes": 654,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "correct. information only crosses over successive blocks, which is why they alternate regular and shifted",
+            "likes": 287,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "quadratic_q",
+        "text": "i thought the savings were like 10x not 84x",
+        "likes": 310,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "4096 squared is 16.7 million, 4096 times 49 is 200 thousand. divide them: about 84",
+            "likes": 158,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "minimalism_mike",
+        "text": "the split screen with the two counters did something to my brain",
+        "likes": 480,
+        "time": "8h",
+        "replies": []
+      },
+      {
+        "user": "receptive_field_ray",
+        "text": "local windows bounding interactions spatially, just like a convolution receptive field. chef's kiss",
+        "likes": 355,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "exam_cram_2026",
+        "text": "the 2026 paper asks for the exact pair counts. this video is the answer key",
+        "likes": 290,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

@@ -8,20 +8,70 @@
   "captions": "karaoke",
   "posterBeat": "reveal1",
   "cast": {
-    "HOST": { "voice": "Sadachbia", "style": "Lively game-show host, fast and bright, punchy on the verdicts, a short beat of suspense before each reveal.", "label": "" }
+    "HOST": {
+      "voice": "Sadachbia",
+      "style": "Lively game-show host, fast and bright, punchy on the verdicts, a short beat of suspense before each reveal.",
+      "label": "",
+      "rate": 1.15
+    }
   },
   "beats": [
-    { "key": "rules", "speaker": "HOST", "narration": "Five seconds per case. Diagnose the curves before the buzzer!" },
-    { "key": "case1", "speaker": "HOST", "narration": "Case one. Both curves drop, then flatline. High." },
-    { "key": "clock1", "silent": 3.4, "cap": "off" },
-    { "key": "reveal1", "speaker": "HOST", "narration": "Underfitting! Both losses stuck high means it can't even fit the training data. It needs more capacity, or longer training." },
-    { "key": "case2", "speaker": "HOST", "narration": "Case two. Training loss hits zero. Validation climbs." },
-    { "key": "clock2", "silent": 3.0, "cap": "off" },
-    { "key": "reveal2", "speaker": "HOST", "narration": "Overfitting! It memorized the training set. The widening gap gives it away." },
-    { "key": "case3", "speaker": "HOST", "narration": "Last one. Validation sits below training. Panic?" },
-    { "key": "clock3", "silent": 2.6, "cap": "off" },
-    { "key": "reveal3", "speaker": "HOST", "narration": "Nope! Dropout is on while training, off while validating, so validation can look better. Perfectly normal." },
-    { "key": "score", "speaker": "HOST", "narration": "High and flat, underfit. Widening gap, overfit.", "hold": 0.3 }
+    {
+      "key": "rules",
+      "speaker": "HOST",
+      "narration": "Five seconds per case. Diagnose the curves before the buzzer!"
+    },
+    {
+      "key": "case1",
+      "speaker": "HOST",
+      "narration": "Case one. Both curves drop, then flatline. High."
+    },
+    {
+      "key": "clock1",
+      "silent": 3.4,
+      "cap": "off"
+    },
+    {
+      "key": "reveal1",
+      "speaker": "HOST",
+      "narration": "Underfitting! Both losses stuck high means it can't even fit the training data. It needs more capacity, or longer training."
+    },
+    {
+      "key": "case2",
+      "speaker": "HOST",
+      "narration": "Case two. Training loss hits zero. Validation climbs."
+    },
+    {
+      "key": "clock2",
+      "silent": 3.0,
+      "cap": "off"
+    },
+    {
+      "key": "reveal2",
+      "speaker": "HOST",
+      "narration": "Overfitting! It memorized the training set. The widening gap gives it away."
+    },
+    {
+      "key": "case3",
+      "speaker": "HOST",
+      "narration": "Last one. Validation sits below training. Panic?"
+    },
+    {
+      "key": "clock3",
+      "silent": 2.6,
+      "cap": "off"
+    },
+    {
+      "key": "reveal3",
+      "speaker": "HOST",
+      "narration": "Nope! Dropout is on while training, off while validating, so validation can look better. Perfectly normal."
+    },
+    {
+      "key": "score",
+      "speaker": "HOST",
+      "narration": "High and flat, underfit. Widening gap, overfit.",
+      "hold": 0.3
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -32,13 +82,55 @@
     "shares": 960,
     "sound": "original sound · cv.tok · Sadachbia",
     "comments": [
-      { "user": "gradient_goblin", "text": "3/3 but I panicked on case three lol", "likes": 744, "time": "2h",
-        "replies": [ { "user": "cv.tok", "text": "everyone does. val below train is usually dropout or augmentation on the training side", "likes": 188, "time": "1h" } ] },
-      { "user": "epoch_queen", "text": "the buzzer sound effect should be illegal", "likes": 502, "time": "4h", "replies": [] },
-      { "user": "tired_ta", "text": "reminder: underfit means the TRAINING loss is bad too. that's the whole tell", "likes": 433, "time": "6h", "replies": [] },
-      { "user": "more_data_pls", "text": "so for underfitting I should get more data?", "likes": 211, "time": "9h",
-        "replies": [ { "user": "cv.tok", "text": "usually not. more data mostly fixes overfitting. underfit wants capacity, features or more training", "likes": 140, "time": "8h" } ] },
-      { "user": "val_loss_enjoyer", "text": "case 3 got me, validation lower than train felt illegal", "likes": 120, "time": "1d", "replies": [] }
+      {
+        "user": "gradient_goblin",
+        "text": "3/3 but I panicked on case three lol",
+        "likes": 744,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "everyone does. val below train is usually dropout or augmentation on the training side",
+            "likes": 188,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "epoch_queen",
+        "text": "the buzzer sound effect should be illegal",
+        "likes": 502,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "tired_ta",
+        "text": "reminder: underfit means the TRAINING loss is bad too. that's the whole tell",
+        "likes": 433,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "more_data_pls",
+        "text": "so for underfitting I should get more data?",
+        "likes": 211,
+        "time": "9h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "usually not. more data mostly fixes overfitting. underfit wants capacity, features or more training",
+            "likes": 140,
+            "time": "8h"
+          }
+        ]
+      },
+      {
+        "user": "val_loss_enjoyer",
+        "text": "case 3 got me, validation lower than train felt illegal",
+        "likes": 120,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

@@ -13,27 +13,70 @@
       "style": "Warm, unhurried factory floor manager. Low and informative, lofi late-shift calm, lands on the numbers.",
       "label": "FOREMAN",
       "color": "amber",
-      "rate": 0.95
+      "rate": 1.15
     },
     "PRESS": {
       "voice": "Algenib",
-      "style": "Gravelly hydraulic machine voice. Slow, flat, menacing little pauses. Only says short stencil-stamped lines.",
+      "style": "warm and clear hydraulic machine voice. clear, flat, dramatic but clear little pauses. Only says short stencil-stamped lines.",
       "label": "THE PRESS",
       "color": "rose",
-      "rate": 0.85
+      "rate": 1.15
     }
   },
   "beats": [
-    { "key": "hook", "speaker": "FOREMAN", "narration": "Four tiles in. One tile out. Twice the thickness.", "hold": 0.6 },
-    { "key": "feed", "speaker": "FOREMAN", "narration": "Every two by two group of tokens rides the conveyor into the merging press." },
-    { "key": "press", "speaker": "FOREMAN", "narration": "The press glues all four together. Their features concatenate into four times the channels." },
-    { "key": "clunk", "speaker": "PRESS", "narration": "Clunk. Four C.", "hold": 0.4 },
-    { "key": "project", "speaker": "FOREMAN", "narration": "Then a linear layer projects four C down to two C." },
-    { "key": "out", "speaker": "PRESS", "narration": "Two C out." },
-    { "key": "halve", "speaker": "FOREMAN", "narration": "Floor space halves in both directions. H by W tokens with C channels become H over two by W over two, with double C." },
-    { "key": "stages", "speaker": "FOREMAN", "narration": "Repeat between every stage. Four stages, four resolutions." },
-    { "key": "pyramid", "speaker": "FOREMAN", "narration": "The stage outputs stack into a feature pyramid, a backbone for detection and segmentation." },
-    { "key": "lock", "speaker": "FOREMAN", "narration": "V I T hands you one resolution. Swin hands you a pyramid.", "hold": 0.8 }
+    {
+      "key": "hook",
+      "speaker": "FOREMAN",
+      "narration": "Four tiles in. One tile out. Twice the thickness.",
+      "hold": 0.6
+    },
+    {
+      "key": "feed",
+      "speaker": "FOREMAN",
+      "narration": "Every two by two group of tokens rides the conveyor into the merging press."
+    },
+    {
+      "key": "press",
+      "speaker": "FOREMAN",
+      "narration": "The press glues all four together. Their features concatenate into four times the channels."
+    },
+    {
+      "key": "clunk",
+      "speaker": "PRESS",
+      "narration": "Clunk. Four C.",
+      "hold": 0.4
+    },
+    {
+      "key": "project",
+      "speaker": "FOREMAN",
+      "narration": "Then a linear layer projects four C down to two C."
+    },
+    {
+      "key": "out",
+      "speaker": "PRESS",
+      "narration": "Two C out."
+    },
+    {
+      "key": "halve",
+      "speaker": "FOREMAN",
+      "narration": "Floor space halves in both directions. H by W tokens with C channels become H over two by W over two, with double C."
+    },
+    {
+      "key": "stages",
+      "speaker": "FOREMAN",
+      "narration": "Repeat between every stage. Four stages, four resolutions."
+    },
+    {
+      "key": "pyramid",
+      "speaker": "FOREMAN",
+      "narration": "The stage outputs stack into a feature pyramid, a backbone for detection and segmentation."
+    },
+    {
+      "key": "lock",
+      "speaker": "FOREMAN",
+      "narration": "V I T hands you one resolution. Swin hands you a pyramid.",
+      "hold": 0.8
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -44,16 +87,76 @@
     "shares": 1200,
     "sound": "original sound · cv.tok · Charon, Algenib",
     "comments": [
-      { "user": "clay_tile_carol", "text": "the press going clunk in my head all day", "likes": 1402, "time": "3h",
-        "replies": [ { "user": "cv.tok", "text": "that's patch merging. four tokens become one, twice the channels.", "likes": 288, "time": "2h" } ] },
-      { "user": "h_w_henry", "text": "wait so resolution halves but channels double??", "likes": 867, "time": "5h",
-        "replies": [ { "user": "cv.tok", "text": "yep. H by W tokens with C channels become H over two by W over two with two C.", "likes": 201, "time": "4h" } ] },
-      { "user": "vit_defender", "text": "ViT just keeps one resolution and it's fine actually", "likes": 430, "time": "7h",
-        "replies": [ { "user": "cv.tok", "text": "fine for classification. detection and segmentation want the multi-resolution pyramid.", "likes": 176, "time": "6h" } ] },
-      { "user": "floor_manager_fan", "text": "the foreman voice is weirdly soothing for a hydraulics lecture", "likes": 1104, "time": "2h", "replies": [] },
-      { "user": "pyramid_pete", "text": "four stages four resolutions, putting that on the cheat sheet", "likes": 512, "time": "1d", "replies": [] },
-      { "user": "confused_cass", "text": "so the linear layer throws away half the channels?", "likes": 389, "time": "1d",
-        "replies": [ { "user": "cv.tok", "text": "it projects four C down to two C. compressed, not deleted.", "likes": 98, "time": "22h" } ] }
+      {
+        "user": "clay_tile_carol",
+        "text": "the press going clunk in my head all day",
+        "likes": 1402,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "that's patch merging. four tokens become one, twice the channels.",
+            "likes": 288,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "h_w_henry",
+        "text": "wait so resolution halves but channels double??",
+        "likes": 867,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yep. H by W tokens with C channels become H over two by W over two with two C.",
+            "likes": 201,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "vit_defender",
+        "text": "ViT just keeps one resolution and it's fine actually",
+        "likes": 430,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "fine for classification. detection and segmentation want the multi-resolution pyramid.",
+            "likes": 176,
+            "time": "6h"
+          }
+        ]
+      },
+      {
+        "user": "floor_manager_fan",
+        "text": "the foreman voice is weirdly soothing for a hydraulics lecture",
+        "likes": 1104,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "pyramid_pete",
+        "text": "four stages four resolutions, putting that on the cheat sheet",
+        "likes": 512,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "confused_cass",
+        "text": "so the linear layer throws away half the channels?",
+        "likes": 389,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "it projects four C down to two C. compressed, not deleted.",
+            "likes": 98,
+            "time": "22h"
+          }
+        ]
+      }
     ]
   }
 }

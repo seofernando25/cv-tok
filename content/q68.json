@@ -8,17 +8,56 @@
   "captions": "karaoke",
   "posterBeat": "basement",
   "cast": {
-    "GUIDE": { "voice": "Achernar", "style": "Soft, dreamy and unhurried, like a calm hotel concierge whispering as the elevator glides down.", "label": "" },
-    "LIFT": { "voice": "Algieba", "style": "Smooth, polite elevator announcement voice. Short and chime-like.", "label": "LIFT" }
+    "GUIDE": {
+      "voice": "Achernar",
+      "style": "Soft, dreamy and unhurried, like a calm hotel concierge whispering as the elevator glides down.",
+      "label": "",
+      "rate": 1.15
+    },
+    "LIFT": {
+      "voice": "Algieba",
+      "style": "Smooth, polite elevator announcement voice. Short and chime-like.",
+      "label": "LIFT",
+      "rate": 1.15
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "GUIDE", "narration": "This elevator ends in twenty-five thousand, eighty-eight doors." },
-    { "key": "floor1", "speaker": "GUIDE", "narration": "Floor one. A picture, two twenty-four wide, three rooms: red, green, blue. Two convolutions open it to sixty-four rooms. Then a press halves the width." },
-    { "key": "lift2", "speaker": "LIFT", "narration": "Floor two. One twelve wide. A hundred twenty-eight rooms." },
-    { "key": "lift3", "speaker": "LIFT", "narration": "Floor three. Fifty-six wide. Two fifty-six rooms." },
-    { "key": "floor45", "speaker": "GUIDE", "narration": "Floor four, twenty-eight wide, five twelve rooms. Floor five, fourteen wide, still five twelve. One last press: seven by seven." },
-    { "key": "basement", "speaker": "GUIDE", "narration": "Basement. Seven times seven times five hundred twelve. Flatten it, and the corridor holds twenty-five thousand, eighty-eight doors.", "hold": 0.3 },
-    { "key": "lock", "speaker": "GUIDE", "narration": "Then three fully connected halls: four thousand ninety-six, four thousand ninety-six, a thousand classes. Going down means narrower and deeper." }
+    {
+      "key": "hook",
+      "speaker": "GUIDE",
+      "narration": "This elevator ends in twenty-five thousand, eighty-eight doors."
+    },
+    {
+      "key": "floor1",
+      "speaker": "GUIDE",
+      "narration": "Floor one. A picture, two twenty-four wide, three rooms: red, green, blue. Two convolutions open it to sixty-four rooms. Then a press halves the width."
+    },
+    {
+      "key": "lift2",
+      "speaker": "LIFT",
+      "narration": "Floor two. One twelve wide. A hundred twenty-eight rooms."
+    },
+    {
+      "key": "lift3",
+      "speaker": "LIFT",
+      "narration": "Floor three. Fifty-six wide. Two fifty-six rooms."
+    },
+    {
+      "key": "floor45",
+      "speaker": "GUIDE",
+      "narration": "Floor four, twenty-eight wide, five twelve rooms. Floor five, fourteen wide, still five twelve. One last press: seven by seven."
+    },
+    {
+      "key": "basement",
+      "speaker": "GUIDE",
+      "narration": "Basement. Seven times seven times five hundred twelve. Flatten it, and the corridor holds twenty-five thousand, eighty-eight doors.",
+      "hold": 0.3
+    },
+    {
+      "key": "lock",
+      "speaker": "GUIDE",
+      "narration": "Then three fully connected halls: four thousand ninety-six, four thousand ninety-six, a thousand classes. Going down means narrower and deeper."
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -29,11 +68,55 @@
     "shares": 980,
     "sound": "original sound · cv.tok · Achernar, Algieba",
     "comments": [
-      { "user": "shape_shifter", "text": "7x7x512 = 25,088 is the number I keep forgetting for FC1 input size", "likes": 644, "time": "2h", "replies": [ { "user": "cv.tok", "text": "and FC1 is 25,088 to 4,096. that's the heavy one", "likes": 90, "time": "1h" } ] },
-      { "user": "press_operator", "text": "the hydraulic press = max pool 2x2 and I will never unsee it", "likes": 421, "time": "4h", "replies": [] },
-      { "user": "doubling_dan", "text": "channels double 64 128 256 512 then stop. why does it stop?", "likes": 233, "time": "6h", "replies": [ { "user": "cv.tok", "text": "VGG just caps at 512. blocks 4 and 5 both use 512", "likes": 61, "time": "5h" } ] },
-      { "user": "tired_ta", "text": "13 conv + 3 FC = 16 layers. pools don't count", "likes": 370, "time": "8h", "replies": [] },
-      { "user": "lobby_lizard", "text": "mind the gap between 224 and 7", "likes": 112, "time": "1d", "replies": [] }
+      {
+        "user": "shape_shifter",
+        "text": "7x7x512 = 25,088 is the number I keep forgetting for FC1 input size",
+        "likes": 644,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "and FC1 is 25,088 to 4,096. that's the heavy one",
+            "likes": 90,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "press_operator",
+        "text": "the hydraulic press = max pool 2x2 and I will never unsee it",
+        "likes": 421,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "doubling_dan",
+        "text": "channels double 64 128 256 512 then stop. why does it stop?",
+        "likes": 233,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "VGG just caps at 512. blocks 4 and 5 both use 512",
+            "likes": 61,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "tired_ta",
+        "text": "13 conv + 3 FC = 16 layers. pools don't count",
+        "likes": 370,
+        "time": "8h",
+        "replies": []
+      },
+      {
+        "user": "lobby_lizard",
+        "text": "mind the gap between 224 and 7",
+        "likes": 112,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

@@ -17,21 +17,55 @@
     },
     "VIT": {
       "voice": "Zubenelgenubi",
-      "style": "Casual, slightly smug rival neighbor who only knows street addresses. Lazy drawl, proud of his filing system.",
+      "style": "Casual, slightly smug rival neighbor who only knows street addresses. Lazy clear and natural, proud of his filing system.",
       "label": "VIT NEIGHBOR",
       "color": "sky",
-      "rate": 0.95
+      "rate": 1.05
     }
   },
   "beats": [
-    { "key": "hook", "speaker": "ORGANIZER", "narration": "Out here, your address means nothing. Your neighbors mean everything.", "hold": 0.5 },
-    { "key": "map", "speaker": "ORGANIZER", "narration": "Welcome to Maple Street. Every house is a patch, and this whole block is one window." },
-    { "key": "offsets", "speaker": "ORGANIZER", "narration": "One patch right. Two patches up. Every offset gets its own learned bias tag." },
-    { "key": "logit", "speaker": "ORGANIZER", "narration": "That bias gets added straight onto the attention score for that pair of patches." },
-    { "key": "table", "speaker": "ORGANIZER", "narration": "For an M by M window, the table holds two M minus one, all squared, entries. Three by three: twenty five biases." },
-    { "key": "vit", "speaker": "VIT", "narration": "Me? I just memorize every address. Patch thirty seven gets position vector thirty seven. Done." },
-    { "key": "schemes", "speaker": "ORGANIZER", "narration": "Fixed sinusoidal. Learned absolute. Learned relative. Swin chose the relationship." },
-    { "key": "lock", "speaker": "ORGANIZER", "narration": "Absolute position is an address. Relative bias is a relationship.", "hold": 0.8 }
+    {
+      "key": "hook",
+      "speaker": "ORGANIZER",
+      "narration": "Out here, your address means nothing. Your neighbors mean everything.",
+      "hold": 0.5
+    },
+    {
+      "key": "map",
+      "speaker": "ORGANIZER",
+      "narration": "Welcome to Maple Street. Every house is a patch, and this whole block is one window."
+    },
+    {
+      "key": "offsets",
+      "speaker": "ORGANIZER",
+      "narration": "One patch right. Two patches up. Every offset gets its own learned bias tag."
+    },
+    {
+      "key": "logit",
+      "speaker": "ORGANIZER",
+      "narration": "That bias gets added straight onto the attention score for that pair of patches."
+    },
+    {
+      "key": "table",
+      "speaker": "ORGANIZER",
+      "narration": "For an M by M window, the table holds two M minus one, all squared, entries. Three by three: twenty five biases."
+    },
+    {
+      "key": "vit",
+      "speaker": "VIT",
+      "narration": "Me? I just memorize every address. Patch thirty seven gets position vector thirty seven. Done."
+    },
+    {
+      "key": "schemes",
+      "speaker": "ORGANIZER",
+      "narration": "Fixed sinusoidal. Learned absolute. Learned relative. Swin chose the relationship."
+    },
+    {
+      "key": "lock",
+      "speaker": "ORGANIZER",
+      "narration": "Absolute position is an address. Relative bias is a relationship.",
+      "hold": 0.8
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -42,17 +76,83 @@
     "shares": 1100,
     "sound": "original sound · cv.tok · Aoede, Zubenelgenubi",
     "comments": [
-      { "user": "maple_street_max", "text": "the house two doors down getting a different bias than the one across the street is such a good way to put it", "likes": 1211, "time": "3h",
-        "replies": [ { "user": "cv.tok", "text": "exactly. the bias belongs to the offset between the pair, not to either house.", "likes": 240, "time": "2h" } ] },
-      { "user": "absolute_andy", "text": "so ViT is just memorizing addresses", "likes": 843, "time": "5h",
-        "replies": [ { "user": "cv.tok", "text": "one learned position vector per patch, added to the patch embedding before the transformer. Swin biases the relationship instead.", "likes": 190, "time": "4h" } ] },
-      { "user": "bias_table_bea", "text": "twenty five entries for a three by three window, my brain hurts", "likes": 655, "time": "6h",
-        "replies": [ { "user": "cv.tok", "text": "two M minus one, all squared. every possible 2D offset gets a learned value.", "likes": 132, "time": "5h" } ] },
-      { "user": "sinusoidal_sam", "text": "where does the fixed sinusoidal one fit in?", "likes": 402, "time": "8h",
-        "replies": [ { "user": "cv.tok", "text": "that's the third scheme: fixed, no learning at all. ViT learned absolute, Swin learned relative.", "likes": 98, "time": "7h" } ] },
-      { "user": "neighbor_nina", "text": "the organizer voice could sell me a house on Maple Street", "likes": 1020, "time": "2h", "replies": [] },
-      { "user": "wrong_wes", "text": "pretty sure the bias gets added to the value vector, not the attention score", "likes": 377, "time": "1d",
-        "replies": [ { "user": "cv.tok", "text": "it's added to the attention logit for that query-key pair, before softmax.", "likes": 145, "time": "22h" } ] }
+      {
+        "user": "maple_street_max",
+        "text": "the house two doors down getting a different bias than the one across the street is such a good way to put it",
+        "likes": 1211,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "exactly. the bias belongs to the offset between the pair, not to either house.",
+            "likes": 240,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "absolute_andy",
+        "text": "so ViT is just memorizing addresses",
+        "likes": 843,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "one learned position vector per patch, added to the patch embedding before the transformer. Swin biases the relationship instead.",
+            "likes": 190,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "bias_table_bea",
+        "text": "twenty five entries for a three by three window, my brain hurts",
+        "likes": 655,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "two M minus one, all squared. every possible 2D offset gets a learned value.",
+            "likes": 132,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "sinusoidal_sam",
+        "text": "where does the fixed sinusoidal one fit in?",
+        "likes": 402,
+        "time": "8h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "that's the third scheme: fixed, no learning at all. ViT learned absolute, Swin learned relative.",
+            "likes": 98,
+            "time": "7h"
+          }
+        ]
+      },
+      {
+        "user": "neighbor_nina",
+        "text": "the organizer voice could sell me a house on Maple Street",
+        "likes": 1020,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "wrong_wes",
+        "text": "pretty sure the bias gets added to the value vector, not the attention score",
+        "likes": 377,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "it's added to the attention logit for that query-key pair, before softmax.",
+            "likes": 145,
+            "time": "22h"
+          }
+        ]
+      }
     ]
   }
 }

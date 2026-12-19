@@ -8,17 +8,60 @@
   "captions": "karaoke",
   "posterBeat": "pipeline",
   "cast": {
-    "TEACHER": { "voice": "Schedar", "style": "Strict but patient teacher. Slow, deliberate, every word measured. Warm underneath the firmness.", "label": "TEACHER · target network", "color": "rose", "rate": 0.9 },
-    "STUDENT": { "voice": "Leda", "style": "Eager, youthful student. Quick, a little breathless, desperate to get it right.", "label": "STUDENT · online network", "color": "sky", "rate": 1.05 }
+    "TEACHER": {
+      "voice": "Schedar",
+      "style": "Strict but patient teacher. clear and measured, natural pacing. Warm underneath the firmness.",
+      "label": "TEACHER · target network",
+      "color": "rose",
+      "rate": 1.15
+    },
+    "STUDENT": {
+      "voice": "Leda",
+      "style": "Eager, youthful student. Quick, a little breathless, desperate to get it right.",
+      "label": "STUDENT · online network",
+      "color": "sky",
+      "rate": 1.15
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "TEACHER", "narration": "This student has no classmates. Zero negatives.", "hold": 0.4 },
-    { "key": "two-views", "speaker": "TEACHER", "narration": "Two views of the same object. The student sees view A. I see view B." },
-    { "key": "pipeline", "speaker": "STUDENT", "narration": "My online network has an encoder, a projector, and a predictor head. Yours just encodes and projects." },
-    { "key": "stopgrad", "speaker": "TEACHER", "narration": "My output is stop-gradient. No gradient flows back to me. I only learn by slowly copying you." },
-    { "key": "collapse", "speaker": "TEACHER", "narration": "Stop-gradient, the predictor, and my slow momentum update together stop you from cheating by always predicting the same answer.", "hold": 0.3 },
-    { "key": "matches", "speaker": "STUDENT", "narration": "And we match SimCLR on ImageNet without a single negative pair or a giant batch." },
-    { "key": "lock", "speaker": "TEACHER", "narration": "No negatives needed. I am the only classmate you will ever need.", "hold": 0.5 }
+    {
+      "key": "hook",
+      "speaker": "TEACHER",
+      "narration": "This student has no classmates. Zero negatives.",
+      "hold": 0.4
+    },
+    {
+      "key": "two-views",
+      "speaker": "TEACHER",
+      "narration": "Two views of the same object. The student sees view A. I see view B."
+    },
+    {
+      "key": "pipeline",
+      "speaker": "STUDENT",
+      "narration": "My online network has an encoder, a projector, and a predictor head. Yours just encodes and projects."
+    },
+    {
+      "key": "stopgrad",
+      "speaker": "TEACHER",
+      "narration": "My output is stop-gradient. No gradient flows back to me. I only learn by slowly copying you."
+    },
+    {
+      "key": "collapse",
+      "speaker": "TEACHER",
+      "narration": "Stop-gradient, the predictor, and my slow momentum update together stop you from cheating by always predicting the same answer.",
+      "hold": 0.3
+    },
+    {
+      "key": "matches",
+      "speaker": "STUDENT",
+      "narration": "And we match SimCLR on ImageNet without a single negative pair or a giant batch."
+    },
+    {
+      "key": "lock",
+      "speaker": "TEACHER",
+      "narration": "No negatives needed. I am the only classmate you will ever need.",
+      "hold": 0.5
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -29,12 +72,69 @@
     "shares": 1100,
     "sound": "original sound · cv.tok · Schedar, Leda",
     "comments": [
-      { "user": "byol_believer", "text": "no negative pairs and it still works?? this video finally made it click", "likes": 678, "time": "2h", "replies": [ { "user": "cv.tok", "text": "the predictor head is the magic trick. it stops the collapse", "likes": 156, "time": "1h" } ] },
-      { "user": "collapse_carl", "text": "wait so without stop-gradient everything just outputs the same vector??", "likes": 923, "time": "4h", "replies": [ { "user": "cv.tok", "text": "exactly. constant output = zero loss = nothing learned. the three tricks together prevent it", "likes": 245, "time": "3h" } ] },
-      { "user": "dreamy_dana", "text": "the teacher's voice is so calming i forgot i was studying", "likes": 1105, "time": "6h", "replies": [] },
-      { "user": "simclr_skeptic", "text": "matches simclr without large batches is genuinely wild", "likes": 534, "time": "8h", "replies": [ { "user": "cv.tok", "text": "grill et al 2020 said what they said", "likes": 112, "time": "7h" } ] },
-      { "user": "ema_enjoyer", "text": "the slow teacher copying the student is such a good way to visualize momentum update", "likes": 389, "time": "1d", "replies": [] },
-      { "user": "no_negatives_ned", "text": "one teacher is all you need", "likes": 267, "time": "1d", "replies": [] }
+      {
+        "user": "byol_believer",
+        "text": "no negative pairs and it still works?? this video finally made it click",
+        "likes": 678,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the predictor head is the magic trick. it stops the collapse",
+            "likes": 156,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "collapse_carl",
+        "text": "wait so without stop-gradient everything just outputs the same vector??",
+        "likes": 923,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "exactly. constant output = zero loss = nothing learned. the three tricks together prevent it",
+            "likes": 245,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "dreamy_dana",
+        "text": "the teacher's voice is so calming i forgot i was studying",
+        "likes": 1105,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "simclr_skeptic",
+        "text": "matches simclr without large batches is genuinely wild",
+        "likes": 534,
+        "time": "8h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "grill et al 2020 said what they said",
+            "likes": 112,
+            "time": "7h"
+          }
+        ]
+      },
+      {
+        "user": "ema_enjoyer",
+        "text": "the slow teacher copying the student is such a good way to visualize momentum update",
+        "likes": 389,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "no_negatives_ned",
+        "text": "one teacher is all you need",
+        "likes": 267,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

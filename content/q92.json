@@ -12,19 +12,22 @@
       "voice": "Charon",
       "style": "Old kung-fu master, deep and unhurried, dramatic pauses, solemn pride. Dubbed-movie gravitas.",
       "label": "MASTER",
-      "color": "crimson"
+      "color": "crimson",
+      "rate": 1.15
     },
     "STUDENT": {
       "voice": "Puck",
       "style": "Eager young disciple, breathless, a little cocky, then humbled.",
       "label": "STUDENT",
-      "color": "amber"
+      "color": "amber",
+      "rate": 1.15
     },
     "NARR": {
       "voice": "Orus",
       "style": "Trailer narrator, firm and clear, builds momentum, crisp on numbers.",
       "label": "",
-      "color": "gold"
+      "color": "gold",
+      "rate": 1.15
     }
   },
   "beats": [

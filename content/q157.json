@@ -1,0 +1,41 @@
+{
+  "id": 157,
+  "title": "Squeeze Before You Chop",
+  "format": "inception-arithmetic",
+  "module": "g-exam",
+  "accent": "coral",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "total",
+  "cast": {
+    "CHEF": { "voice": "Sadachbia", "style": "Lively line cook. Fast, proud, hypes the save.", "label": "CHEF" },
+    "HEADCHEF": { "voice": "Charon", "style": "Dry, low head chef. Reads the arithmetic like a ticket.", "label": "HEAD CHEF" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "CHEF", "narration": "One tiny prep step just saved ten times the ingredients.", "hold": 0.3 },
+    { "key": "recipe", "speaker": "CHEF", "narration": "Old recipe: a five by five chop, one hundred ninety two channels to thirty two. One hundred fifty three thousand six hundred weights." },
+    { "key": "prep", "speaker": "CHEF", "narration": "The chef inserts a prep station first: a one by one conv squeezes one hundred ninety two channels to sixteen. Same picture, fewer ingredients." },
+    { "key": "math1", "speaker": "HEADCHEF", "narration": "Prep costs one hundred ninety two times sixteen: three thousand and seventy two." },
+    { "key": "math2", "speaker": "HEADCHEF", "narration": "The chop now costs five by five, times sixteen, times thirty two: twelve thousand eight hundred." },
+    { "key": "total", "speaker": "CHEF", "narration": "Total: fifteen thousand eight hundred seventy two. Roughly ten times less.", "hold": 0.4 },
+    { "key": "module", "speaker": "HEADCHEF", "narration": "That is the inception module: one by one, three by three, five by five and pooling branches, concatenated." },
+    { "key": "lock", "speaker": "CHEF", "narration": "Squeeze before you chop. Your GPU will thank you.", "hold": 0.2 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "the 1x1 bottleneck: squeeze 192 channels to 16 before the expensive 5x5 chop. 153,600 to 15,872 weights",
+    "hashtags": "#inception #googlenet #cnn #computervision #examprep #studyshort",
+    "likes": 21300,
+    "saves": 7200,
+    "shares": 1100,
+    "sound": "original sound · cv.tok · Sadachbia + Charon",
+    "comments": [
+      { "user": "bottleneck_bob", "text": "153600 vs 15872. my brain did the division and felt something", "likes": 812, "time": "2h", "replies": [ { "user": "cv.tok", "text": "that feeling is called parameter efficiency", "likes": 240, "time": "1h" } ] },
+      { "user": "channeled", "text": "wait the 1x1 conv changes depth but not the picture?? so it is just a mixer", "likes": 433, "time": "4h", "replies": [ { "user": "cv.tok", "text": "exactly. same spatial size, fewer channels. that is the squeeze", "likes": 131, "time": "3h" } ] },
+      { "user": "googLeNet_greg", "text": "global average pooling instead of a dense classifier also goes hard", "likes": 265, "time": "6h", "replies": [] },
+      { "user": "five_by_five_fan", "text": "the 5x5 chop station with the little blades is so satisfying", "likes": 198, "time": "8h", "replies": [] },
+      { "user": "exam_at_8am", "text": "192*16 + 5*5*16*32. writing it on my hand for the exam", "likes": 154, "time": "10h", "replies": [ { "user": "cv.tok", "text": "3072 + 12800 = 15872. you got this", "likes": 77, "time": "9h" } ] },
+      { "user": "kitchen_nightmares", "text": "chef said same dish and meant same output shape. respect", "likes": 96, "time": "1d", "replies": [] }
+    ]
+  }
+}

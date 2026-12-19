@@ -8,18 +8,64 @@
   "captions": "karaoke",
   "posterBeat": "both",
   "cast": {
-    "NARRATOR": { "voice": "Vindemiatrix", "style": "Gentle, intrigued and a little philosophical, as if thinking out loud at night. Slow, with soft pauses before the twist.", "label": "" }
+    "NARRATOR": {
+      "voice": "Vindemiatrix",
+      "style": "Gentle, intrigued and a little philosophical, as if thinking out loud at night. clear, with soft pauses before the twist.",
+      "label": "",
+      "rate": 1.15
+    }
   },
   "beats": [
-    { "key": "one", "speaker": "NARRATOR", "narration": "Lower the threshold, and your model catches more of the real ones.", "hold": 0.5 },
-    { "key": "two", "speaker": "NARRATOR", "narration": "Lower the threshold, and more of your alarms are false.", "hold": 0.6 },
-    { "key": "both", "speaker": "NARRATOR", "narration": "Both are true. How?", "hold": 0.6 },
-    { "key": "line", "speaker": "NARRATOR", "narration": "Line every prediction up by score. The threshold is a cut. Above it, we say positive." },
-    { "key": "slide", "speaker": "NARRATOR", "narration": "Slide the cut down. More points cross. Some are real. Some are impostors." },
-    { "key": "recall", "speaker": "NARRATOR", "narration": "Recall asks: of all the real positives, how many did we catch? That total never changes. Catch more, and it rises or holds." },
-    { "key": "precision", "speaker": "NARRATOR", "narration": "Precision asks: of everything we flagged, how many were right? That total grows, and impostors join it." },
-    { "key": "hidden", "speaker": "NARRATOR", "narration": "One fraction has a fixed bottom. The other has a moving one.", "hold": 0.4 },
-    { "key": "rule", "speaker": "NARRATOR", "narration": "Lower the bar. Recall rises or holds. Precision usually falls.", "hold": 0.8 }
+    {
+      "key": "one",
+      "speaker": "NARRATOR",
+      "narration": "Lower the threshold, and your model catches more of the real ones.",
+      "hold": 0.5
+    },
+    {
+      "key": "two",
+      "speaker": "NARRATOR",
+      "narration": "Lower the threshold, and more of your alarms are false.",
+      "hold": 0.6
+    },
+    {
+      "key": "both",
+      "speaker": "NARRATOR",
+      "narration": "Both are true. How?",
+      "hold": 0.6
+    },
+    {
+      "key": "line",
+      "speaker": "NARRATOR",
+      "narration": "Line every prediction up by score. The threshold is a cut. Above it, we say positive."
+    },
+    {
+      "key": "slide",
+      "speaker": "NARRATOR",
+      "narration": "Slide the cut down. More points cross. Some are real. Some are impostors."
+    },
+    {
+      "key": "recall",
+      "speaker": "NARRATOR",
+      "narration": "Recall asks: of all the real positives, how many did we catch? That total never changes. Catch more, and it rises or holds."
+    },
+    {
+      "key": "precision",
+      "speaker": "NARRATOR",
+      "narration": "Precision asks: of everything we flagged, how many were right? That total grows, and impostors join it."
+    },
+    {
+      "key": "hidden",
+      "speaker": "NARRATOR",
+      "narration": "One fraction has a fixed bottom. The other has a moving one.",
+      "hold": 0.4
+    },
+    {
+      "key": "rule",
+      "speaker": "NARRATOR",
+      "narration": "Lower the bar. Recall rises or holds. Precision usually falls.",
+      "hold": 0.8
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -30,11 +76,62 @@
     "shares": 780,
     "sound": "original sound · cv.tok · Vindemiatrix",
     "comments": [
-      { "user": "roc_rhea", "text": "the fixed bottom vs moving bottom thing is the whole answer, why did nobody say this in lecture", "likes": 540, "time": "3h", "replies": [ { "user": "cv.tok", "text": "recall = TP over all actual positives. that denominator is set by the data, not the threshold", "likes": 160, "time": "2h" } ] },
-      { "user": "fp_felix", "text": "can precision ever go UP when you lower the threshold?", "likes": 301, "time": "5h", "replies": [ { "user": "cv.tok", "text": "yes, locally. if the next point you add is a real positive. that's why it's 'usually' falls, not 'always'", "likes": 210, "time": "4h" } ] },
-      { "user": "tpr_tina", "text": "TPR is just recall, exam trap", "likes": 188, "time": "9h", "replies": [] },
-      { "user": "dreamy_dani", "text": "the mirror animation is so pretty", "likes": 97, "time": "1d", "replies": [] },
-      { "user": "thresh_hold", "text": "so what threshold should I pick?", "likes": 66, "time": "1d", "replies": [ { "user": "cv.tok", "text": "depends on the cost of misses vs false alarms. there's no free lunch", "likes": 51, "time": "1d" } ] }
+      {
+        "user": "roc_rhea",
+        "text": "the fixed bottom vs moving bottom thing is the whole answer, why did nobody say this in lecture",
+        "likes": 540,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "recall = TP over all actual positives. that denominator is set by the data, not the threshold",
+            "likes": 160,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "fp_felix",
+        "text": "can precision ever go UP when you lower the threshold?",
+        "likes": 301,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yes, locally. if the next point you add is a real positive. that's why it's 'usually' falls, not 'always'",
+            "likes": 210,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "tpr_tina",
+        "text": "TPR is just recall, exam trap",
+        "likes": 188,
+        "time": "9h",
+        "replies": []
+      },
+      {
+        "user": "dreamy_dani",
+        "text": "the mirror animation is so pretty",
+        "likes": 97,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "thresh_hold",
+        "text": "so what threshold should I pick?",
+        "likes": 66,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "depends on the cost of misses vs false alarms. there's no free lunch",
+            "likes": 51,
+            "time": "1d"
+          }
+        ]
+      }
     ]
   }
 }

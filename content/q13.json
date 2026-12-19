@@ -10,10 +10,10 @@
   "cast": {
     "NARRATOR": {
       "voice": "Iapetus",
-      "style": "Clear, hushed and wonder-filled, like a science documentary narrator slowly zooming into the unseen. Unhurried, with soft emphasis on key words.",
+      "style": "Clear, hushed and wonder-filled, like a science documentary narrator clearly zooming into the unseen. Unhurried, with soft emphasis on key words.",
       "label": "",
       "color": "violet",
-      "rate": 0.95
+      "rate": 1.15
     }
   },
   "beats": [

@@ -13,25 +13,60 @@
       "style": "Warm, unhurried food scientist on a lofi lab stream. Gentle humor, soft landings on key words like alpha and smoothness.",
       "label": "FOOD SCIENTIST",
       "color": "amber",
-      "rate": 0.95
+      "rate": 1.15
     },
     "JELLO": {
       "voice": "Leda",
       "style": "Playful, breathy, delighted — the jello itself, still wobbling from the poke.",
       "label": "THE JELLO",
       "color": "pink",
-      "rate": 1.05
+      "rate": 1.15
     }
   },
   "beats": [
-    { "key": "hook", "speaker": "SCIENTIST", "narration": "Poke one pixel. The whole bowl feels it.", "hold": 0.5 },
-    { "key": "felt", "speaker": "JELLO", "narration": "I felt that. Everywhere. At once.", "hold": 0.3 },
-    { "key": "name", "speaker": "SCIENTIST", "narration": "Horn and Schunck, 1981. They added a global smoothness term to brightness constancy." },
-    { "key": "energy", "speaker": "SCIENTIST", "narration": "The energy sums two terms. Brightness error, plus alpha squared times the flow's gradients, over the whole image." },
-    { "key": "update", "speaker": "SCIENTIST", "narration": "Each iteration, every pixel copies its neighbors' average flow, then corrects it with the brightness error." },
-    { "key": "alpha-up", "speaker": "SCIENTIST", "narration": "Alpha sets the coupling. Low alpha, the wobble dies early. Turn it up, and it crosses the whole bowl." },
-    { "key": "boundary", "speaker": "SCIENTIST", "narration": "But too much alpha blurs sharp motion boundaries. Two speeds become one mushy average." },
-    { "key": "lock", "speaker": "SCIENTIST", "narration": "Global smoothness. Every pixel tugs on every other. Dense flow, so mind the boundaries.", "hold": 0.6 }
+    {
+      "key": "hook",
+      "speaker": "SCIENTIST",
+      "narration": "Poke one pixel. The whole bowl feels it.",
+      "hold": 0.5
+    },
+    {
+      "key": "felt",
+      "speaker": "JELLO",
+      "narration": "I felt that. Everywhere. At once.",
+      "hold": 0.3
+    },
+    {
+      "key": "name",
+      "speaker": "SCIENTIST",
+      "narration": "Horn and Schunck, 1981. They added a global smoothness term to brightness constancy."
+    },
+    {
+      "key": "energy",
+      "speaker": "SCIENTIST",
+      "narration": "The energy sums two terms. Brightness error, plus alpha squared times the flow's gradients, over the whole image."
+    },
+    {
+      "key": "update",
+      "speaker": "SCIENTIST",
+      "narration": "Each iteration, every pixel copies its neighbors' average flow, then corrects it with the brightness error."
+    },
+    {
+      "key": "alpha-up",
+      "speaker": "SCIENTIST",
+      "narration": "Alpha sets the coupling. Low alpha, the wobble dies early. Turn it up, and it crosses the whole bowl."
+    },
+    {
+      "key": "boundary",
+      "speaker": "SCIENTIST",
+      "narration": "But too much alpha blurs sharp motion boundaries. Two speeds become one mushy average."
+    },
+    {
+      "key": "lock",
+      "speaker": "SCIENTIST",
+      "narration": "Global smoothness. Every pixel tugs on every other. Dense flow, so mind the boundaries.",
+      "hold": 0.6
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -42,19 +77,82 @@
     "shares": 760,
     "sound": "original sound · cv.tok · Sulafat, Leda",
     "comments": [
-      { "user": "jello_usernames", "text": "the jello having its own voice was unnecessary and I loved it", "likes": 942, "time": "3h",
-        "replies": [ { "user": "cv.tok", "text": "the jello insisted on a speaking role", "likes": 210, "time": "2h" } ] },
-      { "user": "gradient_gary", "text": "wait so bigger alpha means MORE smoothing, not less??", "likes": 511, "time": "5h",
+      {
+        "user": "jello_usernames",
+        "text": "the jello having its own voice was unnecessary and I loved it",
+        "likes": 942,
+        "time": "3h",
         "replies": [
-          { "user": "cv.tok", "text": "yep. alpha weights the smoothness term, so bigger alpha pulls neighboring flow into agreement", "likes": 164, "time": "4h" },
-          { "user": "gradient_gary", "text": "my intuition was backwards the entire exam", "likes": 88, "time": "4h" }
-        ] },
-      { "user": "lofi_lab_lena", "text": "this is the calmest optical flow explanation on the internet", "likes": 388, "time": "7h", "replies": [] },
-      { "user": "boundary_brian", "text": "pretty sure large alpha sharpens the boundaries, no?", "likes": 203, "time": "9h",
-        "replies": [ { "user": "cv.tok", "text": "opposite! large alpha over-smooths, so motion boundaries get blurry. small alpha keeps them sharp but noisy", "likes": 97, "time": "8h" } ] },
-      { "user": "poke_pat", "text": "I poked my desk jello during this video. science.", "likes": 167, "time": "1d",
-        "replies": [ { "user": "cv.tok", "text": "repeatable results pending", "likes": 45, "time": "1d" } ] },
-      { "user": "exam_cram_2026", "text": "dense flow but mind the boundaries is going on my cheat sheet", "likes": 129, "time": "1d", "replies": [] }
+          {
+            "user": "cv.tok",
+            "text": "the jello insisted on a speaking role",
+            "likes": 210,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "gradient_gary",
+        "text": "wait so bigger alpha means MORE smoothing, not less??",
+        "likes": 511,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yep. alpha weights the smoothness term, so bigger alpha pulls neighboring flow into agreement",
+            "likes": 164,
+            "time": "4h"
+          },
+          {
+            "user": "gradient_gary",
+            "text": "my intuition was backwards the entire exam",
+            "likes": 88,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "lofi_lab_lena",
+        "text": "this is the calmest optical flow explanation on the internet",
+        "likes": 388,
+        "time": "7h",
+        "replies": []
+      },
+      {
+        "user": "boundary_brian",
+        "text": "pretty sure large alpha sharpens the boundaries, no?",
+        "likes": 203,
+        "time": "9h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "opposite! large alpha over-smooths, so motion boundaries get blurry. small alpha keeps them sharp but noisy",
+            "likes": 97,
+            "time": "8h"
+          }
+        ]
+      },
+      {
+        "user": "poke_pat",
+        "text": "I poked my desk jello during this video. science.",
+        "likes": 167,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "repeatable results pending",
+            "likes": 45,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "exam_cram_2026",
+        "text": "dense flow but mind the boundaries is going on my cheat sheet",
+        "likes": 129,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

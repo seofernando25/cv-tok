@@ -1,30 +1,128 @@
 {
-  "id": 98, "title": "The Town Hall Problem", "format": "town-hall", "module": "g-3d",
-  "accent": "amber", "mood": "epic", "captions": "karaoke", "posterBeat": "global",
+  "id": 98,
+  "title": "The Town Hall Problem",
+  "format": "town-hall",
+  "module": "g-3d",
+  "accent": "amber",
+  "mood": "epic",
+  "captions": "karaoke",
+  "posterBeat": "global",
   "cast": {
-    "GUIDE": { "voice": "Achird", "style": "Friendly city-tour guide, brisk and curious, a wink in the voice. Stresses the big numbers.", "label": "", "color": "teal" },
-    "MAYOR": { "voice": "Gacrux", "style": "Mature, dry, slightly weary mayor who has seen the budget. Slow on the punchlines.", "label": "THE MAYOR", "color": "amber" }
+    "GUIDE": {
+      "voice": "Achird",
+      "style": "Friendly city-tour guide, brisk and curious, a wink in the voice. Stresses the big numbers.",
+      "label": "",
+      "color": "teal"
+    },
+    "MAYOR": {
+      "voice": "Gacrux",
+      "style": "Mature, dry, slightly weary mayor who has seen the budget. clear on the punchlines.",
+      "label": "THE MAYOR",
+      "color": "amber"
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "GUIDE", "narration": "Ten buildings. Everyone gossips inside their own. Then somebody opens the town hall.", "hold": 0.3 },
-    { "key": "rooms", "speaker": "GUIDE", "narration": "Each photo is a building. Slice a five eighteen square into fourteen pixel patches, and thirty seven by thirty seven residents move in. Thirteen hundred sixty nine tokens." },
-    { "key": "frame", "speaker": "GUIDE", "narration": "Frame attention is gossip inside your own room. N squared per building, ten buildings: eighteen million, seven hundred forty one thousand, six hundred ten." },
-    { "key": "global", "speaker": "GUIDE", "narration": "Global attention is the town hall. Every token talks to every token, from every room. Thirteen thousand, six hundred ninety tokens, squared. One hundred eighty seven million." },
-    { "key": "ratio", "speaker": "MAYOR", "narration": "Exactly ten times more. It's S times more, in general. Open the hall to a hundred buildings, and it costs a hundred times the rooms.", "hold": 0.3 },
-    { "key": "alternate", "speaker": "GUIDE", "narration": "So VGGT alternates. Frame attention, global attention, frame, global. Rooms to refine the details, the hall to make everyone agree." },
-    { "key": "heads", "speaker": "GUIDE", "narration": "Every building also sends a camera token. Those go to a camera head. Image tokens go to a DPT head, for depth, pointmaps and tracks. One forward pass. No optimisation after." },
-    { "key": "lock", "speaker": "MAYOR", "narration": "Rooms for detail. The hall for agreement. And the hall's bill grows with the number of buildings." }
+    {
+      "key": "hook",
+      "speaker": "GUIDE",
+      "narration": "Ten buildings. Everyone gossips inside their own. Then somebody opens the town hall.",
+      "hold": 0.3
+    },
+    {
+      "key": "rooms",
+      "speaker": "GUIDE",
+      "narration": "Each photo is a building. Slice a five eighteen square into fourteen pixel patches, and thirty seven by thirty seven residents move in. Thirteen hundred sixty nine tokens."
+    },
+    {
+      "key": "frame",
+      "speaker": "GUIDE",
+      "narration": "Frame attention is gossip inside your own room. N squared per building, ten buildings: eighteen million, seven hundred forty one thousand, six hundred ten."
+    },
+    {
+      "key": "global",
+      "speaker": "GUIDE",
+      "narration": "Global attention is the town hall. Every token talks to every token, from every room. Thirteen thousand, six hundred ninety tokens, squared. One hundred eighty seven million."
+    },
+    {
+      "key": "ratio",
+      "speaker": "MAYOR",
+      "narration": "Exactly ten times more. It's S times more, in general. Open the hall to a hundred buildings, and it costs a hundred times the rooms.",
+      "hold": 0.3
+    },
+    {
+      "key": "alternate",
+      "speaker": "GUIDE",
+      "narration": "So VGGT alternates. Frame attention, global attention, frame, global. Rooms to refine the details, the hall to make everyone agree."
+    },
+    {
+      "key": "heads",
+      "speaker": "GUIDE",
+      "narration": "Every building also sends a camera token. Those go to a camera head. Image tokens go to a DPT head, for depth, pointmaps and tracks. One forward pass. No optimisation after."
+    },
+    {
+      "key": "lock",
+      "speaker": "MAYOR",
+      "narration": "Rooms for detail. The hall for agreement. And the hall's bill grows with the number of buildings."
+    }
   ],
   "social": {
-    "handle": "cv.tok", "caption": "VGGT's town hall: global attention costs S times more than frame attention",
+    "handle": "cv.tok",
+    "caption": "VGGT's town hall: global attention costs S times more than frame attention",
     "hashtags": "#vggt #attention #transformers #3dvision #studytok",
-    "likes": 23700, "saves": 5200, "shares": 1480, "sound": "original sound · cv.tok · Achird, Gacrux",
+    "likes": 23700,
+    "saves": 5200,
+    "shares": 1480,
+    "sound": "original sound · cv.tok · Achird, Gacrux",
     "comments": [
-      { "user": "mayor_of_tokens", "text": "the dome with the web of lines to every room is exactly how I feel at group projects", "likes": 1800, "time": "3h", "replies": [ { "user": "cv.tok", "text": "and the bill is S times bigger", "likes": 260, "time": "2h" } ] },
-      { "user": "quadratic_quinn", "text": "so frame is S times N squared and global is S N squared, all squared?", "likes": 702, "time": "6h", "replies": [ { "user": "cv.tok", "text": "yes. S N squared vs (S N) squared. ratio is S", "likes": 190, "time": "5h" } ] },
-      { "user": "flash_attn_fan", "text": "this is why they need memory efficient attention for hundreds of views", "likes": 511, "time": "1d", "replies": [] },
-      { "user": "dino_patch", "text": "1,369 tokens per image from a 518 square and patch 14, saving that number", "likes": 233, "time": "1d", "replies": [] },
-      { "user": "campus_cartographer", "text": "isometric map style is gorgeous", "likes": 389, "time": "2d", "replies": [] }
+      {
+        "user": "mayor_of_tokens",
+        "text": "the dome with the web of lines to every room is exactly how I feel at group projects",
+        "likes": 1800,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "and the bill is S times bigger",
+            "likes": 260,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "quadratic_quinn",
+        "text": "so frame is S times N squared and global is S N squared, all squared?",
+        "likes": 702,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yes. S N squared vs (S N) squared. ratio is S",
+            "likes": 190,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "flash_attn_fan",
+        "text": "this is why they need memory efficient attention for hundreds of views",
+        "likes": 511,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "dino_patch",
+        "text": "1,369 tokens per image from a 518 square and patch 14, saving that number",
+        "likes": 233,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "campus_cartographer",
+        "text": "isometric map style is gorgeous",
+        "likes": 389,
+        "time": "2d",
+        "replies": []
+      }
     ]
   }
 }

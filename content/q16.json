@@ -10,15 +10,17 @@
   "cast": {
     "CONFESSOR": {
       "voice": "Enceladus",
-      "style": "Breathy, hushed and nervous, ashamed but honest, like an anonymous confession. Slow, with small hesitations.",
+      "style": "Breathy, hushed and nervous, ashamed but honest, like an anonymous confession. clear, with small hesitations.",
       "label": "ReLU",
-      "color": "amber"
+      "color": "amber",
+      "rate": 1.15
     },
     "INTERVIEWER": {
       "voice": "Achernar",
       "style": "Soft, calm and kind, a gentle interviewer who never rushes.",
       "label": "Interviewer",
-      "color": "sky"
+      "color": "sky",
+      "rate": 1.15
     }
   },
   "beats": [

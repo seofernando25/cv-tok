@@ -8,15 +8,45 @@
   "captions": "karaoke",
   "posterBeat": "scan",
   "cast": {
-    "CHIEF": { "voice": "Orus", "style": "Low, clipped night-shift security chief. Dry, tense, a little weary. Slows down on the punchline numbers.", "label": "" }
+    "CHIEF": {
+      "voice": "Orus",
+      "style": "Low, clipped night-shift security chief. Dry, tense, a little weary. clears down on the punchline numbers.",
+      "label": "",
+      "rate": 1.15
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "CHIEF", "narration": "Nine cameras. One suspect. How many guards do you need?", "hold": 0.3 },
-    { "key": "hire", "speaker": "CHIEF", "narration": "Fully connected says nine. One guard per screen, each memorising the suspect from scratch. Nine salaries, nine chances to be wrong." },
-    { "key": "one", "speaker": "CHIEF", "narration": "Convolution hires one. One guard, one photo of the suspect, walked past every monitor." },
-    { "key": "scan", "speaker": "CHIEF", "narration": "Same detector, same weights, every feed. The cap shows up on screen two, and the box lights up there." },
-    { "key": "shift", "speaker": "CHIEF", "narration": "Move the suspect, and the detection moves with him. That's translation equivariance." },
-    { "key": "lock", "speaker": "CHIEF", "narration": "A three by three kernel is ten parameters, reused at all nine positions. Image size never hits the payroll." }
+    {
+      "key": "hook",
+      "speaker": "CHIEF",
+      "narration": "Nine cameras. One suspect. How many guards do you need?",
+      "hold": 0.3
+    },
+    {
+      "key": "hire",
+      "speaker": "CHIEF",
+      "narration": "Fully connected says nine. One guard per screen, each memorising the suspect from scratch. Nine salaries, nine chances to be wrong."
+    },
+    {
+      "key": "one",
+      "speaker": "CHIEF",
+      "narration": "Convolution hires one. One guard, one photo of the suspect, walked past every monitor."
+    },
+    {
+      "key": "scan",
+      "speaker": "CHIEF",
+      "narration": "Same detector, same weights, every feed. The cap shows up on screen two, and the box lights up there."
+    },
+    {
+      "key": "shift",
+      "speaker": "CHIEF",
+      "narration": "Move the suspect, and the detection moves with him. That's translation equivariance."
+    },
+    {
+      "key": "lock",
+      "speaker": "CHIEF",
+      "narration": "A three by three kernel is ten parameters, reused at all nine positions. Image size never hits the payroll."
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -27,11 +57,55 @@
     "shares": 990,
     "sound": "original sound · cv.tok · Orus",
     "comments": [
-      { "user": "nightshift_nina", "text": "the payroll counter dropping to 1 is the best weight sharing explainer I've seen", "likes": 740, "time": "3h", "replies": [ { "user": "cv.tok", "text": "fewer parameters, and the detector gets trained on every position at once", "likes": 129, "time": "2h" } ] },
-      { "user": "equivariant_ed", "text": "equivariance not invariance, right? the box moves with the suspect", "likes": 512, "time": "6h", "replies": [ { "user": "cv.tok", "text": "exactly. shift the input, the feature map shifts. pooling is what adds invariance", "likes": 160, "time": "5h" } ] },
-      { "user": "dense_layer_dave", "text": "my fully connected layer: hire everyone", "likes": 388, "time": "9h", "replies": [] },
-      { "user": "kernel_karen", "text": "10 parameters = 9 weights + 1 bias, don't forget the bias", "likes": 301, "time": "1d", "replies": [] },
-      { "user": "rec_dot_rick", "text": "the little REC dots are a nice touch", "likes": 117, "time": "1d", "replies": [] }
+      {
+        "user": "nightshift_nina",
+        "text": "the payroll counter dropping to 1 is the best weight sharing explainer I've seen",
+        "likes": 740,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "fewer parameters, and the detector gets trained on every position at once",
+            "likes": 129,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "equivariant_ed",
+        "text": "equivariance not invariance, right? the box moves with the suspect",
+        "likes": 512,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "exactly. shift the input, the feature map shifts. pooling is what adds invariance",
+            "likes": 160,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "dense_layer_dave",
+        "text": "my fully connected layer: hire everyone",
+        "likes": 388,
+        "time": "9h",
+        "replies": []
+      },
+      {
+        "user": "kernel_karen",
+        "text": "10 parameters = 9 weights + 1 bias, don't forget the bias",
+        "likes": 301,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "rec_dot_rick",
+        "text": "the little REC dots are a nice touch",
+        "likes": 117,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

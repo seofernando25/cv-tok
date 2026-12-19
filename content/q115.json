@@ -8,29 +8,119 @@
   "captions": "karaoke",
   "posterBeat": "rayfire",
   "cast": {
-    "OPERATOR": { "voice": "Umbriel", "style": "Dreamy, unhurried science-fair booth operator. Mysterious and warm, speaks like the hologram is obvious magic, long soft pauses.", "label": "BOOTH OPERATOR", "color": "violet", "rate": 0.92 },
-    "VISITOR": { "voice": "Leda", "style": "Curious teenage visitor at the science fair. Bright, quick questions, genuine wonder, slightly breathless.", "label": "VISITOR", "color": "sky", "rate": 1.08 }
+    "OPERATOR": {
+      "voice": "Umbriel",
+      "style": "Dreamy, unhurried science-fair booth operator. Mysterious and warm, speaks like the hologram is obvious magic, long soft pauses.",
+      "label": "BOOTH OPERATOR",
+      "color": "violet",
+      "rate": 1.15
+    },
+    "VISITOR": {
+      "voice": "Leda",
+      "style": "Curious teenage visitor at the science fair. Bright, quick questions, genuine wonder, slightly breathless.",
+      "label": "VISITOR",
+      "color": "sky",
+      "rate": 1.15
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "VISITOR", "narration": "I walked around it twice. It never ran out of angles.", "hold": 0.4 },
-    { "key": "booth", "speaker": "OPERATOR", "narration": "Science fair, booth nine. That glowing thing on the pedestal is not a model of the scene. It is the scene itself, stored as a continuous function." },
-    { "key": "ask", "speaker": "VISITOR", "narration": "So what is it actually storing?" },
-    { "key": "answer", "speaker": "OPERATOR", "narration": "A continuous function. Give it any three D point and a viewing direction. It answers with a density and a color." },
-    { "key": "encode", "speaker": "OPERATOR", "narration": "Position and direction go in. Positional encoding wiggles them into high frequencies first." },
-    { "key": "mlp", "speaker": "OPERATOR", "narration": "Then the MLP reads the encoded inputs and outputs sigma, the density, and c, the color." },
-    { "key": "rays", "speaker": "VISITOR", "narration": "And that little network is the whole hologram?" },
-    { "key": "rayfire", "speaker": "OPERATOR", "narration": "To render one pixel, fire a ray from the camera through the scene. Ask the function at many points along it." },
-    { "key": "accumulate", "speaker": "OPERATOR", "narration": "Each sample returns a density and a color. Front to back, we accumulate them. Near samples block the light, far samples fade. That running sum is the pixel." },
-    { "key": "learnq", "speaker": "VISITOR", "narration": "How does it learn?" },
-    { "key": "train", "speaker": "OPERATOR", "narration": "Compare rendered pixels with the real photo. Photometric loss. Camera poses are assumed known, and gradient descent tunes the function." },
-    { "key": "viewq", "speaker": "VISITOR", "narration": "Why does the shine move when I walk around?" },
-    { "key": "viewdep", "speaker": "OPERATOR", "narration": "Color is conditioned on viewing direction. That is how specular highlights stay glued to the surface while you orbit." },
-    { "key": "novelq", "speaker": "VISITOR", "narration": "So I can ask for a view nobody photographed?" },
-    { "key": "novel", "speaker": "OPERATOR", "narration": "Exactly. Novel-view synthesis. Train on the photos you have, render the ones you do not." },
-    { "key": "costq", "speaker": "VISITOR", "narration": "What is the catch?" },
-    { "key": "cost", "speaker": "OPERATOR", "narration": "Many samples per ray, for every ray, every step. Standard NeRF is slow to train and slow to render." },
-    { "key": "implicit", "speaker": "OPERATOR", "narration": "And unlike point clouds, voxels or meshes, the representation is implicit and continuous. No list of points, only the function." },
-    { "key": "lock", "speaker": "OPERATOR", "narration": "NeRF does not store the scene. It stores the function that answers any question about it. Mildenhall and colleagues, twenty twenty.", "hold": 1.0 }
+    {
+      "key": "hook",
+      "speaker": "VISITOR",
+      "narration": "I walked around it twice. It never ran out of angles.",
+      "hold": 0.4
+    },
+    {
+      "key": "booth",
+      "speaker": "OPERATOR",
+      "narration": "Science fair, booth nine. That glowing thing on the pedestal is not a model of the scene. It is the scene itself, stored as a continuous function."
+    },
+    {
+      "key": "ask",
+      "speaker": "VISITOR",
+      "narration": "So what is it actually storing?"
+    },
+    {
+      "key": "answer",
+      "speaker": "OPERATOR",
+      "narration": "A continuous function. Give it any three D point and a viewing direction. It answers with a density and a color."
+    },
+    {
+      "key": "encode",
+      "speaker": "OPERATOR",
+      "narration": "Position and direction go in. Positional encoding wiggles them into high frequencies first."
+    },
+    {
+      "key": "mlp",
+      "speaker": "OPERATOR",
+      "narration": "Then the MLP reads the encoded inputs and outputs sigma, the density, and c, the color."
+    },
+    {
+      "key": "rays",
+      "speaker": "VISITOR",
+      "narration": "And that little network is the whole hologram?"
+    },
+    {
+      "key": "rayfire",
+      "speaker": "OPERATOR",
+      "narration": "To render one pixel, fire a ray from the camera through the scene. Ask the function at many points along it."
+    },
+    {
+      "key": "accumulate",
+      "speaker": "OPERATOR",
+      "narration": "Each sample returns a density and a color. Front to back, we accumulate them. Near samples block the light, far samples fade. That running sum is the pixel."
+    },
+    {
+      "key": "learnq",
+      "speaker": "VISITOR",
+      "narration": "How does it learn?"
+    },
+    {
+      "key": "train",
+      "speaker": "OPERATOR",
+      "narration": "Compare rendered pixels with the real photo. Photometric loss. Camera poses are assumed known, and gradient descent tunes the function."
+    },
+    {
+      "key": "viewq",
+      "speaker": "VISITOR",
+      "narration": "Why does the shine move when I walk around?"
+    },
+    {
+      "key": "viewdep",
+      "speaker": "OPERATOR",
+      "narration": "Color is conditioned on viewing direction. That is how specular highlights stay glued to the surface while you orbit."
+    },
+    {
+      "key": "novelq",
+      "speaker": "VISITOR",
+      "narration": "So I can ask for a view nobody photographed?"
+    },
+    {
+      "key": "novel",
+      "speaker": "OPERATOR",
+      "narration": "Exactly. Novel-view synthesis. Train on the photos you have, render the ones you do not."
+    },
+    {
+      "key": "costq",
+      "speaker": "VISITOR",
+      "narration": "What is the catch?"
+    },
+    {
+      "key": "cost",
+      "speaker": "OPERATOR",
+      "narration": "Many samples per ray, for every ray, every step. Standard NeRF is slow to train and slow to render."
+    },
+    {
+      "key": "implicit",
+      "speaker": "OPERATOR",
+      "narration": "And unlike point clouds, voxels or meshes, the representation is implicit and continuous. No list of points, only the function."
+    },
+    {
+      "key": "lock",
+      "speaker": "OPERATOR",
+      "narration": "NeRF does not store the scene. It stores the function that answers any question about it. Mildenhall and colleagues, twenty twenty.",
+      "hold": 1.0
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -41,19 +131,82 @@
     "shares": 3400,
     "sound": "original sound · cv.tok · Umbriel, Leda",
     "comments": [
-      { "user": "hologram_hank", "text": "walking around the pedestal and the shine staying glued to the surface broke my brain", "likes": 2104, "time": "2h",
-        "replies": [ { "user": "cv.tok", "text": "that is view-dependent color. the function takes the direction as input", "likes": 402, "time": "1h" } ] },
-      { "user": "ray_march_rita", "text": "wait so it answers color and density for ANY point?? not just stored ones?", "likes": 1567, "time": "4h",
-        "replies": [ { "user": "cv.tok", "text": "any point in continuous space. that is what implicit means", "likes": 388, "time": "3h" } ] },
-      { "user": "voxel_vic", "text": "pretty sure nerf is just a fancy point cloud", "likes": 621, "time": "6h",
+      {
+        "user": "hologram_hank",
+        "text": "walking around the pedestal and the shine staying glued to the surface broke my brain",
+        "likes": 2104,
+        "time": "2h",
         "replies": [
-          { "user": "cv.tok", "text": "no list of points at all. it is a learned function, queried anywhere", "likes": 290, "time": "5h" },
-          { "user": "voxel_vic", "text": "ok the function thing is actually wild", "likes": 102, "time": "4h" }
-        ] },
-      { "user": "photometric_pam", "text": "photometric loss = rendered pixel vs real photo pixel. simple and brutal", "likes": 844, "time": "8h", "replies": [] },
-      { "user": "booth_nine_bob", "text": "the booth operator voice is so calming i forgot i was learning", "likes": 1203, "time": "10h",
-        "replies": [ { "user": "cv.tok", "text": "dreamy mode activated", "likes": 211, "time": "9h" } ] },
-      { "user": "exam_cram_2026", "text": "known camera poses + many samples per ray = slow. writing that down", "likes": 688, "time": "1d", "replies": [] }
+          {
+            "user": "cv.tok",
+            "text": "that is view-dependent color. the function takes the direction as input",
+            "likes": 402,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "ray_march_rita",
+        "text": "wait so it answers color and density for ANY point?? not just stored ones?",
+        "likes": 1567,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "any point in continuous space. that is what implicit means",
+            "likes": 388,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "voxel_vic",
+        "text": "pretty sure nerf is just a fancy point cloud",
+        "likes": 621,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "no list of points at all. it is a learned function, queried anywhere",
+            "likes": 290,
+            "time": "5h"
+          },
+          {
+            "user": "voxel_vic",
+            "text": "ok the function thing is actually wild",
+            "likes": 102,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "photometric_pam",
+        "text": "photometric loss = rendered pixel vs real photo pixel. simple and brutal",
+        "likes": 844,
+        "time": "8h",
+        "replies": []
+      },
+      {
+        "user": "booth_nine_bob",
+        "text": "the booth operator voice is so calming i forgot i was learning",
+        "likes": 1203,
+        "time": "10h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "dreamy mode activated",
+            "likes": 211,
+            "time": "9h"
+          }
+        ]
+      },
+      {
+        "user": "exam_cram_2026",
+        "text": "known camera poses + many samples per ray = slow. writing that down",
+        "likes": 688,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

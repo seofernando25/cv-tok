@@ -13,27 +13,69 @@
       "style": "Calm, commanding expedition leader at altitude. Short clipped sentences, epic pause before each camp call, lands on 'warp' and 'coarse to fine'.",
       "label": "EXPEDITION LEADER",
       "color": "sky",
-      "rate": 0.95
+      "rate": 1.15
     },
     "CLIMBER": {
       "voice": "Leda",
       "style": "Bright, crackly radio chatter from the climbers. Quick, clipped, slightly out of breath.",
       "label": "CLIMBER · RADIO",
       "color": "amber",
-      "rate": 1.1
+      "rate": 1.15
     }
   },
   "beats": [
-    { "key": "hook", "speaker": "LEADER", "narration": "Rule one of flow estimation: never search the whole mountain at once.", "hold": 0.4 },
-    { "key": "pyramid", "speaker": "LEADER", "narration": "PWC-Net, 2018. Build a feature pyramid. Every level up halves the resolution." },
-    { "key": "coarse", "speaker": "LEADER", "narration": "At the top the image is tiny. A twenty pixel leap is five at quarter resolution. Search wide here." },
-    { "key": "radio", "speaker": "CLIMBER", "narration": "Summit to base. Current flow: zero point eight, zero point six. Copy that." },
-    { "key": "warp", "speaker": "LEADER", "narration": "The helicopter warps frame two by that estimate, dropping the match near zero." },
-    { "key": "local", "speaker": "LEADER", "narration": "Now compare only a small neighborhood. That local cost volume is cheap." },
-    { "key": "loop", "speaker": "LEADER", "narration": "Estimate, warp, refine. Down the mountain, level by level, the residual shrinks." },
-    { "key": "camp", "speaker": "CLIMBER", "narration": "Camp four. Residual is under one pixel. Requesting final approach." },
-    { "key": "context", "speaker": "LEADER", "narration": "A context network with dilated convolutions refines the flow with broad spatial context." },
-    { "key": "lock", "speaker": "LEADER", "narration": "Coarse to fine. Big motions become small, and small searches stay cheap.", "hold": 0.6 }
+    {
+      "key": "hook",
+      "speaker": "LEADER",
+      "narration": "Rule one of flow estimation: never search the whole mountain at once.",
+      "hold": 0.4
+    },
+    {
+      "key": "pyramid",
+      "speaker": "LEADER",
+      "narration": "PWC-Net, 2018. Build a feature pyramid. Every level up halves the resolution."
+    },
+    {
+      "key": "coarse",
+      "speaker": "LEADER",
+      "narration": "At the top the image is tiny. A twenty pixel leap is five at quarter resolution. Search wide here."
+    },
+    {
+      "key": "radio",
+      "speaker": "CLIMBER",
+      "narration": "Summit to base. Current flow: zero point eight, zero point six. Copy that."
+    },
+    {
+      "key": "warp",
+      "speaker": "LEADER",
+      "narration": "The helicopter warps frame two by that estimate, dropping the match near zero."
+    },
+    {
+      "key": "local",
+      "speaker": "LEADER",
+      "narration": "Now compare only a small neighborhood. That local cost volume is cheap."
+    },
+    {
+      "key": "loop",
+      "speaker": "LEADER",
+      "narration": "Estimate, warp, refine. Down the mountain, level by level, the residual shrinks."
+    },
+    {
+      "key": "camp",
+      "speaker": "CLIMBER",
+      "narration": "Camp four. Residual is under one pixel. Requesting final approach."
+    },
+    {
+      "key": "context",
+      "speaker": "LEADER",
+      "narration": "A context network with dilated convolutions refines the flow with broad spatial context."
+    },
+    {
+      "key": "lock",
+      "speaker": "LEADER",
+      "narration": "Coarse to fine. Big motions become small, and small searches stay cheap.",
+      "hold": 0.6
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -44,20 +86,89 @@
     "shares": 1100,
     "sound": "original sound · cv.tok · Alnilam, Leda",
     "comments": [
-      { "user": "contour_carla", "text": "the helicopter warping frame two is such a good visual for warping", "likes": 876, "time": "3h",
-        "replies": [ { "user": "cv.tok", "text": "warping = moving the search center to where you already think the match is", "likes": 190, "time": "2h" } ] },
-      { "user": "pyramid_pete", "text": "wait so coarse levels make big motions SMALL?", "likes": 542, "time": "5h",
+      {
+        "user": "contour_carla",
+        "text": "the helicopter warping frame two is such a good visual for warping",
+        "likes": 876,
+        "time": "3h",
         "replies": [
-          { "user": "cv.tok", "text": "yep. halve the resolution, halve the motion. a 20 pixel leap is 5 pixels at quarter res", "likes": 143, "time": "4h" },
-          { "user": "pyramid_pete", "text": "so you search wide up top and narrow down low", "likes": 88, "time": "4h" }
-        ] },
-      { "user": "residual_rita", "text": "residual under one pixel, requesting final approach, I'm crying", "likes": 388, "time": "7h", "replies": [] },
-      { "user": "dilated_dan", "text": "pretty sure dilated convolutions shrink the context, no?", "likes": 190, "time": "9h",
-        "replies": [ { "user": "cv.tok", "text": "opposite! dilated convs spread the receptive field wider without more parameters. broad context, cheap", "likes": 76, "time": "8h" } ] },
-      { "user": "exam_cram_2026", "text": "estimate warp refine estimate warp refine is going on my cheat sheet", "likes": 156, "time": "1d",
-        "replies": [ { "user": "cv.tok", "text": "that loop is the whole algorithm", "likes": 52, "time": "1d" } ] },
-      { "user": "basecamp_ben", "text": "why not just search the whole mountain at full res", "likes": 133, "time": "1d",
-        "replies": [ { "user": "cv.tok", "text": "because that search is enormous. coarse-to-fine keeps every search local and cheap", "likes": 61, "time": "1d" } ] }
+          {
+            "user": "cv.tok",
+            "text": "warping = moving the search center to where you already think the match is",
+            "likes": 190,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "pyramid_pete",
+        "text": "wait so coarse levels make big motions SMALL?",
+        "likes": 542,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yep. halve the resolution, halve the motion. a 20 pixel leap is 5 pixels at quarter res",
+            "likes": 143,
+            "time": "4h"
+          },
+          {
+            "user": "pyramid_pete",
+            "text": "so you search wide up top and narrow down low",
+            "likes": 88,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "residual_rita",
+        "text": "residual under one pixel, requesting final approach, I'm crying",
+        "likes": 388,
+        "time": "7h",
+        "replies": []
+      },
+      {
+        "user": "dilated_dan",
+        "text": "pretty sure dilated convolutions shrink the context, no?",
+        "likes": 190,
+        "time": "9h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "opposite! dilated convs spread the receptive field wider without more parameters. broad context, cheap",
+            "likes": 76,
+            "time": "8h"
+          }
+        ]
+      },
+      {
+        "user": "exam_cram_2026",
+        "text": "estimate warp refine estimate warp refine is going on my cheat sheet",
+        "likes": 156,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "that loop is the whole algorithm",
+            "likes": 52,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "basecamp_ben",
+        "text": "why not just search the whole mountain at full res",
+        "likes": 133,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "because that search is enormous. coarse-to-fine keeps every search local and cheap",
+            "likes": 61,
+            "time": "1d"
+          }
+        ]
+      }
     ]
   }
 }

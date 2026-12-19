@@ -1,0 +1,43 @@
+{
+  "id": 150,
+  "title": "The Rare Book Room",
+  "format": "info-theory-loss",
+  "module": "g-exam",
+  "accent": "amber",
+  "mood": "dreamy",
+  "captions": "karaoke",
+  "posterBeat": "kl",
+  "cast": {
+    "LIBRARIAN": { "voice": "Sulafat", "style": "Warm, unhurried librarian. Dreamy and precise, loves a good metaphor.", "label": "LIBRARIAN" },
+    "STUDENT": { "voice": "Leda", "style": "Youthful, curious student. Quick, slightly unsure, thinking out loud.", "label": "STUDENT" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "LIBRARIAN", "narration": "Every book in this library carries information. The rare ones carry the most.", "hold": 0.3 },
+    { "key": "selfinfo", "speaker": "LIBRARIAN", "narration": "Self-information is minus log P. A rare event surprises you; a common one barely whispers." },
+    { "key": "entropy", "speaker": "LIBRARIAN", "narration": "Entropy averages that surprise across the whole distribution. It measures how uncertain the collection is." },
+    { "key": "kl", "speaker": "LIBRARIAN", "narration": "Now the catalog, Q, tries to match the real collection, P. KL divergence measures the mismatch, and it is never negative.", "hold": 0.2 },
+    { "key": "ce", "speaker": "LIBRARIAN", "narration": "Cross-entropy is what you actually compute. It equals entropy plus KL divergence." },
+    { "key": "minimize-q", "speaker": "STUDENT", "narration": "Wait, so if P is fixed, minimizing cross-entropy also minimizes KL?" },
+    { "key": "minimize-a", "speaker": "LIBRARIAN", "narration": "Exactly. The data does not change, so the entropy term is constant.", "hold": 0.2 },
+    { "key": "mle", "speaker": "LIBRARIAN", "narration": "Maximum likelihood multiplies probabilities. Taking logs turns the product into a sum, and the best weights stay best." },
+    { "key": "logloss", "speaker": "LIBRARIAN", "narration": "Averaging log likelihood is minimizing expected cross-entropy. One-hot targets give the usual log loss." },
+    { "key": "lock", "speaker": "LIBRARIAN", "narration": "And the softmax cross-entropy gradient is beautifully simple: prediction minus target." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "entropy, KL, cross-entropy — one library, three ideas, and why the gradient is just p - y",
+    "hashtags": "#informationtheory #crossentropy #kldivergence #machinelearning #examprep #studytok",
+    "likes": 19400,
+    "saves": 9200,
+    "shares": 1100,
+    "sound": "original sound · cv.tok · Sulafat, Leda",
+    "comments": [
+      { "user": "confused_chen", "text": "isn't cross-entropy just the same thing as KL divergence?", "likes": 512, "time": "2h", "replies": [ { "user": "cv.tok", "text": "close! cross-entropy = entropy + KL. since P (the data) is fixed, minimizing cross-entropy also minimizes KL", "likes": 240, "time": "1h" } ] },
+      { "user": "log_trick_larry", "text": "taking logs to turn the product into a sum while keeping the same argmax — elegant", "likes": 387, "time": "4h", "replies": [ { "user": "cv.tok", "text": "log is monotonic, so the best weights stay the best. products become sums", "likes": 121, "time": "3h" } ] },
+      { "user": "gradient_gwen", "text": "softmax + cross-entropy gradient = p - y. prediction minus target. printing this", "likes": 298, "time": "6h", "replies": [] },
+      { "user": "rare_book_ravi", "text": "the rare book glowing brighter because -log P is bigger?? this library understands me", "likes": 265, "time": "8h", "replies": [] },
+      { "user": "onehot_olivia", "text": "one-hot targets give the usual multiclass log loss. that connection finally clicked", "likes": 184, "time": "10h", "replies": [ { "user": "cv.tok", "text": "yes — averaging log likelihood over samples IS expected cross-entropy", "likes": 77, "time": "9h" } ] },
+      { "user": "entropy_enjoyer", "text": "H(P,Q) = H(P) + KL(P||Q) — the decomposition bar in the video is going on my formula sheet", "likes": 152, "time": "1d", "replies": [] }
+    ]
+  }
+}

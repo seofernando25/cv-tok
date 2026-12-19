@@ -8,16 +8,51 @@
   "captions": "karaoke",
   "posterBeat": "stride",
   "cast": {
-    "CRAFT": { "voice": "Sulafat", "style": "Warm, cheerful craft-table maker, like a friendly stationery YouTuber. Thumps and pauses on each stamp. Smiles when she gets the answer.", "label": "" }
+    "CRAFT": {
+      "voice": "Sulafat",
+      "style": "Warm, cheerful craft-table maker, like a friendly stationery YouTuber. Thumps and pauses on each stamp. Smiles when she gets the answer.",
+      "label": "",
+      "rate": 1.15
+    }
   },
   "beats": [
-    { "key": "hook", "speaker": "CRAFT", "narration": "One ribbon. One stamp. How many prints?", "hold": 0.2 },
-    { "key": "plain", "speaker": "CRAFT", "narration": "Ribbon nine wide, stamp three wide. The last print can only start at column seven. Seven prints, not nine." },
-    { "key": "pad", "speaker": "CRAFT", "narration": "Tape a blank strip on both ends. Padding of one adds two. Eleven wide, nine prints." },
-    { "key": "stride", "speaker": "CRAFT", "narration": "Now hop two squares between thumps. Starts at zero, two, four, six, eight. Five prints." },
-    { "key": "formula", "speaker": "CRAFT", "narration": "The last start is n plus two p minus k. Divide by the hop, round down, add one for the print at zero." },
-    { "key": "check", "speaker": "CRAFT", "narration": "Try thirty-two wide, five-wide stamp, padding two, stride two. Thirty-one over two, floor is fifteen. Plus one. Sixteen.", "hold": 0.2 },
-    { "key": "lock", "speaker": "CRAFT", "narration": "Output size is just: how many times does the stamp fit?" }
+    {
+      "key": "hook",
+      "speaker": "CRAFT",
+      "narration": "One ribbon. One stamp. How many prints?",
+      "hold": 0.2
+    },
+    {
+      "key": "plain",
+      "speaker": "CRAFT",
+      "narration": "Ribbon nine wide, stamp three wide. The last print can only start at column seven. Seven prints, not nine."
+    },
+    {
+      "key": "pad",
+      "speaker": "CRAFT",
+      "narration": "Tape a blank strip on both ends. Padding of one adds two. Eleven wide, nine prints."
+    },
+    {
+      "key": "stride",
+      "speaker": "CRAFT",
+      "narration": "Now hop two squares between thumps. Starts at zero, two, four, six, eight. Five prints."
+    },
+    {
+      "key": "formula",
+      "speaker": "CRAFT",
+      "narration": "The last start is n plus two p minus k. Divide by the hop, round down, add one for the print at zero."
+    },
+    {
+      "key": "check",
+      "speaker": "CRAFT",
+      "narration": "Try thirty-two wide, five-wide stamp, padding two, stride two. Thirty-one over two, floor is fifteen. Plus one. Sixteen.",
+      "hold": 0.2
+    },
+    {
+      "key": "lock",
+      "speaker": "CRAFT",
+      "narration": "Output size is just: how many times does the stamp fit?"
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -28,11 +63,55 @@
     "shares": 1410,
     "sound": "original sound · cv.tok · Sulafat",
     "comments": [
-      { "user": "ink.and.integers", "text": "the plus one is the print at zero, I will never forget it now", "likes": 844, "time": "3h", "replies": [ { "user": "cv.tok", "text": "fence-post problem: n fence sections need n plus one posts. same idea", "likes": 152, "time": "2h" } ] },
-      { "user": "floor_is_lava", "text": "why floor and not ceiling?", "likes": 301, "time": "5h", "replies": [ { "user": "cv.tok", "text": "a partial stamp hanging off the end doesn't count. only full fits", "likes": 88, "time": "4h" } ] },
-      { "user": "padding_pete", "text": "valid padding is p equals zero, same padding at stride 1 is p equals k minus 1 over 2", "likes": 266, "time": "8h", "replies": [] },
-      { "user": "rubber_stamp_rita", "text": "that stamp squash animation is too good", "likes": 174, "time": "1d", "replies": [] },
-      { "user": "off_by_one", "text": "my whole life is a plus one error", "likes": 520, "time": "1d", "replies": [] }
+      {
+        "user": "ink.and.integers",
+        "text": "the plus one is the print at zero, I will never forget it now",
+        "likes": 844,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "fence-post problem: n fence sections need n plus one posts. same idea",
+            "likes": 152,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "floor_is_lava",
+        "text": "why floor and not ceiling?",
+        "likes": 301,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "a partial stamp hanging off the end doesn't count. only full fits",
+            "likes": 88,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "padding_pete",
+        "text": "valid padding is p equals zero, same padding at stride 1 is p equals k minus 1 over 2",
+        "likes": 266,
+        "time": "8h",
+        "replies": []
+      },
+      {
+        "user": "rubber_stamp_rita",
+        "text": "that stamp squash animation is too good",
+        "likes": 174,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "off_by_one",
+        "text": "my whole life is a plus one error",
+        "likes": 520,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

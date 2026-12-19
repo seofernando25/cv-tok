@@ -10,7 +10,7 @@
   "cast": {
     "CASHIER": {
       "voice": "Zubenelgenubi",
-      "style": "Bored, deadpan night-shift cashier. Flat and dry, audibly sighs at the customer who forgot the bias, then deadpan satisfaction at the total.",
+      "style": "casual, clear and natural night-shift cashier. Flat and dry, audibly sighs at the customer who forgot the bias, then clear and natural satisfaction at the total.",
       "label": "",
       "rate": 1.2
     }

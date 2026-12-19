@@ -1,144 +1,145 @@
 {
- "id": 85,
- "title": "The Line Between Two Stars",
- "format": "night-sky",
- "module": "g-geom",
- "accent": "indigo",
- "mood": "dreamy",
- "captions": "karaoke",
- "posterBeat": "plane",
- "cast": {
-  "ASTRONOMER": {
-   "voice": "Algieba",
-   "style": "Calm, hushed stargazer. Slow, soft, unhurried, as if whispering under a night sky.",
-   "label": ""
-  }
- },
- "beats": [
-  {
-   "key": "hook",
-   "speaker": "ASTRONOMER",
-   "narration": "One star. Two telescopes. And one line that tells you where to look."
+  "id": 85,
+  "title": "The Line Between Two Stars",
+  "format": "night-sky",
+  "module": "g-geom",
+  "accent": "indigo",
+  "mood": "dreamy",
+  "captions": "karaoke",
+  "posterBeat": "plane",
+  "cast": {
+    "ASTRONOMER": {
+      "voice": "Algieba",
+      "style": "Calm, hushed stargazer. clear, soft, unhurried, as if whispering under a night sky.",
+      "label": "",
+      "rate": 1.15
+    }
   },
-  {
-   "key": "observers",
-   "speaker": "ASTRONOMER",
-   "narration": "Two astronomers watch the same star from different hills. Each sees it at a different spot on their own image, but the two spots are not independent."
-  },
-  {
-   "key": "plane",
-   "speaker": "ASTRONOMER",
-   "narration": "The star and the two telescopes span a flat sheet, the epipolar plane. It slices each image in a straight line, the epipolar line."
-  },
-  {
-   "key": "search",
-   "speaker": "ASTRONOMER",
-   "narration": "So finding the match is no longer a search across a whole sky. It is a search along one line. Two dimensions become one."
-  },
-  {
-   "key": "epipoles",
-   "speaker": "ASTRONOMER",
-   "narration": "Where the line between the telescopes pierces each image, you get a glowing point, the epipole. Every epipolar line passes through it."
-  },
-  {
-   "key": "d1",
-   "speaker": "ASTRONOMER",
-   "narration": "Now the proof. The second camera sees the point as R X one plus t. Cross both sides with t. Since t crossed with t is zero, we keep t cross R X one."
-  },
-  {
-   "key": "d2",
-   "speaker": "ASTRONOMER",
-   "narration": "Anything is perpendicular to its own cross product, so the dot product with t cross X two is zero. Swap in the first result."
-  },
-  {
-   "key": "d3",
-   "speaker": "ASTRONOMER",
-   "narration": "That gives X two transpose, t cross, R, X one, equals zero. Writing the cross product as a matrix, t sub cross."
-  },
-  {
-   "key": "d4",
-   "speaker": "ASTRONOMER",
-   "narration": "Depth is only a scale, so it drops out, and pixel coordinates obey the same rule. The essential matrix E is t cross times R."
-  },
-  {
-   "key": "fmat",
-   "speaker": "ASTRONOMER",
-   "narration": "With pixels, the fundamental matrix F multiplies x one and returns a line, l two, where a u plus b v plus c equals zero. Look along it."
-  },
-  {
-   "key": "caveat",
-   "speaker": "ASTRONOMER",
-   "narration": "But careful. This test is necessary, not sufficient. A point on the line may still be the wrong star."
-  },
-  {
-   "key": "uses",
-   "speaker": "ASTRONOMER",
-   "narration": "Still, it is the backbone of stereo matching, and of structure from motion systems like COLMAP."
-  },
-  {
-   "key": "lock",
-   "speaker": "ASTRONOMER",
-   "narration": "Look along the line. Not across the sky."
-  }
- ],
- "social": {
-  "handle": "cv.tok",
-  "caption": "x2^T E x1 = 0. one star, two cameras, one line to search",
-  "hashtags": "#epipolargeometry #stereo #fundamentalmatrix #colmap #computervision #studytok",
-  "likes": 27800,
-  "saves": 9400,
-  "shares": 2210,
-  "sound": "original sound · cv.tok · Algieba",
-  "comments": [
-   {
-    "user": "astro_andre",
-    "text": "the shimmering sheet is the most beautiful thing I have seen in a CV lecture",
-    "likes": 1870,
-    "time": "2h",
-    "replies": []
-   },
-   {
-    "user": "cross_product_carl",
-    "text": "t x t = 0 is the whole trick. the derivation is four lines and I still forget it",
-    "likes": 1210,
-    "time": "4h",
-    "replies": [
-     {
-      "user": "cv.tok",
-      "text": "cross both sides with t, dot with X2, done. the cross kills the baseline",
-      "likes": 340,
-      "time": "3h"
-     }
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "ASTRONOMER",
+      "narration": "One star. Two telescopes. And one line that tells you where to look."
+    },
+    {
+      "key": "observers",
+      "speaker": "ASTRONOMER",
+      "narration": "Two astronomers watch the same star from different hills. Each sees it at a different spot on their own image, but the two spots are not independent."
+    },
+    {
+      "key": "plane",
+      "speaker": "ASTRONOMER",
+      "narration": "The star and the two telescopes span a flat sheet, the epipolar plane. It slices each image in a straight line, the epipolar line."
+    },
+    {
+      "key": "search",
+      "speaker": "ASTRONOMER",
+      "narration": "So finding the match is no longer a search across a whole sky. It is a search along one line. Two dimensions become one."
+    },
+    {
+      "key": "epipoles",
+      "speaker": "ASTRONOMER",
+      "narration": "Where the line between the telescopes pierces each image, you get a glowing point, the epipole. Every epipolar line passes through it."
+    },
+    {
+      "key": "d1",
+      "speaker": "ASTRONOMER",
+      "narration": "Now the proof. The second camera sees the point as R X one plus t. Cross both sides with t. Since t crossed with t is zero, we keep t cross R X one."
+    },
+    {
+      "key": "d2",
+      "speaker": "ASTRONOMER",
+      "narration": "Anything is perpendicular to its own cross product, so the dot product with t cross X two is zero. Swap in the first result."
+    },
+    {
+      "key": "d3",
+      "speaker": "ASTRONOMER",
+      "narration": "That gives X two transpose, t cross, R, X one, equals zero. Writing the cross product as a matrix, t sub cross."
+    },
+    {
+      "key": "d4",
+      "speaker": "ASTRONOMER",
+      "narration": "Depth is only a scale, so it drops out, and pixel coordinates obey the same rule. The essential matrix E is t cross times R."
+    },
+    {
+      "key": "fmat",
+      "speaker": "ASTRONOMER",
+      "narration": "With pixels, the fundamental matrix F multiplies x one and returns a line, l two, where a u plus b v plus c equals zero. Look along it."
+    },
+    {
+      "key": "caveat",
+      "speaker": "ASTRONOMER",
+      "narration": "But careful. This test is necessary, not sufficient. A point on the line may still be the wrong star."
+    },
+    {
+      "key": "uses",
+      "speaker": "ASTRONOMER",
+      "narration": "Still, it is the backbone of stereo matching, and of structure from motion systems like COLMAP."
+    },
+    {
+      "key": "lock",
+      "speaker": "ASTRONOMER",
+      "narration": "Look along the line. Not across the sky."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "x2^T E x1 = 0. one star, two cameras, one line to search",
+    "hashtags": "#epipolargeometry #stereo #fundamentalmatrix #colmap #computervision #studytok",
+    "likes": 27800,
+    "saves": 9400,
+    "shares": 2210,
+    "sound": "original sound · cv.tok · Algieba",
+    "comments": [
+      {
+        "user": "astro_andre",
+        "text": "the shimmering sheet is the most beautiful thing I have seen in a CV lecture",
+        "likes": 1870,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "cross_product_carl",
+        "text": "t x t = 0 is the whole trick. the derivation is four lines and I still forget it",
+        "likes": 1210,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "cross both sides with t, dot with X2, done. the cross kills the baseline",
+            "likes": 340,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "colmap_kid",
+        "text": "this is literally what COLMAP runs for every image pair",
+        "likes": 903,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "why_not_sufficient",
+        "text": "so a point on the line can still be wrong?",
+        "likes": 611,
+        "time": "9h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yes. every point on the ray satisfies it, so you still need appearance matching along the line",
+            "likes": 288,
+            "time": "8h"
+          }
+        ]
+      },
+      {
+        "user": "epipole_ellie",
+        "text": "where are the epipoles when the cameras only translate forward?",
+        "likes": 402,
+        "time": "1d",
+        "replies": []
+      }
     ]
-   },
-   {
-    "user": "colmap_kid",
-    "text": "this is literally what COLMAP runs for every image pair",
-    "likes": 903,
-    "time": "6h",
-    "replies": []
-   },
-   {
-    "user": "why_not_sufficient",
-    "text": "so a point on the line can still be wrong?",
-    "likes": 611,
-    "time": "9h",
-    "replies": [
-     {
-      "user": "cv.tok",
-      "text": "yes. every point on the ray satisfies it, so you still need appearance matching along the line",
-      "likes": 288,
-      "time": "8h"
-     }
-    ]
-   },
-   {
-    "user": "epipole_ellie",
-    "text": "where are the epipoles when the cameras only translate forward?",
-    "likes": 402,
-    "time": "1d",
-    "replies": []
-   }
-  ]
- }
+  }
 }
