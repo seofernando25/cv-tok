@@ -9,7 +9,7 @@
 // env phases and cues, never absolute seconds.
 import {
   defineVideo, W, H, clamp, lerp, easeOut, easeInOut, easeOutBack, rng,
-  setFont, text, label, rr, mix, withAlpha, glow, grain, vignette,
+  text, label, rr, mix, withAlpha, glow, grain, vignette,
 } from '../lib/kit.js';
 
 const TAU = Math.PI * 2;
@@ -17,9 +17,7 @@ const TAU = Math.PI * 2;
 // ── palette: carnival night, deep purple + gold ──────────────────────────────
 const BG_DEEP = '#0D0518';
 const BG_MID = '#1A0B2E';
-const PURPLE = '#2D1B4E';
 const PURPLE_HI = '#4A2D7A';
-const PURPLE_DIM = '#1E1038';
 const GOLD = '#FFD23E';
 const GOLD_HI = '#FFE878';
 const GOLD_DIM = '#B8912A';
@@ -91,23 +89,6 @@ const MOTES = Array.from({ length: 30 }, () => ({
   ph: R() * TAU,
   sp: 0.3 + R() * 0.7,
 }));
-
-// ── gradient cache (per ctx, never depends on t) ────────────────────────────
-const gradCache = new WeakMap();
-function radialGrad(ctx, col, inner = 0.95, mid = 0.4) {
-  let m = gradCache.get(ctx);
-  if (!m) { m = new Map(); gradCache.set(ctx, m); }
-  const key = `${col}|${inner}|${mid}`;
-  let g = m.get(key);
-  if (!g) {
-    g = ctx.createRadialGradient(0, 0, 0, 0, 0, 1);
-    g.addColorStop(0, withAlpha(col, inner));
-    g.addColorStop(0.5, withAlpha(col, mid));
-    g.addColorStop(1, withAlpha(col, 0));
-    m.set(key, g);
-  }
-  return g;
-}
 
 // ── SimCLR embedding model ───────────────────────────────────────────────────
 function trainingProgress(env) {
@@ -773,9 +754,8 @@ function beatEncoder(ctx, t, env) {
   // output feature maps at bottom
   const op = P('filters');
   if (op > 0) {
-    featureMap(ctx, 380, 870, 120, 77, GOLD, op);
-    featureMap(ctx, 580, 870, 120, 78, GOLD, op);
-    text(ctx, 'features', 540, 1030, { size: 36, weight: 600, family: 'body', color: DIM, align: 'center', alpha: op });
+    featureMap(ctx, 370, 850, 130, 77, GOLD, op);
+    featureMap(ctx, 580, 850, 130, 78, GOLD, op);
     const sp = P('identical');
     if (sp > 0) {
       ctx.save();
@@ -784,11 +764,11 @@ function beatEncoder(ctx, t, env) {
       ctx.lineWidth = 3;
       ctx.setLineDash([8, 6]);
       ctx.beginPath();
-      ctx.moveTo(500, 930);
-      ctx.lineTo(580, 930);
+      ctx.moveTo(500, 915);
+      ctx.lineTo(580, 915);
       ctx.stroke();
       ctx.restore();
-      text(ctx, 'similar', 540, 970, { size: 36, weight: 700, family: 'mono', color: GOLD_HI, align: 'center', alpha: sp });
+      text(ctx, 'similar features', 540, 1020, { size: 38, weight: 700, family: 'mono', color: GOLD_HI, align: 'center', alpha: sp });
     }
   }
 }
@@ -914,19 +894,19 @@ function beatCrowd(ctx, t, env) {
     }
   }
 
-  // your silhouette at top, larger
+  // your silhouette on the left side, larger
   const yp = P('negative');
   if (yp > 0) {
     const youPt = pts.find((p) => p.isYou && p.view === 0);
     if (youPt) {
-      silhouette(ctx, 540, 175, 1.0, 0, GOLD, yp * 0.95, Math.sin(t * 1.2) * 3);
+      silhouette(ctx, 160, 580, 1.0, 0, GOLD, yp * 0.95, Math.sin(t * 1.2) * 3);
       ctx.save();
       ctx.globalAlpha *= yp * 0.4;
       ctx.strokeStyle = GOLD;
       ctx.lineWidth = 2;
       ctx.setLineDash([4, 6]);
       ctx.beginPath();
-      ctx.moveTo(540, 245);
+      ctx.moveTo(220, 580);
       ctx.lineTo(youPt.x, youPt.y);
       ctx.stroke();
       ctx.restore();
@@ -935,8 +915,8 @@ function beatCrowd(ctx, t, env) {
 
   const lp = P('batch');
   if (lp > 0) {
-    text(ctx, 'the batch', cx, cy + cr + 56, { size: 42, weight: 700, family: 'display', color: GOLD, align: 'center', alpha: lp });
-    text(ctx, `${n} images · ${n * 2} embeddings`, cx, cy + cr + 104, { size: 36, weight: 600, family: 'mono', color: DIM, align: 'center', alpha: lp });
+    text(ctx, 'the batch', cx, 175, { size: 42, weight: 700, family: 'display', color: GOLD, align: 'center', alpha: lp });
+    text(ctx, `${n} images · ${n * 2} embeddings`, cx, 230, { size: 36, weight: 600, family: 'mono', color: DIM, align: 'center', alpha: lp });
   }
 }
 
@@ -976,7 +956,7 @@ function beatSimilarity(ctx, t, env) {
   // similarity meter on the right side
   const mp = P('cosine');
   if (mp > 0) {
-    const mx = 890, my = 280, mw = 50, mh = 420;
+    const mx = 840, my = 280, mw = 50, mh = 420;
     ctx.save();
     ctx.globalAlpha *= mp;
     rr(ctx, mx - 8, my - 8, mw + 16, mh + 16, 14);
@@ -1019,7 +999,7 @@ function beatInfonce(ctx, t, env) {
   const P = (w, d = 0.45) => easeOut(clamp(cue(w) / d));
   const ph = env.phase('infonce');
 
-  const cx = 540, cy = 420, cr = 180;
+  const cx = 540, cy = 380, cr = 160;
   const cp = P('Info');
   if (cp <= 0) return;
 
@@ -1042,10 +1022,10 @@ function beatInfonce(ctx, t, env) {
     simLine(ctx, anchor.x, anchor.y, posPt.x, posPt.y, 1, cp, true);
   }
 
-  // softmax bar chart at the bottom
+  // softmax bar chart below the circle
   const bp = P('softmax');
   if (bp > 0) {
-    const bx = 120, by = 760, bw = 840, bh = 220;
+    const bx = 120, by = 680, bw = 840, bh = 260;
     const sorted = [...logits].sort((a, b) => (b.isPos ? 1 : 0) - (a.isPos ? 1 : 0) || b.prob - a.prob);
     const nBars = Math.min(sorted.length, 10);
     const barW = bw / nBars - 10;
@@ -1084,10 +1064,10 @@ function beatInfonce(ctx, t, env) {
     ctx.restore();
   }
 
-  // loss readout
+  // loss readout (right side, between circle and bars)
   const lp = P('outscore');
   if (lp > 0) {
-    const lx = 870, ly = 240;
+    const lx = 880, ly = 580;
     ctx.save();
     ctx.globalAlpha *= lp;
     rr(ctx, lx - 110, ly - 56, 220, 140, 18);
@@ -1176,28 +1156,28 @@ function beatBatch(ctx, t, env) {
     silhouette(ctx, sx, sy, 0.8, i, col, cp * 0.45, Math.sin(t * CROWD_VARIANTS[i].bobSp + CROWD_VARIANTS[i].bobPh) * 3);
   }
 
-  // batch size counter
+  // batch size counter (bottom-left, clear of silhouettes)
   const cp2 = P('negatives');
   if (cp2 > 0) {
-    const bx = 870, by = 200;
+    const bx = 180, by = 980;
     ctx.save();
     ctx.globalAlpha *= cp2;
-    rr(ctx, bx - 100, by - 48, 200, 120, 18);
+    rr(ctx, bx - 90, by - 48, 180, 110, 18);
     ctx.fillStyle = 'rgba(13,5,24,0.88)';
     ctx.fill();
     ctx.strokeStyle = withAlpha(GOLD, 0.5);
     ctx.lineWidth = 2;
     ctx.stroke();
     text(ctx, 'batch size', bx, by - 10, { size: 36, weight: 700, family: 'body', color: DIM, align: 'center', alpha: cp2 });
-    text(ctx, `${n}`, bx, by + 48, { size: 56, weight: 800, family: 'mono', color: GOLD, align: 'center', alpha: cp2 });
+    text(ctx, `${n}`, bx, by + 44, { size: 52, weight: 800, family: 'mono', color: GOLD, align: 'center', alpha: cp2 });
     ctx.restore();
   }
 
-  // message
+  // message at top
   const mp = P('huge');
   if (mp > 0) {
-    text(ctx, 'more negatives means better features', cx, cy + cr + 64, { size: 42, weight: 700, family: 'display', color: GOLD, align: 'center', alpha: mp });
-    text(ctx, 'that is why SimCLR needs huge batches', cx, cy + cr + 116, { size: 36, weight: 600, family: 'body', color: DIM, align: 'center', alpha: mp });
+    text(ctx, 'more negatives means better features', cx, 175, { size: 42, weight: 700, family: 'display', color: GOLD, align: 'center', alpha: mp });
+    text(ctx, 'that is why SimCLR needs huge batches', cx, 235, { size: 36, weight: 600, family: 'body', color: DIM, align: 'center', alpha: mp });
   }
 }
 
@@ -1306,19 +1286,34 @@ function beatLock(ctx, t, env) {
   const cue = (w) => env.cue('lock', w);
   const P = (w, d = 0.5) => easeOut(clamp(cue(w) / d));
 
-  const cx = 540, cy = 580, cr = 210;
+  const cx = 540, cy = 620, cr = 200;
 
   const bgP = P('Pull');
   if (bgP > 0) {
-    unitCircle(ctx, cx, cy, cr, bgP * 0.3);
+    // crowd silhouettes around the circle
     const pts = embeddingPoints(env, cx, cy, cr);
+    const n = batchSize(env);
+    for (let i = 1; i < n; i++) {
+      const pt = pts.find((p) => p.img === i && p.view === 0);
+      if (!pt) continue;
+      const dx = pt.x - cx, dy = pt.y - cy;
+      const dist = Math.hypot(dx, dy) || 1;
+      const sx = cx + (dx / dist) * (cr + 90);
+      const sy = cy + (dy / dist) * (cr + 90);
+      const col = mix(PURPLE_HI, CYAN, CROWD_VARIANTS[i].hue);
+      silhouette(ctx, sx, sy, 0.7, i, col, bgP * 0.5, Math.sin(t * CROWD_VARIANTS[i].bobSp + CROWD_VARIANTS[i].bobPh) * 3);
+    }
+    // your silhouette at top, larger and gold
+    silhouette(ctx, cx, cy - cr - 100, 0.9, 0, GOLD, bgP * 0.85, Math.sin(t * 1.2) * 3);
+
+    unitCircle(ctx, cx, cy, cr, bgP * 0.35);
     for (const pt of pts) {
       const col = pt.isYou ? GOLD : mix(PURPLE_HI, CYAN, CROWD_VARIANTS[pt.img].hue);
-      embedPoint(ctx, pt.x, pt.y, col, pt.isYou ? 12 : 8, bgP * 0.4, pt.isYou, 0);
+      embedPoint(ctx, pt.x, pt.y, col, pt.isYou ? 12 : 8, bgP * 0.5, pt.isYou, 0);
     }
     const a = pts.find((p) => p.isYou && p.view === 0);
     const b = pts.find((p) => p.isYou && p.view === 1);
-    if (a && b) simLine(ctx, a.x, a.y, b.x, b.y, 1, bgP * 0.6, true);
+    if (a && b) simLine(ctx, a.x, a.y, b.x, b.y, 1, bgP * 0.7, true);
   }
 
   spotlightCone(ctx, 200, -20, Math.PI / 2 + 0.3, 0.08, 1200, GOLD, bgP * 0.6);
@@ -1326,11 +1321,11 @@ function beatLock(ctx, t, env) {
 
   const r1 = P('Pull');
   if (r1 > 0) {
-    text(ctx, 'PULL YOUR TWIN CLOSE', 540, 290, { size: 66, weight: 800, family: 'display', color: GOLD, align: 'center', alpha: r1, letterSpacing: 4 });
+    text(ctx, 'PULL YOUR TWIN CLOSE', 540, 260, { size: 66, weight: 800, family: 'display', color: GOLD, align: 'center', alpha: r1, letterSpacing: 4 });
   }
   const r2 = P('Push');
   if (r2 > 0) {
-    text(ctx, 'PUSH THE CROWD AWAY', 540, 385, { size: 66, weight: 800, family: 'display', color: MAGENTA, align: 'center', alpha: r2, letterSpacing: 4 });
+    text(ctx, 'PUSH THE CROWD AWAY', 540, 355, { size: 66, weight: 800, family: 'display', color: MAGENTA, align: 'center', alpha: r2, letterSpacing: 4 });
   }
   const r3 = P('contrastive');
   if (r3 > 0) {
@@ -1339,15 +1334,15 @@ function beatLock(ctx, t, env) {
     ctx.strokeStyle = withAlpha(GOLD, 0.6);
     ctx.lineWidth = 4;
     ctx.beginPath();
-    ctx.moveTo(220, 440);
-    ctx.lineTo(860, 440);
+    ctx.moveTo(220, 410);
+    ctx.lineTo(860, 410);
     ctx.stroke();
     ctx.restore();
-    text(ctx, 'that is contrastive learning', 540, 505, { size: 44, weight: 600, family: 'body', color: CREAM, align: 'center', alpha: r3 });
+    text(ctx, 'that is contrastive learning', 540, 475, { size: 44, weight: 600, family: 'body', color: CREAM, align: 'center', alpha: r3 });
   }
   const r4 = P('learning');
   if (r4 > 0) {
-    text(ctx, 'SimCLR · Chen et al. 2020', 540, 1090, { size: 36, weight: 600, family: 'mono', color: DIM, align: 'center', alpha: r4, letterSpacing: 4 });
+    text(ctx, 'SimCLR · Chen et al. 2020', 540, 1100, { size: 36, weight: 600, family: 'mono', color: DIM, align: 'center', alpha: r4, letterSpacing: 4 });
   }
 }
 
