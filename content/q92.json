@@ -1,0 +1,169 @@
+{
+  "id": 92,
+  "title": "The Master Never Trains",
+  "format": "kung-fu-training",
+  "module": "g-3d",
+  "accent": "crimson",
+  "mood": "epic",
+  "captions": "karaoke",
+  "posterBeat": "ema",
+  "cast": {
+    "MASTER": {
+      "voice": "Charon",
+      "style": "Old kung-fu master, deep and unhurried, dramatic pauses, solemn pride. Dubbed-movie gravitas.",
+      "label": "MASTER",
+      "color": "crimson"
+    },
+    "STUDENT": {
+      "voice": "Puck",
+      "style": "Eager young disciple, breathless, a little cocky, then humbled.",
+      "label": "STUDENT",
+      "color": "amber"
+    },
+    "NARR": {
+      "voice": "Orus",
+      "style": "Trailer narrator, firm and clear, builds momentum, crisp on numbers.",
+      "label": "",
+      "color": "gold"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "MASTER",
+      "narration": "I never show the student the whole move. Only a piece of it. Yet he must learn the whole.",
+      "cap": "off",
+      "hold": 0.3
+    },
+    {
+      "key": "setup",
+      "speaker": "NARR",
+      "narration": "This is DINO. Self-distillation with no labels. One network plays two roles: a teacher, and a student. No labels. No negatives."
+    },
+    {
+      "key": "crops",
+      "speaker": "NARR",
+      "narration": "The teacher sees only two global crops, two twenty-four by two twenty-four. The student sees those, plus several local crops, ninety-six by ninety-six. A small window must guess what the big picture says."
+    },
+    {
+      "key": "temps",
+      "speaker": "MASTER",
+      "narration": "Both answer with a distribution. The student is soft, temperature point one. The teacher is sharp, temperature point zero four, and centred."
+    },
+    {
+      "key": "loss",
+      "speaker": "STUDENT",
+      "narration": "And my punishment is cross-entropy. H of teacher against student. Only I receive the gradient. The teacher feels nothing."
+    },
+    {
+      "key": "ex1",
+      "speaker": "NARR",
+      "narration": "Watch the numbers. Teacher logits point three, point one, zero, over point zero four, give seven point five, two point five, zero. Softmax: point nine nine two eight, point zero zero six seven, point zero zero zero five."
+    },
+    {
+      "key": "ex2",
+      "speaker": "NARR",
+      "narration": "Student logits point two, point one, zero, over point one, give two, one, zero. Softmax: point six six five two, point two four four seven, point zero nine. Loss, about point four one five."
+    },
+    {
+      "key": "ema",
+      "speaker": "MASTER",
+      "narration": "And the teacher never trains. He is a moving average of the student. Theta t becomes lambda theta t, plus one minus lambda theta s. Lambda starts near point nine nine six, and rises to one on a cosine schedule."
+    },
+    {
+      "key": "ema2",
+      "speaker": "MASTER",
+      "narration": "Teacher one, student two. One step later, the teacher moves to one point zero zero four."
+    },
+    {
+      "key": "collapse",
+      "speaker": "NARR",
+      "narration": "The danger is collapse. So the teacher subtracts a centre c, an average of the batch, with momentum point nine. Centring stops one dimension from dominating. Sharpening stops the output going uniform. Together, no collapse."
+    },
+    {
+      "key": "payoff",
+      "speaker": "NARR",
+      "narration": "The reward: attention maps that segment objects, with no labels. And a frozen backbone everyone borrows. VGGT patch-embeds with DINO features."
+    },
+    {
+      "key": "lock",
+      "speaker": "MASTER",
+      "narration": "The student becomes the master. The master was only ever the student's shadow.",
+      "hold": 0.3
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "DINO as a kung-fu movie: the teacher is a slow-moving shadow of the student",
+    "hashtags": "#dino #selfsupervised #ema #computervision #studytok",
+    "likes": 41200,
+    "saves": 12800,
+    "shares": 2950,
+    "sound": "original sound · cv.tok · Charon, Puck, Orus",
+    "comments": [
+      {
+        "user": "vit_victor",
+        "text": "the teacher is just an EMA of the student and it STILL works. wild",
+        "likes": 2210,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "lambda 0.996 rising to 1, so the master barely moves",
+            "likes": 480,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "centring_cleo",
+        "text": "centring stops one dimension dominating, sharpening stops uniform. never forgetting that again",
+        "likes": 1370,
+        "time": "7h",
+        "replies": []
+      },
+      {
+        "user": "logit_lena",
+        "text": "checked the 0.415 by hand. it matches",
+        "likes": 905,
+        "time": "9h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "teacher softmax (0.9928, 0.0067, 0.0005) against the student's (0.6652, 0.2447, 0.0900)",
+            "likes": 210,
+            "time": "8h"
+          }
+        ]
+      },
+      {
+        "user": "no_negatives_ned",
+        "text": "no labels AND no negatives. contrastive people in shambles",
+        "likes": 760,
+        "time": "14h",
+        "replies": []
+      },
+      {
+        "user": "grad_gus",
+        "text": "only the student gets gradients, teacher is stop-grad. said it",
+        "likes": 331,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "dubbed_dan",
+        "text": "the dubbed-movie subtitles are perfect",
+        "likes": 598,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "vggt_vera",
+        "text": "VGGT patch-embedding with DINO features is such a good closing note",
+        "likes": 244,
+        "time": "2d",
+        "replies": []
+      }
+    ]
+  }
+}

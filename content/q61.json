@@ -1,0 +1,44 @@
+{
+  "id": 61,
+  "title": "Moving day",
+  "format": "moving-day",
+  "module": "g-autodiff",
+  "accent": "amber",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "jacobian",
+  "cast": {
+    "HOST": { "voice": "Puck", "style": "Upbeat, quick, teasing mover-and-shaker. Leans on the numbers.", "label": "" },
+    "FRED": { "voice": "Fenrir", "style": "Excitable, out of breath, sweaty crew chief hauling boxes, cheerful but doomed.", "label": "CREW A · FORWARD" },
+    "RITA": { "voice": "Kore", "style": "Calm, firm, smug and efficient. Arms crossed at the door.", "label": "CREW B · REVERSE" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "Ten million boxes. One tiny room. Who finishes first?", "hold": 0.3 },
+    { "key": "setup", "speaker": "HOST", "narration": "The boxes are your parameters. The room is the loss, one single number. We need every box's effect on that room." },
+    { "key": "crewa", "speaker": "FRED", "narration": "Crew A starts at the boxes. One box, one trip. That's forward mode: one input per pass. Ten million boxes? Ten million trips." },
+    { "key": "crewb", "speaker": "RITA", "narration": "Crew B waits at the door of the room and sweeps everything in at once. Every box, every effect. One trip.", "hold": 0.3 },
+    { "key": "jacobian", "speaker": "HOST", "narration": "In math, this is the Jacobian, outputs by inputs. A network has millions of inputs but one output, so it's a single, very wide row. Forward mode reads one column per pass. Reverse mode reads the whole row in one pass." },
+    { "key": "cost", "speaker": "HOST", "narration": "The backward pass costs only about two to three forward passes. The catch is memory: you have to keep every activation from the trip in." },
+    { "key": "numeric", "speaker": "HOST", "narration": "Nudging each weight and re-measuring doesn't escape this either. It needs one extra evaluation per parameter." },
+    { "key": "lock", "speaker": "HOST", "narration": "Millions of inputs, one output? Go backward.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "10,000,000 trips vs 1 trip. autodiff is a logistics problem",
+    "hashtags": "#autodiff #backprop #jacobian #computervision #studytok",
+    "likes": 24600,
+    "saves": 4900,
+    "shares": 1180,
+    "sound": "original sound · cv.tok · Puck, Fenrir, Kore",
+    "comments": [
+      { "user": "jacobian.jess", "text": "short and fat matrix = reverse mode. I will never forget this", "likes": 788, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "tall and thin flips it: many outputs, few inputs, forward wins", "likes": 132, "time": "2h" } ] },
+      { "user": "crew_a_fred", "text": "my knees hurt just watching", "likes": 540, "time": "4h", "replies": [] },
+      { "user": "mem_leak_mike", "text": "and the bill for all that speed is RAM for the activations", "likes": 366, "time": "6h",
+        "replies": [ { "user": "cv.tok", "text": "exactly, that's why checkpointing exists", "likes": 61, "time": "5h" } ] },
+      { "user": "numeric_nick", "text": "can't I just wiggle each weight by 0.001?", "likes": 211, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "sure, but that's another trip per weight. ten million of them", "likes": 98, "time": "1d" } ] },
+      { "user": "gradient_gran", "text": "two to three times the forward cost for ALL the gradients is wild", "likes": 174, "time": "2d", "replies": [] }
+    ]
+  }
+}

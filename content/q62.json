@@ -1,0 +1,40 @@
+{
+  "id": 62,
+  "title": "Return to sender",
+  "format": "return-to-sender",
+  "module": "g-autodiff",
+  "accent": "amber",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "stamp",
+  "cast": {
+    "CLERK": { "voice": "Callirrhoe", "style": "Brisk, wry post-office sorter with a rubber stamp. Slams key words, quick and playful.", "label": "" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "CLERK", "narration": "Your error just got returned to sender.", "hold": 0.3 },
+    { "key": "arrive", "speaker": "CLERK", "narration": "The layer above mails you delta, one parcel per output, saying how much the loss cares." },
+    { "key": "stamp", "speaker": "CLERK", "narration": "To grade the weights, stamp every pigeonhole: delta i times x j. That's an outer product. Error times input." },
+    { "key": "bias", "speaker": "CLERK", "narration": "The bias is easy. Delta passes straight through, no stamp needed." },
+    { "key": "back", "speaker": "CLERK", "narration": "To grade the input, route the error back through the same weights. Read the table transposed: W transpose times delta." },
+    { "key": "lock", "speaker": "CLERK", "narration": "Weights get error times input. The input gets the error, routed back through the same weights.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "dL/dW = delta x^T. the post office explains backprop",
+    "hashtags": "#backprop #denselayer #autodiff #computervision #studytok",
+    "likes": 19400,
+    "saves": 4100,
+    "shares": 960,
+    "sound": "original sound · cv.tok · Callirrhoe",
+    "comments": [
+      { "user": "outer.product.olivia", "text": "delta times x transpose being a literal stamp grid is genius", "likes": 640, "time": "2h",
+        "replies": [ { "user": "cv.tok", "text": "m by 1 times 1 by n gives an m by n table, same shape as W", "likes": 102, "time": "1h" } ] },
+      { "user": "shape_police", "text": "shapes: W is m by n, so W transpose delta is size n. matches x. checks out", "likes": 411, "time": "3h", "replies": [] },
+      { "user": "sorting_sam", "text": "wait so the bias gradient is just delta? that's it?", "likes": 288, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "yep, y changes one-for-one with b", "likes": 77, "time": "4h" } ] },
+      { "user": "postal_pete", "text": "return to sender, address unknown, gradient known", "likes": 355, "time": "1d", "replies": [] },
+      { "user": "lazy_lena", "text": "mixing up which side the transpose goes on every single time", "likes": 130, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "rule: the gradient must have the shape of the thing it updates", "likes": 59, "time": "1d" } ] }
+    ]
+  }
+}

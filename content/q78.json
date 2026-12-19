@@ -1,0 +1,30 @@
+{
+  "id": 78, "title": "Every token is a reader", "format": "library-checkout", "module": "g-attn",
+  "accent": "amber", "mood": "dreamy", "captions": "karaoke", "posterBeat": "lend",
+  "cast": {
+    "LIBRARIAN": { "voice": "Achernar", "style": "Soft, warm, hushed librarian whispering in a candlelit reading room. Unhurried, a little amused, lingering on the key words.", "label": "", "rate": 0.95 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "LIBRARIAN", "narration": "Every word in a sentence walks into a library.", "hold": 0.3 },
+    { "key": "roles", "speaker": "LIBRARIAN", "narration": "Each token plays three roles. It's a reader with a question, a card in the catalogue, and a book on the shelf." },
+    { "key": "project", "speaker": "LIBRARIAN", "narration": "Same tokens, three views. Multiply X by W Q, W K and W V, and you get queries, keys and values." },
+    { "key": "match", "speaker": "LIBRARIAN", "narration": "The reader checks every card. Dot product of query and key: bigger means more relevant. That's Q K transpose, an n by n grid of scores." },
+    { "key": "softmax", "speaker": "LIBRARIAN", "narration": "Divide by root d k to keep the scores tame, then softmax each row. Now every row sums to one. A lending slip." },
+    { "key": "lend", "speaker": "LIBRARIAN", "narration": "Books slide off the shelf in proportion to those weights. The output is the weighted mix of the values. Content decides who gets borrowed." },
+    { "key": "contrast", "speaker": "LIBRARIAN", "narration": "A convolution borrows from fixed neighbours with fixed weights. An RNN reads one token at a time. Attention reads the whole shelf at once, and pays n squared for it." },
+    { "key": "lock", "speaker": "LIBRARIAN", "narration": "Ask a question. Match the catalogue. Borrow the books. Every token is both a reader and a book." }
+  ],
+  "social": {
+    "handle": "cv.tok", "caption": "self-attention but make it a library. Q, K, V = reader, card, book",
+    "hashtags": "#selfattention #transformers #attention #deeplearning #studytok",
+    "likes": 36700, "saves": 11200, "shares": 2900,
+    "sound": "original sound · cv.tok · Achernar",
+    "comments": [
+      { "user": "qkv_confused", "text": "I have read 'queries keys values' fifty times and the card catalogue is what finally did it", "likes": 2210, "time": "3h", "replies": [ { "user": "cv.tok", "text": "the key is how a token advertises itself, the value is what it hands over", "likes": 340, "time": "2h" } ] },
+      { "user": "softmax_sam", "text": "rows sum to one = a lending slip. never forgetting that", "likes": 980, "time": "5h", "replies": [] },
+      { "user": "n_squared_nate", "text": "and the n by n grid is why long context is expensive", "likes": 744, "time": "7h", "replies": [ { "user": "cv.tok", "text": "exactly, O of n squared in sequence length", "likes": 190, "time": "6h" } ] },
+      { "user": "rnn_veteran", "text": "reading one token at a time was a lifestyle and I miss nothing", "likes": 410, "time": "10h", "replies": [] },
+      { "user": "wrong_but_confident", "text": "so the keys and values are the same thing right", "likes": 52, "time": "1d", "replies": [ { "user": "cv.tok", "text": "different matrices! W K and W V give different views of the same X, so the card isn't the book", "likes": 266, "time": "1d" } ] }
+    ]
+  }
+}

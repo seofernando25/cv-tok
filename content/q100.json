@@ -1,0 +1,28 @@
+{
+  "id": 100, "title": "Enhance? No. Divide.", "format": "csi-enhance", "module": "g-3d",
+  "accent": "emerald", "mood": "noir", "captions": "karaoke", "posterBeat": "focal",
+  "cast": {
+    "DET": { "voice": "Fenrir", "style": "Over-the-top TV detective, leaning over the operator's shoulder, shouting the cliche with total conviction.", "label": "", "color": "amber" },
+    "OP": { "voice": "Schedar", "style": "Dry deadpan surveillance operator, bored, precise, never raises their voice. Slight pause before numbers.", "label": "OPERATOR", "color": "emerald" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "DET", "narration": "Enhance! Enhance the plate!", "hold": 0.5, "cap": "off" },
+    { "key": "nope", "speaker": "OP", "narration": "Can't add pixels, detective. But the pointmap already hides the camera." },
+    { "key": "focal", "speaker": "OP", "narration": "Focal length, one division. The pixel sits fifty from centre. X over Z is point one. Fifty divided by point one. Five hundred pixels.", "hold": 0.3 },
+    { "key": "pose", "speaker": "OP", "narration": "Pose? Line up the two pointmaps with Procrustes, or PnP with RANSAC. One rigid fit, and the clouds snap together." },
+    { "key": "many", "speaker": "OP", "narration": "More photos? Global alignment. A rigid transform and a scale per pair, weighted by confidence. Bundle adjustment's neural cousin, on three D points." },
+    { "key": "lock", "speaker": "OP", "narration": "Don't enhance. Divide.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok", "caption": "ENHANCE (but it's just a division)",
+    "hashtags": "#dust3r #focallength #procrustes #computervision #studytok",
+    "likes": 36500, "saves": 8100, "shares": 3300, "sound": "original sound · cv.tok · Fenrir, Schedar",
+    "comments": [
+      { "user": "zoom_n_enhance", "text": "the green terminal printing f=500 is peak cinema", "likes": 2400, "time": "2h", "replies": [ { "user": "cv.tok", "text": "50 px offset, X over Z of 0.1. 50 / 0.1 = 500", "likes": 410, "time": "2h" } ] },
+      { "user": "procrustes_pete", "text": "Procrustes = best rigid fit, no stretching your data on a bed", "likes": 880, "time": "5h", "replies": [] },
+      { "user": "ransac_rick", "text": "PnP with RANSAC so a few bad matches don't wreck the pose", "likes": 507, "time": "9h", "replies": [] },
+      { "user": "pinhole_priya", "text": "wait so DUSt3R just estimates f robustly over ALL pixels?", "likes": 321, "time": "1d", "replies": [ { "user": "cv.tok", "text": "yes. one pixel gives f, all pixels give a robust f", "likes": 98, "time": "1d" } ] },
+      { "user": "noir_nerd", "text": "'Don't enhance. Divide.' put it on a mug", "likes": 1500, "time": "1d", "replies": [] }
+    ]
+  }
+}

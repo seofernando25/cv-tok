@@ -1,0 +1,43 @@
+{
+  "id": 67,
+  "title": "LeNet-5 Factory Tour",
+  "format": "factory-tour",
+  "module": "g-cnn",
+  "accent": "amber",
+  "mood": "lofi",
+  "captions": "karaoke",
+  "posterBeat": "total",
+  "cast": {
+    "FOREMAN": { "voice": "Algenib", "style": "Gravelly, weary factory foreman giving a tour. Dry humour, unhurried, clear on every number.", "label": "FOREMAN" },
+    "INSPECTOR": { "voice": "Sulafat", "style": "Warm, crisp quality inspector reading the final tally from a clipboard.", "label": "INSPECTOR" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "FOREMAN", "narration": "Sixty-one thousand, seven hundred six. That's the whole payroll. Follow the belt." },
+    { "key": "input", "speaker": "FOREMAN", "narration": "A thirty-two by thirty-two grayscale digit hops on. One channel. No parameters yet." },
+    { "key": "c1", "speaker": "FOREMAN", "narration": "Station C one. Six filters, five by five. Twenty-five weights plus a bias, times six: a hundred fifty-six. Out comes twenty-eight by twenty-eight by six." },
+    { "key": "s2", "speaker": "FOREMAN", "narration": "Station S two. Two by two average pooling, stride two. Fourteen by fourteen by six. Zero parameters. Nothing to learn here." },
+    { "key": "c3", "speaker": "FOREMAN", "narration": "Station C three. Sixteen filters, and each one reads all six channels: five by five by six, plus a bias. Twenty-four sixteen total. Ten by ten by sixteen." },
+    { "key": "s4", "speaker": "FOREMAN", "narration": "S four pools again. Five by five by sixteen. Still free." },
+    { "key": "c5", "speaker": "FOREMAN", "narration": "C five is the heavy one. A hundred twenty filters, five by five by sixteen. Four hundred weights plus a bias, times a hundred twenty: forty-eight thousand, one hundred twenty." },
+    { "key": "fc", "speaker": "FOREMAN", "narration": "Then F six: a hundred twenty into eighty-four, ten thousand, one hundred sixty-four. And the output station, eighty-four into ten: eight hundred fifty." },
+    { "key": "total", "speaker": "INSPECTOR", "narration": "Tally: one fifty-six, plus twenty-four sixteen, plus forty-eight one twenty, plus ten one sixty-four, plus eight fifty. Sixty-one thousand, seven hundred six.", "hold": 0.3 },
+    { "key": "lock", "speaker": "FOREMAN", "narration": "Convolve, pool, convolve, pool, then fully connected. LeCun, nineteen ninety-eight. Nearly four in five of the weights sit at one station: C five." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "LeNet-5 but make it a factory. 61,706 workers, one station hogging 78%",
+    "hashtags": "#lenet #cnn #parameters #computervision #studytok",
+    "likes": 19700,
+    "saves": 7300,
+    "shares": 1410,
+    "sound": "original sound · cv.tok · Algenib, Sulafat",
+    "comments": [
+      { "user": "conv_clocker", "text": "C5 being 1x1 output but 48k params is the part I always forget", "likes": 702, "time": "3h", "replies": [ { "user": "cv.tok", "text": "five by five filter on a five by five map, so each filter sees everything. basically a fully connected layer in disguise", "likes": 120, "time": "2h" } ] },
+      { "user": "pool_party", "text": "pooling has zero params, that's the free lunch", "likes": 388, "time": "5h", "replies": [] },
+      { "user": "tanh_truther", "text": "the original used tanh btw, not relu", "likes": 301, "time": "6h", "replies": [ { "user": "cv.tok", "text": "correct. foreman refuses to say relu in this factory", "likes": 88, "time": "5h" } ] },
+      { "user": "tired_ta", "text": "16 x (25x6 + 1) = 2416. don't forget the channel depth in C3", "likes": 512, "time": "9h", "replies": [] },
+      { "user": "yann_stan", "text": "1998 and the blueprint is still the blueprint", "likes": 244, "time": "1d", "replies": [] },
+      { "user": "safety_stripe", "text": "hard hat on, parameters counted", "likes": 97, "time": "1d", "replies": [] }
+    ]
+  }
+}

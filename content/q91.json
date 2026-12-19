@@ -1,0 +1,41 @@
+{
+  "id": 91,
+  "title": "Seat Everyone Exactly Once",
+  "format": "wedding-seating",
+  "module": "g-stereo",
+  "accent": "amber",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "result",
+  "cast": {
+    "PLANNER": { "voice": "Sulafat", "style": "Warm, brisk, slightly frazzled wedding planner with a clipboard. Smiles through the stress.", "label": "THE PLANNER", "color": "amber" },
+    "BRIDE": { "voice": "Leda", "style": "Youthful, bubbly, a bit panicked bride interrupting.", "label": "THE BRIDE", "color": "rose" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "PLANNER", "narration": "Every guest gets one seat. Every seat gets one guest." },
+    { "key": "chart", "speaker": "PLANNER", "narration": "My chart is a grid of hearts. Start with e to the minus cost over epsilon. Bigger heart, happier guest at that table." },
+    { "key": "squeeze", "speaker": "PLANNER", "narration": "Each row has to add up to one. Each column too. So I nudge the rows, then the columns, back and forth." },
+    { "key": "numbers", "speaker": "PLANNER", "narration": "Two, one, one, two. Every row adds up to three, so divide by three. Now rows and columns both read exactly one.", "hold": 0.3 },
+    { "key": "result", "speaker": "PLANNER", "narration": "Two thirds, one third, one third, two thirds. Everyone's seated, softly. Doubly stochastic, if you're fancy." },
+    { "key": "bride", "speaker": "BRIDE", "narration": "Wait. Cousin Cal has no seat at all!" },
+    { "key": "dustbin", "speaker": "PLANNER", "narration": "Then he gets the dustbin. An extra row and column by the door. It soaks up unmatched guests, and tells you who's occluded." },
+    { "key": "lock", "speaker": "PLANNER", "narration": "Nudge the rows. Nudge the columns. Repeat until everyone's counted exactly once." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Sinkhorn = a wedding planner who refuses to double-book 💍",
+    "hashtags": "#sinkhorn #optimaltransport #stereo #computervision #studytok",
+    "likes": 24600,
+    "saves": 4900,
+    "shares": 1180,
+    "sound": "original sound · cv.tok · Sulafat, Leda",
+    "comments": [
+      { "user": "matchmaker.mat", "text": "dustbin table by the door is the best name for an occlusion bin", "likes": 804, "time": "4h", "replies": [ { "user": "cv.tok", "text": "SuperGlue literally calls it the dustbin", "likes": 133, "time": "3h" } ] },
+      { "user": "hungarian_hank", "text": "so it's the Hungarian algorithm but softer?", "likes": 412, "time": "6h", "replies": [ { "user": "cv.tok", "text": "softer and differentiable, so you can backprop through it", "likes": 96, "time": "5h" } ] },
+      { "user": "epsilon_ellie", "text": "smaller epsilon = pickier planner right?", "likes": 276, "time": "9h", "replies": [] },
+      { "user": "stereo_sam", "text": "cousin Cal is every occluded pixel ever", "likes": 650, "time": "1d", "replies": [] },
+      { "user": "tired_ta", "text": "reminder: doubly stochastic means rows AND columns sum to 1", "likes": 301, "time": "1d", "replies": [] },
+      { "user": "no_seat_nate", "text": "I'm Cal 😭", "likes": 188, "time": "2d", "replies": [] }
+    ]
+  }
+}

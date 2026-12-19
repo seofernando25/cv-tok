@@ -1,0 +1,46 @@
+{
+  "id": 81,
+  "title": "Twelve Musicians, One Score",
+  "format": "orchestra-pit",
+  "module": "g-attn",
+  "accent": "violet",
+  "mood": "epic",
+  "captions": "karaoke",
+  "posterBeat": "heads",
+  "cast": {
+    "CONDUCTOR": { "voice": "Orus", "style": "Deep, firm, theatrical conductor. Measured and warm, building to a swell on the big ideas. Short pauses before numbers.", "label": "" },
+    "VIOLIN": { "voice": "Aoede", "style": "Breezy, curious first-chair violinist, speaking quickly and lightly, as if whispering over the music.", "label": "FIRST CHAIR" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "CONDUCTOR", "narration": "Twelve musicians. One score. Twelve different songs.", "hold": 0.4 },
+    { "key": "score", "speaker": "CONDUCTOR", "narration": "The score is your sequence of tokens. Every musician reads the whole thing, and every musician hears something different in it." },
+    { "key": "split", "speaker": "CONDUCTOR", "narration": "Here's the trick. Don't hire one giant player with seven hundred sixty eight strings. Hire twelve small ones, with sixty four strings each." },
+    { "key": "stands", "speaker": "VIOLIN", "narration": "Each section gets its own three music stands. Queries, keys, and values. That's separate W Q, W K, and W V for every head." },
+    { "key": "heads", "speaker": "CONDUCTOR", "narration": "And they're free to specialise. One section can learn to listen to its neighbours. Another, to the far side of the hall. Another, to follow grammar, like a subject finding its verb." },
+    { "key": "cost", "speaker": "CONDUCTOR", "narration": "The bill doesn't change. Twelve times sixty four is still seven sixty eight. You're not adding players. You're dividing them." },
+    { "key": "conduct", "speaker": "CONDUCTOR", "narration": "Then the conductor concatenates every section's output, side by side, back into seven hundred sixty eight numbers for each token." },
+    { "key": "desk", "speaker": "VIOLIN", "narration": "One last matrix, W O, is the mixing desk. It blends twelve voices into the single sound the next layer hears." },
+    { "key": "lock", "speaker": "CONDUCTOR", "narration": "One head hears one relation. Many heads hear the whole piece.", "hold": 0.3 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "multi-head attention = an orchestra, not a soloist. 12 heads x 64 = 768 🎻",
+    "hashtags": "#attention #transformers #vit #multiheadattention #computervision #studytok",
+    "likes": 28400,
+    "saves": 6100,
+    "shares": 1480,
+    "sound": "original sound · cv.tok · Orus, Aoede",
+    "comments": [
+      { "user": "softmax_sonata", "text": "the tiny heatmaps on the music stands. okay that is actually how heads look in the plots", "likes": 1203, "time": "4h",
+        "replies": [ { "user": "cv.tok", "text": "and real heads are messier than the clean three you see here, specialisation is a tendency, not a rule", "likes": 212, "time": "3h" } ] },
+      { "user": "d_model_dave", "text": "so 12 heads is NOT 12 times the compute? mind blown", "likes": 874, "time": "6h",
+        "replies": [ { "user": "cv.tok", "text": "right: each head works in 64 dims, so total width stays 768", "likes": 190, "time": "5h" } ] },
+      { "user": "wq_wk_wv", "text": "W O is the mixing desk. I will never forget this on the exam", "likes": 640, "time": "9h", "replies": [] },
+      { "user": "tired_ta", "text": "reminder: heads don't each get a fixed job assigned. they just tend to specialise during training", "likes": 402, "time": "11h",
+        "replies": [ { "user": "violin_but_make_it_vit", "text": "fair, my section also just vibes sometimes", "likes": 96, "time": "10h" } ] },
+      { "user": "conv_kid", "text": "wait so why not one head with 768 dims?", "likes": 233, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "one head gives one attention pattern per token. twelve give twelve at the same cost", "likes": 118, "time": "1d" } ] },
+      { "user": "patchwork_pam", "text": "bring back the baton cursor for every video", "likes": 88, "time": "2d", "replies": [] }
+    ]
+  }
+}

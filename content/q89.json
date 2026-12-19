@@ -1,0 +1,41 @@
+{
+  "id": 89,
+  "title": "The Tower Never Stops",
+  "format": "tetris-stack",
+  "module": "g-stereo",
+  "accent": "pink",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "channels",
+  "cast": {
+    "ARCADE": { "voice": "Orus", "style": "Deep, firm arcade-cabinet announcer. Measured, ominous, relishes the big numbers.", "label": "", "color": "pink" },
+    "PLAYER": { "voice": "Sadachbia", "style": "Lively gamer narrating their own run, quick and a little stressed as the tower grows.", "label": "P1", "color": "sky" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "ARCADE", "narration": "Every disparity is a new block. And the tower never stops.", "hold": 0.2 },
+    { "key": "slab", "speaker": "PLAYER", "narration": "Each block is one full score map. Height by width, for a single candidate disparity." },
+    { "key": "stack", "speaker": "PLAYER", "narration": "Drop one for disparity zero. One for one. One for two. Keep going until D max, a hundred ninety-two." },
+    { "key": "channels", "speaker": "ARCADE", "narration": "Now every pixel carries thirty-two features. A hundred ninety-two times five-forty times nine-sixty times thirty-two. Score: three point two billion.", "hold": 0.2 },
+    { "key": "danger", "speaker": "PLAYER", "narration": "And D max is picked before training. A scene that needs more disparity? That block just overflows the well." },
+    { "key": "more", "speaker": "ARCADE", "narration": "Worse, nothing here forces one-to-one matching, or spots occlusion. And a three D CNN still has to chew through the whole tower." },
+    { "key": "lock", "speaker": "ARCADE", "narration": "Cost volumes are expensive, capped, and clueless. Game over." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "192 × 540 × 960 × 32 = a very full well",
+    "hashtags": "#costvolume #stereomatching #deeplearning #computervision #studytok",
+    "likes": 21400,
+    "saves": 5900,
+    "shares": 1120,
+    "sound": "original sound · cv.tok · Orus, Sadachbia",
+    "comments": [
+      { "user": "softargmin_sam", "text": "and then soft-argmin picks the disparity from the whole tower. wild", "likes": 780, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "after a 3D CNN regularises it, yes. the soft-argmin takes the weighted average over d", "likes": 164, "time": "2h" } ] },
+      { "user": "gpu_poor_gary", "text": "my VRAM just left the chat", "likes": 1211, "time": "5h", "replies": [] },
+      { "user": "dmax_enjoyer", "text": "so a different camera rig = retrain because D max changes?", "likes": 466, "time": "8h",
+        "replies": [ { "user": "cv.tok", "text": "that's the generalisation problem, yes. the range is baked in at training time", "likes": 120, "time": "7h" } ] },
+      { "user": "concat_vs_corr", "text": "correlation vs concatenation volumes next pls", "likes": 215, "time": "1d", "replies": [] },
+      { "user": "tetris_pro_cv", "text": "the topple at D max is painfully accurate", "likes": 342, "time": "2d", "replies": [] }
+    ]
+  }
+}

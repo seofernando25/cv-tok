@@ -1,0 +1,42 @@
+{
+  "id": 56,
+  "title": "Who started the rumour?",
+  "format": "telephone-game",
+  "module": "g-conv",
+  "accent": "amber",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "three",
+  "cast": {
+    "NOSY": { "voice": "Leda", "style": "Youthful, gossipy, delighted, whispering secrets between friends. Quick and playful.", "label": "", "rate": 1.05 },
+    "SAGE": { "voice": "Achird", "style": "Friendly, calm group-chat nerd who explains patiently with a smile.", "label": "", "rate": 1.0 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "NOSY", "narration": "Someone whispered a rumour. Can you guess who started it?", "hold": 0.3 },
+    { "key": "one", "speaker": "SAGE", "narration": "Rule of the game: you only hear from your three nearest neighbours. So after one pass, the rumour could come from three people." },
+    { "key": "two", "speaker": "NOSY", "narration": "Pass it again. Each of those three also heard from three neighbours. Nine people? Nope. They overlap, so only five." },
+    { "key": "three", "speaker": "SAGE", "narration": "One more pass. Seven people. Each extra layer reaches one person further on each side, so two more in total." },
+    { "key": "formula", "speaker": "SAGE", "narration": "That's the receptive field. One, plus two, plus two, plus two. A layer with kernel size k adds k minus one." },
+    { "key": "five", "speaker": "NOSY", "narration": "Try bigger ears. Five neighbours, two passes. One, plus four, plus four. Nine. The same reach as one nine by nine kernel." },
+    { "key": "stride", "speaker": "SAGE", "narration": "And if people skip every other voice, that's stride two, and the second pass reaches twice as far. Three by three, twice, still gives seven." },
+    { "key": "lock", "speaker": "NOSY", "narration": "Every layer adds k minus one. Depth is how far a whisper travels.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "the whisper cone is the receptive field. count the dots",
+    "hashtags": "#receptivefield #cnn #computervision #studytok #deeplearning",
+    "likes": 24600,
+    "saves": 4300,
+    "shares": 980,
+    "sound": "original sound · cv.tok · Leda & Achird",
+    "comments": [
+      { "user": "kernel.kween", "text": "9 people?? no. 5. the overlap is the whole point", "likes": 702, "time": "4h",
+        "replies": [ { "user": "cv.tok", "text": "exactly, neighbours share neighbours, so only k minus 1 new people per layer", "likes": 118, "time": "3h" } ] },
+      { "user": "gossip_gradient", "text": "finally a group chat I understand", "likes": 540, "time": "5h", "replies": [] },
+      { "user": "stridequeen", "text": "stride two version made my brain itch in a good way", "likes": 311, "time": "8h", "replies": [] },
+      { "user": "tired_ta", "text": "reminder for the exam: with stride the formula multiplies by the earlier strides", "likes": 267, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "yep. R_L = R_(L-1) + (k-1) times the product of earlier strides", "likes": 64, "time": "1d" } ] },
+      { "user": "relu_or_lose", "text": "so two 5x5 = one 9x9, and that's why VGG stacks 3x3s", "likes": 198, "time": "2d", "replies": [] }
+    ]
+  }
+}

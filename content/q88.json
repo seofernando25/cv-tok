@@ -1,0 +1,42 @@
+{
+  "id": 88,
+  "title": "The Beams Never Meet",
+  "format": "laser-tag",
+  "module": "g-geom",
+  "accent": "violet",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "bridge",
+  "cast": {
+    "REF": { "voice": "Algenib", "style": "Gravelly, no-nonsense blacklight-arena referee. Clipped, confident, a little bored by physics.", "label": "", "color": "lime" },
+    "PLAYER": { "voice": "Leda", "style": "Young, eager laser-tag player asking a fair question. Bright and quick.", "label": "PLAYER", "color": "violet" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "REF", "narration": "Two lasers. One target. They never actually touch.", "hold": 0.2 },
+    { "key": "miss", "speaker": "REF", "narration": "Both players aim at the same dot. But noise nudges every aim, and in three D the beams slip past each other." },
+    { "key": "bridge", "speaker": "REF", "narration": "So the referee takes the point that fits both beams best. Close to each. Exact for neither." },
+    { "key": "equations", "speaker": "REF", "narration": "Each view gives two equations. Two views, four equations, stacked into a four by four matrix A. A times X equals zero." },
+    { "key": "svd", "speaker": "REF", "narration": "No exact zero exists, so take the SVD. The right singular vector with the smallest singular value, divided by its fourth entry, is X, Y, Z." },
+    { "key": "parallel", "speaker": "PLAYER", "narration": "What if we stand side by side? Tiny baseline. The beams run almost parallel, and the referee just shrugs." },
+    { "key": "lock", "speaker": "REF", "narration": "Rays never meet. Least squares picks the winner. But no baseline, no depth." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "two noisy rays almost never meet. here's who the referee picks",
+    "hashtags": "#triangulation #dlt #svd #computervision #studytok",
+    "likes": 17300,
+    "saves": 5200,
+    "shares": 880,
+    "sound": "original sound · cv.tok · Algenib, Leda",
+    "comments": [
+      { "user": "svd_szn", "text": "smallest singular value = the nearest thing to a null vector. never forgetting that", "likes": 934, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "exactly, A X = 0 can't hold with noise, so we get as close to zero as possible", "likes": 171, "time": "2h" } ] },
+      { "user": "homogeneous_hannah", "text": "why divide by the fourth component?", "likes": 502, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "X is only defined up to scale in homogeneous coordinates. dividing makes the last entry 1 so you read off X, Y, Z", "likes": 144, "time": "4h" } ] },
+      { "user": "reproj_or_bust", "text": "reprojection error minimisation is the real upgrade though", "likes": 388, "time": "9h",
+        "replies": [ { "user": "cv.tok", "text": "true, DLT is the quick start and reprojection error refines it", "likes": 92, "time": "8h" } ] },
+      { "user": "tiny_baseline", "text": "the shrug when the beams go parallel 😭", "likes": 274, "time": "1d", "replies": [] },
+      { "user": "uv_light_gang", "text": "blacklight arena is the correct aesthetic for epipolar geometry", "likes": 150, "time": "2d", "replies": [] }
+    ]
+  }
+}

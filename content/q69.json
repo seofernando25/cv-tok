@@ -1,0 +1,41 @@
+{
+  "id": 69,
+  "title": "Follow the 138 Million",
+  "format": "follow-the-money",
+  "module": "g-cnn",
+  "accent": "rose",
+  "mood": "noir",
+  "captions": "karaoke",
+  "posterBeat": "fc1",
+  "cast": {
+    "DETECTIVE": { "voice": "Gacrux", "style": "Weary film-noir forensic accountant, low and slow, dry one-liners, leans on the numbers.", "label": "" },
+    "CLERK": { "voice": "Zubenelgenubi", "style": "Casual, slightly nervous bank clerk who blurts out facts.", "label": "CLERK" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "DETECTIVE", "narration": "A hundred thirty-eight million parameters. Somebody's hiding the money." },
+    { "key": "ledger", "speaker": "DETECTIVE", "narration": "I opened the books on VGG sixteen. Thirteen convolution accounts, three fully connected. The convolutions hold fourteen point seven million combined. Small change." },
+    { "key": "fc1", "speaker": "DETECTIVE", "narration": "Then I found it. F C one. Twenty-five thousand eighty-eight in, four thousand ninety-six out. A hundred two point eight million. Seventy-four percent of everything." },
+    { "key": "fc23", "speaker": "CLERK", "narration": "The other two are pocket change next to it. Sixteen point eight million, and four million. Total: a hundred thirty-eight million, three fifty-seven thousand, five forty-four." },
+    { "key": "twist", "speaker": "DETECTIVE", "narration": "Case closed? Not so fast. Memory isn't the only bill. Compute is the electricity.", "hold": 0.4 },
+    { "key": "flops", "speaker": "DETECTIVE", "narration": "Flip to the compute ledger. Count the multiply-adds, and the treemap rearranges itself. F C one shrinks to a sliver." },
+    { "key": "early", "speaker": "CLERK", "narration": "The big bills come from the early convolutions, at high resolution. About fifteen billion multiply-adds, and the fully connected layers are under one percent." },
+    { "key": "why", "speaker": "DETECTIVE", "narration": "A conv weight gets reused at every position. A fully connected weight is used once. Many weights, few uses. Few weights, many uses." },
+    { "key": "lock", "speaker": "DETECTIVE", "narration": "Two ledgers, two culprits. Memory is paid in F C one. Time is paid in the early convs." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "where did VGG-16's 138 million go? (the audit has two culprits)",
+    "hashtags": "#vgg16 #parameters #flops #computervision #studytok",
+    "likes": 22400,
+    "saves": 8900,
+    "shares": 2150,
+    "sound": "original sound · cv.tok · Gacrux, Zubenelgenubi",
+    "comments": [
+      { "user": "audit_trail", "text": "FC1 = 25088 x 4096 + 4096 = 102,764,544. the +4096 bias is the bit I always drop", "likes": 933, "time": "3h", "replies": [ { "user": "cv.tok", "text": "bias per output unit, yep. 4096 of them", "likes": 150, "time": "2h" } ] },
+      { "user": "flop_forensics", "text": "the treemap flipping between params and FLOPs is so satisfying", "likes": 612, "time": "5h", "replies": [] },
+      { "user": "tired_ta", "text": "params and FLOPs are different budgets. exam loves this distinction", "likes": 488, "time": "7h", "replies": [] },
+      { "user": "sherlock_softmax", "text": "so why do later models drop the big FC layers?", "likes": 301, "time": "9h", "replies": [ { "user": "cv.tok", "text": "global average pooling gets rid of most of that FC1 cost. different video", "likes": 77, "time": "8h" } ] },
+      { "user": "noir_nerd", "text": "'small change' about 14.7 million params, I can't", "likes": 204, "time": "1d", "replies": [] }
+    ]
+  }
+}

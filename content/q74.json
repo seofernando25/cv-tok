@@ -1,0 +1,111 @@
+{
+  "id": 74,
+  "title": "Prediction Minus Target",
+  "format": "tug-of-war",
+  "module": "g-optim",
+  "accent": "coral",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "net",
+  "cast": {
+    "COMMENTATOR": {
+      "voice": "Orus",
+      "style": "Intense stadium commentator. Deep, punchy, clipped sentences, rising tension, dramatic stops.",
+      "label": "",
+      "rate": 1.05
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "COMMENTATOR",
+      "narration": "The cleanest gradient in deep learning, in one rope."
+    },
+    {
+      "key": "teams",
+      "speaker": "COMMENTATOR",
+      "narration": "One rope per class. The prediction pulls with force p k. The truth pulls with y k. One for the right class, zero for the rest."
+    },
+    {
+      "key": "log",
+      "speaker": "COMMENTATOR",
+      "narration": "Why? The loss is minus z c, plus log of the sum of e to the z. The first term gives minus y k."
+    },
+    {
+      "key": "softmax",
+      "speaker": "COMMENTATOR",
+      "narration": "The second term differentiates to e to the z k over the total. That's just p k."
+    },
+    {
+      "key": "net",
+      "speaker": "COMMENTATOR",
+      "narration": "Net force: p k minus y k. Here, minus point three three five, plus point two four five, plus point oh nine.",
+      "hold": 0.2
+    },
+    {
+      "key": "settle",
+      "speaker": "COMMENTATOR",
+      "narration": "Gradient descent pulls the true logit up and the others down, until p equals y. Then the knot stops."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "dL/dz = p - y as a tug of war",
+    "hashtags": "#crossentropy #gradient #softmax #computervision #studytok",
+    "likes": 22900,
+    "saves": 5200,
+    "shares": 2100,
+    "sound": "original sound · cv.tok · Orus",
+    "comments": [
+      {
+        "user": "kernel.kween",
+        "text": "p minus y finally makes sense as a rope",
+        "likes": 755,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "then the weights just get that times x",
+            "likes": 110,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "tired_ta",
+        "text": "the sign: gradient is p - y, descent moves the other way",
+        "likes": 420,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "grad_goblin",
+        "text": "so when p = y the gradient is zero?? that means perfect loss?",
+        "likes": 260,
+        "time": "9h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "zero gradient, yes. the loss itself only hits zero when p is exactly one",
+            "likes": 80,
+            "time": "8h"
+          }
+        ]
+      },
+      {
+        "user": "rope_burn",
+        "text": "the knot wobble is so satisfying",
+        "likes": 190,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "relu_or_lose",
+        "text": "commentator voice went hard on log sum exp",
+        "likes": 144,
+        "time": "2d",
+        "replies": []
+      }
+    ]
+  }
+}

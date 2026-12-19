@@ -1,0 +1,37 @@
+{
+  "id": 54,
+  "title": "Your Receipt, Sir",
+  "format": "the-receipt",
+  "module": "g-conv",
+  "accent": "amber",
+  "mood": "lofi",
+  "captions": "karaoke",
+  "posterBeat": "total",
+  "cast": {
+    "CASHIER": { "voice": "Zubenelgenubi", "style": "Bored, deadpan night-shift cashier. Flat and dry, audibly sighs at the customer who forgot the bias, then deadpan satisfaction at the total.", "label": "" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "CASHIER", "narration": "Paper or digital? Doesn't matter. Here's your conv layer, itemised.", "hold": 0.2 },
+    { "key": "item", "speaker": "CASHIER", "narration": "Three by three kernel, three input channels. That's twenty-seven weights per filter." },
+    { "key": "bias", "speaker": "CASHIER", "narration": "Plus one bias. Yeah. You forgot it. Everybody forgets it. Twenty-eight per filter." },
+    { "key": "total", "speaker": "CASHIER", "narration": "You wanted sixty-four filters. Sixty-four times twenty-eight. One thousand, seven hundred and ninety-two.", "hold": 0.2 },
+    { "key": "image", "speaker": "CASHIER", "narration": "Image size? Zero. Same stamp at every pixel. That's weight sharing. Next customer." },
+    { "key": "lock", "speaker": "CASHIER", "narration": "C out times k squared C in, plus one. Never skip the plus one." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "your conv layer, itemised. yes the bias is on the bill",
+    "hashtags": "#convolution #parameters #cnn #computervision #studytok",
+    "likes": 27400,
+    "saves": 8900,
+    "shares": 2010,
+    "sound": "original sound · cv.tok · Zubenelgenubi",
+    "comments": [
+      { "user": "forgot_the_bias", "text": "I have lost points on this exact plus one. thanks for the trauma", "likes": 1203, "time": "2h", "replies": [ { "user": "cv.tok", "text": "one bias per filter, not per weight. C_out of them", "likes": 211, "time": "1h" } ] },
+      { "user": "weights_and_measures", "text": "wait the image size really doesn't matter for the count??", "likes": 602, "time": "5h", "replies": [ { "user": "cv.tok", "text": "right. 32 by 32 or 4k, the filters are the same size. only the compute changes", "likes": 133, "time": "4h" } ] },
+      { "user": "sixteen_to_thirty_two", "text": "16 to 32 channels, 5x5: 32 times 25 times 16 plus 1 = 12,832 right?", "likes": 388, "time": "8h", "replies": [ { "user": "cv.tok", "text": "32 times (25 times 16 plus 1) = 12,832. yes, bias inside the bracket", "likes": 90, "time": "7h" } ] },
+      { "user": "grocery_gradient", "text": "the cashier voice is sending me", "likes": 311, "time": "1d", "replies": [] },
+      { "user": "dense_layer_dan", "text": "a dense layer would charge by the pixel", "likes": 274, "time": "1d", "replies": [] }
+    ]
+  }
+}

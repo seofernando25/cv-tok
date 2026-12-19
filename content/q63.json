@@ -1,0 +1,41 @@
+{
+  "id": 63,
+  "title": "Develop the gradient",
+  "format": "darkroom",
+  "module": "g-autodiff",
+  "accent": "rose",
+  "mood": "noir",
+  "captions": "karaoke",
+  "posterBeat": "input",
+  "cast": {
+    "PRINTER": { "voice": "Algenib", "style": "Low, gravelly noir photographer talking quietly in a red-lit darkroom. Unhurried, with dry satisfaction on the reveals.", "label": "" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "PRINTER", "narration": "Develop the negative. Out comes the gradient.", "hold": 0.4 },
+    { "key": "forward", "speaker": "PRINTER", "narration": "First, the print. A three-frame kernel slides along the strip, and each output is a weighted sum of the frames under it." },
+    { "key": "kernel", "speaker": "PRINTER", "narration": "Now the negative. Slide the error strip across the input. At each offset, multiply the frames that line up, and add. That's a cross-correlation, and it exposes the kernel gradient." },
+    { "key": "bias", "speaker": "PRINTER", "narration": "The bias is easier. Just add up the error frames." },
+    { "key": "input", "speaker": "PRINTER", "narration": "For the input, flip the kernel strip, then slide it over the errors. Each input frame collects from every output it touched. That's a true convolution." },
+    { "key": "why", "speaker": "PRINTER", "narration": "Why flipped? Input frame m feeds output i through kernel slot m minus i. As i goes up, the slot goes down." },
+    { "key": "lock", "speaker": "PRINTER", "narration": "Kernel gradient: correlate the input with the error. Input gradient: convolve the error with the flipped kernel.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "conv backward pass, developed in red light (1-D, stride 1, no padding)",
+    "hashtags": "#convolution #backprop #autodiff #computervision #studytok",
+    "likes": 22100,
+    "saves": 5200,
+    "shares": 1090,
+    "sound": "original sound · cv.tok · Algenib",
+    "comments": [
+      { "user": "flip.the.kernel", "text": "so THAT'S why the kernel flips in the backward pass. the m minus i index finally clicks", "likes": 934, "time": "2h",
+        "replies": [ { "user": "cv.tok", "text": "forward uses x at i plus u; backward needs the inverse index, m minus i", "likes": 150, "time": "1h" } ] },
+      { "user": "xcorr_xavier", "text": "technically the forward pass in a CNN is already a cross-correlation", "likes": 612, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "correct, which is why the input gradient is the one that needs the flip", "likes": 120, "time": "3h" } ] },
+      { "user": "red_light_district_rl", "text": "noir lighting for gradient descent is a vibe", "likes": 301, "time": "6h", "replies": [] },
+      { "user": "bias_gang", "text": "dL/db is just the sum of the deltas, nobody talk about it enough", "likes": 244, "time": "1d", "replies": [] },
+      { "user": "padding_paula", "text": "what about zero padding?", "likes": 118, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "same idea, the padded zeros just contribute nothing to dL/dK", "likes": 47, "time": "1d" } ] }
+    ]
+  }
+}

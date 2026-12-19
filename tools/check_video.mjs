@@ -116,7 +116,7 @@ async function checkOne(id, { png = false, sheet = false } = {}) {
   const brief = briefs.videos.find((v) => v.id === id);
   const question = questions.find((q) => q.id === id);
   const moduleMeta = briefs.modules[brief?.module || content.module];
-  const audioManifest = Object.fromEntries(Array.from({ length: 50 }, (_, i) => [String(i + 1), readJson(join(ROOT, `data/audio/q${String(i + 1).padStart(2, '0')}.json`), {})]));
+  const audioManifest = Object.fromEntries(Array.from({ length: 100 }, (_, i) => [String(i + 1), readJson(join(ROOT, `data/audio/q${String(i + 1).padStart(2, '0')}.json`), {})]));
   const entry = buildEntry({ id, content: { ...content, accent: content.accent || moduleMeta?.accent }, question, moduleMeta, audioEntry: audioManifest[String(id)] || null });
 
   const testEntry = entry;
@@ -212,7 +212,7 @@ const args = process.argv.slice(2);
 const png = args.includes('--png');
 const sheet = args.includes('--sheet');
 const target = args.find((a) => !a.startsWith('--')) || 'all';
-const ids = target === 'all' ? Array.from({ length: 50 }, (_, i) => i + 1) : target.split(',').map((n) => Number(n));
+const ids = target === 'all' ? Array.from({ length: 100 }, (_, i) => i + 1) : target.split(',').map((n) => Number(n));
 let failures = 0;
 for (const id of ids) {
   const result = await checkOne(id, { png, sheet });

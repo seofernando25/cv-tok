@@ -1,0 +1,32 @@
+{
+  "id": 96, "title": "Two photos, one room", "format": "pop-up-book", "module": "g-3d",
+  "accent": "amber", "mood": "dreamy", "captions": "karaoke", "posterBeat": "room",
+  "cast": {
+    "NARR": { "voice": "Sulafat", "style": "Warm, hushed storybook narrator with a smile. Gentle wonder, unhurried, light emphasis on the key nouns.", "label": "" },
+    "KID": { "voice": "Leda", "style": "Curious, bright young voice asking a quick question.", "label": "" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "NARR", "narration": "Two flat photos. No ruler, no calibration. Open the page, and the room stands up.", "hold": 0.3 },
+    { "key": "pointmap", "speaker": "NARR", "narration": "The trick is a pointmap. For every pixel, three numbers: x, y, and z. Where that pixel really sits in space. An image-shaped point cloud." },
+    { "key": "fold", "speaker": "NARR", "narration": "Because it's shaped like an image, a network can simply predict it. Pixel by pixel, the page pops up." },
+    { "key": "frame", "speaker": "NARR", "narration": "DUSt3R takes two photos, and pops both up in the same room. The frame of camera one. Camera two just has to fit in." },
+    { "key": "twins", "speaker": "NARR", "narration": "First, a siamese encoder. Twin vision transformers, sharing every weight, turn each photo into tokens." },
+    { "key": "ask", "speaker": "KID", "narration": "But how does photo two know where photo one is?" },
+    { "key": "cross", "speaker": "NARR", "narration": "Two decoders. Each one does self attention on its own tokens, then cross attention, peeking at the other photo's tokens. Then each branch writes out a pointmap, plus a confidence map." },
+    { "key": "chain", "speaker": "NARR", "narration": "The old way chains features, matching, pose, triangulation. With few views, or blank walls, one link snaps and everything falls." },
+    { "key": "close", "speaker": "NARR", "narration": "DUSt3R skips the chain. It just regresses. Unlike stereo, no rectified pair, no calibration. Intrinsics, pose and depth can be read back out of the pointmaps.", "hold": 0.3 },
+    { "key": "lock", "speaker": "NARR", "narration": "Two photos in. One shared room out." }
+  ],
+  "social": {
+    "handle": "cv.tok", "caption": "DUSt3R as a pop-up book (both pages stand up in camera one's room)",
+    "hashtags": "#dust3r #pointmap #3dvision #computervision #studytok",
+    "likes": 28400, "saves": 6100, "shares": 1900, "sound": "original sound · cv.tok · Sulafat, Leda",
+    "comments": [
+      { "user": "paperpixel", "text": "the folding cards are SO satisfying", "likes": 1204, "time": "4h", "replies": [ { "user": "cv.tok", "text": "glue tabs on every pixel", "likes": 188, "time": "3h" } ] },
+      { "user": "relu_or_lose", "text": "so both pointmaps live in camera 1's frame, never camera 2's?", "likes": 640, "time": "6h", "replies": [ { "user": "cv.tok", "text": "yes. X one-one and X two-one. both in the frame of camera one", "likes": 212, "time": "5h" } ] },
+      { "user": "stereo_sam", "text": "wait so this isn't stereo?", "likes": 301, "time": "1d", "replies": [ { "user": "cv.tok", "text": "stereo needs a rectified, calibrated pair. this doesn't", "likes": 97, "time": "1d" } ] },
+      { "user": "tokenmaxxer", "text": "twin encoders sharing weights = siamese, got it", "likes": 177, "time": "1d", "replies": [] },
+      { "user": "glue_stick_gal", "text": "textureless wall arc was personal", "likes": 411, "time": "2d", "replies": [] }
+    ]
+  }
+}

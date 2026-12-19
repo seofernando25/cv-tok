@@ -1,0 +1,112 @@
+{
+  "id": 73,
+  "title": "Plinko Softmax",
+  "format": "plinko",
+  "module": "g-optim",
+  "accent": "pink",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "drop",
+  "cast": {
+    "HOST": {
+      "voice": "Puck",
+      "style": "Upbeat game-show host, bouncy and theatrical, building suspense as chips fall.",
+      "label": "",
+      "rate": 1.05
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Three bins. One of them is huge."
+    },
+    {
+      "key": "widths",
+      "speaker": "HOST",
+      "narration": "Our logits are two, one, and zero. Each bin's width is e to the z. That's seven point four, two point seven, and one."
+    },
+    {
+      "key": "drop",
+      "speaker": "HOST",
+      "narration": "Drop the chips! Wider bin, more chips. Divide by the total, eleven point one, and the shares sum to one.",
+      "hold": 0.2
+    },
+    {
+      "key": "probs",
+      "speaker": "HOST",
+      "narration": "Point six six five. Point two four five. Point oh nine oh. That's softmax."
+    },
+    {
+      "key": "surprise",
+      "speaker": "HOST",
+      "narration": "The true class is bin one. The surprise is minus the log of point six six five. Point four oh seven six.",
+      "hold": 0.2
+    },
+    {
+      "key": "flat",
+      "speaker": "HOST",
+      "narration": "Two logits, zero and zero? Equal bins. Half and half. Surprise: log two. Always check your Plinko."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "softmax as a plinko board, loss = surprise",
+    "hashtags": "#softmax #crossentropy #plinko #computervision #studytok",
+    "likes": 19800,
+    "saves": 3100,
+    "shares": 1400,
+    "sound": "original sound \u00b7 cv.tok \u00b7 Puck",
+    "comments": [
+      {
+        "user": "logit_lover",
+        "text": "the bins widening with e^z is such a good picture",
+        "likes": 640,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "exponent makes everything positive, then the total normalises",
+            "likes": 92,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "tired_ta",
+        "text": "0.4076 = -ln(0.6652). write it down",
+        "likes": 388,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "price_is_wrong",
+        "text": "what if one logit is 1000? asking for the plinko board",
+        "likes": 301,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "subtract the max first. the answer is unchanged and nothing overflows",
+            "likes": 150,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "kernel.kween",
+        "text": "bouncing chips are not random in my head they are probability mass",
+        "likes": 212,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "bin_two_fan",
+        "text": "bin two never wins and yet i love it",
+        "likes": 120,
+        "time": "2d",
+        "replies": []
+      }
+    ]
+  }
+}

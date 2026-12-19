@@ -43,7 +43,7 @@ const args = process.argv.slice(2);
 const force = args.includes('--force');
 const passthrough = args.filter((a) => a === '--no-align');
 const target = args.find((a) => !a.startsWith('--')) || 'all';
-const ids = target === 'all' ? Array.from({ length: 50 }, (_, i) => i + 1) : target.split(',').map(Number).filter((n) => n >= 1 && n <= 50);
+const ids = target === 'all' ? Array.from({ length: 100 }, (_, i) => i + 1) : target.split(',').map(Number).filter((n) => n >= 1 && n <= 100);
 const headers = { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' };
 const pad = (n) => String(n).padStart(2, '0');
 

@@ -1,0 +1,38 @@
+{
+  "id": 93,
+  "title": "One Click, Three Masks",
+  "format": "magic-wand",
+  "module": "g-3d",
+  "accent": "blue",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "three",
+  "cast": {
+    "HOST": { "voice": "Fenrir", "style": "Excitable, fast, delighted creator demoing a magic tool. Punchy on numbers and on the words 'once' and 'instant'.", "label": "", "color": "sky" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "One click. Three perfect cutouts. Instantly. How?", "cap": "off" },
+    { "key": "encoder", "speaker": "HOST", "narration": "First, the slow part. A huge vision transformer turns the whole image into a sixty-four by sixty-four embedding. That runs once per image." },
+    { "key": "click", "speaker": "HOST", "narration": "After that, every click is cheap. A tiny decoder mixes your point with that embedding using attention, and answers in milliseconds." },
+    { "key": "three", "speaker": "HOST", "narration": "But one click is ambiguous. Window, house, or whole street? So SAM hands back three masks, each with a predicted IoU." },
+    { "key": "data", "speaker": "HOST", "narration": "It learned from about one point one billion masks across eleven million images, collected with a model in the loop." },
+    { "key": "loss", "speaker": "HOST", "narration": "Training mixes focal and dice, twenty to one. Dice rewards overlap. Focal makes a hard pixel cost about a thousand times an easy one. Only the best mask gets blamed." },
+    { "key": "lock", "speaker": "HOST", "narration": "Encode once. Click forever." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "SAM = pay the ViT tax once, then every click is free",
+    "hashtags": "#segmentanything #sam #segmentation #computervision #studytok",
+    "likes": 41200,
+    "saves": 8800,
+    "shares": 2100,
+    "sound": "original sound · cv.tok · Fenrir",
+    "comments": [
+      { "user": "pixel_pusher", "text": "the three masks for one click finally makes sense. part, object, group", "likes": 1302, "time": "3h", "replies": [ { "user": "cv.tok", "text": "and it predicts an IoU for each so you can rank them", "likes": 211, "time": "2h" } ] },
+      { "user": "mask_rcnn_mike", "text": "so it's class-agnostic? it doesn't say WHAT the thing is?", "likes": 620, "time": "5h", "replies": [ { "user": "cv.tok", "text": "right, it only draws the boundary. no labels", "likes": 144, "time": "4h" } ] },
+      { "user": "gpu_poor", "text": "the encoder is why I can't run it on my laptop 😭", "likes": 488, "time": "8h", "replies": [] },
+      { "user": "dice_dave", "text": "dice for overlap, focal for hard pixels. 20:1 is the line to memorise", "likes": 340, "time": "1d", "replies": [] },
+      { "user": "tired_ta", "text": "only the lowest-loss mask is backpropagated. exam trap", "likes": 255, "time": "1d", "replies": [] }
+    ]
+  }
+}

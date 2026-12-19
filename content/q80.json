@@ -1,0 +1,29 @@
+{
+  "id": 80, "title": "Attention, poured by hand", "format": "bartender", "module": "g-attn",
+  "accent": "teal", "mood": "playful", "captions": "karaoke", "posterBeat": "shake",
+  "cast": {
+    "BAR": { "voice": "Algieba", "style": "Smooth, low-key bartender, relaxed and a little theatrical, like narrating a drink being made. Warm, with a grin in the voice.", "label": "" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "BAR", "narration": "Two guests. Two ingredients. One shaker.", "hold": 0.3 },
+    { "key": "menu", "speaker": "BAR", "narration": "The chalkboard holds the scores. Guest one: one and one. Guest two: zero and one." },
+    { "key": "scale", "speaker": "BAR", "narration": "First, divide every score by root two. That's point seven oh seven one." },
+    { "key": "shake", "speaker": "BAR", "narration": "Shake it through softmax. Guest one has equal scores, so fifty-fifty. Guest two gets one against two point oh three, a thirty-three, sixty-seven pour." },
+    { "key": "pour1", "speaker": "BAR", "narration": "Guest one gets half of each bottle. Half of one, two, plus half of three, four. That's two, three." },
+    { "key": "pour2", "speaker": "BAR", "narration": "Guest two gets point three three of the first, point six seven of the second. That's two point three four, three point three four." },
+    { "key": "lock", "speaker": "BAR", "narration": "Same bar, same bottles, different pours. Attention is just a mixing ratio." }
+  ],
+  "social": {
+    "handle": "cv.tok", "caption": "attention by hand with exact numbers: 2,3 and 2.34,3.34",
+    "hashtags": "#attention #transformers #softmax #worked #studytok",
+    "likes": 27300, "saves": 8400, "shares": 1560,
+    "sound": "original sound · cv.tok · Algieba",
+    "comments": [
+      { "user": "exam_szn", "text": "this is literally the worked example on my practice sheet. 2.3396, 3.3396 let's gooo", "likes": 1260, "time": "2h", "replies": [ { "user": "cv.tok", "text": "keep four decimals on the exam: 0.3302 and 0.6698 before the mix", "likes": 205, "time": "1h" } ] },
+      { "user": "softmax_sommelier", "text": "e to the zero is 1, e to the 0.7071 is 2.0281. sum 3.0281. checks out", "likes": 811, "time": "4h", "replies": [] },
+      { "user": "dk_enjoyer", "text": "why do we divide by root 2 here though", "likes": 233, "time": "6h", "replies": [ { "user": "cv.tok", "text": "d_k is 2 in this example, so scale by root d_k. it keeps scores from getting too sharp", "likes": 176, "time": "5h" } ] },
+      { "user": "last_call_larry", "text": "guest one gets 50/50 because the scores tie. so elegant", "likes": 402, "time": "8h", "replies": [] },
+      { "user": "mixology_major", "text": "the glass colours blending into the output is clever", "likes": 154, "time": "1d", "replies": [] }
+    ]
+  }
+}

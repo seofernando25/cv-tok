@@ -1,0 +1,40 @@
+{
+  "id": 53,
+  "title": "Two Doors, One Image",
+  "format": "choose-your-path",
+  "module": "g-conv",
+  "accent": "violet",
+  "mood": "dreamy",
+  "captions": "karaoke",
+  "posterBeat": "hook",
+  "cast": {
+    "NARRATOR": { "voice": "Algieba", "style": "Smooth, hushed bedtime storyteller reading a gamebook in second person. Gentle suspense, slow on the choices, a hint of mischief.", "label": "" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "NARRATOR", "narration": "You are a thirty-two by thirty-two image. Two doors. Choose.", "hold": 0.4 },
+    { "key": "valid", "speaker": "NARRATOR", "narration": "Left, the valid forest. The kernel only stands where it fully fits. No fake pixels, ever." },
+    { "key": "shrink", "speaker": "NARRATOR", "narration": "But every three by three step costs you two pixels. Thirty-two, thirty, twenty-eight, twenty-six." },
+    { "key": "vanish", "speaker": "NARRATOR", "narration": "Ten layers in, you are twelve pixels wide. Fifteen layers in, you are two, and the path simply stops.", "hold": 0.3 },
+    { "key": "same", "speaker": "NARRATOR", "narration": "Right, the same castle. Pad the border with zeros first. One ring for three by three. Two rings for five by five." },
+    { "key": "castle", "speaker": "NARRATOR", "narration": "Layer after layer, you stay thirty-two. Skip connections line up. Segmentation maps match the input." },
+    { "key": "catch", "speaker": "NARRATOR", "narration": "The catch? Those border zeros are fake, and a network can learn to spot them." },
+    { "key": "stride", "speaker": "NARRATOR", "narration": "With a bigger stride, Keras same gives ceiling of n over s. PyTorch makes you pad by hand." },
+    { "key": "lock", "speaker": "NARRATOR", "narration": "Valid stays honest and shrinks. Same keeps its size and fakes the edge. Turn to the page you can live with." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "you are a 32x32 image. choose wisely. (valid shrinks, same pads)",
+    "hashtags": "#padding #cnn #convolution #computervision #studytok",
+    "likes": 21300,
+    "saves": 5800,
+    "shares": 1120,
+    "sound": "original sound · cv.tok · Algieba",
+    "comments": [
+      { "user": "gamebook_gary", "text": "I wanted to turn to page 17 so badly", "likes": 913, "time": "4h", "replies": [ { "user": "cv.tok", "text": "page 17 is where the kernel is p equals one", "likes": 140, "time": "3h" } ] },
+      { "user": "zero_pad_zoe", "text": "the forest vanishing at 15 layers hit different", "likes": 487, "time": "7h", "replies": [ { "user": "cv.tok", "text": "32 minus 2 per layer: 15 layers leaves 2, and a 3x3 kernel no longer fits", "likes": 101, "time": "6h" } ] },
+      { "user": "padme_amidala_ml", "text": "so same padding is p equals k minus one over two? only for odd k though", "likes": 322, "time": "9h", "replies": [ { "user": "cv.tok", "text": "yes, and stride 1. odd kernels keep the padding symmetric", "likes": 77, "time": "8h" } ] },
+      { "user": "resnet_rick", "text": "residual blocks basically live in the castle", "likes": 251, "time": "1d", "replies": [] },
+      { "user": "fake_border_fred", "text": "does the net really learn to detect the zero border?", "likes": 164, "time": "1d", "replies": [ { "user": "cv.tok", "text": "it can partly. deep stacks with big kernels can encode absolute position from the edge", "likes": 58, "time": "1d" } ] }
+    ]
+  }
+}

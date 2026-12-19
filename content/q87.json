@@ -1,0 +1,43 @@
+{
+  "id": 87,
+  "title": "One pixel, twelve metres",
+  "format": "parking-sensor",
+  "module": "g-geom",
+  "accent": "emerald",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "far",
+  "cast": {
+    "DRIVER": { "voice": "Puck", "style": "Casual, slightly nervous driver talking to the car. Quick, a bit sarcastic.", "label": "", "color": "amber" },
+    "CAR": { "voice": "Sadaltager", "style": "Calm, precise in-car assistant. Even tone, no hype, slight dry humour on the numbers.", "label": "CAR", "color": "emerald" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "DRIVER", "narration": "Reversing. How far is that wall, really?", "hold": 0.2 },
+    { "key": "rig", "speaker": "CAR", "narration": "Two cameras, twelve centimetres apart. Focal length, seven hundred pixels. Depth is f times B, divided by disparity." },
+    { "key": "near", "speaker": "CAR", "narration": "Disparity, fourteen pixels. Eighty-four divided by fourteen. Six metres. Green." },
+    { "key": "jitter", "speaker": "CAR", "narration": "Now the pixel wobbles by one. Thirteen says six point four six. Fifteen says five point six. About forty centimetres of wiggle. Fine." },
+    { "key": "far", "speaker": "DRIVER", "narration": "Okay, but park twelve metres out. Disparity is only seven pixels. Same one pixel wobble? One point seven metres." },
+    { "key": "curve", "speaker": "CAR", "narration": "Here's the curve. Flat up close, a cliff far away. The error grows with Z squared, over f B." },
+    { "key": "fix", "speaker": "CAR", "narration": "Want it tighter? Double the baseline, and the error halves. Same for focal length." },
+    { "key": "lock", "speaker": "DRIVER", "narration": "Near is precise. Far is a guess. One pixel, squared by distance." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "your car is lying to you at 12 metres (politely)",
+    "hashtags": "#stereovision #depthestimation #disparity #computervision #studytok",
+    "likes": 19700,
+    "saves": 4800,
+    "shares": 960,
+    "sound": "original sound · cv.tok · Puck, Sadaltager",
+    "comments": [
+      { "user": "baseline_barry", "text": "so that's why long-range stereo rigs are so wide", "likes": 1022, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "yep, error is Z squared over f B. widen B and it drops linearly", "likes": 188, "time": "2h" } ] },
+      { "user": "d_equals_zero", "text": "what happens at disparity zero?", "likes": 644, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "Z goes to infinity. in practice that means way too far to say anything", "likes": 140, "time": "4h" } ] },
+      { "user": "px_to_meters", "text": "84 over 14 hits different when it's a car", "likes": 410, "time": "8h", "replies": [] },
+      { "user": "lidar_snob", "text": "just use lidar 🙄", "likes": 233, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "lidar costs more. that's the whole trade", "likes": 301, "time": "1d" } ] },
+      { "user": "gradient_girl", "text": "the beeping LED bar is too real", "likes": 187, "time": "2d", "replies": [] }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": 99, "title": "The 3D Tech Tree", "format": "tech-tree", "module": "g-3d",
+  "accent": "amber", "mood": "epic", "captions": "karaoke", "posterBeat": "vggt",
+  "cast": {
+    "ADVISOR": { "voice": "Alnilam", "style": "Calm, firm strategy-game advisor. Crisp, slightly metallic, announces research like a campaign briefing.", "label": "", "color": "amber" },
+    "SYSTEM": { "voice": "Zephyr", "style": "Bright synthetic game UI voice, short and clipped, announcing status.", "label": "", "color": "teal" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "ADVISOR", "narration": "Four technologies. Each one unlocks the next. And every one comes with a catch.", "hold": 0.3 },
+    { "key": "stereo", "speaker": "ADVISOR", "narration": "Tier one, calibrated stereo. A rectified pair, a cost volume, and out comes depth. The catch: you need calibration, and rectified pairs." },
+    { "key": "colmap", "speaker": "ADVISOR", "narration": "Tier two, COLMAP. SIFT features, matching, RANSAC, registration, triangulation, bundle adjustment, then dense stereo. Metrically precise, and it often makes the ground truth. The catch: it's slow, and needs images that overlap well." },
+    { "key": "dust3r", "speaker": "ADVISOR", "narration": "Tier three, DUSt3R. Pointmaps for a pair, in the frame of image one. No calibration needed. The catch: with more than two images, you still need a global alignment optimisation." },
+    { "key": "vggt", "speaker": "ADVISOR", "narration": "Tier four, VGGT. Many views, one forward pass, no global alignment. The first image defines the world frame. The catch: global attention costs memory." },
+    { "key": "done", "speaker": "SYSTEM", "narration": "Research complete. What COLMAP solves by search and optimisation, VGGT learns to do in one forward pass.", "hold": 0.3 }
+  ],
+  "social": {
+    "handle": "cv.tok", "caption": "the 3D reconstruction tech tree (stereo, COLMAP, DUSt3R, VGGT)",
+    "hashtags": "#colmap #dust3r #vggt #3dreconstruction #studytok",
+    "likes": 19800, "saves": 7400, "shares": 1700, "sound": "original sound · cv.tok · Alnilam, Zephyr",
+    "comments": [
+      { "user": "age_of_pixels", "text": "tooltips with stat deltas is the correct way to learn a field", "likes": 1320, "time": "4h", "replies": [ { "user": "cv.tok", "text": "plus one metric precision, minus one speed", "likes": 270, "time": "3h" } ] },
+      { "user": "sfm_survivor", "text": "COLMAP still makes the ground truth, respect your elders", "likes": 905, "time": "7h", "replies": [] },
+      { "user": "ba_enjoyer", "text": "global alignment is basically bundle adjustment on 3D points instead of reprojection error", "likes": 610, "time": "1d", "replies": [ { "user": "cv.tok", "text": "yep, per pair rigid transforms and scales, weighted by confidence", "likes": 180, "time": "1d" } ] },
+      { "user": "tier_zero", "text": "wheres the minimap for NeRF", "likes": 412, "time": "1d", "replies": [] },
+      { "user": "stereo_sam", "text": "calibrated stereo is still the OG", "likes": 233, "time": "2d", "replies": [] }
+    ]
+  }
+}

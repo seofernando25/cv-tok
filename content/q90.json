@@ -1,0 +1,43 @@
+{
+  "id": 90,
+  "title": "Zip the Two Rows Together",
+  "format": "zipper",
+  "module": "g-stereo",
+  "accent": "amber",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "slide",
+  "cast": {
+    "HOST": { "voice": "Iapetus", "style": "Calm, precise explainer with quiet confidence, like a watchmaker describing a mechanism.", "label": "", "color": "amber" },
+    "SKEPTIC": { "voice": "Kore", "style": "Sharp, curious questioner who pokes at every claim.", "label": "?", "color": "silver" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "Two rows of teeth. Left image, right image. Matching them is zipping them shut.", "hold": 0.2 },
+    { "key": "teeth", "speaker": "HOST", "narration": "Each tooth is one pixel along the same scanline. Left tooth three has to find its partner somewhere on the right row." },
+    { "key": "matrix", "speaker": "SKEPTIC", "narration": "So how does a transformer look for it?" },
+    { "key": "attention", "speaker": "HOST", "narration": "Cross attention. Every left pixel scores every right pixel on its row. That is an eight by eight table, and a softmax turns each row of scores into weights." },
+    { "key": "mask", "speaker": "HOST", "narration": "And geometry trims it. A match can only sit to the left of where the pixel is. So half the table is masked off." },
+    { "key": "needle", "speaker": "SKEPTIC", "narration": "But the best tooth is rarely a whole pixel. What then?" },
+    { "key": "expected", "speaker": "HOST", "narration": "Take the weighted average. Left column two puts point eight on right column zero, point one on one, point one on two. Expected position, zero point three. Disparity, one point seven. Sub-pixel, for free." },
+    { "key": "dustbin", "speaker": "HOST", "narration": "Some teeth have no partner, because the other camera never saw them. So add a dustbin. Unmatched pixels drop in, and the model says so, with a confidence." },
+    { "key": "cost", "speaker": "SKEPTIC", "narration": "What does the full zipper cost?" },
+    { "key": "memory", "speaker": "HOST", "narration": "Five-forty rows, each nine-sixty by nine-sixty. About five hundred million entries, per head, per layer. Big, but there is no D max, and no three D convolutions." },
+    { "key": "lock", "speaker": "HOST", "narration": "No fixed range. Occlusions handled. One tooth, one partner. The zipper closes where it should." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "attention as a zipper: 540 × 960² ≈ 5 × 10^8",
+    "hashtags": "#stereo #transformer #crossattention #computervision #studytok",
+    "likes": 18900,
+    "saves": 6300,
+    "shares": 980,
+    "sound": "original sound · cv.tok · Iapetus, Kore",
+    "comments": [
+      { "user": "optimal_transport_olive", "text": "the dustbin from SuperGlue showing up in stereo is so satisfying", "likes": 690, "time": "2h",
+        "replies": [ { "user": "cv.tok", "text": "same trick: an extra row and column that soaks up unmatched pixels", "likes": 140, "time": "1h" } ] },
+      { "user": "half_pixel_hana", "text": "expected position = sub-pixel disparity without a fine-tuning stage?", "likes": 402, "time": "4h", "replies": [] },
+      { "user": "gpu_poor_gary", "text": "500 million entries per head per layer... I felt that", "likes": 888, "time": "6h", "replies": [] },
+      { "user": "mask_triangle", "text": "so the triangle mask is just epipolar geometry in disguise", "likes": 311, "time": "1d", "replies": [] }
+    ]
+  }
+}

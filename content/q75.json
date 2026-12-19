@@ -1,0 +1,110 @@
+{
+  "id": 75,
+  "title": "Same Miss, Unfair Score",
+  "format": "archery-range",
+  "module": "g-optim",
+  "accent": "emerald",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "score",
+  "cast": {
+    "RANGE": {
+      "voice": "Vindemiatrix",
+      "style": "Quiet, composed range official. Gentle, precise, slightly wry, unhurried.",
+      "label": "",
+      "rate": 1.0
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "RANGE",
+      "narration": "Two archers. The same four pixel miss."
+    },
+    {
+      "key": "lanes",
+      "speaker": "RANGE",
+      "narration": "One shoots a postage-stamp target, twenty pixels wide. The other shoots a barn door, four hundred. Both are four pixels wide of the mark."
+    },
+    {
+      "key": "score",
+      "speaker": "RANGE",
+      "narration": "Mean squared error scores them identically. Four squared. Sixteen each. Nobody sees a problem."
+    },
+    {
+      "key": "zoom",
+      "speaker": "RANGE",
+      "narration": "But zoom in. Four pixels is twenty percent of the stamp, and one percent of the barn door."
+    },
+    {
+      "key": "example",
+      "speaker": "RANGE",
+      "narration": "Errors two, minus two, four, zero. Squares four, four, sixteen, zero. Mean squared error: six."
+    },
+    {
+      "key": "fix",
+      "speaker": "RANGE",
+      "narration": "So detectors scale the target. Normalise the coordinates, or use L one, smooth L one, or IoU. Judge the miss relative to the box."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "MSE on bounding boxes is unfair to small boxes",
+    "hashtags": "#mse #boundingbox #objectdetection #iou #studytok",
+    "likes": 17200,
+    "saves": 3600,
+    "shares": 1100,
+    "sound": "original sound · cv.tok · Vindemiatrix",
+    "comments": [
+      {
+        "user": "kernel.kween",
+        "text": "20% vs 1% makes the unfairness so clear",
+        "likes": 530,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "same squared error, very different relative error",
+            "likes": 84,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "tired_ta",
+        "text": "exam: normalise by image size or anchor size, or use IoU-based losses",
+        "likes": 371,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "det_dave",
+        "text": "why not just use IoU for everything?",
+        "likes": 205,
+        "time": "8h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "you can! it's scale-aware by design. gradients get weird when boxes do not overlap, so variants exist",
+            "likes": 93,
+            "time": "7h"
+          }
+        ]
+      },
+      {
+        "user": "bullseye",
+        "text": "the barn door lane is my personality",
+        "likes": 140,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "quiet_green",
+        "text": "this lane palette is so calming",
+        "likes": 96,
+        "time": "2d",
+        "replies": []
+      }
+    ]
+  }
+}

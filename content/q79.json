@@ -1,0 +1,28 @@
+{
+  "id": 79, "title": "Why root d_k?", "format": "mastering-studio", "module": "g-attn",
+  "accent": "coral", "mood": "minimal", "captions": "karaoke", "posterBeat": "fader",
+  "cast": {
+    "ENG": { "voice": "Algenib", "style": "Dry, low, unhurried mastering engineer, slightly weary, matter-of-fact. Mutters the technical bits, perks up at the fix.", "label": "" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "ENG", "narration": "Your attention scores are clipping.", "hold": 0.3 },
+    { "key": "add", "speaker": "ENG", "narration": "A dot product adds up d k terms. Each term has variance one, and independent variances add. So the total variance is d k." },
+    { "key": "grow", "speaker": "ENG", "narration": "Watch the scores spread out as d k grows. At sixty-four, the standard deviation is already eight." },
+    { "key": "crush", "speaker": "ENG", "narration": "Big scores crush the softmax. One weight goes near one, the rest near zero, and the gradients vanish." },
+    { "key": "fader", "speaker": "ENG", "narration": "The fix is a fader. Divide by root d k, and the variance snaps back to one." },
+    { "key": "lock", "speaker": "ENG", "narration": "Scale by one over root d k, and the softmax can breathe again." }
+  ],
+  "social": {
+    "handle": "cv.tok", "caption": "why attention divides by sqrt(d_k), mixed and mastered",
+    "hashtags": "#attention #transformers #softmax #deeplearning #studytok",
+    "likes": 19800, "saves": 5200, "shares": 960,
+    "sound": "original sound · cv.tok · Algenib",
+    "comments": [
+      { "user": "var_of_sums", "text": "variance of independent terms adds, so std is root d_k. one line and it all clicks", "likes": 702, "time": "2h", "replies": [ { "user": "cv.tok", "text": "assuming zero mean, unit variance and independence. that's the setup the scaling is built for", "likes": 131, "time": "1h" } ] },
+      { "user": "clip_light_on", "text": "the red clipping tops on the waveform are such a perfect metaphor", "likes": 455, "time": "4h", "replies": [] },
+      { "user": "one_hot_hannah", "text": "so without it the softmax is basically argmax?", "likes": 388, "time": "6h", "replies": [ { "user": "cv.tok", "text": "close to it, and the gradient through a near one-hot softmax is nearly zero", "likes": 160, "time": "5h" } ] },
+      { "user": "dk_equals_64", "text": "std of 8 at d_k = 64 is wild", "likes": 201, "time": "9h", "replies": [] },
+      { "user": "gain_staging_guy", "text": "as a music producer this is the most relatable ML video ever", "likes": 177, "time": "1d", "replies": [] }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": 86,
+  "title": "Essential vs Fundamental",
+  "format": "top-trumps",
+  "module": "g-geom",
+  "accent": "pink",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "dof",
+  "cast": {
+    "ANN": { "voice": "Fenrir", "style": "Over-the-top trading-card arena announcer. Fast, excitable, punchy, stretches the big words.", "label": "", "color": "pink" },
+    "REF": { "voice": "Kore", "style": "Dry, firm, deadpan referee who has seen it all. Short flat delivery.", "label": "REF", "color": "sky" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "ANN", "narration": "Two cards. Same rank. One of them secretly knows your camera.", "hold": 0.2 },
+    { "key": "intro", "speaker": "ANN", "narration": "In the blue corner, the essential matrix. In the magenta corner, the fundamental matrix. Fight!" },
+    { "key": "dof", "speaker": "ANN", "narration": "Round one, degrees of freedom. Essential has five: three for rotation, two for translation direction. Fundamental has seven." },
+    { "key": "input", "speaker": "ANN", "narration": "Round two, what they eat. Essential takes normalised points, camera already divided out. Fundamental takes raw pixels." },
+    { "key": "rank", "speaker": "REF", "narration": "Round three, rank. Both are three by three. Both are rank two. F times a point gives an epipolar line, and every line hits the epipole. Singular. Tie." },
+    { "key": "sandwich", "speaker": "ANN", "narration": "Final round! F equals K two inverse transpose, times E, times K one inverse. It's the same card with a K sandwich.", "hold": 0.2 },
+    { "key": "lock", "speaker": "REF", "narration": "Raw pixels? Use F. Calibrated? Use E. Same rank two soul." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "E vs F: the card battle nobody asked for (but the exam did)",
+    "hashtags": "#essentialmatrix #fundamentalmatrix #epipolargeometry #computervision #studytok",
+    "likes": 24600,
+    "saves": 6100,
+    "shares": 1480,
+    "sound": "original sound · cv.tok · Fenrir, Kore",
+    "comments": [
+      { "user": "epipole_enjoyer", "text": "5 vs 7 finally makes sense. 3 rotation + 2 direction, scale is lost", "likes": 1204, "time": "4h",
+        "replies": [ { "user": "cv.tok", "text": "exactly. monocular scale is gone, so only the direction of t survives", "likes": 212, "time": "3h" } ] },
+      { "user": "pixel.pusher", "text": "the K sandwich is going on my cheat sheet", "likes": 876, "time": "6h", "replies": [] },
+      { "user": "det_is_zero", "text": "wait so F also has 7 because 9 minus scale minus det equals zero?", "likes": 540, "time": "7h",
+        "replies": [ { "user": "cv.tok", "text": "yep, nine entries, minus overall scale, minus the rank two constraint", "likes": 133, "time": "6h" } ] },
+      { "user": "sleepy_student", "text": "i thought E worked on pixels 😭", "likes": 311, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "normalised coordinates only. divide out K first and then E is yours", "likes": 98, "time": "1d" } ] },
+      { "user": "card_shark_cv", "text": "ref deadpan at 'Tie.' got me", "likes": 402, "time": "2d", "replies": [] }
+    ]
+  }
+}

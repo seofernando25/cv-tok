@@ -360,6 +360,7 @@ async function loop() {
 // ── activation ──────────────────────────────────────────────────────────────
 
 function activate(index) {
+  queueMicrotask(updateBrowseChip);
   if (index === active || !slides[index]) return;
   const prev = slides[active];
   if (prev) {
@@ -426,20 +427,24 @@ function closeComments() {
   $('#comments').setAttribute('aria-hidden', 'true');
 }
 
+let browseTab = 'all';
 function renderBrowse(q = '') {
   const needle = q.trim().toLowerCase();
-  $('#browse-grid').innerHTML = slides.filter(({ entry }) => !needle || `${entry.title} ${entry.format} ${entry.moduleLabel} ${entry.question}`.toLowerCase().includes(needle)).map(({ entry, index }) => {
+  const rows = slides.filter(({ entry }) => (browseTab === 'all' || (browseTab === 'guide') === (entry.set === 'guide')) && (!needle || `${entry.title} ${entry.format} ${entry.moduleLabel}`.toLowerCase().includes(needle)));
+  $('#browse-grid').innerHTML = rows.length ? rows.map(({ entry, index }) => {
     const fmt = catalog.formats?.[entry.format]?.name || entry.format;
-    return `<button class="card ${state.watched.has(entry.id) ? 'seen' : ''}" style="--a:${neon(entry.accent)}" data-index="${index}"><span class="k">${escapeHtml(fmt)}</span><span class="t">${escapeHtml(entry.title)}</span><span class="d">${escapeHtml(entry.moduleShort)} · ${formatTime(entry.duration)}</span></button>`;
-  }).join('');
+    return `<button class="row ${index === active ? 'now' : ''} ${state.watched.has(entry.id) ? 'seen' : ''}" style="--a:${neon(entry.accent)}" data-index="${index}"><span class="n">${index + 1}</span><span class="m"><span class="t">${escapeHtml(entry.title)}</span><span class="d">${escapeHtml(fmt)} · ${escapeHtml(entry.moduleShort)} · ${formatTime(entry.duration)}</span></span><span class="s">${index === active ? 'playing' : state.watched.has(entry.id) ? '✓' : ''}</span></button>`;
+  }).join('') : '<p class="none">No matches</p>';
+  $('#browse-grid').querySelector('.now')?.scrollIntoView({ block: 'center' });
 }
 function toggleBrowse(open) {
   const el = $('#browse');
   const want = open ?? !el.classList.contains('open');
   el.classList.toggle('open', want);
   el.setAttribute('aria-hidden', String(!want));
-  if (want) { renderBrowse($('#browse-q').value); setTimeout(() => $('#browse-q').focus(), 50); }
+  if (want) renderBrowse($('#browse-q').value);
 }
+function updateBrowseChip() { const b = $('#browse-btn'); if (b && slides.length) b.textContent = `${Math.max(active, 0) + 1} / ${slides.length} ☰`; }
 
 let toastTimer = 0;
 function toast(msg) {
@@ -469,7 +474,7 @@ function subscribe() {
         if (slide.index === active && slide.playing) { slide.t = now(slide); play(slide); }
       }
     }
-    if (msg.added.length) toast(`${msg.added.length} new video${msg.added.length > 1 ? 's' : ''} · ${fresh.ready}/50`);
+    if (msg.added.length) toast(`${msg.added.length} new video${msg.added.length > 1 ? 's' : ''} · ${fresh.ready}/100`);
     else toast(`updated Q${msg.changed.map(pad).join(', Q')}`);
   });
 }
@@ -523,8 +528,10 @@ async function boot() {
   $('#browse-btn').addEventListener('click', () => toggleBrowse(true));
   $('#browse-close').addEventListener('click', () => toggleBrowse(false));
   $('#browse-q').addEventListener('input', (e) => renderBrowse(e.target.value));
+  $('#browse-tabs').addEventListener('click', (e) => { const t = e.target.closest('[data-tab]'); if (!t) return; browseTab = t.dataset.tab; document.querySelectorAll('#browse-tabs button').forEach((x) => x.classList.toggle('on', x === t)); renderBrowse($('#browse-q').value); });
+  $('#browse').addEventListener('click', (e) => { if (e.target.id === 'browse') toggleBrowse(false); });
   $('#browse-grid').addEventListener('click', (e) => {
-    const card = e.target.closest('.card');
+    const card = e.target.closest('.row');
     if (!card) return;
     toggleBrowse(false);
     slides[Number(card.dataset.index)].el.scrollIntoView();

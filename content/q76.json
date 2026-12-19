@@ -1,0 +1,33 @@
+{
+  "id": 76, "title": "SGD vs Adam: the battle", "format": "rap-battle", "module": "g-optim",
+  "accent": "pink", "mood": "hype", "captions": "karaoke", "posterBeat": "adam",
+  "cast": {
+    "MC":   { "voice": "Sadachbia", "style": "Hype arena MC, loud, rhythmic, drawing out the vowels like announcing a boxing match.", "label": "MC", "color": "amber" },
+    "SGD":  { "voice": "Orus", "style": "Deep, steady, old-school rapper with a heavy boom-bap flow. Confident, unhurried, rhythmic, punchy end rhymes.", "label": "SGD", "color": "amber" },
+    "ADAM": { "voice": "Fenrir", "style": "Fast, flashy, cocky young rapper with a quick trap flow. Excitable, smug, rhythmic.", "label": "ADAM", "color": "pink", "rate": 1.08 }
+  },
+  "beats": [
+    { "key": "open", "speaker": "MC", "narration": "Two optimizers. One mic. Loss goes down, tempers go up.", "hold": 0.3 },
+    { "key": "sgd", "speaker": "SGD", "narration": "Old school, steady, step by step. Theta minus eta times g, that's my whole set. Mini-batch noisy, sure, but I'm honest and light, no extra memory, I travel right." },
+    { "key": "momentum", "speaker": "SGD", "narration": "Plus I got momentum. V is mu times last V, plus the gradient. Noise cancels out, good directions stack up. Mu around point nine, and I'm rolling downhill." },
+    { "key": "adam", "speaker": "ADAM", "narration": "Cute. I keep two moments. M is direction, beta one is point nine. V is the typical size of the squared gradient, beta two is point nine nine nine. Every weight gets its own tempo." },
+    { "key": "scale", "speaker": "ADAM", "narration": "Big gradients, smaller steps. Tiny gradients, I boost them. First step, gradient point five, learning rate point oh oh one? I move point oh oh one. SGD only moves half of that." },
+    { "key": "lean", "speaker": "SGD", "narration": "But you store two extra tensors for every parameter. I stay lean. And on CNN image classification, with a tuned schedule, I often generalize a little better." },
+    { "key": "home", "speaker": "ADAM", "narration": "Transformers? Trained with me, or AdamW. Fast, barely any tuning, and sparse, badly scaled gradients are my home turf." },
+    { "key": "verdict", "speaker": "MC", "narration": "Crowd's split. Adam wins on speed and low tuning. SGD with momentum wins on memory and tuned CNNs. Fastest isn't always best. Pick the optimizer for the job." }
+  ],
+  "social": {
+    "handle": "cv.tok", "caption": "SGD vs Adam, bars only. the fine print is the punchline",
+    "hashtags": "#adam #sgd #optimizers #deeplearning #rapbattle #studytok",
+    "likes": 48200, "saves": 9100, "shares": 3400,
+    "sound": "original sound · cv.tok · Sadachbia, Orus, Fenrir",
+    "comments": [
+      { "user": "gradient_gawd", "text": "theta minus eta times g is the hardest hook I've heard all semester", "likes": 1840, "time": "3h", "replies": [ { "user": "cv.tok", "text": "boom-bap and backprop. we contain multitudes", "likes": 212, "time": "2h" } ] },
+      { "user": "lr_too_high", "text": "Adam: 'every weight gets its own tempo' is the cleanest explanation I've seen", "likes": 902, "time": "5h", "replies": [] },
+      { "user": "sgd_forever", "text": "memory flex from SGD is so real. two extra tensors per parameter adds up", "likes": 655, "time": "7h", "replies": [] },
+      { "user": "confused_ml_bro", "text": "wait so is Adam just always better then?", "likes": 301, "time": "9h", "replies": [ { "user": "cv.tok", "text": "not always. tuned SGD with momentum often generalizes a bit better on CNN classification. it depends on the task", "likes": 488, "time": "8h" } ] },
+      { "user": "transformer_tina", "text": "AdamW gang rise up", "likes": 244, "time": "1d", "replies": [] },
+      { "user": "mu_equals_point_nine", "text": "the crowd meter swinging made me actually pay attention to the facts lol", "likes": 177, "time": "1d", "replies": [] }
+    ]
+  }
+}

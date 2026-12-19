@@ -1,0 +1,115 @@
+{
+  "id": 77,
+  "title": "The scale that lies",
+  "format": "calibration-lab",
+  "module": "g-optim",
+  "accent": "emerald",
+  "mood": "lofi",
+  "captions": "karaoke",
+  "posterBeat": "fix",
+  "cast": {
+    "TECH": {
+      "voice": "Vindemiatrix",
+      "style": "Calm, precise lab technician narrating a calibration, gentle and dry. Quietly pleased when the numbers come out right.",
+      "label": ""
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "TECH",
+      "narration": "One kilogram. The scale says point one.",
+      "hold": 0.3
+    },
+    {
+      "key": "why",
+      "speaker": "TECH",
+      "narration": "It starts at zero and averages with that empty history. Point nine is the past. Only point one is now."
+    },
+    {
+      "key": "creep",
+      "speaker": "TECH",
+      "narration": "Step two, point one nine. Step three, point two seven. It creeps toward the truth, but it starts dishonest."
+    },
+    {
+      "key": "bias",
+      "speaker": "TECH",
+      "narration": "Unroll it, and the reading is the truth times one minus beta one to the t. Early on, that factor is tiny."
+    },
+    {
+      "key": "fix",
+      "speaker": "TECH",
+      "narration": "So divide by it. M hat is m over one minus beta one to the t. Step one: point one over point one is one."
+    },
+    {
+      "key": "adam",
+      "speaker": "TECH",
+      "narration": "Adam does the same for v. Gradient point five: m is point oh five, v is point oh oh oh two five. Corrected, point five and point two five. The step is point oh oh one."
+    },
+    {
+      "key": "lock",
+      "speaker": "TECH",
+      "narration": "A zero start is a bias. Divide it out, and the scale tells the truth from step one."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Adam's bias correction, explained with a kitchen scale that starts at zero",
+    "hashtags": "#adam #optimizers #biascorrection #deeplearning #studytok",
+    "likes": 22400,
+    "saves": 6300,
+    "shares": 1180,
+    "sound": "original sound \u00b7 cv.tok \u00b7 Vindemiatrix",
+    "comments": [
+      {
+        "user": "ema_enjoyer",
+        "text": "0.1, 0.19, 0.271... I'd never actually computed it by hand. it really is 1 minus 0.9 to the t",
+        "likes": 804,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "that's why the correction is exactly 1 over that factor",
+            "likes": 119,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "lab_rat_learns",
+        "text": "the dial needle creeping up is such a good visual",
+        "likes": 511,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "beta_two_bro",
+        "text": "does v need the same correction? beta two is 0.999 so it's way worse",
+        "likes": 392,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yes. same argument with beta two, and the bias lasts much longer",
+            "likes": 207,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "exam_in_3_days",
+        "text": "first step is always eta no matter the gradient scale?? wild",
+        "likes": 244,
+        "time": "9h",
+        "replies": []
+      },
+      {
+        "user": "tare_the_scale",
+        "text": "tare button has entered the chat",
+        "likes": 98,
+        "time": "1d",
+        "replies": []
+      }
+    ]
+  }
+}

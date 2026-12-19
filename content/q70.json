@@ -1,0 +1,46 @@
+{
+  "id": 70,
+  "title": "The ResNet Makeover",
+  "format": "pimp-my-ride",
+  "module": "g-cnn",
+  "accent": "orange",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "reveal",
+  "cast": {
+    "HOST": { "voice": "Puck", "style": "Hyped garage-show host, fast and gleeful, loves a before-and-after.", "label": "" },
+    "MECH": { "voice": "Algenib", "style": "Gravelly master mechanic, calm, explains each part with pride.", "label": "MECH" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "This is a ResNet fifty. Solid, reliable, a little two thousand fifteen. Today it gets a full makeover." },
+    { "key": "intro", "speaker": "MECH", "narration": "Goal: the same plain convolution car, but built like a transformer. We change one part at a time, and keep what helps." },
+    { "key": "recipe", "speaker": "MECH", "narration": "Step zero, the tune-up. Longer training, stronger augmentation, modern optimizer. Same car, better driver." },
+    { "key": "ratios", "speaker": "MECH", "narration": "Step one, the stage ratios. ResNet runs three, four, six, three blocks. We shift to three, three, nine, three. More blocks in the middle stage." },
+    { "key": "stem", "speaker": "MECH", "narration": "Step two, the stem. Out goes the big overlapping stem. In goes a patchify stem: four by four, stride four. Like a vision transformer cutting patches." },
+    { "key": "depthwise", "speaker": "MECH", "narration": "Step three, depthwise convolution. One seven by seven filter per channel. Wide spatial reach, cheap, like attention's mixing step." },
+    { "key": "inverted", "speaker": "MECH", "narration": "Step four, the inverted bottleneck. Expand the channels four times with a one by one, work there, then squeeze back. Wide in the middle, like a transformer's M L P." },
+    { "key": "fewer", "speaker": "MECH", "narration": "Step five, fewer parts. One activation and one normalization per block, not three of each. Less clutter, same power." },
+    { "key": "swap", "speaker": "MECH", "narration": "Step six, swap the fluids. Layer norm replaces batch norm, and G E L U replaces ReLU." },
+    { "key": "downsample", "speaker": "MECH", "narration": "Step seven, separate downsampling. A norm, then a two by two stride two convolution, between stages." },
+    { "key": "layerscale", "speaker": "MECH", "narration": "Step eight, layer scale. A tiny learned dial on each block's output, so deep stacks train smoothly." },
+    { "key": "reveal", "speaker": "HOST", "narration": "Ladies and gentlemen. Behold. The ConvNeXt!", "hold": 0.4 },
+    { "key": "compare", "speaker": "MECH", "narration": "Pure convolutions, no attention, yet it keeps pace with the vision transformers in the paper. Same design ideas, different engine." },
+    { "key": "lock", "speaker": "HOST", "narration": "Moral of the story: some of what we credit to attention is simply good design. Even a plain convnet can be modernized." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "ConvNeXt = ResNet + every transformer-era trick, one at a time",
+    "hashtags": "#convnext #resnet #computervision #deeplearning #studytok",
+    "likes": 31800,
+    "saves": 14200,
+    "shares": 3400,
+    "sound": "original sound · cv.tok · Puck, Algenib",
+    "comments": [
+      { "user": "garage_gradients", "text": "the inverted bottleneck explained as 'wide in the middle like an MLP' finally made it click", "likes": 1204, "time": "4h", "replies": [ { "user": "cv.tok", "text": "that's exactly the transformer FFN shape, expand 4x then project back", "likes": 188, "time": "3h" } ] },
+      { "user": "stride_four", "text": "patchify stem = a conv with kernel 4 stride 4. no overlap. that's all a ViT patch embed is", "likes": 877, "time": "6h", "replies": [] },
+      { "user": "depth_wise_guy", "text": "7x7 depthwise per channel, then the 1x1s do the channel mixing. two jobs split up", "likes": 640, "time": "8h", "replies": [] },
+      { "user": "bn_hater", "text": "LayerNorm instead of BatchNorm because batch stats are annoying", "likes": 402, "time": "10h", "replies": [] },
+      { "user": "tuneup_tim", "text": "step zero (the training recipe) is doing a lot of the work, read the paper", "likes": 366, "time": "1d", "replies": [ { "user": "cv.tok", "text": "yes, the recipe alone lifted ResNet-50 noticeably before any architecture change", "likes": 95, "time": "1d" } ] }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": 71,
+  "title": "32x Off Doorbuster",
+  "format": "black-friday",
+  "module": "g-cnn",
+  "accent": "amber",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "total",
+  "cast": {
+    "ANNOUNCER": {
+      "voice": "Fenrir",
+      "style": "Frantic, shouting store announcer on a loudspeaker during a doorbuster sale. Fast, sing-song, over-excited, with big pauses before prices.",
+      "label": "",
+      "rate": 1.1
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "ANNOUNCER",
+      "narration": "Standard convolution is thirty-two times overpriced!",
+      "hold": 0.2
+    },
+    {
+      "key": "price",
+      "speaker": "ANNOUNCER",
+      "narration": "Regular price: k squared, times C squared weights. A seven by seven, ninety-six channels? Four hundred fifty-one thousand, five hundred eighty-four."
+    },
+    {
+      "key": "coupon-one",
+      "speaker": "ANNOUNCER",
+      "narration": "Coupon one, depthwise! Every channel gets its own seven by seven filter. No mixing. Just k squared times C."
+    },
+    {
+      "key": "coupon-two",
+      "speaker": "ANNOUNCER",
+      "narration": "Coupon two, pointwise! A one by one conv mixes the channels at each pixel. That's only C squared."
+    },
+    {
+      "key": "total",
+      "speaker": "ANNOUNCER",
+      "narration": "Add the coupons, divide by the regular price. One over C, plus one over k squared. Point oh one, plus point oh two. Thirty-two times cheaper!",
+      "hold": 0.3
+    },
+    {
+      "key": "close",
+      "speaker": "ANNOUNCER",
+      "narration": "Split the space from the channels. Same shelf. Thirty-two times off."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "32x off on convolutions?? doorbuster energy for depthwise separable convs",
+    "hashtags": "#depthwiseseparable #mobilenet #convnext #computervision #studytok",
+    "likes": 24600,
+    "saves": 4300,
+    "shares": 1900,
+    "sound": "original sound · cv.tok · Fenrir",
+    "comments": [
+      {
+        "user": "kernel.kween",
+        "text": "the strikethrough price tag slash had me",
+        "likes": 812,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "regular price: k squared C squared. coupons: k squared C plus C squared",
+            "likes": 120,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "mobilenet_mom",
+        "text": "this is literally why phones can run vision models",
+        "likes": 455,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "tired_ta",
+        "text": "reminder: the ratio is 1/C + 1/k^2, the 1/C term is tiny at C=96",
+        "likes": 301,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "kernel.kween",
+            "text": "so the 1/k^2 part is doing most of the work?",
+            "likes": 44,
+            "time": "5h",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "user": "relu_or_lose",
+        "text": "does depthwise mix channels? asking for a friend",
+        "likes": 190,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "nope, each channel only sees its own filter. the 1 by 1 does the mixing",
+            "likes": 88,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "sale_goblin",
+        "text": "i came for the discount i stayed for the FLOPs",
+        "likes": 167,
+        "time": "2d",
+        "replies": []
+      }
+    ]
+  }
+}

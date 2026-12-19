@@ -35,8 +35,11 @@
   </aside>
 
   <section id="browse" class="browse" aria-label="Browse" aria-hidden="true">
-    <header><b>Browse</b><input id="browse-q" type="search" placeholder="Search topics, formats…" aria-label="Search videos" /><button id="browse-close" type="button" aria-label="Close browse"></button></header>
-    <div id="browse-grid" class="browse-grid"></div>
+    <div class="browse-panel">
+      <header><input id="browse-q" type="search" placeholder="Search videos" aria-label="Search videos" /><button id="browse-close" type="button" aria-label="Close browse"></button></header>
+      <div id="browse-tabs" class="browse-tabs"><button class="on" data-tab="all">All</button><button data-tab="course">Lectures</button><button data-tab="guide">Study guide</button></div>
+      <div id="browse-grid" class="browse-grid"></div>
+    </div>
   </section>
 
   <div id="gate" class="gate"><button type="button"><span class="gate-icon"></span><b>Tap to start</b><small>sound on · ↑ ↓ or scroll · space to pause</small></button></div>

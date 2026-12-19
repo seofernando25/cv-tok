@@ -1,0 +1,40 @@
+{
+  "id": 64,
+  "title": "The velvet rope",
+  "format": "velvet-rope",
+  "module": "g-autodiff",
+  "accent": "pink",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "refused",
+  "cast": {
+    "HOST": { "voice": "Sadachbia", "style": "Lively, hushed-then-hyped nightlife narrator, whispering at the queue with a grin.", "label": "" },
+    "BOUNCER": { "voice": "Orus", "style": "Deep, bored, immovable club bouncer. Flat delivery, no negotiation.", "label": "THE BOUNCER" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "Minus two doesn't get in.", "hold": 0.3 },
+    { "key": "rule", "speaker": "BOUNCER", "narration": "Positive? You're in, exactly as you are. Negative? You become zero. Next." },
+    { "key": "open", "speaker": "HOST", "narration": "Say z is seven. The slope is one, so the gradient walks straight back through, unchanged." },
+    { "key": "refused", "speaker": "BOUNCER", "narration": "Say z is minus two. The slope is zero. Gradient times zero is zero. Nothing gets past the rope." },
+    { "key": "dead", "speaker": "HOST", "narration": "Nothing reaches the weights. For that input, this neuron learns nothing tonight.", "hold": 0.3 },
+    { "key": "lock", "speaker": "HOST", "narration": "No pass forward, no blame back.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "ReLU gradient gating: z < 0 means dL/dw = 0. the bouncer is the derivative",
+    "hashtags": "#relu #backprop #deadneuron #computervision #studytok",
+    "likes": 27300,
+    "saves": 5600,
+    "shares": 1480,
+    "sound": "original sound · cv.tok · Sadachbia, Orus",
+    "comments": [
+      { "user": "dead.relu.dan", "text": "so that's what a dead ReLU is. denied at the door forever", "likes": 801, "time": "2h",
+        "replies": [ { "user": "cv.tok", "text": "dead for that input, to be exact. a neuron that's negative for every input is fully dead", "likes": 140, "time": "1h" } ] },
+      { "user": "leaky_lena", "text": "leaky ReLU lets them peek through the window", "likes": 702, "time": "3h", "replies": [] },
+      { "user": "zero_grad_zoe", "text": "dL/dz = dL/da times da/dz, and da/dz is 0 for z below 0. chain rule did it", "likes": 366, "time": "5h", "replies": [] },
+      { "user": "queue_enjoyer", "text": "the rain, the neon, the gradient being refused. peak study content", "likes": 288, "time": "1d", "replies": [] },
+      { "user": "z_equals_zero", "text": "what happens exactly at zero?", "likes": 119, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "not differentiable there; frameworks just pick 0 and move on", "likes": 64, "time": "1d" } ] }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": 51,
+  "title": "The Sheet Is The Layer",
+  "format": "spreadsheet-live",
+  "module": "g-conv",
+  "accent": "emerald",
+  "mood": "lofi",
+  "captions": "karaoke",
+  "posterBeat": "slide",
+  "cast": {
+    "ANALYST": { "voice": "Schedar", "style": "Tired, dry, end-of-quarter analyst. Low energy, deadpan, slowly waking up as she realises the spreadsheet is a neural network.", "label": "" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "ANALYST", "narration": "This spreadsheet is a neural network layer. I checked twice.", "hold": 0.3 },
+    { "key": "setup", "speaker": "ANALYST", "narration": "Left, a five by five image. Right, a three by three kernel, and a bias of one." },
+    { "key": "first", "speaker": "ANALYST", "narration": "Park the window top left. Multiply pairs, then add. One, minus three, plus two. Zero. Add the bias, and the cell says one." },
+    { "key": "trick", "speaker": "ANALYST", "narration": "The middle kernel column is all zeros. So every row is just left pixel minus right pixel. That's a vertical edge detector.", "hold": 0.2 },
+    { "key": "slide", "speaker": "ANALYST", "narration": "Slide one step. Same formula. Slide again. Down a row, repeat. Nine positions, nine cells, no new weights." },
+    { "key": "result", "speaker": "ANALYST", "narration": "Out comes a three by three. The big four is where the picture flips from dark to bright." },
+    { "key": "params", "speaker": "ANALYST", "narration": "Count what I actually stored. Nine weights, one bias. Ten numbers, reused at all nine positions.", "hold": 0.3 },
+    { "key": "lock", "speaker": "ANALYST", "narration": "Convolution is just SUMPRODUCT, copied down the sheet. I'm putting that on my resume." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "convolution is SUMPRODUCT with commitment issues (it keeps moving)",
+    "hashtags": "#convolution #cnn #excel #computervision #studytok",
+    "likes": 24600,
+    "saves": 6100,
+    "shares": 980,
+    "sound": "original sound · cv.tok · Schedar",
+    "comments": [
+      { "user": "pivot.table.pete", "text": "I have done this exact thing in Excel for a midterm and it genuinely helped", "likes": 702, "time": "4h", "replies": [ { "user": "cv.tok", "text": "best way to learn it. do the bias cell last so you don't forget it", "likes": 118, "time": "3h" } ] },
+      { "user": "vlookup_victor", "text": "wait so the kernel never changes while it slides??", "likes": 431, "time": "6h", "replies": [ { "user": "cv.tok", "text": "right, same nine weights at every position. that's weight sharing", "likes": 96, "time": "5h" } ] },
+      { "user": "edge_case_ella", "text": "the 4 in the middle right is so satisfying", "likes": 233, "time": "9h", "replies": [] },
+      { "user": "stride_enjoyer", "text": "technically this is cross-correlation, no kernel flip", "likes": 188, "time": "1d", "replies": [ { "user": "cv.tok", "text": "correct, and deep learning libraries all call it convolution anyway", "likes": 64, "time": "1d" } ] },
+      { "user": "nan_and_on", "text": "output is 3x3 because 5 minus 3 plus 1 = 3, you're welcome", "likes": 96, "time": "2d", "replies": [] }
+    ]
+  }
+}

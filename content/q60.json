@@ -1,0 +1,42 @@
+{
+  "id": 60,
+  "title": "Pressure adds at forks",
+  "format": "plumbing-blueprint",
+  "module": "g-autodiff",
+  "accent": "sky",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "fork",
+  "cast": {
+    "PLUMBER": { "voice": "Orus", "style": "Calm, deep, matter-of-fact tradesman explaining a job site. Dry humour, unhurried.", "label": "PLUMBER", "color": "amber", "rate": 0.98 },
+    "APPRENTICE": { "voice": "Leda", "style": "Eager young apprentice, curious, quick, slightly doubtful.", "label": "APPRENTICE", "color": "sky" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "PLUMBER", "narration": "Every neural network is just plumbing. Water goes in. Pressure comes back.", "hold": 0.2 },
+    { "key": "forward", "speaker": "PLUMBER", "narration": "Forward pass: fill the pipes. Value one is two. Square it, and you get four. Triple it, and you get six. Add them, ten." },
+    { "key": "valves", "speaker": "PLUMBER", "narration": "Each valve has a coefficient, how much that pipe reacts. Squaring has two v one, which is four. Tripling has three." },
+    { "key": "back", "speaker": "PLUMBER", "narration": "Backward pass: pump pressure one at the loss, and push it back up the same pipes, multiplied by each valve." },
+    { "key": "ask", "speaker": "APPRENTICE", "narration": "But value one feeds two pipes. Which pressure do I read?" },
+    { "key": "fork", "speaker": "PLUMBER", "narration": "Both. Four from one pipe, three from the other. At a fork, pressures add. Seven." },
+    { "key": "rule", "speaker": "PLUMBER", "narration": "The adjoint of a node is the sum over its children of the child's adjoint times the valve between them." },
+    { "key": "order", "speaker": "PLUMBER", "narration": "Work in reverse order, so every child reports before its parent. Then every pipe knows its pressure.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "at a fork, pressures add. that's the multivariable chain rule",
+    "hashtags": "#backprop #autodiff #chainrule #deeplearning #studytok",
+    "likes": 17800,
+    "saves": 4700,
+    "shares": 790,
+    "sound": "original sound · cv.tok · Orus & Leda",
+    "comments": [
+      { "user": "kernel.kween", "text": "4 plus 3 = 7 and L is v1 squared plus 3 v1, derivative 2 v1 plus 3 = 7. checks out", "likes": 811, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "great sanity check", "likes": 120, "time": "2h" } ] },
+      { "user": "relu_or_lose", "text": "the sum over children is the one line I always forget", "likes": 520, "time": "7h", "replies": [] },
+      { "user": "tired_ta", "text": "reverse topological order so children go before parents", "likes": 296, "time": "10h", "replies": [] },
+      { "user": "plumber_pete", "text": "as an actual plumber this is shockingly accurate", "likes": 640, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "we take that as a compliment", "likes": 90, "time": "1d" } ] },
+      { "user": "stridequeen", "text": "where do I put the gauge for the loss though", "likes": 80, "time": "2d", "replies": [] }
+    ]
+  }
+}

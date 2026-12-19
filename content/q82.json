@@ -1,0 +1,45 @@
+{
+  "id": 82,
+  "title": "Dear B, Love A",
+  "format": "pen-pals",
+  "module": "g-attn",
+  "accent": "sky",
+  "mood": "dreamy",
+  "captions": "karaoke",
+  "posterBeat": "grid",
+  "cast": {
+    "NARRATOR": { "voice": "Vindemiatrix", "style": "Gentle, wistful storyteller reading a letter aloud on a quiet evening. Soft, unhurried, a little smile in the voice.", "label": "" },
+    "MINA": { "voice": "Leda", "style": "Youthful, eager, writing a letter in her head. Bright and curious.", "label": "MINA · CITY A" },
+    "JUN": { "voice": "Iapetus", "style": "Clear, calm, helpful archivist. Matter of fact with a warm edge.", "label": "JUN · CITY B" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "NARRATOR", "narration": "Two pen pals. One only asks. One only answers.", "hold": 0.3 },
+    { "key": "queries", "speaker": "MINA", "narration": "I'm in city A. Each letter I write is a question. Those are the queries." },
+    { "key": "keys", "speaker": "JUN", "narration": "I'm in city B. I file every letter by its subject line. Those are the keys. What's written inside is the value." },
+    { "key": "match", "speaker": "NARRATOR", "narration": "Each question is checked against every subject line. Better matches get a bigger share of the blend." },
+    { "key": "grid", "speaker": "NARRATOR", "narration": "That's a grid. A row for every question from A, a column for every letter in B. One answer comes back per question." },
+    { "key": "self", "speaker": "MINA", "narration": "What if I write to myself? A equals B. That's self attention." },
+    { "key": "uses", "speaker": "NARRATOR", "narration": "A decoder reading its encoder. SAM's prompts reading the image. STTR matching left pixels to right ones." },
+    { "key": "lock", "speaker": "NARRATOR", "narration": "Same machine. Different mailbox. Questions from one side, answers from the other.", "hold": 0.3 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "cross-attention = writing to a pen pal. queries from A, keys and values from B 💌",
+    "hashtags": "#crossattention #transformers #attention #computervision #studytok",
+    "likes": 19300,
+    "saves": 4800,
+    "shares": 1120,
+    "sound": "original sound · cv.tok · Vindemiatrix, Leda, Iapetus",
+    "comments": [
+      { "user": "q_for_quinn", "text": "subject line = key, contents = value. I have been doing this wrong for a semester", "likes": 1420, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "keys decide WHO gets listened to, values are WHAT gets passed on. different matrices!", "likes": 301, "time": "2h" } ] },
+      { "user": "nA_by_nB", "text": "the grid is n_A by n_B, output keeps length n_A. wrote that on my hand for the exam", "likes": 733, "time": "5h", "replies": [] },
+      { "user": "sam_i_am_not", "text": "SAM prompt tokens reading image features is the cleanest example of this", "likes": 402, "time": "8h", "replies": [] },
+      { "user": "decoder_dani", "text": "so in translation the decoder is Mina and the encoder is Jun?", "likes": 288, "time": "10h",
+        "replies": [ { "user": "cv.tok", "text": "exactly. the decoder asks, the encoder's outputs are what gets filed and returned", "likes": 130, "time": "9h" } ] },
+      { "user": "correct_me_pls", "text": "I thought cross attention was a totally different operation?", "likes": 145, "time": "1d",
+        "replies": [ { "user": "tired_ta", "text": "same formula, softmax(QK^T / sqrt(d)) V. only the source of Q vs K and V changes", "likes": 211, "time": "1d" } ] },
+      { "user": "stamp_collector_99", "text": "the postage stamp attention grid is too cute", "likes": 96, "time": "2d", "replies": [] }
+    ]
+  }
+}

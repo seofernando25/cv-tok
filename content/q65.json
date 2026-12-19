@@ -1,0 +1,40 @@
+{
+  "id": 65,
+  "title": "Go, no-go: one neuron",
+  "format": "mission-control",
+  "module": "g-autodiff",
+  "accent": "emerald",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "back2",
+  "cast": {
+    "FLIGHT": { "voice": "Alnilam", "style": "Calm, firm flight director on a radio loop. Clipped, deliberate, tense but in control.", "label": "FLIGHT" },
+    "CAPCOM": { "voice": "Zephyr", "style": "Bright, crisp capsule communicator reading out numbers over a radio, steady rhythm, a touch of static.", "label": "CAPCOM" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "FLIGHT", "narration": "Prediction seven. Target ten. Loss nine. Go, no-go?", "hold": 0.3 },
+    { "key": "forward", "speaker": "CAPCOM", "narration": "Forward sequence. Z is three times two, plus one: seven. Go. ReLU of seven is seven. Go. Loss, seven minus ten, squared: nine." },
+    { "key": "back1", "speaker": "FLIGHT", "narration": "Post-flight analysis. D L by D A is two times minus three: minus six. Z is positive, so the slope is one. Minus six holds." },
+    { "key": "back2", "speaker": "CAPCOM", "narration": "Weight: minus six times x, which is two. Minus twelve. Bias: minus six. Input: minus six times w, which is three. Minus eighteen." },
+    { "key": "check", "speaker": "FLIGHT", "narration": "Verification burn. Weight to three point oh one. Loss, eight point eight eight oh four. Down about point one two, which is minus twelve times point oh one." },
+    { "key": "lock", "speaker": "FLIGHT", "narration": "Negative gradient. Raise w. Descent confirmed.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "x=2, w=3, b=1, y=10. every number checked. dL/dw = -12",
+    "hashtags": "#backprop #autodiff #gradientdescent #computervision #studytok",
+    "likes": 30200,
+    "saves": 8100,
+    "shares": 1760,
+    "sound": "original sound · cv.tok · Alnilam, Zephyr",
+    "comments": [
+      { "user": "numbers_nadia", "text": "finally a worked example with actual numbers I can check on paper. -12 confirmed", "likes": 1102, "time": "2h",
+        "replies": [ { "user": "cv.tok", "text": "and the w = 3.01 burn is a free sanity check on any gradient you derive", "likes": 201, "time": "1h" } ] },
+      { "user": "sign_error_sam", "text": "I always forget the 2 in dL/da = 2(a - y)", "likes": 540, "time": "4h", "replies": [] },
+      { "user": "houston_we_have_loss", "text": "go, no-go for a one neuron network is unreasonably funny", "likes": 477, "time": "5h", "replies": [] },
+      { "user": "descent_dave", "text": "negative gradient so w goes UP? my brain keeps wanting it to go down", "likes": 312, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "we step against the gradient: w minus lr times (−12) raises w", "likes": 98, "time": "1d" } ] },
+      { "user": "finite_diff_fan", "text": "8.8804 minus 9 is -0.1196. close to -0.12. love it", "likes": 233, "time": "2d", "replies": [] }
+    ]
+  }
+}

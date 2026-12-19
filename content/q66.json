@@ -1,0 +1,47 @@
+{
+  "id": 66,
+  "title": "Three Ways to Gradient",
+  "format": "talent-show",
+  "module": "g-autodiff",
+  "accent": "violet",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "ad-graph",
+  "cast": {
+    "HOST": { "voice": "Fenrir", "style": "Over-the-top game-show host, big grin, fast and excitable, stretches the contestant names.", "label": "" },
+    "JUDGE": { "voice": "Gacrux", "style": "Dry, stern talent-show judge. Slow, deadpan, one short verdict.", "label": "JUDGE" },
+    "JUDGE2": { "voice": "Algieba", "style": "Smooth, slightly snooty judge who lingers on his words.", "label": "JUDGE" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "Three contestants. One job: get the gradient. Lights up!", "cap": "karaoke" },
+    { "key": "num-intro", "speaker": "HOST", "narration": "Contestant one, numerical differentiation. Nudge the input by a tiny h, then measure how much the output moves." },
+    { "key": "num-wobble", "speaker": "HOST", "narration": "Pick h too big and the slope is off. Pick it too small and rounding noise takes over. And every single parameter costs one more evaluation." },
+    { "key": "num-score", "speaker": "JUDGE", "narration": "Five. Slow, and it wobbles." },
+    { "key": "sym-intro", "speaker": "HOST", "narration": "Contestant two, symbolic differentiation. She rewrites the formula itself. Exact! But look at the outfit." },
+    { "key": "sym-blowup", "speaker": "HOST", "narration": "Differentiate a long chain of operations and the expression can swell, term after term, into a monster." },
+    { "key": "sym-score", "speaker": "JUDGE2", "narration": "Exact, darling. Wearable, no. Six." },
+    { "key": "ad-intro", "speaker": "HOST", "narration": "Contestant three, reverse-mode autodiff! On the way forward, she records every operation as a graph." },
+    { "key": "ad-graph", "speaker": "HOST", "narration": "Then she walks it backwards once, handing every node its gradient with the chain rule. Look at that: exact." },
+    { "key": "ad-cost", "speaker": "HOST", "narration": "And the whole backward sweep costs only about two to three forward evaluations, even with millions of parameters." },
+    { "key": "ad-score", "speaker": "JUDGE", "narration": "Ten.", "hold": 1.2 },
+    { "key": "fwd", "speaker": "HOST", "narration": "Fun fact: forward mode exists too. It carries a derivative alongside each value. But that's one sweep per input, and a network has millions." },
+    { "key": "lock", "speaker": "HOST", "narration": "Numerical guesses. Symbolic swells. Autodiff records, then replays backwards." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "i made autodiff a talent show and the judges were brutal",
+    "hashtags": "#autodiff #backprop #gradients #computervision #studytok",
+    "likes": 24100,
+    "saves": 6800,
+    "shares": 1980,
+    "sound": "original sound · cv.tok · Fenrir, Gacrux, Algieba",
+    "comments": [
+      { "user": "chainrule.chad", "text": "contestant three killed the backward sweep and I felt that in my soul", "likes": 802, "time": "4h", "replies": [ { "user": "cv.tok", "text": "one forward to record, one backward to replay. that's the whole show", "likes": 133, "time": "3h" } ] },
+      { "user": "h_equals_1e_minus_20", "text": "I picked h too small once and my gradient was pure noise", "likes": 611, "time": "6h", "replies": [] },
+      { "user": "sympy_simp", "text": "symbolic is exact though?? why only a 6", "likes": 340, "time": "7h", "replies": [ { "user": "cv.tok", "text": "exact yes, but the expression can balloon in size. the judge docked points for the outfit", "likes": 92, "time": "6h" } ] },
+      { "user": "tired_ta", "text": "reminder: backward costs about 2-3x a forward pass, not 'free'", "likes": 455, "time": "9h", "replies": [] },
+      { "user": "jax_or_nothing", "text": "forward mode when inputs are few, reverse when outputs are few. nobody tell the judges", "likes": 288, "time": "1d", "replies": [] },
+      { "user": "gradient_girl", "text": "give the numerical guy a hug, he tried his best", "likes": 190, "time": "1d", "replies": [] }
+    ]
+  }
+}

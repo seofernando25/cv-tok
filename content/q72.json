@@ -1,0 +1,135 @@
+{
+  "id": 72,
+  "title": "ConvNeXt Block, Assembled",
+  "format": "flat-pack-manual",
+  "module": "g-cnn",
+  "accent": "sky",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "total",
+  "cast": {
+    "NARRATOR": {
+      "voice": "Charon",
+      "style": "Calm, deadpan assembly-manual narrator. Even and patient, slightly dry, like reading instructions for a bookshelf.",
+      "label": "",
+      "rate": 1.0
+    }
+  },
+  "beats": [
+    {
+      "key": "bag",
+      "speaker": "NARRATOR",
+      "narration": "Before you begin, check the bag. Five parts, A to E. This is a ConvNeXt block with ninety-six channels.",
+      "hold": 0.3
+    },
+    {
+      "key": "part-a",
+      "speaker": "NARRATOR",
+      "narration": "Part A. The depthwise seven by seven. Forty-nine weights per channel, plus a bias. Fifty C. That's four thousand eight hundred."
+    },
+    {
+      "key": "part-b",
+      "speaker": "NARRATOR",
+      "narration": "Part B. LayerNorm. One scale and one shift per channel. Two C. One hundred ninety-two."
+    },
+    {
+      "key": "part-c",
+      "speaker": "NARRATOR",
+      "narration": "Part C. A one by one that expands C to four C. Four C squared, plus four C. Thirty-seven thousand, two hundred forty-eight."
+    },
+    {
+      "key": "part-d",
+      "speaker": "NARRATOR",
+      "narration": "Part D. A one by one that projects four C back down. Four C squared, plus C. Thirty-six thousand, nine hundred sixty."
+    },
+    {
+      "key": "part-e",
+      "speaker": "NARRATOR",
+      "narration": "Part E. Layer scale. One number per channel. C. Ninety-six."
+    },
+    {
+      "key": "total",
+      "speaker": "NARRATOR",
+      "narration": "Add everything up. Eight C squared, plus fifty-eight C. Seventy-nine thousand, two hundred ninety-six parameters.",
+      "hold": 0.3
+    },
+    {
+      "key": "wrong-tool",
+      "speaker": "NARRATOR",
+      "narration": "Do not use the ordinary seven by seven convolution. By itself, it has four hundred fifty-one thousand, six hundred eighty weights.",
+      "hold": 0.2
+    },
+    {
+      "key": "done",
+      "speaker": "NARRATOR",
+      "narration": "Assembly complete. Five parts, one block, and a fraction of the cost."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "reading a ConvNeXt block like an IKEA manual",
+    "hashtags": "#convnext #parametercount #computervision #flatpack #studytok",
+    "likes": 28100,
+    "saves": 6900,
+    "shares": 2300,
+    "sound": "original sound · cv.tok · Charon",
+    "comments": [
+      {
+        "user": "allen.key.energy",
+        "text": "the little assembler guy carrying part C is sending me",
+        "likes": 903,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "he does not get a break. part D is the same size",
+            "likes": 150,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "tired_ta",
+        "text": "exam tip: 8C^2 + 58C, then plug C=96. 79,296",
+        "likes": 610,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "kernel.kween",
+        "text": "wait, the seven by seven depthwise is only 4,800? that's tiny",
+        "likes": 402,
+        "time": "8h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "49 per channel times 96, plus bias. the one by ones are the heavy parts",
+            "likes": 96,
+            "time": "7h"
+          }
+        ]
+      },
+      {
+        "user": "relu_or_lose",
+        "text": "where did the GELU go",
+        "likes": 177,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "activations have no parameters, so the manual skips them",
+            "likes": 70,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "screw_loose",
+        "text": "there is always one leftover screw. here it is layer scale",
+        "likes": 260,
+        "time": "2d",
+        "replies": []
+      }
+    ]
+  }
+}

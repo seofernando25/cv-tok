@@ -1,0 +1,41 @@
+{
+  "id": 84,
+  "title": "A Hole Draws the Street",
+  "format": "camera-obscura",
+  "module": "g-geom",
+  "accent": "amber",
+  "mood": "dreamy",
+  "captions": "karaoke",
+  "posterBeat": "numbers",
+  "cast": {
+    "NARRATOR": { "voice": "Charon", "style": "Hushed, dreamy naturalist in a dark room. Slow, intimate, with quiet wonder. Slight pause before each number.", "label": "" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "NARRATOR", "narration": "A hole the size of a pin can draw an entire street.", "hold": 0.3 },
+    { "key": "invert", "speaker": "NARRATOR", "narration": "Light travels straight through the hole, so up lands down. The whole street appears upside down." },
+    { "key": "depth", "speaker": "NARRATOR", "narration": "Slide the tree twice as far away, and its image halves. That's one over Z." },
+    { "key": "focal", "speaker": "NARRATOR", "narration": "Slide the wall back and the image grows, in proportion to f, the focal length." },
+    { "key": "formula", "speaker": "NARRATOR", "narration": "So u equals f times X over Z, plus c x. The same recipe gives v." },
+    { "key": "numbers", "speaker": "NARRATOR", "narration": "Try X point two, Y point one, Z two, with f five hundred and centre three twenty, two forty. You land at three seventy, two sixty five." },
+    { "key": "extrinsics", "speaker": "NARRATOR", "narration": "And if the point starts out in the world, the extrinsics, R and t, move it into camera coordinates first." },
+    { "key": "lock", "speaker": "NARRATOR", "narration": "Extrinsics place the camera. Intrinsics make the picture.", "hold": 0.3 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "u = fX/Z + c_x. a hole in a wall is a whole camera model",
+    "hashtags": "#pinhole #cameramodel #intrinsics #extrinsics #computervision #studytok",
+    "likes": 21500,
+    "saves": 5900,
+    "shares": 1330,
+    "sound": "original sound · cv.tok · Charon",
+    "comments": [
+      { "user": "obscura_otto", "text": "the dust floating in the beam is doing a lot of emotional work here", "likes": 1320, "time": "3h", "replies": [] },
+      { "user": "lambda_is_depth", "text": "lambda x = K [R|t] X and lambda is just Z in the camera frame. that's the part nobody tells you", "likes": 988, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "yes: divide by the last coordinate and the lambda disappears. that IS the perspective divide", "likes": 266, "time": "4h" } ] },
+      { "user": "cx_cy_why", "text": "why add c_x at all?", "likes": 412, "time": "8h",
+        "replies": [ { "user": "cv.tok", "text": "pixel coordinates start at the image corner, not the optical centre. c_x, c_y shift the origin", "likes": 177, "time": "7h" } ] },
+      { "user": "tired_ta", "text": "u=370, v=265 for X=(0.2,0.1,2), f=500, c=(320,240). check your arithmetic before the exam", "likes": 543, "time": "12h", "replies": [] },
+      { "user": "wall_slider", "text": "moving the wall back = longer focal length = zoom. finally makes sense", "likes": 301, "time": "1d", "replies": [] }
+    ]
+  }
+}
