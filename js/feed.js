@@ -22,6 +22,12 @@ let muted = false;
 let autoAdvance = true;
 const scenes = new Map();
 
+// Single shared Audio element — one user gesture unlocks it for the entire
+// session. Swapping .src between slides avoids per-element autoplay blocks.
+const audioEl = new Audio();
+audioEl.preload = 'auto';
+let audioSlideId = -1; // which slide's audio is currently loaded
+
 // ── slides ──────────────────────────────────────────────────────────────────
 
 function slideHtml(entry) {
@@ -71,7 +77,7 @@ function buildSlides() {
       captions: $('.captions', el),
       bar: $('.progress b', el),
       time: $('.time', el),
-      canvas: null, ctx: null, audio: null,
+      canvas: null, ctx: null,
       t: 0, playing: false, clock0: 0, lastBeat: -1, captionKey: '',
     };
     wireSlide(slide);
@@ -224,18 +230,20 @@ function posterT(entry) {
 
 // ── playback ────────────────────────────────────────────────────────────────
 
-function audioFor(slide) {
+/** Load a slide's audio into the shared element. Returns the element or null. */
+function loadAudio(slide) {
   if (!slide.entry.audio) return null;
-  if (!slide.audio) {
-    slide.audio = new Audio(`${slide.entry.audio}?v=${slide.entry.rev}`);
-    slide.audio.preload = 'auto';
+  const src = `${slide.entry.audio}?v=${slide.entry.rev}`;
+  if (audioSlideId !== slide.entry.id || !audioEl.src) {
+    audioEl.src = src;
+    audioSlideId = slide.entry.id;
   }
-  slide.audio.muted = muted;
-  return slide.audio;
+  audioEl.muted = muted;
+  return audioEl;
 }
 
 function now(slide) {
-  if (slide.audio && !slide.audio.paused) return slide.audio.currentTime;
+  if (audioSlideId === slide.entry.id && !audioEl.paused) return audioEl.currentTime;
   if (slide.playing) return (performance.now() - slide.clock0) / 1000;
   return slide.t;
 }
@@ -244,7 +252,7 @@ function play(slide) {
   slide.playing = true;
   slide.player.classList.remove('paused');
   slide.clock0 = performance.now() - slide.t * 1000;
-  const audio = audioFor(slide);
+  const audio = loadAudio(slide);
   if (audio) {
     audio.currentTime = slide.t;
     audio.play().catch(() => { /* falls back to the wall clock */ });
@@ -257,7 +265,7 @@ function pause(slide) {
   slide.t = now(slide);
   slide.playing = false;
   slide.player.classList.add('paused');
-  slide.audio?.pause();
+  if (audioSlideId === slide.entry.id) audioEl.pause();
   bed.pause();
 }
 
@@ -268,7 +276,7 @@ function togglePlay(slide) {
 function setTime(slide, t) {
   slide.t = t;
   slide.clock0 = performance.now() - t * 1000;
-  if (slide.audio) slide.audio.currentTime = t;
+  if (audioSlideId === slide.entry.id) audioEl.currentTime = t;
   if (!slide.playing) drawFrame(slide, t).then((env) => env && updateOverlay(slide, env));
 }
 
@@ -382,7 +390,6 @@ function activate(index) {
     const near = Math.abs(i - index) <= 2;
     if (!near) {
       detachCanvas(s);
-      if (s.audio) { s.audio.pause(); s.audio.src = ''; s.audio = null; }
       return;
     }
     attachCanvas(s);
@@ -392,20 +399,6 @@ function activate(index) {
   slide.captionKey = '';
   if (started) {
     play(slide);
-    // Browsers may block audio.play() from IntersectionObserver (not a user gesture).
-    // Retry on the next scroll/touch/click event.
-    const audio = slide.audio;
-    if (audio && audio.paused) {
-      const retry = () => {
-        audio.play().catch(() => {});
-        feed.removeEventListener('scroll', retry);
-        document.removeEventListener('touchstart', retry);
-        document.removeEventListener('click', retry);
-      };
-      feed.addEventListener('scroll', retry, { passive: true, once: true });
-      document.addEventListener('touchstart', retry, { passive: true, once: true });
-      document.addEventListener('click', retry, { once: true });
-    }
   } else {
     drawFrame(slide, posterT(slide.entry));
   }
@@ -543,7 +536,7 @@ function subscribe() {
       const next = byId.get(slide.entry.id);
       if (next && next.rev !== slide.entry.rev) {
         slide.entry = next;
-        if (slide.audio) { slide.audio.pause(); slide.audio = null; }
+        if (audioSlideId === slide.entry.id) { audioEl.pause(); audioSlideId = -1; }
         slide.captionKey = '';
         if (slide.index === active && slide.playing) { slide.t = now(slide); play(slide); }
       }
@@ -564,7 +557,7 @@ function keys(event) {
   else if (k === ' ') { event.preventDefault(); if (!started) start(); else if (slide) togglePlay(slide); }
   else if (k === 'ArrowRight' && slide) setTime(slide, Math.min(slide.entry.duration, now(slide) + 5));
   else if (k === 'ArrowLeft' && slide) setTime(slide, Math.max(0, now(slide) - 5));
-  else if (k === 'm') { muted = !muted; if (slide?.audio) slide.audio.muted = muted; toast(muted ? 'Muted' : 'Sound on'); }
+  else if (k === 'm') { muted = !muted; audioEl.muted = muted; toast(muted ? 'Muted' : 'Sound on'); }
   else if (k === 'a') { toggleAutoAdvance(); }
   else if (k === 'l' && slide) like(slide);
   else if (k === 'c' && slide) ($('#comments').classList.contains('open') ? closeComments() : openComments(slide.entry));
@@ -584,11 +577,9 @@ function start() {
   started = true;
   $('#gate').hidden = true;
   bed.unlock();
-  // Unlock HTML audio for the session: play a silent clip on this user gesture.
-  // Without this, browsers block audio.play() on subsequent slides (auto-advance,
-  // scroll) because those aren't user gestures.
-  const unlock = new Audio('data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEAQB8AAEAfAAABAAgAAABmYWN0BAAAAAAAAAAAAAAAAAAAAABkYXRhAAAAAA==');
-  unlock.play().then(() => unlock.pause()).catch(() => {});
+  // The shared audioEl is unlocked by this user gesture. Subsequent src swaps
+  // and play() calls work without further gestures.
+  audioEl.muted = muted;
   const slide = slides[active];
   if (slide) { slide.t = 0; play(slide); }
 }
@@ -624,12 +615,12 @@ async function boot() {
   });
   window.addEventListener('keydown', keys);
   // Audio rescue: on any user interaction, if the active slide should be playing
-  // but its audio is paused (blocked by autoplay policy), retry.
+  // but the shared audio is paused (blocked by autoplay policy), retry.
   const rescueAudio = () => {
     if (!started) return;
     const slide = slides[active];
-    if (slide?.playing && slide.audio?.paused) {
-      slide.audio.play().catch(() => {});
+    if (slide?.playing && audioSlideId === slide.entry.id && audioEl.paused) {
+      audioEl.play().catch(() => {});
     }
   };
   document.addEventListener('click', rescueAudio, { passive: true });
