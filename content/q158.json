@@ -1,0 +1,40 @@
+{
+  "id": 158,
+  "title": "The Direct Lane",
+  "format": "resnet-identity-grad",
+  "module": "g-exam",
+  "accent": "sky",
+  "mood": "epic",
+  "captions": "karaoke",
+  "posterBeat": "exhausted",
+  "cast": {
+    "COORDINATOR": { "voice": "Orus", "style": "Booming, epic race coordinator. Slow and grave on the big numbers.", "label": "COORDINATOR" },
+    "RUNNER": { "voice": "Leda", "style": "Breathless young relay runner. One panicked line, then relieved.", "label": "RUNNER" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "COORDINATOR", "narration": "152 layers. One baton. Zero excuses.", "hold": 0.3 },
+    { "key": "race", "speaker": "COORDINATOR", "narration": "Every layer is a relay leg. The runner can detour through the residual branch, or pass straight down the identity lane." },
+    { "key": "math", "speaker": "COORDINATOR", "narration": "The block adds the input back: y equals F of x plus x. So the gradient is d F d x plus one." },
+    { "key": "exhausted", "speaker": "RUNNER", "narration": "I'm spent! Gradient near zero! But the plus one carries the baton through!", "hold": 0.3 },
+    { "key": "projection", "speaker": "COORDINATOR", "narration": "When shapes differ, a one by one strided conv projects the shortcut across." },
+    { "key": "deep", "speaker": "COORDINATOR", "narration": "That is why fifty, one oh one, one fifty two layer ResNets still train, while plain deep nets watch their gradients vanish." },
+    { "key": "lock", "speaker": "COORDINATOR", "narration": "Every layer keeps a direct lane home. That is why deep networks survive.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "dy/dx = dF/dx + 1. the plus one is why 152-layer ResNets still train",
+    "hashtags": "#resnet #deeplearning #computervision #cnn #examprep #studyshort",
+    "likes": 26800,
+    "saves": 9100,
+    "shares": 1500,
+    "sound": "original sound · cv.tok · Orus + Leda",
+    "comments": [
+      { "user": "vanishing_vic", "text": "my 40-layer plain net gave up in epoch 3. the baton never made it", "likes": 934, "time": "2h", "replies": [ { "user": "cv.tok", "text": "no skip lane, no finish line. add the input back", "likes": 301, "time": "1h" } ] },
+      { "user": "skip_connection_sam", "text": "dF/dx approx 0 and the gradient STILL flows. the plus one is doing heavy lifting", "likes": 612, "time": "4h", "replies": [] },
+      { "user": "resnet152_rachel", "text": "trained a 152 layer resnet once. my GPU fan sounded like a jet engine", "likes": 447, "time": "6h", "replies": [ { "user": "cv.tok", "text": "that is the sound of gradients flowing uphill", "likes": 188, "time": "5h" } ] },
+      { "user": "projection_pete", "text": "wait the shortcut needs a 1x1 conv when shapes differ? learned something", "likes": 233, "time": "8h", "replies": [ { "user": "cv.tok", "text": "y = F(x) + W_s x. strided 1x1 matches the shapes", "likes": 92, "time": "7h" } ] },
+      { "user": "exam_at_8am", "text": "y = F(x) + x. dy/dx = dF/dx + 1. tattooed on my formula sheet", "likes": 176, "time": "10h", "replies": [] },
+      { "user": "lane_3_enjoyer", "text": "the direct lane never lets you down. lane 3 supremacy", "likes": 121, "time": "1d", "replies": [] }
+    ]
+  }
+}
