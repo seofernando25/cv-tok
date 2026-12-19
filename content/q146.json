@@ -1,0 +1,195 @@
+{
+  "id": 146,
+  "title": "The Gate And The Receipt",
+  "format": "ap-map-roc",
+  "module": "g-exam",
+  "accent": "amber",
+  "mood": "epic",
+  "captions": "karaoke",
+  "posterBeat": "interp-result",
+  "cast": {
+    "JUDGE": {
+      "voice": "Gacrux",
+      "style": "stern arena judge scoring a detection contest. clear, deliberate, natural pace, dry wit, never rushed.",
+      "label": "THE JUDGE",
+      "color": "amber",
+      "rate": 1.0
+    },
+    "CALLER": {
+      "voice": "Rasalgethi",
+      "style": "bright arena announcer calling the scoring play by play. energetic, crisp diction, natural pace.",
+      "label": "CALLER",
+      "color": "sky",
+      "rate": 1.05
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "JUDGE",
+      "narration": "Fifteen objects. Twenty-four detections. One score decides the winner.",
+      "hold": 0.3
+    },
+    {
+      "key": "rank",
+      "speaker": "CALLER",
+      "narration": "Step one: rank every detection by confidence, highest first. The judge reads top to bottom."
+    },
+    {
+      "key": "gate",
+      "speaker": "JUDGE",
+      "narration": "The acceptance threshold is a gate. At ninety-five percent, two detections pass. Lower the gate, and more pass."
+    },
+    {
+      "key": "match",
+      "speaker": "JUDGE",
+      "narration": "Each accepted detection must match a ground truth box by IoU, typically zero point five. Match means true positive. No match means false positive."
+    },
+    {
+      "key": "found",
+      "speaker": "CALLER",
+      "narration": "Only seven of the fifteen objects are ever found. Maximum recall: seven fifteenths."
+    },
+    {
+      "key": "counts",
+      "speaker": "CALLER",
+      "narration": "Count as you descend. Row three: two true positives, one false positive. Precision two thirds. Recall two fifteenths."
+    },
+    {
+      "key": "pr-points",
+      "speaker": "CALLER",
+      "narration": "Every gate position yields one precision and one recall. Plot them all."
+    },
+    {
+      "key": "pr-curve",
+      "speaker": "JUDGE",
+      "narration": "Sweep the gate from top to bottom and the precision-recall curve draws itself, sawtooth, because false positives keep dragging precision down."
+    },
+    {
+      "key": "ap-intro",
+      "speaker": "JUDGE",
+      "narration": "Average precision collapses that entire curve into one number."
+    },
+    {
+      "key": "voc",
+      "speaker": "CALLER",
+      "narration": "VOC 2007 samples eleven recall levels, zero to one in steps of point one. At each level, take the best precision at that recall or any higher recall, then average the eleven values."
+    },
+    {
+      "key": "voc-result",
+      "speaker": "CALLER",
+      "narration": "One, plus two thirds, plus three times three sevenths, all over eleven: twenty-six point eight four percent."
+    },
+    {
+      "key": "interp",
+      "speaker": "CALLER",
+      "narration": "The newer method builds the precision envelope: at every recall, the best precision at that recall or higher. Then it sums the area under the envelope."
+    },
+    {
+      "key": "interp-result",
+      "speaker": "JUDGE",
+      "narration": "Same twenty-four detections. Area under the envelope: twenty-four point five six percent. Two judges, two scores, one curve.",
+      "hold": 0.3
+    },
+    {
+      "key": "map",
+      "speaker": "CALLER",
+      "narration": "AP is computed per class. Mean average precision averages the AP of every class on the board."
+    },
+    {
+      "key": "coco",
+      "speaker": "CALLER",
+      "narration": "COCO goes further: mAP from point five to point nine five, averaging ten IoU thresholds in steps of zero point zero five."
+    },
+    {
+      "key": "roc",
+      "speaker": "JUDGE",
+      "narration": "ROC takes a different walk: true positive rate against false positive rate, swept across thresholds. AUC is the area beneath it."
+    },
+    {
+      "key": "mnist",
+      "speaker": "CALLER",
+      "narration": "In the MNIST notebook, raise the threshold and precision climbs while recall falls. The gate always trades one for the other."
+    },
+    {
+      "key": "close",
+      "speaker": "JUDGE",
+      "narration": "Lower the gate to buy recall, and precision pays for it. AP is the receipt.",
+      "hold": 0.5
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "the gate giveth recall and taketh precision away · lecture 06 worked example, scored live",
+    "hashtags": "#mAP #objectdetection #computervision #prcurve #studytok #csi5341",
+    "likes": 18400,
+    "saves": 5200,
+    "shares": 890,
+    "sound": "original sound · cv.tok · Gacrux + Rasalgethi",
+    "comments": [
+      {
+        "user": "threshold_tom",
+        "text": "wait so lowering the threshold finds MORE objects but each answer is less trustworthy??",
+        "likes": 512,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "exactly. recall up, precision down. the whole curve is that trade.",
+            "likes": 140,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "pr_curve_priya",
+        "text": "the sawtooth finally makes sense. every false positive drags precision down, every true positive jumps recall up",
+        "likes": 301,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "voc_victor",
+        "text": "my exam answer used 11-point and the rubric wanted interpolated area. same curve, different number, zero mercy",
+        "likes": 688,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "painful but correct. know both conventions and which one the question asks for.",
+            "likes": 203,
+            "time": "6h"
+          }
+        ]
+      },
+      {
+        "user": "map_maya",
+        "text": "mAP at point five to point nine five means they average over TEN iou thresholds?? coco is thorough",
+        "likes": 245,
+        "time": "9h",
+        "replies": []
+      },
+      {
+        "user": "box_enjoyer",
+        "text": "pretty sure AP is just accuracy for detection",
+        "likes": 97,
+        "time": "11h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "not quite. accuracy ignores confidence ranking entirely. AP summarizes the whole precision-recall curve.",
+            "likes": 180,
+            "time": "10h"
+          }
+        ]
+      },
+      {
+        "user": "gatekeeper_greg",
+        "text": "came for the arena scoreboard aesthetic, stayed for the receipt line",
+        "likes": 154,
+        "time": "1d",
+        "replies": []
+      }
+    ]
+  }
+}
