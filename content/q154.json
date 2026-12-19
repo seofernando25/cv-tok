@@ -1,0 +1,129 @@
+{
+  "id": 154,
+  "title": "Two Mics, Two Gains",
+  "format": "xavier-vs-he",
+  "module": "g-exam",
+  "accent": "amber",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "he",
+  "cast": {
+    "ENG": {
+      "voice": "Iapetus",
+      "style": "calm studio engineer at a mixing console. warm, precise, natural pace, explains like a peer, never rushed.",
+      "label": "",
+      "rate": 1.0
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "ENG",
+      "narration": "ReLU eats half your signal. Watch the meter die.",
+      "hold": 0.2
+    },
+    {
+      "key": "goal",
+      "speaker": "ENG",
+      "narration": "Weight init has one job: keep the variance alive through every layer."
+    },
+    {
+      "key": "xavier",
+      "speaker": "ENG",
+      "narration": "For tanh and sigmoid, Xavier sets the gain: weight variance two over n-in plus n-out."
+    },
+    {
+      "key": "relu",
+      "speaker": "ENG",
+      "narration": "But ReLU zeroes half its inputs, so the variance halves at every layer."
+    },
+    {
+      "key": "he",
+      "speaker": "ENG",
+      "narration": "He doubles the gain: weight variance two over n-in. The factor two pays back what ReLU takes."
+    },
+    {
+      "key": "math",
+      "speaker": "ENG",
+      "narration": "Variance out is roughly n-in times weight variance times input variance. ReLU halves it; He cancels the halving."
+    },
+    {
+      "key": "bias",
+      "speaker": "ENG",
+      "narration": "Biases start at zero. The weights must differ, or every neuron learns the same thing."
+    },
+    {
+      "key": "close",
+      "speaker": "ENG",
+      "narration": "Symmetric activation, Xavier. ReLU, He. Match the gain to the gate.",
+      "hold": 0.4
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "relu eats half your signal every layer, so he init pays double at the input · gain staging for gradients",
+    "hashtags": "#weightinit #xavier #kaiming #relu #deeplearning #studytok",
+    "likes": 15200,
+    "saves": 4300,
+    "shares": 720,
+    "sound": "original sound · cv.tok · Iapetus",
+    "comments": [
+      {
+        "user": "gain_stage_gus",
+        "text": "finally an init explanation that does not just say use he for relu without the why",
+        "likes": 421,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the why is the exam question. variance in, variance out.",
+            "likes": 132,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "tanh_tina",
+        "text": "wait so xavier is not wrong for relu, it just loses half the signal every single layer?",
+        "likes": 286,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "exactly. it compounds. twenty layers in, the signal is about a millionth of itself.",
+            "likes": 98,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "init_ivan",
+        "text": "pretty sure you just initialize everything to zero and let it learn",
+        "likes": 64,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "all-zero weights means every neuron computes the same thing. symmetry never breaks. that is why weights start distinct.",
+            "likes": 150,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "vu_meter_vic",
+        "text": "the meter dying at layer four is weirdly upsetting",
+        "likes": 190,
+        "time": "8h",
+        "replies": []
+      },
+      {
+        "user": "fader_fiend",
+        "text": "he init is just gain staging for tensors and i will not be taking questions",
+        "likes": 233,
+        "time": "1d",
+        "replies": []
+      }
+    ]
+  }
+}
