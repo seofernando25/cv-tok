@@ -337,7 +337,15 @@ async function loop() {
       if (autoAdvance && active < slides.length - 1) {
         pause(slide);
         slide.t = 0;
-        go(active + 1);
+        const nextIndex = active + 1;
+        go(nextIndex);
+        // go() triggers async IntersectionObserver → activate() → play(), but
+        // audio.play() may be blocked (not a user gesture). Directly play after
+        // activation settles.
+        setTimeout(() => {
+          const next = slides[nextIndex];
+          if (next && active === nextIndex && !next.playing) play(next);
+        }, 350);
       } else {
         slide.t = 0;
         setTime(slide, 0);
@@ -576,6 +584,11 @@ function start() {
   started = true;
   $('#gate').hidden = true;
   bed.unlock();
+  // Unlock HTML audio for the session: play a silent clip on this user gesture.
+  // Without this, browsers block audio.play() on subsequent slides (auto-advance,
+  // scroll) because those aren't user gestures.
+  const unlock = new Audio('data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEAQB8AAEAfAAABAAgAAABmYWN0BAAAAAAAAAAAAAAAAAAAAABkYXRhAAAAAA==');
+  unlock.play().then(() => unlock.pause()).catch(() => {});
   const slide = slides[active];
   if (slide) { slide.t = 0; play(slide); }
 }
@@ -610,6 +623,19 @@ async function boot() {
     slides[Number(card.dataset.index)].el.scrollIntoView();
   });
   window.addEventListener('keydown', keys);
+  // Audio rescue: on any user interaction, if the active slide should be playing
+  // but its audio is paused (blocked by autoplay policy), retry.
+  const rescueAudio = () => {
+    if (!started) return;
+    const slide = slides[active];
+    if (slide?.playing && slide.audio?.paused) {
+      slide.audio.play().catch(() => {});
+    }
+  };
+  document.addEventListener('click', rescueAudio, { passive: true });
+  document.addEventListener('touchstart', rescueAudio, { passive: true });
+  document.addEventListener('keydown', rescueAudio, { passive: true });
+  feed.addEventListener('scroll', rescueAudio, { passive: true });
   subscribe();
   requestAnimationFrame(loop);
 }
