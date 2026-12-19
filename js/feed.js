@@ -54,7 +54,6 @@ function slideHtml(entry) {
     <button class="talk" type="button" aria-label="Comments (C)"><span class="ico">${icon('comment', 26)}</span><span>${formatCount(countComments(social.comments))}</span></button>
     <button class="saved" type="button" aria-label="Save"><span class="ico">${icon('bookmark', 24)}</span><span>${formatCount(social.saves || 0)}</span></button>
     <button class="share" type="button" aria-label="Share"><span class="ico">${icon('share', 24)}</span><span>${formatCount(social.shares || 0)}</span></button>
-    <div class="disc"></div>
   </aside>`;
 }
 
