@@ -8,17 +8,56 @@
   "captions": "karaoke",
   "posterBeat": "split-freeze",
   "cast": {
-    "RUNNER": { "voice": "Fenrir", "style": "Fast, hyped speedrunner narrating a live run. Excited, breathless, punchy, grins on the glitch.", "label": "", "color": "lime", "rate": 1.08 }
+    "RUNNER": {
+      "voice": "Fenrir",
+      "style": "Fast, hyped speedrunner narrating a live run. Excited, breathless, punchy, grins on the glitch.",
+      "label": "",
+      "color": "lime",
+      "rate": 0.75
+    }
   },
   "beats": [
-    { "key": "start", "speaker": "RUNNER", "narration": "New classes. Tiny dataset. Any percent. Timer's running!" },
-    { "key": "split-backbone", "speaker": "RUNNER", "narration": "Split one. Grab a pre-trained backbone. Edges, textures, shapes. Already learned. Free." },
-    { "key": "split-head", "speaker": "RUNNER", "narration": "Split two. Decapitate it. The old head only knows the old classes. Cut it off." },
-    { "key": "split-freeze", "speaker": "RUNNER", "narration": "Split three. Freeze every backbone layer. No gradients, no updates, nothing to break." },
-    { "key": "reset", "speaker": "RUNNER", "narration": "Chat says train the whole thing at a high learning rate. Don't! Big updates on tiny data overwrite the good features. Run reset." },
-    { "key": "skip", "speaker": "RUNNER", "narration": "Here's the skip. Never relearn edges. Randomize the early layers and you pay for it twice. Reuse is the glitch." },
-    { "key": "split-new-head", "speaker": "RUNNER", "narration": "Final split. Bolt on a fresh head, sized for your classes. Train only that." },
-    { "key": "pb", "speaker": "RUNNER", "narration": "Personal best! Freeze the backbone, replace the head, train the head. If you have spare time, unfreeze later at a tiny learning rate.", "hold": 0.4 }
+    {
+      "key": "start",
+      "speaker": "RUNNER",
+      "narration": "New classes. Tiny dataset. Any percent. Timer's running!"
+    },
+    {
+      "key": "split-backbone",
+      "speaker": "RUNNER",
+      "narration": "Split one. Grab a pre-trained backbone. Edges, textures, shapes. Already learned. Free."
+    },
+    {
+      "key": "split-head",
+      "speaker": "RUNNER",
+      "narration": "Split two. Decapitate it. The old head only knows the old classes. Cut it off."
+    },
+    {
+      "key": "split-freeze",
+      "speaker": "RUNNER",
+      "narration": "Split three. Freeze every backbone layer. No gradients, no updates, nothing to break."
+    },
+    {
+      "key": "reset",
+      "speaker": "RUNNER",
+      "narration": "Chat says train the whole thing at a high learning rate. Don't! Big updates on tiny data overwrite the good features. Run reset."
+    },
+    {
+      "key": "skip",
+      "speaker": "RUNNER",
+      "narration": "Here's the skip. Never relearn edges. Randomize the early layers and you pay for it twice. Reuse is the glitch."
+    },
+    {
+      "key": "split-new-head",
+      "speaker": "RUNNER",
+      "narration": "Final split. Bolt on a fresh head, sized for your classes. Train only that."
+    },
+    {
+      "key": "pb",
+      "speaker": "RUNNER",
+      "narration": "Personal best! Freeze the backbone, replace the head, train the head. If you have spare time, unfreeze later at a tiny learning rate.",
+      "hold": 0.4
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -29,13 +68,55 @@
     "shares": 1480,
     "sound": "original sound · cv.tok · Fenrir",
     "comments": [
-      { "user": "freezeframe", "text": "the reset screen when you train everything at a high LR is too real", "likes": 804, "time": "3h", "replies": [] },
-      { "user": "headless_horseman", "text": "decapitate the head, i will never forget this", "likes": 633, "time": "5h",
-        "replies": [ { "user": "cv.tok", "text": "the new head has to match your number of classes, so the old one goes", "likes": 190, "time": "4h" } ] },
-      { "user": "backprop_barry", "text": "so frozen means no gradient updates at all for those layers?", "likes": 188, "time": "8h",
-        "replies": [ { "user": "cv.tok", "text": "right, their weights stay exactly as pretrained. only the new head learns", "likes": 241, "time": "7h" } ] },
-      { "user": "lr_too_high", "text": "I tried 0.1 on the whole network with 200 images and got confident nonsense", "likes": 392, "time": "1d", "replies": [] },
-      { "user": "glitchhunter", "text": "any% category when? 30 epochs, no unfreezing", "likes": 77, "time": "2d", "replies": [] }
+      {
+        "user": "freezeframe",
+        "text": "the reset screen when you train everything at a high LR is too real",
+        "likes": 804,
+        "time": "3h",
+        "replies": []
+      },
+      {
+        "user": "headless_horseman",
+        "text": "decapitate the head, i will never forget this",
+        "likes": 633,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the new head has to match your number of classes, so the old one goes",
+            "likes": 190,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "backprop_barry",
+        "text": "so frozen means no gradient updates at all for those layers?",
+        "likes": 188,
+        "time": "8h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "right, their weights stay exactly as pretrained. only the new head learns",
+            "likes": 241,
+            "time": "7h"
+          }
+        ]
+      },
+      {
+        "user": "lr_too_high",
+        "text": "I tried 0.1 on the whole network with 200 images and got confident nonsense",
+        "likes": 392,
+        "time": "1d",
+        "replies": []
+      },
+      {
+        "user": "glitchhunter",
+        "text": "any% category when? 30 epochs, no unfreezing",
+        "likes": 77,
+        "time": "2d",
+        "replies": []
+      }
     ]
   }
 }

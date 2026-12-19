@@ -1,0 +1,51 @@
+{
+  "id": 143,
+  "title": "The Ruler Lies",
+  "format": "scale-invariant-loss",
+  "module": "g-exam",
+  "accent": "amber",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "lambda-one",
+  "cast": {
+    "VERA": { "voice": "Iapetus", "style": "Precise, clipped lab researcher. Exact numbers, dry delivery, quietly competitive with Mose.", "label": "VERA · RULER A", "color": "sky", "rate": 1.0 },
+    "MOSE": { "voice": "Orus", "style": "Deep, deliberate, unhurried. Speaks in measurements and lets pauses do the work.", "label": "MOSE · RULER B", "color": "amber", "rate": 0.95 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "VERA", "narration": "Two rulers, one scene, and both are lying." },
+    { "key": "sfm-scale", "speaker": "MOSE", "narration": "S F M rebuilds a scene only up to one global scale. Multiply every depth by the same constant, and the reconstruction is still valid." },
+    { "key": "ruler-a", "speaker": "VERA", "narration": "My ruler says this pin is eight. The ghost says five." },
+    { "key": "ruler-b", "speaker": "MOSE", "narration": "Mine says five. Same pin, same moment. My units are just bigger." },
+    { "key": "constant-factor", "speaker": "VERA", "narration": "Check the next pin. Eight against five, then twelve point eight against eight. Always one point six times." },
+    { "key": "ratios-agree", "speaker": "MOSE", "narration": "But the ratios agree. Eight over three point two equals five over two. Scale cancels in every ratio." },
+    { "key": "logs-trick", "speaker": "VERA", "narration": "So take logs. A common scale factor turns into an additive constant." },
+    { "key": "logs-cancel", "speaker": "MOSE", "narration": "Watch the log skyline. Scaling by one point six just lifts every bar by log one point six. The same amount." },
+    { "key": "pairwise-formula", "speaker": "VERA", "narration": "So the loss compares log depth differences between pixel pairs, never absolute depths." },
+    { "key": "define-d", "speaker": "MOSE", "narration": "Call the log error at each pixel d. Log predicted minus log true." },
+    { "key": "expand-1", "speaker": "VERA", "narration": "Expand the pairwise square. First term: one over n, times the sum of d squared." },
+    { "key": "expand-2", "speaker": "MOSE", "narration": "Second term: one over n squared, times the square of the sum of d." },
+    { "key": "lambda-form", "speaker": "VERA", "narration": "Factor it, and the second term gains a lambda. The scale invariant loss, in lambda form." },
+    { "key": "lambda-zero", "speaker": "MOSE", "narration": "Lambda at zero kills the second term. Ordinary M S E on log depths. No invariance at all." },
+    { "key": "lambda-one", "speaker": "VERA", "narration": "Lambda at one, the terms cancel exactly. Shift every log prediction by any constant, and the loss does not move.", "hold": 0.6 },
+    { "key": "megadepth-grad", "speaker": "MOSE", "narration": "MegaDepth adds a gradient term. Predicted and true depth gradients must match. That is the smoothness." },
+    { "key": "megadepth-ord", "speaker": "VERA", "narration": "And an ordinal term. Predicted depth differences must keep the sign of the true ordering, scored with a robust trimmed log loss." },
+    { "key": "recap", "speaker": "MOSE", "narration": "So remember: compare ratios, not absolutes. Logs turn scale into a shift, and lambda one deletes the shift." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "two rulers, one scene, both lying (the scale-invariant depth loss)",
+    "hashtags": "#computervision #depth #megadepth #lossfunctions #studytok #examprep",
+    "likes": 18200,
+    "saves": 4300,
+    "shares": 760,
+    "sound": "original sound · cv.tok · Iapetus + Orus",
+    "comments": [
+      { "user": "ruler_rita", "text": "wait so BOTH rulers are correct?? my brain hurts", "likes": 412, "time": "3h", "replies": [ { "user": "cv.tok", "text": "both correct in their own units. only the ratios are absolute", "likes": 130, "time": "2h" } ] },
+      { "user": "depth_first_dan", "text": "lambda = 1 deleting the shift is such a clean trick", "likes": 287, "time": "5h", "replies": [] },
+      { "user": "mse_mike", "text": "so lambda 0.5 is half scale invariant?", "likes": 156, "time": "7h", "replies": [ { "user": "cv.tok", "text": "no, lambda weights the second term. 0 is plain MSE, 1 is fully invariant", "likes": 88, "time": "6h" } ] },
+      { "user": "sfm_sam", "text": "SfM giving scale-free scenes explained my whole internship", "likes": 233, "time": "9h", "replies": [] },
+      { "user": "log_lover", "text": "logs turning multiplication into addition never gets old", "likes": 174, "time": "1d", "replies": [ { "user": "cv.tok", "text": "the whole trick in one line", "likes": 41, "time": "1d" } ] },
+      { "user": "exam_goblin", "text": "lecture 10 pages 17-19 forever", "likes": 98, "time": "1d", "replies": [] }
+    ]
+  }
+}

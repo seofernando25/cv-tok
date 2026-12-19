@@ -1,0 +1,41 @@
+{
+  "id": 152,
+  "title": "Average, Don't Flatten",
+  "format": "global-avg-pool",
+  "module": "g-exam",
+  "accent": "coral",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "gap",
+  "cast": {
+    "MANAGER": { "voice": "Iapetus", "style": "Calm, precise factory floor manager. Short sentences, exact numbers, zero fluff. Lets the machines talk." }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "MANAGER", "narration": "One hundred two point eight million weights. Watch them vanish.", "hold": 0.3 },
+    { "key": "flatten", "speaker": "MANAGER", "narration": "Flatten keeps every position. Seven by seven by five one two makes twenty five thousand eighty eight features." },
+    { "key": "dense", "speaker": "MANAGER", "narration": "One dense layer to four thousand ninety six units: every feature wired to every unit." },
+    { "key": "count", "speaker": "MANAGER", "narration": "That multiplication is one hundred two point eight million parameters. One layer." },
+    { "key": "gap", "speaker": "MANAGER", "narration": "Global average pooling replaces all of it. Average each map to one number." },
+    { "key": "countdown", "silent": 1.8, "cap": "off" },
+    { "key": "zero", "speaker": "MANAGER", "narration": "One number per channel, then softmax. Zero trainable parameters." },
+    { "key": "tradeoff", "speaker": "MANAGER", "narration": "The catch: spatial information is gone, and each map must already encode one class." },
+    { "key": "end", "speaker": "MANAGER", "narration": "GoogLeNet averaged instead of flattening. One average per map, zero machinery.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "global average pooling: the layer that deleted 102.8 million parameters and just said 'average it'",
+    "hashtags": "#globalaveragepooling #gap #vgg #googlenet #computervision #studytok",
+    "likes": 21400,
+    "saves": 7200,
+    "shares": 1100,
+    "sound": "original sound · cv.tok · Iapetus",
+    "comments": [
+      { "user": "param_counter", "text": "25088 x 4096 = 102.8M in ONE layer. VGG was living dangerously", "likes": 640, "time": "2h", "replies": [ { "user": "cv.tok", "text": "and GAP replaces the whole thing with an average. zero params", "likes": 173, "time": "1h" } ] },
+      { "user": "flatten_stan", "text": "wait so GAP just... throws away where things are?", "likes": 402, "time": "4h", "replies": [ { "user": "cv.tok", "text": "yes, that is the trade-off. spatial info gone, so each map must already encode one class", "likes": 128, "time": "3h" } ] },
+      { "user": "googlenet_grace", "text": "GoogLeNet doing this in 2014 was so ahead of its time", "likes": 265, "time": "6h", "replies": [] },
+      { "user": "dense_layer_dan", "text": "my first model had a flatten+dense and my laptop fan sounded like a jet engine", "likes": 198, "time": "8h", "replies": [ { "user": "cv.tok", "text": "102.8M parameters will do that. average the map next time", "likes": 84, "time": "7h" } ] },
+      { "user": "softmax_sam", "text": "one number per channel then softmax, cleanest pipeline in the whole course", "likes": 121, "time": "1d", "replies": [] },
+      { "user": "exam_countdown", "text": "Exam 2024 had this and I drew the parameter counter wrong. this video fixes my brain", "likes": 97, "time": "2d", "replies": [] }
+    ]
+  }
+}

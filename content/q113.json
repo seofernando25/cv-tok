@@ -13,27 +13,69 @@
       "style": "Soft, dreamy art-studio narrator. Half-whispered and unhurried, like explaining a watercolor technique to a friend by the window.",
       "label": "",
       "color": "sky",
-      "rate": 0.95
+      "rate": 1.2
     },
     "APPRENTICE": {
       "voice": "Leda",
       "style": "Youthful, curious apprentice. Bright little interjections, genuinely surprised by each trick.",
       "label": "APPRENTICE",
       "color": "pink",
-      "rate": 1.05
+      "rate": 1.2
     }
   },
   "beats": [
-    { "key": "hook", "speaker": "ARTIST", "narration": "Every pixel gets a class. Even between the lines.", "hold": 0.4 },
-    { "key": "kit", "speaker": "ARTIST", "narration": "Think paint-by-numbers. The outline gets sketched small and coarse first." },
-    { "key": "why-blurry", "speaker": "APPRENTICE", "narration": "Wait, why is the sketch so blurry?" },
-    { "key": "downsample", "speaker": "ARTIST", "narration": "The encoder shrinks the photo, trading fine location detail for meaning." },
-    { "key": "coarse", "speaker": "ARTIST", "narration": "Out comes a coarse score map. Low-resolution class evidence." },
-    { "key": "upsample", "speaker": "ARTIST", "narration": "Upsampling stretches it back up. Transposed convolution. People loosely call it deconvolution." },
-    { "key": "mushy", "speaker": "APPRENTICE", "narration": "But the edges are still mushy!" },
-    { "key": "fuse", "speaker": "ARTIST", "narration": "So skip connections fuse in the earlier, sharper maps, and the detail brush refines every boundary." },
-    { "key": "conv", "speaker": "ARTIST", "narration": "The old classifier layers became convolutions, so any size canvas fits. Trained end to end." },
-    { "key": "lock", "speaker": "ARTIST", "narration": "Fully convolutional. Every pixel painted, every boundary sharp.", "hold": 0.6 }
+    {
+      "key": "hook",
+      "speaker": "ARTIST",
+      "narration": "Every pixel gets a class. Even between the lines.",
+      "hold": 0.4
+    },
+    {
+      "key": "kit",
+      "speaker": "ARTIST",
+      "narration": "Think paint-by-numbers. The outline gets sketched small and coarse first."
+    },
+    {
+      "key": "why-blurry",
+      "speaker": "APPRENTICE",
+      "narration": "Wait, why is the sketch so blurry?"
+    },
+    {
+      "key": "downsample",
+      "speaker": "ARTIST",
+      "narration": "The encoder shrinks the photo, trading fine location detail for meaning."
+    },
+    {
+      "key": "coarse",
+      "speaker": "ARTIST",
+      "narration": "Out comes a coarse score map. Low-resolution class evidence."
+    },
+    {
+      "key": "upsample",
+      "speaker": "ARTIST",
+      "narration": "Upsampling stretches it back up. Transposed convolution. People loosely call it deconvolution."
+    },
+    {
+      "key": "mushy",
+      "speaker": "APPRENTICE",
+      "narration": "But the edges are still mushy!"
+    },
+    {
+      "key": "fuse",
+      "speaker": "ARTIST",
+      "narration": "So skip connections fuse in the earlier, sharper maps, and the detail brush refines every boundary."
+    },
+    {
+      "key": "conv",
+      "speaker": "ARTIST",
+      "narration": "The old classifier layers became convolutions, so any size canvas fits. Trained end to end."
+    },
+    {
+      "key": "lock",
+      "speaker": "ARTIST",
+      "narration": "Fully convolutional. Every pixel painted, every boundary sharp.",
+      "hold": 0.6
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -44,13 +86,55 @@
     "shares": 1200,
     "sound": "original sound · cv.tok · Achernar, Leda",
     "comments": [
-      { "user": "watercolor_wendy", "text": "the skip connections as little detail brushes flying in from earlier layers?? gentle genius", "likes": 722, "time": "2h",
-        "replies": [ { "user": "cv.tok", "text": "coarse semantics plus sharp early maps equals crisp boundaries", "likes": 188, "time": "1h" } ] },
-      { "user": "pixel_pete", "text": "every pixel gets a class. even between the lines. putting that on a mug", "likes": 514, "time": "4h", "replies": [] },
-      { "user": "deconv_dan", "text": "transposed convolution, loosely called deconvolution. the lecture said the same thing", "likes": 301, "time": "6h",
-        "replies": [ { "user": "cv.tok", "text": "loose name, real operation", "likes": 96, "time": "5h" } ] },
-      { "user": "canvas_carl", "text": "convolutionalization means any size canvas fits. that is the whole freedom", "likes": 267, "time": "8h", "replies": [] },
-      { "user": "dreamy_drew", "text": "watched this twice and my brain feels like a pastel wash", "likes": 198, "time": "1d", "replies": [] }
+      {
+        "user": "watercolor_wendy",
+        "text": "the skip connections as little detail brushes flying in from earlier layers?? gentle genius",
+        "likes": 722,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "coarse semantics plus sharp early maps equals crisp boundaries",
+            "likes": 188,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "pixel_pete",
+        "text": "every pixel gets a class. even between the lines. putting that on a mug",
+        "likes": 514,
+        "time": "4h",
+        "replies": []
+      },
+      {
+        "user": "deconv_dan",
+        "text": "transposed convolution, loosely called deconvolution. the lecture said the same thing",
+        "likes": 301,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "loose name, real operation",
+            "likes": 96,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "canvas_carl",
+        "text": "convolutionalization means any size canvas fits. that is the whole freedom",
+        "likes": 267,
+        "time": "8h",
+        "replies": []
+      },
+      {
+        "user": "dreamy_drew",
+        "text": "watched this twice and my brain feels like a pastel wash",
+        "likes": 198,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

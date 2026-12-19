@@ -1,0 +1,41 @@
+{
+  "id": 148,
+  "title": "The Division Trap",
+  "format": "cross-validation",
+  "module": "g-exam",
+  "accent": "amber",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "trap",
+  "cast": {
+    "HOST": { "voice": "Laomedeia", "style": "Upbeat game-show host. Fast, warm, leans hard on the numbers.", "label": "HOST" },
+    "ANNOUNCER": { "voice": "Fenrir", "style": "Excitable scoreboard announcer. Big energy on rounds and scores.", "label": "ANNOUNCER" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "Four hundred contestants, eight teams. Every round, one team sits out.", "hold": 0.3 },
+    { "key": "setup", "speaker": "HOST", "narration": "That is k-fold cross-validation. Fold size is four hundred over k: fifty each." },
+    { "key": "round", "speaker": "ANNOUNCER", "narration": "Each round, one team judges while the other seven train." },
+    { "key": "trap", "speaker": "HOST", "narration": "The trap: training size is not four hundred over eight. One fold of fifty is held out, so you train on three hundred and fifty.", "hold": 0.3 },
+    { "key": "rotate", "speaker": "ANNOUNCER", "narration": "Eight rounds, eight models. Every team judges exactly once." },
+    { "key": "score", "speaker": "ANNOUNCER", "narration": "Average the eight scores, report the spread: mean zero point eight one, standard deviation zero point zero three." },
+    { "key": "test", "speaker": "HOST", "narration": "The fold you select on is validation, not test. Test stays locked until final evaluation." },
+    { "key": "lock", "speaker": "HOST", "narration": "Four hundred over eight gives the fold, not the training set. Do not fall for it." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "400/8 = 50 is the FOLD size, not the training size — the 2026 exam trap, live on game show",
+    "hashtags": "#crossvalidation #kfold #machinelearning #examprep #studytok #csi5341",
+    "likes": 21900,
+    "saves": 8900,
+    "shares": 1500,
+    "sound": "original sound · cv.tok · Laomedeia, Fenrir",
+    "comments": [
+      { "user": "fold_enjoyer", "text": "i divided 400 by 8 and wrote 50 as training size on my mock exam. painfully accurate video", "likes": 623, "time": "2h", "replies": [ { "user": "cv.tok", "text": "the trap gets everyone. 50 is held out for validation, you train on 350", "likes": 210, "time": "1h" } ] },
+      { "user": "stratified_sam", "text": "what about imbalanced classes though", "likes": 340, "time": "4h", "replies": [ { "user": "cv.tok", "text": "use StratifiedKFold — it preserves class proportions in every fold", "likes": 156, "time": "3h" } ] },
+      { "user": "mean_and_std", "text": "reporting mean AND std dev of the 8 fold scores, not just the mean. noted", "likes": 287, "time": "6h", "replies": [] },
+      { "user": "testset_tina", "text": "wait is the held out fold the test set?", "likes": 265, "time": "8h", "replies": [ { "user": "cv.tok", "text": "no! it's validation data for model selection. the test set stays untouched until the very end", "likes": 198, "time": "7h" } ] },
+      { "user": "game_show_greg", "text": "the rotating spotlight on the judges podium is unnecessarily satisfying", "likes": 174, "time": "10h", "replies": [] },
+      { "user": "k8_kate", "text": "8 folds, 8 models, every team judges once. the podium animation makes it obvious", "likes": 132, "time": "1d", "replies": [] }
+    ]
+  }
+}

@@ -13,14 +13,14 @@
       "style": "Gravelly, dramatic comic-book narrator savouring every word, like a movie trailer. Slow and weighty on villain lines, rising for the heroes.",
       "label": "NARRATOR",
       "color": "amber",
-      "rate": 0.97
+      "rate": 1.2
     },
     "VILLAIN": {
       "voice": "Orus",
       "style": "Menacing, slow, amused and silky. A villain who enjoys his own cleverness. Low and deliberate.",
       "label": "THE VANISHER",
       "color": "rose",
-      "rate": 0.92
+      "rate": 1.2
     }
   },
   "beats": [

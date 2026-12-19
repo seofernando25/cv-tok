@@ -13,31 +13,90 @@
       "style": "Fast, playful race-caller treating the math like a whiteboard derby. Quick and teasing, lands hard on every number, tiny pause before each result.",
       "label": "",
       "color": "blue",
-      "rate": 1.05
+      "rate": 0.85
     },
     "GHOST": {
       "voice": "Algenib",
       "style": "Gravelly, defeated villain monotone — the ghost of plain ReLU. Slow, flat, menacing little pauses between words.",
       "label": "PLAIN ReLU",
       "color": "rose",
-      "rate": 0.9
+      "rate": 0.85
     }
   },
   "beats": [
-    { "key": "hook", "speaker": "HOST", "narration": "ReLU killed this neuron. I'm bringing it back.", "hold": 0.6 },
-    { "key": "graph", "speaker": "HOST", "narration": "One graph, two pens. Blue goes forward, red comes back. z equals w times x plus b, leaky ReLU, squared error." },
-    { "key": "numbers", "speaker": "HOST", "narration": "x is two, w is minus one, b is minus one, y is one, alpha is zero point one." },
-    { "key": "fwd-z", "speaker": "HOST", "narration": "Forward, blue pen. z equals minus one times two, plus minus one. Minus three." },
-    { "key": "fwd-a", "speaker": "HOST", "narration": "Negative z, so the shallow slope: a equals alpha times z. Minus zero point three." },
-    { "key": "fwd-loss", "speaker": "HOST", "narration": "Loss is a minus y, squared. Minus one point three squared. One point six nine.", "hold": 0.3 },
-    { "key": "back-start", "speaker": "HOST", "narration": "Red races back. d L d a equals two times a minus y. Minus two point six." },
-    { "key": "leak", "speaker": "HOST", "narration": "Here's the leak. Negative z means slope alpha, not zero. d a d z equals zero point one." },
-    { "key": "dz", "speaker": "HOST", "narration": "So d L d z is minus two point six times zero point one. Minus zero point two six. It survives." },
-    { "key": "wrong-turn", "speaker": "GHOST", "narration": "Plain ReLU says slope zero. Gradient zero. Dead neuron." },
-    { "key": "grads-w", "speaker": "HOST", "narration": "d L d w equals d L d z times x. Minus zero point five two." },
-    { "key": "grads-bx", "speaker": "HOST", "narration": "d L d b is minus zero point two six. d L d x flips sign: plus zero point two six." },
-    { "key": "step", "speaker": "HOST", "narration": "One gradient step, learning rate one. New w: minus zero point four eight. And the loss drops." },
-    { "key": "lock", "speaker": "HOST", "narration": "That's the leak. Negative input still passes a tenth of the gradient. No dead neurons on this board.", "hold": 0.5 }
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "ReLU killed this neuron. I'm bringing it back.",
+      "hold": 0.6
+    },
+    {
+      "key": "graph",
+      "speaker": "HOST",
+      "narration": "One graph, two pens. Blue goes forward, red comes back. z equals w times x plus b, leaky ReLU, squared error."
+    },
+    {
+      "key": "numbers",
+      "speaker": "HOST",
+      "narration": "x is two, w is minus one, b is minus one, y is one, alpha is zero point one."
+    },
+    {
+      "key": "fwd-z",
+      "speaker": "HOST",
+      "narration": "Forward, blue pen. z equals minus one times two, plus minus one. Minus three."
+    },
+    {
+      "key": "fwd-a",
+      "speaker": "HOST",
+      "narration": "Negative z, so the shallow slope: a equals alpha times z. Minus zero point three."
+    },
+    {
+      "key": "fwd-loss",
+      "speaker": "HOST",
+      "narration": "Loss is a minus y, squared. Minus one point three squared. One point six nine.",
+      "hold": 0.3
+    },
+    {
+      "key": "back-start",
+      "speaker": "HOST",
+      "narration": "Red races back. d L d a equals two times a minus y. Minus two point six."
+    },
+    {
+      "key": "leak",
+      "speaker": "HOST",
+      "narration": "Here's the leak. Negative z means slope alpha, not zero. d a d z equals zero point one."
+    },
+    {
+      "key": "dz",
+      "speaker": "HOST",
+      "narration": "So d L d z is minus two point six times zero point one. Minus zero point two six. It survives."
+    },
+    {
+      "key": "wrong-turn",
+      "speaker": "GHOST",
+      "narration": "Plain ReLU says slope zero. Gradient zero. Dead neuron."
+    },
+    {
+      "key": "grads-w",
+      "speaker": "HOST",
+      "narration": "d L d w equals d L d z times x. Minus zero point five two."
+    },
+    {
+      "key": "grads-bx",
+      "speaker": "HOST",
+      "narration": "d L d b is minus zero point two six. d L d x flips sign: plus zero point two six."
+    },
+    {
+      "key": "step",
+      "speaker": "HOST",
+      "narration": "One gradient step, learning rate one. New w: minus zero point four eight. And the loss drops."
+    },
+    {
+      "key": "lock",
+      "speaker": "HOST",
+      "narration": "That's the leak. Negative input still passes a tenth of the gradient. No dead neurons on this board.",
+      "hold": 0.5
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -48,19 +107,82 @@
     "shares": 1500,
     "sound": "original sound · cv.tok · Puck, Algenib",
     "comments": [
-      { "user": "gradient_goblin", "text": "blue pen out, red pen back, stopwatch judging me the whole time", "likes": 1583, "time": "3h",
-        "replies": [ { "user": "cv.tok", "text": "that's backprop. forward pass, backward pass, one board.", "likes": 312, "time": "2h" } ] },
-      { "user": "dead_neuron_dan", "text": "wait so leaky relu means negative inputs still learn??", "likes": 921, "time": "5h",
-        "replies": [ { "user": "cv.tok", "text": "yep. slope alpha instead of zero, so a tenth of the gradient gets through", "likes": 204, "time": "4h" } ] },
-      { "user": "relu_stan", "text": "pretty sure dL/dw is just -0.26, where does the times 2 come from", "likes": 407, "time": "7h",
+      {
+        "user": "gradient_goblin",
+        "text": "blue pen out, red pen back, stopwatch judging me the whole time",
+        "likes": 1583,
+        "time": "3h",
         "replies": [
-          { "user": "cv.tok", "text": "chain rule: dL/dw = dL/dz times x, and x is 2. so -0.52", "likes": 188, "time": "6h" },
-          { "user": "relu_stan", "text": "the chain rule gets me every single time", "likes": 96, "time": "5h" }
-        ] },
-      { "user": "stopwatch_andy", "text": "the stopwatch was more stressed than I was during the exam", "likes": 1204, "time": "2h", "replies": [] },
-      { "user": "whiteboard_wendy", "text": "erasing the plain relu wrong turn felt personal", "likes": 668, "time": "1d",
-        "replies": [ { "user": "cv.tok", "text": "some wrong turns deserve the eraser", "likes": 143, "time": "1d" } ] },
-      { "user": "exam_cram_2026", "text": "this is literally the 2026 paper but with a derby", "likes": 512, "time": "1d", "replies": [] }
+          {
+            "user": "cv.tok",
+            "text": "that's backprop. forward pass, backward pass, one board.",
+            "likes": 312,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "dead_neuron_dan",
+        "text": "wait so leaky relu means negative inputs still learn??",
+        "likes": 921,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yep. slope alpha instead of zero, so a tenth of the gradient gets through",
+            "likes": 204,
+            "time": "4h"
+          }
+        ]
+      },
+      {
+        "user": "relu_stan",
+        "text": "pretty sure dL/dw is just -0.26, where does the times 2 come from",
+        "likes": 407,
+        "time": "7h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "chain rule: dL/dw = dL/dz times x, and x is 2. so -0.52",
+            "likes": 188,
+            "time": "6h"
+          },
+          {
+            "user": "relu_stan",
+            "text": "the chain rule gets me every single time",
+            "likes": 96,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "stopwatch_andy",
+        "text": "the stopwatch was more stressed than I was during the exam",
+        "likes": 1204,
+        "time": "2h",
+        "replies": []
+      },
+      {
+        "user": "whiteboard_wendy",
+        "text": "erasing the plain relu wrong turn felt personal",
+        "likes": 668,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "some wrong turns deserve the eraser",
+            "likes": 143,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "exam_cram_2026",
+        "text": "this is literally the 2026 paper but with a derby",
+        "likes": 512,
+        "time": "1d",
+        "replies": []
+      }
     ]
   }
 }

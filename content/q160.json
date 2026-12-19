@@ -1,0 +1,42 @@
+{
+  "id": 160,
+  "title": "Bigger By Inserting Nothing",
+  "format": "fractionally-strided",
+  "module": "g-exam",
+  "accent": "amber",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "worked",
+  "cast": {
+    "PHOTOG": { "voice": "Achird", "style": "Warm, playful darkroom photographer. Explains like showing a trick, enjoys the pause before the reveal.", "label": "PHOTOG", "color": "amber", "rate": 1.0 },
+    "ASSISTANT": { "voice": "Zubenelgenubi", "style": "Casual lab assistant. Asks the naive question everyone is thinking.", "label": "ASSISTANT", "color": "sky", "rate": 1.05 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "PHOTOG", "narration": "We make prints bigger by inserting nothing." },
+    { "key": "zeros", "speaker": "PHOTOG", "narration": "One blank frame between every pair of real ones. That is fractional stride." },
+    { "key": "filter", "speaker": "PHOTOG", "narration": "Then the lens slides a three tap filter across, smoothing the blanks into pixels." },
+    { "key": "worked", "speaker": "PHOTOG", "narration": "Input: one, two, three, four. Watch the print: one, one, three, two, five, three, seven, four, four." },
+    { "key": "size", "speaker": "PHOTOG", "narration": "Nine pixels out. Stride times, n minus one, plus kernel, minus twice padding. Two times three plus three. Nine." },
+    { "key": "transpose", "speaker": "PHOTOG", "narration": "Why transposed? Backprop through convolution multiplies by the transposed weight matrix. Same weights, flipped." },
+    { "key": "name", "speaker": "ASSISTANT", "narration": "So it is deconvolution? It undoes the convolution?" },
+    { "key": "myth", "speaker": "PHOTOG", "narration": "No. Deconvolution is a loose name. It never inverts anything. It learns to upsample." },
+    { "key": "lock", "speaker": "PHOTOG", "narration": "Insert zeros. Smooth. Upsample. That is the decoder's zoom lens.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "transposed conv = insert zeros, then smooth. not magic, not inversion.",
+    "hashtags": "#cnn #upsampling #computervision #unet #examprep #studytok",
+    "likes": 15200,
+    "saves": 6800,
+    "shares": 940,
+    "sound": "original sound · cv.tok · Achird, Zubenelgenubi",
+    "comments": [
+      { "user": "latent_lara", "text": "my decoder finally makes sense. the blanks get smoothed into pixels!!", "likes": 421, "time": "2h", "replies": [ { "user": "cv.tok", "text": "exactly. zero-insertion plus a learned filter. that is the whole trick", "likes": 102, "time": "1h" } ] },
+      { "user": "typo_tom", "text": "called it deconvolution in my report. professor saw this video. we need to talk", "likes": 367, "time": "4h", "replies": [ { "user": "cv.tok", "text": "it is a loose name. say transposed convolution and you are safe", "likes": 95, "time": "3h" } ] },
+      { "user": "formula_fred", "text": "n_out = s(n-1)+k-2p tattooed on my arm at this point", "likes": 288, "time": "6h", "replies": [] },
+      { "user": "darkroom_dan", "text": "the enlarger metaphor is unfairly good", "likes": 203, "time": "8h", "replies": [] },
+      { "user": "pastpaper_pam", "text": "2019 p.7 hand computation was exactly this. one one three two five three seven four four", "likes": 176, "time": "1d", "replies": [] },
+      { "user": "safelight_sam", "text": "why does the lens have three blades. because the kernel is three taps. i see what you did here", "likes": 88, "time": "1d", "replies": [] }
+    ]
+  }
+}

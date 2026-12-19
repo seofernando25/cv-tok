@@ -8,15 +8,46 @@
   "captions": "karaoke",
   "posterBeat": "back",
   "cast": {
-    "TELLER": { "voice": "Vindemiatrix", "style": "Gentle bedtime storyteller, hushed and warm, slow, a hint of wonder and a little spooky.", "label": "", "rate": 0.95 }
+    "TELLER": {
+      "voice": "Vindemiatrix",
+      "style": "Gentle bedtime storyteller, hushed and warm, slow, a hint of wonder and a little spooky.",
+      "label": "",
+      "rate": 1.15
+    }
   },
   "beats": [
-    { "key": "forest", "speaker": "TELLER", "narration": "Deep in the forest, the network walks forward, dropping crumbs behind it.", "hold": 0.2 },
-    { "key": "crumbs", "speaker": "TELLER", "narration": "Each crumb is a number. An activation, saved at every layer, until the walk ends at the loss." },
-    { "key": "lost", "speaker": "TELLER", "narration": "Now it must find home. The gradient starts at the loss, and walks backwards, one step at a time." },
-    { "key": "back", "speaker": "TELLER", "narration": "At each step, it needs the crumb. The slope of a ReLU. The input behind a weight. Without them, it can't turn." },
-    { "key": "update", "speaker": "TELLER", "narration": "Crumbs are eaten as it goes. At home, the optimiser takes the gradients and nudges every weight. That's one step." },
-    { "key": "inference", "speaker": "TELLER", "narration": "But at inference, there is no way back, so no crumbs are kept. Just forward, light and empty-handed.", "hold": 0.4 }
+    {
+      "key": "forest",
+      "speaker": "TELLER",
+      "narration": "Deep in the forest, the network walks forward, dropping crumbs behind it.",
+      "hold": 0.2
+    },
+    {
+      "key": "crumbs",
+      "speaker": "TELLER",
+      "narration": "Each crumb is a number. An activation, saved at every layer, until the walk ends at the loss."
+    },
+    {
+      "key": "lost",
+      "speaker": "TELLER",
+      "narration": "Now it must find home. The gradient starts at the loss, and walks backwards, one step at a time."
+    },
+    {
+      "key": "back",
+      "speaker": "TELLER",
+      "narration": "At each step, it needs the crumb. The slope of a ReLU. The input behind a weight. Without them, it can't turn."
+    },
+    {
+      "key": "update",
+      "speaker": "TELLER",
+      "narration": "Crumbs are eaten as it goes. At home, the optimiser takes the gradients and nudges every weight. That's one step."
+    },
+    {
+      "key": "inference",
+      "speaker": "TELLER",
+      "narration": "But at inference, there is no way back, so no crumbs are kept. Just forward, light and empty-handed.",
+      "hold": 0.4
+    }
   ],
   "social": {
     "handle": "cv.tok",
@@ -27,13 +58,55 @@
     "shares": 1100,
     "sound": "original sound · cv.tok · Vindemiatrix",
     "comments": [
-      { "user": "relu_or_lose", "text": "so that's why my GPU runs out of memory in training but not eval", "likes": 904, "time": "3h",
-        "replies": [ { "user": "cv.tok", "text": "exactly. activations stored for backward. at inference nothing is kept", "likes": 143, "time": "2h" } ] },
-      { "user": "kernel.kween", "text": "hansel and gretel but make it autodiff", "likes": 612, "time": "6h", "replies": [] },
-      { "user": "tired_ta", "text": "dz/dw = x is the crumb for a linear layer", "likes": 380, "time": "9h", "replies": [] },
-      { "user": "stridequeen", "text": "gradient checkpointing = fewer crumbs, more re-walking?", "likes": 233, "time": "1d",
-        "replies": [ { "user": "cv.tok", "text": "yes, trade compute for memory", "likes": 70, "time": "1d" } ] },
-      { "user": "lantern_lover", "text": "the lantern is the learning rate", "likes": 120, "time": "2d", "replies": [] }
+      {
+        "user": "relu_or_lose",
+        "text": "so that's why my GPU runs out of memory in training but not eval",
+        "likes": 904,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "exactly. activations stored for backward. at inference nothing is kept",
+            "likes": 143,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "kernel.kween",
+        "text": "hansel and gretel but make it autodiff",
+        "likes": 612,
+        "time": "6h",
+        "replies": []
+      },
+      {
+        "user": "tired_ta",
+        "text": "dz/dw = x is the crumb for a linear layer",
+        "likes": 380,
+        "time": "9h",
+        "replies": []
+      },
+      {
+        "user": "stridequeen",
+        "text": "gradient checkpointing = fewer crumbs, more re-walking?",
+        "likes": 233,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yes, trade compute for memory",
+            "likes": 70,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "lantern_lover",
+        "text": "the lantern is the learning rate",
+        "likes": 120,
+        "time": "2d",
+        "replies": []
+      }
     ]
   }
 }

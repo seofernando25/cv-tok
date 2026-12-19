@@ -1,0 +1,43 @@
+{
+  "id": 159,
+  "title": "Count The Right Things",
+  "format": "attention-shapes",
+  "module": "g-exam",
+  "accent": "violet",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "matrix",
+  "cast": {
+    "HOST": { "voice": "Pulcherrima", "style": "Bright puzzle-game host. Fast, teasing, dramatic half-beat before every reveal, lands hard on every number.", "label": "GAME MASTER", "color": "violet", "rate": 1.05 },
+    "PLAYER": { "voice": "Leda", "style": "Eager young contestant. Blurts the wrong answer, deflates, then nails it.", "label": "PLAYER", "color": "sky", "rate": 1.1 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "How many tokens? Everyone says sixty-four. Wrong." },
+    { "key": "trap", "speaker": "PLAYER", "narration": "Sixty-four! I counted the channels!", "hold": 0.3 },
+    { "key": "count", "speaker": "HOST", "narration": "Tokens are spatial positions, not channels. Four times four. Sixteen tokens." },
+    { "key": "matrix", "speaker": "HOST", "narration": "Every token scores every token, per head. The matrix is N by N. Sixteen by sixteen. Each entry, one scalar." },
+    { "key": "lastyear", "speaker": "HOST", "narration": "Next puzzle: an eight by eight map. Sixty-four tokens, so sixty-four by sixty-four, per head." },
+    { "key": "heads", "speaker": "HOST", "narration": "Final puzzle. Model width thirty-two, eight heads. Each head gets thirty-two divided by eight. Four wide." },
+    { "key": "playerget", "speaker": "PLAYER", "narration": "Four! Each head is four wide!" },
+    { "key": "mha", "speaker": "HOST", "narration": "Concatenate the heads, multiply by W O. Multi-head attention." },
+    { "key": "cost", "speaker": "HOST", "narration": "Cost is N squared times d. Double the tokens, quadruple the bill." },
+    { "key": "lock", "speaker": "HOST", "narration": "Count positions. Not channels. That is the whole game.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "the 2026 Q1.1 trap: channels are not tokens. count spatial positions.",
+    "hashtags": "#transformers #attention #computervision #examprep #studytok #cv",
+    "likes": 18300,
+    "saves": 7400,
+    "shares": 1200,
+    "sound": "original sound · cv.tok · Pulcherrima, Leda",
+    "comments": [
+      { "user": "token_tom", "text": "counted 64 on the mock. counted 64 again today. send help", "likes": 512, "time": "3h", "replies": [ { "user": "cv.tok", "text": "spatial positions only. 4x4 = 16. the 64 channels ride along inside each token", "likes": 140, "time": "2h" } ] },
+      { "user": "quietquokka", "text": "the buzzer sound in my head during the actual exam was this video", "likes": 388, "time": "5h", "replies": [] },
+      { "user": "scalar_sam", "text": "wait so each attention entry is just ONE number??", "likes": 265, "time": "7h", "replies": [ { "user": "cv.tok", "text": "one scalar score per query-key pair, per head. yes.", "likes": 88, "time": "6h" } ] },
+      { "user": "handwriter_han", "text": "32/8 = 4 wide heads, writing that on my hand for Tuesday", "likes": 190, "time": "9h", "replies": [] },
+      { "user": "dean_list_dan", "text": "professor said count the right things and now i finally understand the assignment", "likes": 154, "time": "1d", "replies": [] },
+      { "user": "voicelines", "text": "the game master voice is doing a lot of heavy lifting here and i respect it", "likes": 97, "time": "1d", "replies": [] }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": 151,
+  "title": "One Kitchen, Two Losses",
+  "format": "multitask-loss",
+  "module": "g-exam",
+  "accent": "amber",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "dials",
+  "cast": {
+    "CHEF": { "voice": "Puck", "style": "Upbeat, teasing line cook. Quick rhythm, leans on the punch words, enjoys the chaos of two dishes at once.", "label": "CHEF", "rate": 1.05 },
+    "SOUS": { "voice": "Achird", "style": "Friendly sous-chef. Warm, matter-of-fact, steps in with the real-world example.", "label": "SOUS" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "CHEF", "narration": "Two dishes, one kitchen, and one eats the whole loss.", "hold": 0.3 },
+    { "key": "setup", "speaker": "CHEF", "narration": "One shared counter, one shared trunk. Two stations, two recipes, two heads." },
+    { "key": "split", "speaker": "CHEF", "narration": "Ingredients flow in, hit the counter, and split. One stream per dish." },
+    { "key": "meters", "speaker": "CHEF", "narration": "Dish one, classification, tiny numbers. Dish two, regression, huge numbers." },
+    { "key": "drown", "speaker": "CHEF", "narration": "Add them raw and regression drowns classification. The total is basically dish two." },
+    { "key": "dials", "speaker": "CHEF", "narration": "So turn the dials. Lambda shape: zero point nine nine five. Lambda position: zero point zero zero five.", "hold": 0.2 },
+    { "key": "still", "speaker": "CHEF", "narration": "Regression still dominates, because its raw scale is huge. The weights are a hand choice, not tuned." },
+    { "key": "mtcnn", "speaker": "SOUS", "narration": "M T C N N juggles three tasks: face presence, box adjustments, five landmarks." },
+    { "key": "end", "speaker": "CHEF", "narration": "Balance the scales first. Then the recipes.", "hold": 0.4 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "multitask learning is just two dishes fighting over one kitchen (the loss is the health inspector)",
+    "hashtags": "#multitask #loss #deeplearning #computervision #studytok #examprep",
+    "likes": 18300,
+    "saves": 5400,
+    "shares": 760,
+    "sound": "original sound · cv.tok · Puck + Achird",
+    "comments": [
+      { "user": "lambda_larry", "text": "loss_weights=[0.995, 0.005] and regression STILL wins?? the scale difference is unreal", "likes": 521, "time": "3h", "replies": [ { "user": "cv.tok", "text": "exactly. the weights are a hand choice, not a tuned one. that is the exam trap", "likes": 140, "time": "2h" } ] },
+      { "user": "miso_hungry", "text": "chef content but make it deep learning. no notes", "likes": 388, "time": "5h", "replies": [] },
+      { "user": "grad_student_greg", "text": "wait so you just GUESS the lambdas", "likes": 264, "time": "7h", "replies": [ { "user": "cv.tok", "text": "basically yes, you pick them by hand and hope the scales behave. sometimes you tune them, but the notebook just sets them", "likes": 98, "time": "6h" } ] },
+      { "user": "mtcnn_mia", "text": "MTCNN doing classification AND regression AND landmarks in one cascade is actually crazy", "likes": 197, "time": "9h", "replies": [] },
+      { "user": "tensor_tilly", "text": "shared trunk constrains the representation for both tasks, that part never clicked for me until now", "likes": 152, "time": "1d", "replies": [ { "user": "cv.tok", "text": "one kitchen constrains both recipes. same idea", "likes": 61, "time": "1d" } ] },
+      { "user": "burnt_toast", "text": "dish two said huge numbers and my MSE loss from last homework understood that", "likes": 88, "time": "2d", "replies": [] }
+    ]
+  }
+}

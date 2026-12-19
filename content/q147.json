@@ -1,0 +1,43 @@
+{
+  "id": 147,
+  "title": "Three Artists, One Street",
+  "format": "segmentation-types",
+  "module": "g-exam",
+  "accent": "coral",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "lock",
+  "cast": {
+    "CURATOR": { "voice": "Vindemiatrix", "style": "Gentle, precise museum curator. Warm, unhurried, chooses every word.", "label": "CURATOR" },
+    "A1": { "voice": "Achird", "style": "Friendly, matter-of-fact artist. Plain short sentences.", "label": "ARTIST 1" },
+    "A2": { "voice": "Zubenelgenubi", "style": "Casual, laid-back artist. Relaxed pace.", "label": "ARTIST 2" },
+    "A3": { "voice": "Despina", "style": "Smooth, confident artist. Sure of her method.", "label": "ARTIST 3" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "CURATOR", "narration": "Three artists paint the same street. Three completely different results.", "hold": 0.3 },
+    { "key": "semantic", "speaker": "A1", "narration": "I label by class. Every car gets the same red, so two cars merge into one region." },
+    { "key": "instance", "speaker": "A2", "narration": "I separate instances. Each car gets its own color, but road and sky stay unpainted." },
+    { "key": "panoptic", "speaker": "A3", "narration": "I color every pixel. Cars keep unique colors, and road, sky, buildings get stuff colors.", "hold": 0.2 },
+    { "key": "union", "speaker": "CURATOR", "narration": "Panoptic is the union of semantic and instance. Every pixel ends up labeled." },
+    { "key": "trap", "speaker": "CURATOR", "narration": "Exam trap: instance masks skip stuff pixels unless the rest is assigned to background." },
+    { "key": "ambiguity", "speaker": "A1", "narration": "And humans disagree on exact borders, so training targets are a consensus, not one truth.", "hold": 0.3 },
+    { "key": "lock", "speaker": "CURATOR", "narration": "Same street, three valid masks. Match the mask type to the question." }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "same street, three artists, three valid masks — know which one the exam wants",
+    "hashtags": "#segmentation #panoptic #computervision #examprep #studytok #csi5341",
+    "likes": 18300,
+    "saves": 7400,
+    "shares": 1200,
+    "sound": "original sound · cv.tok · Vindemiatrix, Achird, Zubenelgenubi, Despina",
+    "comments": [
+      { "user": "masked_maya", "text": "the two red cars merging into one blob finally made semantic click for me", "likes": 542, "time": "3h", "replies": [ { "user": "cv.tok", "text": "that merge is the whole point — class labels erase object identity", "likes": 131, "time": "2h" } ] },
+      { "user": "borderline_ben", "text": "wait so instance segmentation labels EVERY pixel too?", "likes": 389, "time": "5h", "replies": [ { "user": "cv.tok", "text": "no — instance only labels object instances. road and sky stay unlabeled unless you add a stuff/background class. that's the exam trap", "likes": 204, "time": "4h" } ] },
+      { "user": "panoptic_priya", "text": "panoptic = semantic + instance, every pixel labeled. printing this for my notes", "likes": 276, "time": "7h", "replies": [] },
+      { "user": "annotation_anna", "text": "two humans drew different borders on the same car in our lab and both were 'correct'", "likes": 198, "time": "9h", "replies": [ { "user": "cv.tok", "text": "annotation ambiguity is real — consensus masks are what you actually train on", "likes": 87, "time": "8h" } ] },
+      { "user": "stuff_and_things", "text": "things get instance ids, stuff gets class labels. panoptic does both", "likes": 154, "time": "1d", "replies": [] },
+      { "user": "quiz_nervous", "text": "exam 2024 had exactly this question and i mixed up instance and panoptic", "likes": 121, "time": "1d", "replies": [] }
+    ]
+  }
+}

@@ -2590,6 +2590,306 @@
       "visual": "TV game-show aesthetic: a giant LED display wall showing each calculation step, two contestant podiums with card holders, a host with a remote, buzzer, dramatic reveal lighting, audience silhouettes. Dark stage with bright cyan and magenta display colors.",
       "mood": "tense",
       "captions": "karaoke"
+    },
+    {
+      "slug": "scale-invariant-loss",
+      "name": "Scale invariant loss",
+      "group": "craft",
+      "seconds": [
+        110,
+        180
+      ],
+      "premise": "A physics lab where a ruler can only measure ratios, not absolute lengths. Two researchers measure the same scene with rulers that have different unit sizes (scale ambiguity). The loss function is a clever trick: instead of comparing absolute depths, compare RATIOS of depths between pixel pairs. When you take logs, the unknown scale factor becomes an additive constant that cancels out. A whiteboard derivation shows the expansion from pairwise form to the lambda form.",
+      "structure": [],
+      "cast": {},
+      "visual": "Clean mathematics aesthetic: a whiteboard with the derivation written step by step, two rulers of different lengths side by side, ratio comparisons between pixel pairs, the lambda dial showing MSE at 0 and full invariance at 1. Dark slate with bright chalk colors.",
+      "mood": "tense",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "homogeneous-coords",
+      "name": "Homogeneous coordinates",
+      "group": "visual",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A 3D graphics pipeline where every transformation (move, rotate, scale, shear) is just a matrix multiply. The trick: add a fourth coordinate. Points get w=1, directions get w=0. A mathematician demonstrates how Rodrigues formula rotates any vector around any axis using cross and dot products.",
+      "structure": [],
+      "cast": {},
+      "visual": "Clean 3D-graphics aesthetic: homogeneous coordinate space with w-axis, points as dots with w=1, direction arrows with w=0, rotation matrices as 3x3 grids, Rodrigues formula visualized as a vector rotating around an arbitrary axis. Dark background with cyan and magenta highlights.",
+      "mood": "minimal",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "photometric-loss",
+      "name": "Photometric loss",
+      "group": "craft",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A video editor trying to align two frames of footage without any motion tracking data. The trick: warp frame 1 by the predicted flow and compare pixel intensities to frame 0. Where they match, the flow is probably right. But at occlusions (things that appear/disappear) and image boundaries, the comparison is meaningless — so those pixels get masked out. The editor explains the robust penalty and edge-aware smoothness.",
+      "structure": [],
+      "cast": {},
+      "visual": "Video-editing suite aesthetic: two video frames side by side, a warping grid transforming one into the other, difference heatmap showing photometric error, occlusion regions highlighted in red and masked out, edge-aware smoothness visualization. Dark editor UI with timeline scrubber.",
+      "mood": "tense",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "ap-map-roc",
+      "name": "AP mAP ROC",
+      "group": "visual",
+      "seconds": [
+        110,
+        180
+      ],
+      "premise": "A competition judge scoring object detectors. Detections are ranked by confidence. As the judge lowers the acceptance threshold, more detections are accepted — recall goes up but precision goes down. The PR curve traces this trade-off. AP summarizes the curve as a single number. Two scoring methods (VOC 11-point vs interpolated) give different results for the same data. mAP averages across all classes.",
+      "structure": [],
+      "cast": {},
+      "visual": "Competition-scoreboard aesthetic: detections as cards ranked by confidence, a threshold slider moving down the ranking, TP/FP markers, PR curve being traced in real time, AP calculator showing VOC vs interpolated methods side by side, mAP leaderboard. Dark arena with bright score displays.",
+      "mood": "epic",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "segmentation-types",
+      "name": "Segmentation types",
+      "group": "visual",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "Three artists labeling the same street scene. Artist 1 (semantic) paints all cars the same color. Artist 2 (instance) gives each car a unique color. Artist 3 (panoptic) colors every pixel — cars get unique colors, road/sky/buildings get stuff colors. The three results look completely different but all are valid.",
+      "structure": [],
+      "cast": {},
+      "visual": "Split-screen art-studio aesthetic: same street scene shown three ways side by side, semantic (flat class colors), instance (unique object colors), panoptic (every pixel colored). Clean labels under each panel. White background with primary colors.",
+      "mood": "minimal",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "cross-validation",
+      "name": "Cross validation",
+      "group": "game",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A game show where 400 contestants are split into 8 teams. Each round, one team sits out as judges (validation) while the other 7 teams compete (training). After 8 rounds, every team has been judges once. The host explains why you don't just divide 400 by 8 to get the team size — one team always sits out.",
+      "structure": [],
+      "cast": {},
+      "visual": "Game-show aesthetic: 8 team podiums, one highlighted as 'judges' each round, rotating spotlight, scoreboard tracking fold scores, mean and std dev displayed. Bright lights and bold colors.",
+      "mood": "playful",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "pseudo-gt-flow",
+      "name": "Pseudo GT flow",
+      "group": "craft",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A 3D artist who only has a depth map and a camera focal length, trying to figure out how pixels moved between two frames. The process: lift pixels into 3D using depth, figure out how the camera moved, then project back into the second frame. The catch: this only works for static scenes — if a car drives through, its motion is not from the camera.",
+      "structure": [],
+      "cast": {},
+      "visual": "3D-workspace aesthetic: a pixel being lifted into 3D space by its depth value, camera frustum moving between two positions, reprojection arrows, failure case showing a moving object breaking the assumption. Dark 3D viewport with grid and gizmos.",
+      "mood": "tense",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "info-theory-loss",
+      "name": "Information theory",
+      "group": "thinking",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A library where books (events) have different rarities. Rare books carry more information (self-information). The library's catalog (model distribution Q) tries to match the real collection (data distribution P). KL divergence measures how wrong the catalog is. Cross-entropy is what you actually compute — and minimizing it automatically minimizes KL divergence. The librarian explains why 'prediction minus target' is the gradient.",
+      "structure": [],
+      "cast": {},
+      "visual": "Warm library aesthetic: bookshelves with books of varying rarity, a catalog card system, entropy as disorder visualized, KL divergence as gap between two distributions, cross-entropy decomposition diagram. Amber and deep green palette.",
+      "mood": "dreamy",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "multitask-loss",
+      "name": "Multitask loss",
+      "group": "social",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A chef cooking two dishes at once with one shared kitchen (shared trunk). Each dish has its own recipe (task head) and its own importance weight (lambda). If one dish's recipe produces much bigger numbers (loss scale), it drowns out the other unless you adjust the weights. The chef explains how to balance.",
+      "structure": [],
+      "cast": {},
+      "visual": "Busy kitchen aesthetic: shared prep counter (trunk), two cooking stations (heads), ingredient flow splitting, weight dials for each dish, loss meters showing one task dominating. Warm kitchen colors with steel accents.",
+      "mood": "playful",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "global-avg-pool",
+      "name": "Global average pool",
+      "group": "craft",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A factory floor where instead of counting every widget in every bin (flatten + dense), you just average each bin (GAP). One number per bin, zero extra machinery. The floor manager shows the parameter savings: millions of weights replaced by a simple average.",
+      "structure": [],
+      "cast": {},
+      "visual": "Minimalist factory aesthetic: conveyor belts with bins, each bin's contents averaged into one glowing number, a parameter counter dropping from millions to zero, clean comparison chart. White and steel gray with one accent color.",
+      "mood": "minimal",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "newton-contours",
+      "name": "Newton contours",
+      "group": "visual",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A ski slope with contour lines (like a topo map). Three skiers take different paths down: one goes straight down the fall line (GD), one zigzags building speed (momentum), one teleports straight to the bottom (Newton). The ski instructor explains how to tell them apart from their tracks.",
+      "structure": [],
+      "cast": {},
+      "visual": "Topographic-map aesthetic: contour lines of a quadratic bowl, three colored paths traced from the same starting point, each with distinct character — straight (GD), oscillating (momentum), direct jump (Newton). Clean cartographic style.",
+      "mood": "tense",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "xavier-vs-he",
+      "name": "Xavier vs He",
+      "group": "thinking",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A sound engineer setting input gain for two different microphones. One mic (tanh/sigmoid) needs balanced gain (Xavier). The other mic (ReLU) throws away half the signal, so it needs double gain (He) to compensate. The engineer explains the variance math.",
+      "structure": [],
+      "cast": {},
+      "visual": "Audio-engineering aesthetic: mixing console with gain knobs, waveform displays showing signal variance through layers, two microphone inputs labeled by activation type, variance meters. Dark studio with VU meters.",
+      "mood": "minimal",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "ridge-vs-lasso",
+      "name": "Ridge vs Lasso",
+      "group": "visual",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A treasure hunt on a coordinate plane. The L1 diamond has sharp corners on the axes — the optimal solution often lands exactly on a corner, zeroing out one variable. The L2 circle is smooth — the solution lands on the edge, shrinking all variables but rarely to zero. A geometer explains why diamonds create sparse solutions.",
+      "structure": [],
+      "cast": {},
+      "visual": "Geometric-aesthetic: coordinate plane with contour ellipses, L1 diamond and L2 circle overlaid, optimization paths traced to their respective constraint boundaries, corner vs edge contact highlighted. Clean mathematical illustration style.",
+      "mood": "playful",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "lr-stability",
+      "name": "Learning rate stability",
+      "group": "game",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A tuning puzzle: turn the learning-rate dial too low and convergence crawls; too high and it explodes. The safe zone is 0 < eta < 2/lambda_max. A physicist demonstrates with a spring-mass system where each direction has its own frequency (eigenvalue), and the learning rate must be tuned for the stiffest spring.",
+      "structure": [],
+      "cast": {},
+      "visual": "Physics-lab aesthetic: spring-mass systems with different stiffness (eigenvalues), a learning-rate dial with green/yellow/red zones, oscillation visualizations at different eta values, contraction-factor arithmetic on a chalkboard. Dark lab with oscilloscope displays.",
+      "mood": "tense",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "inception-arithmetic",
+      "name": "Inception arithmetic",
+      "group": "craft",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A restaurant kitchen optimizing a recipe. The original recipe (5x5 conv on 192 channels) uses 153,600 units of ingredients. The chef inserts a prep step (1x1 bottleneck) that reduces 192 ingredients to 16 before the expensive chopping (5x5 conv), cutting total ingredients to 15,872 — 10x less. The head chef demonstrates the arithmetic on a chalkboard.",
+      "structure": [],
+      "cast": {},
+      "visual": "Restaurant-kitchen aesthetic: ingredient bins labeled with channel counts, a prep station (1x1 bottleneck) reducing volume, a chopping station (5x5 conv), before/after ingredient counters, chalkboard arithmetic. Warm kitchen colors with steel surfaces.",
+      "mood": "hype",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "resnet-identity-grad",
+      "name": "ResNet identity gradient",
+      "group": "visual",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A relay race where each runner (layer) can either pass the baton directly (identity skip) or run a detour (residual branch F(x)) before passing. Even if the detour runner is exhausted (zero gradient), the direct pass ensures the baton (gradient) reaches the finish. The race coordinator explains why this saves very deep networks.",
+      "structure": [],
+      "cast": {},
+      "visual": "Track-and-field aesthetic: relay race track with direct lanes (identity) and detour lanes (residual), baton passing visualized, gradient meter showing signal strength preserved through the direct lane, depth counter showing 152 layers. Stadium lighting with lane markers.",
+      "mood": "epic",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "attention-shapes",
+      "name": "Attention shapes",
+      "group": "game",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A puzzle game where you must count the right things. Given a feature map, how many tokens? (Spatial positions, not channels!) What shape is the attention matrix? (N x N per head.) How wide is each head? (d_model divided by head count.) The game master presents increasingly tricky shape puzzles.",
+      "structure": [],
+      "cast": {},
+      "visual": "Puzzle-game aesthetic: feature map cubes being disassembled into tokens, attention matrices as grids, head-splitting animations, shape quizzes with reveal animations. Bright game-show colors with dramatic timing.",
+      "mood": "tense",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "fractionally-strided",
+      "name": "Fractionally strided conv",
+      "group": "craft",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A zoom lens that works by inserting blank pixels between real ones, then smoothing. To double an image's size: insert one zero between each pair of pixels, then apply a filter. The photographer explains why this is called 'transposed' convolution (it is the backward pass of regular convolution) and why 'deconvolution' is a misleading name.",
+      "structure": [],
+      "cast": {},
+      "visual": "Photography-darkroom aesthetic: an image being expanded by inserting blank pixels, a filter smoothing the result, before/after size comparison, the transpose matrix shown as a flipped version of the forward conv matrix. Red safelight and hanging film strips.",
+      "mood": "playful",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "atrous-effective-kernel",
+      "name": "Atrous effective kernel",
+      "group": "visual",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A fence with adjustable gap spacing. A 3-post fence (3x3 kernel) with wide gaps (dilation rate 2) covers the same width as a 5-post fence (5x5 kernel) but uses only 3 posts. The landscaper demonstrates how widening the gaps expands coverage without buying more posts.",
+      "structure": [],
+      "cast": {},
+      "visual": "Landscaping aesthetic: fence posts with adjustable gaps, coverage area expanding as gaps widen, weight counter staying constant, comparison chart of k_eff vs r. Clean outdoor palette with green and brown.",
+      "mood": "minimal",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "depthwise-count",
+      "name": "Depthwise separable count",
+      "group": "craft",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A math professor catching a typo on a slide. The slide says depthwise-separable costs N*K^2 + M, but the pointwise stage has M filters each spanning N channels, so it should be M*N not M. The professor derives the correct formula on the whiteboard and computes the savings ratio.",
+      "structure": [],
+      "cast": {},
+      "visual": "University-lecture aesthetic: projection slide with the misprint circled in red, whiteboard derivation of the correct formula, parameter count comparison chart, savings ratio calculator. Academic but engaging with humor about the typo.",
+      "mood": "tense",
+      "captions": "karaoke"
     }
   ]
 }

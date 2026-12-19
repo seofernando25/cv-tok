@@ -12,7 +12,8 @@
       "voice": "Charon",
       "style": "World-weary noir detective, low and gravelly, dry deadpan. Slow, deliberate pauses.",
       "label": "",
-      "color": "red"
+      "color": "red",
+      "rate": 1.15
     }
   },
   "beats": [

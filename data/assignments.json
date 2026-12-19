@@ -141,7 +141,27 @@
     99,
     11,
     28,
-    100
+    100,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162
   ],
   "videos": {
     "1": {
@@ -853,6 +873,106 @@
       "format": "attention-calculator",
       "group": "craft",
       "length": "mid"
+    },
+    "143": {
+      "format": "scale-invariant-loss",
+      "group": "craft",
+      "length": "long"
+    },
+    "144": {
+      "format": "homogeneous-coords",
+      "group": "visual",
+      "length": "mid"
+    },
+    "145": {
+      "format": "photometric-loss",
+      "group": "craft",
+      "length": "mid"
+    },
+    "146": {
+      "format": "ap-map-roc",
+      "group": "visual",
+      "length": "long"
+    },
+    "147": {
+      "format": "segmentation-types",
+      "group": "visual",
+      "length": "short"
+    },
+    "148": {
+      "format": "cross-validation",
+      "group": "game",
+      "length": "short"
+    },
+    "149": {
+      "format": "pseudo-gt-flow",
+      "group": "craft",
+      "length": "mid"
+    },
+    "150": {
+      "format": "info-theory-loss",
+      "group": "thinking",
+      "length": "mid"
+    },
+    "151": {
+      "format": "multitask-loss",
+      "group": "social",
+      "length": "short"
+    },
+    "152": {
+      "format": "global-avg-pool",
+      "group": "craft",
+      "length": "short"
+    },
+    "153": {
+      "format": "newton-contours",
+      "group": "visual",
+      "length": "short"
+    },
+    "154": {
+      "format": "xavier-vs-he",
+      "group": "thinking",
+      "length": "short"
+    },
+    "155": {
+      "format": "ridge-vs-lasso",
+      "group": "visual",
+      "length": "short"
+    },
+    "156": {
+      "format": "lr-stability",
+      "group": "game",
+      "length": "short"
+    },
+    "157": {
+      "format": "inception-arithmetic",
+      "group": "craft",
+      "length": "short"
+    },
+    "158": {
+      "format": "resnet-identity-grad",
+      "group": "visual",
+      "length": "short"
+    },
+    "159": {
+      "format": "attention-shapes",
+      "group": "game",
+      "length": "short"
+    },
+    "160": {
+      "format": "fractionally-strided",
+      "group": "craft",
+      "length": "short"
+    },
+    "161": {
+      "format": "atrous-effective-kernel",
+      "group": "visual",
+      "length": "short"
+    },
+    "162": {
+      "format": "depthwise-count",
+      "group": "craft",
+      "length": "short"
     }
   }
 }

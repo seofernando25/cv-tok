@@ -1,0 +1,40 @@
+{
+  "id": 155,
+  "title": "Corners Make Zeros",
+  "format": "ridge-vs-lasso",
+  "module": "g-exam",
+  "accent": "amber",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "corner",
+  "cast": {
+    "X": { "voice": "Puck", "style": "Playful, teasing treasure mark. Short lines, a wink in the voice.", "label": "X" },
+    "GEOMETER": { "voice": "Sadaltager", "style": "Warm, knowledgeable cartographer. Delighted by geometry, explains like a mentor who loves maps.", "label": "GEOMETER" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "X", "narration": "X marks the spot. The shape decides where.", "hold": 0.3 },
+    { "key": "map", "speaker": "GEOMETER", "narration": "Two coefficients, theta one and theta two. The rings are error contours, and the treasure sits at two, zero point five." },
+    { "key": "diamond", "speaker": "GEOMETER", "narration": "The lasso budget is a diamond. An L one ball, with sharp corners sitting exactly on the axes." },
+    { "key": "corner", "speaker": "GEOMETER", "narration": "Tighten the budget. The contours touch the diamond at a corner, so theta two lands exactly on zero.", "hold": 0.3 },
+    { "key": "circle", "speaker": "GEOMETER", "narration": "Ridge draws a smooth circle instead. The touch lands on the edge, and both coefficients survive, only smaller." },
+    { "key": "why", "speaker": "GEOMETER", "narration": "Corners can hold an exact zero. Smooth edges almost never do. That is why lasso selects features, and ridge only shrinks." },
+    { "key": "lock", "speaker": "X", "narration": "Diamonds have corners. Corners make zeros.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "L1 has corners. Corners have zeros. Ridge just shrinks everything and hopes for the best",
+    "hashtags": "#lasso #ridge #regularization #machinelearning #examprep #studyshort",
+    "likes": 18200,
+    "saves": 5400,
+    "shares": 760,
+    "sound": "original sound · cv.tok · Puck + Sadaltager",
+    "comments": [
+      { "user": "midterm_survivor", "text": "the diamond corner thing finally made L1 vs L2 click. my prof drew it in 2 seconds and I forgot everything by friday", "likes": 512, "time": "4h", "replies": [ { "user": "cv.tok", "text": "corners make zeros. write it on your formula sheet", "likes": 140, "time": "3h" } ] },
+      { "user": "ridge_enjoyer", "text": "ridge here. we shrink with pride and we do not apologize", "likes": 301, "time": "6h", "replies": [] },
+      { "user": "confused_cartographer", "text": "wait so lasso DELETES a feature?? I had 40 features and now my model has 12", "likes": 233, "time": "8h", "replies": [ { "user": "cv.tok", "text": "that is feature selection. the exact zeros are the deletion", "likes": 88, "time": "7h" } ] },
+      { "user": "theta2_truther", "text": "theta two was framed and the diamond did it", "likes": 190, "time": "10h", "replies": [] },
+      { "user": "exam_at_8am", "text": "the X has better notes than my lecturer and it is a letter", "likes": 145, "time": "12h", "replies": [ { "user": "cv.tok", "text": "the X has never failed an exam", "likes": 67, "time": "11h" } ] },
+      { "user": "smooth_edge_sam", "text": "smooth edges almost never do (hold an exact zero). printing this for my cheatsheet", "likes": 97, "time": "1d", "replies": [] }
+    ]
+  }
+}
