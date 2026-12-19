@@ -474,7 +474,7 @@ function subscribe() {
         if (slide.index === active && slide.playing) { slide.t = now(slide); play(slide); }
       }
     }
-    if (msg.added.length) toast(`${msg.added.length} new video${msg.added.length > 1 ? 's' : ''} · ${fresh.ready}/100`);
+    if (msg.added.length) toast(`${msg.added.length} new video${msg.added.length > 1 ? 's' : ''} · ${fresh.ready}/${msg.total || fresh.total || '?'}`);
     else toast(`updated Q${msg.changed.map(pad).join(', Q')}`);
   });
 }

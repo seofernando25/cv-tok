@@ -13,7 +13,7 @@
 //
 // Key: OPENROUTER_API_KEY from ~/.hermes/.env, then ./.env, then the environment.
 
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { homedir } from 'node:os';
@@ -21,6 +21,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const MAX_ID = Math.max(0, ...readdirSync(join(ROOT, 'content')).filter((f) => /^q\d+\.json$/.test(f)).map((f) => parseInt(f.slice(1), 10)));
 const RAW = join(ROOT, 'logs/tts/v2');
 const MODEL = 'google/gemini-3.8-flash-lite-tts';
 const ENDPOINT = 'https://openrouter.ai/api/v1/audio/speech';
@@ -43,7 +44,7 @@ const args = process.argv.slice(2);
 const force = args.includes('--force');
 const passthrough = args.filter((a) => a === '--no-align');
 const target = args.find((a) => !a.startsWith('--')) || 'all';
-const ids = target === 'all' ? Array.from({ length: 100 }, (_, i) => i + 1) : target.split(',').map(Number).filter((n) => n >= 1 && n <= 100);
+const ids = target === 'all' ? Array.from({ length: MAX_ID }, (_, i) => i + 1) : target.split(',').map(Number).filter((n) => n >= 1 && n <= MAX_ID);
 const headers = { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' };
 const pad = (n) => String(n).padStart(2, '0');
 

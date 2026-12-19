@@ -1,0 +1,51 @@
+{
+  "id": 117,
+  "title": "Find your twin in the crowd",
+  "format": "mirror-maze",
+  "module": "g-arch2",
+  "accent": "violet",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "similarity",
+  "cast": {
+    "BARKER": {
+      "voice": "Umbriel",
+      "style": "Carnival mirror-maze owner. Smooth, knowing, velvet voice with a hint of menace. Speaks in second person, as if you are standing inside the maze. Lands hard on 'negative', 'batch', and 'positive'. Slow, deliberate pace.",
+      "label": "",
+      "rate": 0.95
+    }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "BARKER", "narration": "Two mirrors. One of you. Which reflection is real?", "hold": 0.5 },
+    { "key": "augment", "speaker": "BARKER", "narration": "Same photo, two funhouse mirrors. One crops and flips. The other shifts color and tilt. Both still you." },
+    { "key": "encoder", "speaker": "BARKER", "narration": "Both views squeeze through the same backbone. One tunnel, shared weights, identical filters." },
+    { "key": "project", "speaker": "BARKER", "narration": "A small projection head flattens features onto a circle. Every embedding normalized to unit length." },
+    { "key": "crowd", "speaker": "BARKER", "narration": "But the maze is crowded. Every other person here is a negative in your batch." },
+    { "key": "similarity", "speaker": "BARKER", "narration": "Dot products on the circle. Your two reflections sit close, cosine near one. The crowd sits far." },
+    { "key": "infonce", "speaker": "BARKER", "narration": "The Info N C E loss is softmax cross entropy. Your positive must outscore every negative.", "hold": 0.3 },
+    { "key": "batch", "speaker": "BARKER", "narration": "More people means more negatives, and better features. That is why Sim C L R needs huge batches." },
+    { "key": "discard", "speaker": "BARKER", "narration": "After training, throw the projection head away. Keep the backbone. It learned the features that matter." },
+    { "key": "lock", "speaker": "BARKER", "narration": "Pull your twin close. Push the crowd away. That is contrastive learning.", "hold": 0.8 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "find your twin in the mirror maze and push everyone else away (simclr, explained by a carnival barker)",
+    "hashtags": "#simclr #contrastivelearning #selfsupervised #computervision #studytok #deeplearning",
+    "likes": 29800,
+    "saves": 7200,
+    "shares": 1900,
+    "sound": "original sound · cv.tok · Umbriel",
+    "comments": [
+      { "user": "mirror_maze_mike", "text": "the fact that the projection head gets THROWN AWAY after training is wild. all that work just for the loss??", "likes": 1204, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "yep. the backbone keeps the features. the head was just training wheels for the contrastive task", "likes": 356, "time": "2h" } ] },
+      { "user": "batch_size_betty", "text": "wait so the negatives are just... other images in the same batch? that's it? no memory bank?", "likes": 891, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "that's it. simclr showed in-batch negatives are enough if the batch is large enough", "likes": 240, "time": "4h" } ] },
+      { "user": "contrastive_carl", "text": "i thought you needed to specially mine hard negative pairs for contrastive learning to work", "likes": 467, "time": "7h",
+        "replies": [ { "user": "cv.tok", "text": "that was the old assumption. simclr's surprise was that random in-batch negatives plus strong augmentations just work", "likes": 178, "time": "6h" } ] },
+      { "user": "augment_andy", "text": "the funhouse mirror augmentations finally made invariance click for me. crop and color shift shouldnt change WHO it is", "likes": 633, "time": "9h", "replies": [] },
+      { "user": "infonce_enjoyer", "text": "InfoNCE as softmax cross entropy broke my brain in the best way. classification over the batch", "likes": 512, "time": "12h",
+        "replies": [ { "user": "cv.tok", "text": "exactly. every other image is a wrong class. the positive is the only right answer", "likes": 145, "time": "11h" } ] },
+      { "user": "gpu_poor_gary", "text": "large batch = more negatives = better features. my gpu cried reading this", "likes": 1102, "time": "1d", "replies": [] }
+    ]
+  }
+}

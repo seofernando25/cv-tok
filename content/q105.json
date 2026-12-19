@@ -1,0 +1,42 @@
+{
+  "id": 105,
+  "title": "Everyone Tastes Everything",
+  "format": "potluck-dinner",
+  "module": "g-arch2",
+  "accent": "amber",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "concat",
+  "cast": {
+    "HOST": { "voice": "Sulafat", "style": "Warm potluck host. Cozy, welcoming, gently excited about everyone's cooking.", "label": "HOST", "color": "amber", "rate": 1.0 },
+    "GUEST": { "voice": "Achird", "style": "Friendly guest arriving with a dish. Food-motivated, curious, quick.", "label": "GUEST", "color": "emerald", "rate": 1.1 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "Every guest tastes every dish that came before them.", "hold": 0.4 },
+    { "key": "arrive", "speaker": "GUEST", "narration": "I brought a casserole!" },
+    { "key": "share", "speaker": "HOST", "narration": "Set it on the table. Every earlier guest gets a taste." },
+    { "key": "concat", "speaker": "HOST", "narration": "Each new layer receives everything cooked so far, concatenated, and adds a few new maps of its own." },
+    { "key": "growth", "speaker": "HOST", "narration": "The growth rate k controls how many maps each layer adds. Small k, steady table." },
+    { "key": "transition", "speaker": "HOST", "narration": "Between dense blocks, transition layers compress channels and shrink the spatial size." },
+    { "key": "reuse-q", "speaker": "GUEST", "narration": "So nothing gets cooked twice?" },
+    { "key": "reuse-a", "speaker": "HOST", "narration": "Feature reuse, and short paths for information and gradients." },
+    { "key": "memory", "speaker": "HOST", "narration": "DenseNet one twenty one and DenseNet two sixty four. But all those concatenated maps cost memory." },
+    { "key": "lock", "speaker": "HOST", "narration": "Everyone brings a little. Everyone tastes a lot.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "a potluck where every layer tastes every earlier dish",
+    "hashtags": "#densenet #cnn #computervision #studytok #featurereuse",
+    "likes": 19800,
+    "saves": 5400,
+    "shares": 890,
+    "sound": "original sound · cv.tok · Sulafat, Achird",
+    "comments": [
+      { "user": "casserole_cid", "text": "the arcs from the new dish to every earlier dish is dense connectivity and i felt it", "likes": 742, "time": "3h", "replies": [ { "user": "cv.tok", "text": "every layer to every earlier layer. that is the whole idea", "likes": 180, "time": "2h" } ] },
+      { "user": "growth_rate_gus", "text": "wait so k is how much each layer adds??", "likes": 431, "time": "5h", "replies": [ { "user": "cv.tok", "text": "exactly. small k, steady table, controlled growth", "likes": 122, "time": "4h" } ] },
+      { "user": "memory_mia", "text": "so densenet is always better since everything connects to everything?", "likes": 389, "time": "7h", "replies": [ { "user": "cv.tok", "text": "great reuse, but all those concatenated maps cost real memory. transitions exist to compress", "likes": 264, "time": "6h" } ] },
+      { "user": "transition_tia", "text": "the table compressing between courses is such a clean visual for transition layers", "likes": 518, "time": "1d", "replies": [] },
+      { "user": "potluck_pete", "text": "everyone brings a little everyone tastes a lot. putting that on a mug", "likes": 633, "time": "2h", "replies": [ { "user": "cv.tok", "text": "the mug is the realdense block", "likes": 98, "time": "1h" } ] }
+    ]
+  }
+}

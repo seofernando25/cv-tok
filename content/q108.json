@@ -1,0 +1,61 @@
+{
+  "id": 108,
+  "title": "Yell shuffle",
+  "format": "square-dance",
+  "module": "g-arch2",
+  "accent": "coral",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "shuffle",
+  "cast": {
+    "CALLER": {
+      "voice": "Sadachbia",
+      "style": "Square-dance caller with a microphone. Bright, rhythmic, folksy, yells the key word on cue.",
+      "label": "CALLER",
+      "color": "coral",
+      "rate": 1.05
+    },
+    "DANCER": {
+      "voice": "Autonoe",
+      "style": "Young dancer on the floor, curious and breathless, one short question between moves.",
+      "label": "DANCER",
+      "color": "teal",
+      "rate": 1.1
+    }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "CALLER", "narration": "Groups only mix inside their group. Until I yell shuffle!", "hold": 0.4 },
+    { "key": "setup", "speaker": "CALLER", "narration": "Sixteen dancers, four groups. Grouped pointwise conv: each group mixes only its own channels. Cheap." },
+    { "key": "trap", "speaker": "CALLER", "narration": "But group one never meets group three. Information stays trapped in its own color." },
+    { "key": "shuffle", "speaker": "CALLER", "narration": "So every few moves I yell shuffle! Everyone swaps partners across groups.", "hold": 0.3 },
+    { "key": "why", "speaker": "DANCER", "narration": "Wait. Why does swapping help?" },
+    { "key": "answer", "speaker": "CALLER", "narration": "Because the next group conv now mixes channels from every prior group. Cross-group flow, restored." },
+    { "key": "path", "speaker": "CALLER", "narration": "The v1 unit: grouped pointwise, channel shuffle, depthwise, then the shortcut." },
+    { "key": "v2", "speaker": "CALLER", "narration": "Version two splits channels: one branch identity, one transforms, concatenate, shuffle. Built for measured speed, not just flops." },
+    { "key": "lock", "speaker": "CALLER", "narration": "Groups keep it cheap. The shuffle keeps it connected. That is ShuffleNet.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "groups keep it cheap, the shuffle keeps it connected",
+    "hashtags": "#shufflenet #channelshuffle #groupconv #computervision #studytok",
+    "likes": 25400,
+    "saves": 6900,
+    "shares": 1700,
+    "sound": "original sound · cv.tok · Sadachbia, Autonoe",
+    "comments": [
+      { "user": "caller_caleb", "text": "yell shuffle and everyone swaps partners. this is just my family reunion", "likes": 1211, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "with better information flow", "likes": 388, "time": "2h" } ] },
+      { "user": "group_project_gus", "text": "so grouped conv is cheap but the groups never talk??", "likes": 833, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "exactly. that is why the shuffle exists", "likes": 290, "time": "4h" } ] },
+      { "user": "shuffle_skeptic", "text": "pretty sure the shuffle makes it slower so why bother", "likes": 456, "time": "7h",
+        "replies": [
+          { "user": "cv.tok", "text": "the shuffle is just a reorder, nearly free. without it cross-group information never flows", "likes": 312, "time": "6h" },
+          { "user": "shuffle_skeptic", "text": "ok but do yell it louder", "likes": 97, "time": "5h" }
+        ] },
+      { "user": "v2_vicky", "text": "v2 splitting channels into identity and transform branches is genius", "likes": 521, "time": "2h",
+        "replies": [ { "user": "cv.tok", "text": "and it is built around measured speed, not just flops", "likes": 176, "time": "1h" } ] },
+      { "user": "barn_dance_ben", "text": "the wooden floor and the little colored dots got me emotionally", "likes": 664, "time": "1d", "replies": [] },
+      { "user": "flops_fred", "text": "measured speed not just flops, putting that on a flashcard", "likes": 298, "time": "1d", "replies": [] }
+    ]
+  }
+}

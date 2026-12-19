@@ -1,0 +1,42 @@
+{
+  "id": 129,
+  "title": "Carving Through Volumes",
+  "format": "voxel-sculptor",
+  "module": "g-conv2",
+  "accent": "amber",
+  "mood": "lofi",
+  "captions": "karaoke",
+  "posterBeat": "slide",
+  "cast": {
+    "SCULPTOR": { "voice": "Sulafat", "style": "Warm, unhurried workshop sculptor. Low and cozy, like a late-night pottery video. Explains while the tool does the work.", "label": "SCULPTOR" },
+    "APPRENTICE": { "voice": "Achird", "style": "Friendly apprentice. Curious, slightly awed, asks the practical question.", "label": "APPRENTICE" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "SCULPTOR", "narration": "This chisel carves in three dimensions. Most tools only get two.", "hold": 0.3 },
+    { "key": "flat", "speaker": "SCULPTOR", "narration": "A normal conv slides a flat kernel across a picture. This one slides a cube through a volume." },
+    { "key": "slide", "speaker": "SCULPTOR", "narration": "Watch it travel. Left to right, front to back, bottom to top. Every position gets carved." },
+    { "key": "numbers", "speaker": "SCULPTOR", "narration": "Three by three by three kernel, sixteen input channels, thirty-two output. Thirteen thousand eight hundred twenty-four weights." },
+    { "key": "uses", "speaker": "SCULPTOR", "narration": "Video action recognition. C three D, I three D. Medical scans, voxel by voxel." },
+    { "key": "stereo", "speaker": "SCULPTOR", "narration": "Stereo matching stacks a cost volume: height, width, disparity. P S M net convolves through all of it. Memory hungry." },
+    { "key": "octree-q", "speaker": "APPRENTICE", "narration": "But what about all the empty air in there?" },
+    { "key": "octree-a", "speaker": "SCULPTOR", "narration": "Voxel grids waste it. Octrees store only what is solid." },
+    { "key": "lock", "speaker": "SCULPTOR", "narration": "Two dimensions slide across. Three dimensions slide through.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "2D conv slides across. 3D conv slides through. the cube does the carving",
+    "hashtags": "#3dconvolution #c3d #i3d #psmnet #computervision #studytok",
+    "likes": 16700,
+    "saves": 5900,
+    "shares": 840,
+    "sound": "original sound · cv.tok · Sulafat, Achird",
+    "comments": [
+      { "user": "voxel_vic", "text": "32 times 16 times 27 = 13,824. did the math along with the sculptor and got it right first try", "likes": 720, "time": "3h", "replies": [ { "user": "cv.tok", "text": "the cube really does slide through every position. that is weight sharing in 3D", "likes": 164, "time": "2h" } ] },
+      { "user": "c3d_carl", "text": "C3D and I3D finally make sense. video is just a stack of images and the kernel goes through the stack", "likes": 502, "time": "5h", "replies": [ { "user": "cv.tok", "text": "exactly. depth is time for video, disparity for stereo, slice index for medical scans", "likes": 131, "time": "4h" } ] },
+      { "user": "psm_priya", "text": "wait the cost volume is H times W times D max?? that is why stereo 3D convs eat memory", "likes": 388, "time": "7h", "replies": [ { "user": "cv.tok", "text": "yep. every disparity hypothesis gets its own slab, and the 3D conv rolls over all of them", "likes": 97, "time": "6h" } ] },
+      { "user": "octree_owen", "text": "the empty air fading out at the end was weirdly emotional", "likes": 1103, "time": "2h", "replies": [] },
+      { "user": "flat_chisel_fan", "text": "as a 2D conv I feel seen and also slightly attacked", "likes": 890, "time": "1d", "replies": [ { "user": "cv.tok", "text": "no shade. you still run the whole internet", "likes": 240, "time": "1d" } ] },
+      { "user": "medimg_mia", "text": "medical imaging professor here. voxel by voxel is exactly how we think about CT slices", "likes": 265, "time": "1d", "replies": [] }
+    ]
+  }
+}

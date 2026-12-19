@@ -1,0 +1,51 @@
+{
+  "id": 104,
+  "title": "The Tunnel Through the Mountain",
+  "format": "highway-skip",
+  "module": "g-arch2",
+  "accent": "sky",
+  "mood": "epic",
+  "captions": "karaoke",
+  "posterBeat": "tunnel",
+  "cast": {
+    "NARRATOR": { "voice": "Orus", "style": "Deep, firm documentary narrator. Slow, monumental, land-of-giants pacing.", "label": "", "color": "sky", "rate": 0.95 },
+    "ENGINEER": { "voice": "Sadaltager", "style": "Knowledgeable site engineer. Clear, precise, explains the mechanism like a foreman walking the terrain.", "label": "ENGINEER", "color": "amber", "rate": 1.0 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "NARRATOR", "narration": "A mountain range. One road over it. One tunnel straight through it.", "hold": 0.6 },
+    { "key": "problem", "speaker": "NARRATOR", "narration": "In twenty fifteen, going deeper was breaking training. More layers made error worse, not better." },
+    { "key": "degradation", "speaker": "ENGINEER", "narration": "Not overfitting. The deeper plain net just optimized worse. The signal degraded layer by layer." },
+    { "key": "idea", "speaker": "NARRATOR", "narration": "So the team stopped asking the network to learn the entire mapping from scratch." },
+    { "key": "residual", "speaker": "ENGINEER", "narration": "Learn a correction to the identity instead. The block returns F of x plus x, then activation." },
+    { "key": "block-tour", "speaker": "ENGINEER", "narration": "Input x runs conv, norm, activation, conv, norm. The residual branch learns F of x." },
+    { "key": "x-path", "speaker": "ENGINEER", "narration": "x enters the block. x leaves the block, plus whatever the branch learned along the way." },
+    { "key": "tunnel", "speaker": "NARRATOR", "narration": "The identity skip is the tunnel. Bored straight through the mountain. No switchbacks, no loss." },
+    { "key": "merge", "speaker": "NARRATOR", "narration": "Traffic flows through both paths and merges at the far side. Information and gradients alike." },
+    { "key": "add-merge", "speaker": "ENGINEER", "narration": "The merge itself is one add. No new weights on the shortcut." },
+    { "key": "small-residual", "speaker": "ENGINEER", "narration": "When the learned residual is small, the identity path preserves signal and gradient." },
+    { "key": "projection", "speaker": "ENGINEER", "narration": "When shapes differ, a learned projection, often a one by one strided conv, matches the dimensions." },
+    { "key": "projection-when", "speaker": "ENGINEER", "narration": "The projection shortcut handles blocks that change spatial scale or channel depth." },
+    { "key": "bottleneck", "speaker": "ENGINEER", "narration": "Deeper bottleneck blocks reduce channels, process narrower, then expand back out." },
+    { "key": "depths", "speaker": "NARRATOR", "narration": "That identity shortcut carries the fifty, one oh one, and one fifty two layer variants." },
+    { "key": "gradient-flow", "speaker": "NARRATOR", "narration": "Watch the gradient now. Through the winding road it fades with distance. Through the tunnel it arrives intact." },
+    { "key": "general", "speaker": "ENGINEER", "narration": "Residual connections are a general pattern now. Conv nets, flow models, even vision transformers." },
+    { "key": "lock", "speaker": "NARRATOR", "narration": "Do not learn the whole mountain. Learn the correction. Keep the tunnel open.", "hold": 0.8 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "the tunnel is the shortcut, and the shortcut is the trick",
+    "hashtags": "#resnet #skipconnections #cnn #computervision #studytok",
+    "likes": 41500,
+    "saves": 12800,
+    "shares": 3200,
+    "sound": "original sound · cv.tok · Orus, Sadaltager",
+    "comments": [
+      { "user": "tunnel_vision_tess", "text": "the gradient arriving intact through the tunnel while the road fades genuinely gave me chills", "likes": 2100, "time": "4h", "replies": [ { "user": "cv.tok", "text": "that is the whole paper in one shot", "likes": 430, "time": "3h" } ] },
+      { "user": "plain_net_pat", "text": "so resnet just adds more layers and hopes?", "likes": 640, "time": "6h", "replies": [ { "user": "cv.tok", "text": "opposite. each block learns only a correction, and the identity path carries the rest", "likes": 512, "time": "5h" } ] },
+      { "user": "proj_priya", "text": "wait the shortcut has no weights?? then how does it match dimensions", "likes": 588, "time": "8h", "replies": [ { "user": "cv.tok", "text": "when shapes differ it uses a learned projection, often a 1x1 strided conv. identity only when shapes match", "likes": 301, "time": "7h" } ] },
+      { "user": "depth_dan", "text": "152 layers and it still trains. the tunnel earns its keep", "likes": 977, "time": "2h", "replies": [] },
+      { "user": "bottleneck_bex", "text": "reduce, process narrow, expand. the road diet of neural networks", "likes": 455, "time": "1d", "replies": [ { "user": "cv.tok", "text": "bottleneck blocks, exactly", "likes": 120, "time": "23h" } ] },
+      { "user": "vit_vic", "text": "residual connections in vision transformers too? the tunnel goes everywhere", "likes": 382, "time": "5h", "replies": [] }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": 139,
+  "title": "Roll the board. Mind the mask.",
+  "format": "shifting-puzzle",
+  "module": "g-swin",
+  "accent": "amber",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "mask",
+  "cast": {
+    "MASTER": { "voice": "Laomedeia", "style": "Cheerful puzzle master demonstrating a sliding-tile trick on a game board. Upbeat, tactile, narrates every move like a gameshow host.", "label": "MASTER", "rate": 1.05 },
+    "MASK": { "voice": "Umbriel", "style": "The attention mask itself: easy-going, mysterious, cool. Speaks little, means every word, slight smile in the voice.", "label": "THE MASK", "rate": 0.95 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "MASTER", "narration": "Roll the board and strangers become neighbours. Unless the mask says no.", "hold": 0.4 },
+    { "key": "board", "speaker": "MASTER", "narration": "Eight by eight tiles. Four windows of four by four. Colour shows where each tile came from." },
+    { "key": "paper", "speaker": "MASTER", "narration": "In the paper, windows are seven by seven, shifted by three. Here, four by four, shifted by two." },
+    { "key": "regular", "speaker": "MASTER", "narration": "Regular windows first. Attention runs inside each window. Same colour, same conversation." },
+    { "key": "roll", "speaker": "MASTER", "narration": "Now the cyclic shift. Roll every tile up and left by two. Edges wrap to the opposite side.", "hold": 0.2 },
+    { "key": "problem", "speaker": "MASK", "narration": "Look at the windows now. Tiles from opposite corners, suddenly sharing a room." },
+    { "key": "mask", "speaker": "MASK", "narration": "I am the attention mask. Invalid pairs get negative infinity before softmax. They never meet.", "hold": 0.3 },
+    { "key": "matrix", "speaker": "MASTER", "narration": "The mask is precomputed from the shift pattern. Zero allows. Minus infinity blocks." },
+    { "key": "attend", "speaker": "MASTER", "narration": "Attention runs on the same windowed kernel. Valid pairs connect. Blocked pairs hit the wall." },
+    { "key": "unroll", "speaker": "MASTER", "narration": "Then un-roll. Every tile slides home. No new kernel needed." },
+    { "key": "lock", "speaker": "MASTER", "narration": "Roll, mask, attend, un-roll. One efficient kernel for regular and shifted windows. That is Swin.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "swin shifted windows explained with a board game and one very cool wall",
+    "hashtags": "#swintransformer #cyclicshift #attentionmask #computervision #studytok",
+    "likes": 22700,
+    "saves": 6800,
+    "shares": 1600,
+    "sound": "original sound · cv.tok · Laomedeia, Umbriel",
+    "comments": [
+      { "user": "puzzle_goblin", "text": "the wrap around animation broke my brain in the good way", "likes": 1103, "time": "2h",
+        "replies": [ { "user": "cv.tok", "text": "that wrap IS the cyclic shift. edge tiles teleport to the opposite side", "likes": 240, "time": "1h" } ] },
+      { "user": "softmax_sam", "text": "wait why negative infinity and not just zero", "likes": 788, "time": "4h",
+        "replies": [ { "user": "cv.tok", "text": "because softmax of minus infinity is exactly zero. the pair gets no attention weight at all", "likes": 402, "time": "3h" } ] },
+      { "user": "mask_meaning_mia", "text": "THE MASK HAS A VOICE AND I TRUST IT", "likes": 932, "time": "5h", "replies": [ { "user": "cv.tok", "text": "the mask has seen things. mostly invalid pairs", "likes": 310, "time": "4h" } ] },
+      { "user": "kernel_kid", "text": "so they reuse the same windowed attention kernel for both regular and shifted?? that's the whole trick?", "likes": 511, "time": "7h",
+        "replies": [ { "user": "cv.tok", "text": "exactly. roll, mask, attend, un-roll. no new kernel, no new code path", "likes": 198, "time": "6h" } ] },
+      { "user": "shift_happens", "text": "shift by half the window size. putting that on a sticky note", "likes": 274, "time": "1d", "replies": [] },
+      { "user": "exam_cram_2026", "text": "arXiv 2103.14030 cyclic shift details finally make sense", "likes": 359, "time": "1d", "replies": [] }
+    ]
+  }
+}

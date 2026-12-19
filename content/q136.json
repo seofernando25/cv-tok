@@ -1,0 +1,61 @@
+{
+  "id": 136,
+  "title": "The books never move",
+  "format": "cost-tokenizer",
+  "module": "g-flow",
+  "accent": "violet",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "agt",
+  "cast": {
+    "LIBRARIAN": {
+      "voice": "Vindemiatrix",
+      "style": "Soft-spoken head librarian in a bright minimal library. Precise, calm, whisper-clean diction, lands on 'fixed' and 'queries'.",
+      "label": "HEAD LIBRARIAN",
+      "color": "violet",
+      "rate": 0.95
+    },
+    "RESEARCHER": {
+      "voice": "Erinome",
+      "style": "Clear, quietly intense researcher at the query terminal. Measured, precise, slightly faster on the iteration counts.",
+      "label": "RESEARCHER",
+      "color": "sky",
+      "rate": 1.0
+    }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "LIBRARIAN", "narration": "The books never move. Only the questions do.", "hold": 0.5 },
+    { "key": "pipeline", "speaker": "LIBRARIAN", "narration": "FlowFormer, 2022. Two frames become all-pairs cost maps, exactly like RAFT." },
+    { "key": "patchify", "speaker": "LIBRARIAN", "narration": "Patchify first. Strided convolutions cut each cost map into patches, so huge volumes become tokens." },
+    { "key": "embed", "speaker": "LIBRARIAN", "narration": "Shared codewords and attention compress each local cost map into latent tokens. That is the cost memory." },
+    { "key": "agt", "speaker": "LIBRARIAN", "narration": "The Alternate Group Transformer alternates: attention across tokens at each pixel, then across pixels at each token." },
+    { "key": "decoder", "speaker": "RESEARCHER", "narration": "The decoder is a GRU. It queries the fixed memory with changing questions and predicts flow, iteratively." },
+    { "key": "ask", "speaker": "RESEARCHER", "narration": "Every iteration asks a better question. The flow estimate sharpens." },
+    { "key": "lookup", "speaker": "RESEARCHER", "narration": "At lookup, the current flow selects a local cost crop. Keys and values stay fixed. Only the queries change." },
+    { "key": "lock", "speaker": "LIBRARIAN", "narration": "Encode the cost once. Query it many times. Fixed memory, moving questions.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "the books never move. only the questions do (FlowFormer, 2022)",
+    "hashtags": "#flowformer #opticalflow #transformers #computervision #studytok",
+    "likes": 19800,
+    "saves": 5400,
+    "shares": 870,
+    "sound": "original sound · cv.tok · Vindemiatrix, Erinome",
+    "comments": [
+      { "user": "minimal_mia", "text": "a BRIGHT video in this feed and it works?? the white library is so clean", "likes": 682, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "fixed memory, moving questions. even the palette follows the idea", "likes": 167, "time": "2h" } ] },
+      { "user": "token_tom", "text": "wait the cost volume gets compressed INTO tokens before the GRU sees it?", "likes": 455, "time": "5h",
+        "replies": [
+          { "user": "cv.tok", "text": "exactly. patchify, embed, then the GRU queries the compressed memory instead of the raw volume", "likes": 121, "time": "4h" },
+          { "user": "token_tom", "text": "so the books become index cards", "likes": 84, "time": "4h" }
+        ] },
+      { "user": "agt_anna", "text": "alternating attention across tokens then across pixels is such a neat trick", "likes": 301, "time": "7h", "replies": [] },
+      { "user": "keys_values_kai", "text": "pretty sure the keys change every query, no?", "likes": 190, "time": "9h",
+        "replies": [ { "user": "cv.tok", "text": "no! keys and values stay fixed. only the queries change. that's the whole division of labor", "likes": 92, "time": "8h" } ] },
+      { "user": "exam_cram_2026", "text": "encode once, query many times. putting that on the cheat sheet", "likes": 143, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "that's the entire paper in six words", "likes": 58, "time": "1d" } ] },
+      { "user": "quiet_quinn", "text": "the scanner sound in my head during the patchify beat", "likes": 121, "time": "1d", "replies": [] }
+    ]
+  }
+}

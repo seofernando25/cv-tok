@@ -1,0 +1,44 @@
+{
+  "id": 121,
+  "title": "Every painting in this room is fake",
+  "format": "art-forger",
+  "module": "g-arch2",
+  "accent": "rose",
+  "mood": "noir",
+  "captions": "karaoke",
+  "posterBeat": "round-two",
+  "cast": {
+    "FORGER": { "voice": "Despina", "style": "Smooth, confident 1920s art forger. Suave, unhurried, enjoys his own cleverness. Never rattled.", "label": "THE FORGER · generator", "color": "rose", "rate": 0.95 },
+    "DETECTIVE": { "voice": "Charon", "style": "World-weary 1940s noir detective. Low, dry, gravelly. Has seen every trick twice.", "label": "THE DETECTIVE · discriminator", "color": "sky", "rate": 0.9 },
+    "NARRATOR": { "voice": "Gacrux", "style": "Mature documentary narrator. Warm gravitas, measured pace, explains the dance between the two.", "label": "", "color": "amber", "rate": 0.95 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "DETECTIVE", "narration": "Every painting in this room is a fake. Every single one.", "hold": 0.5 },
+    { "key": "noise", "speaker": "FORGER", "narration": "I work from pure noise. No reference photo. Just a noise vector and imagination." },
+    { "key": "generator", "speaker": "NARRATOR", "narration": "The generator maps random noise z to a synthetic painting. That's G, the forger." },
+    { "key": "discriminator", "speaker": "NARRATOR", "narration": "The discriminator examines each canvas. Real or fake? That's D, the detective." },
+    { "key": "round-one", "speaker": "DETECTIVE", "narration": "Round one. I spot every fake instantly. The forger's early paintings are garbage." },
+    { "key": "round-two", "speaker": "NARRATOR", "narration": "But each round the detective gets sharper and the forger gets sneakier. They train against each other.", "hold": 0.3 },
+    { "key": "feedback", "speaker": "FORGER", "narration": "I never see a real painting. I only learn through the detective's verdicts. That's my only feedback." },
+    { "key": "context", "speaker": "NARRATOR", "narration": "Discriminative models predict labels from inputs. Generative models learn the data distribution itself." },
+    { "key": "instability", "speaker": "NARRATOR", "narration": "This adversarial dance produces razor-sharp samples, but two-player optimization can be unstable." },
+    { "key": "lock", "speaker": "DETECTIVE", "narration": "One creates from noise. One judges. Neither ever wins. Both get better.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "GANs explained as a 1920s art heist: the forger vs the detective",
+    "hashtags": "#gan #generativeadversarial #deeplearning #computervision #studytok",
+    "likes": 24100,
+    "saves": 6300,
+    "shares": 1700,
+    "sound": "original sound · cv.tok · Despina, Charon, Gacrux",
+    "comments": [
+      { "user": "gan_greta", "text": "the forger never seeing real paintings and only learning from the detective's verdicts is such a clean way to explain it", "likes": 789, "time": "2h", "replies": [ { "user": "cv.tok", "text": "that's the whole trick. G only gets gradients through D", "likes": 201, "time": "1h" } ] },
+      { "user": "noir_nate", "text": "Charon's detective voice is perfect for this", "likes": 1102, "time": "4h", "replies": [] },
+      { "user": "mode_collapse_mike", "text": "wait so the instability means they can just spiral and never converge??", "likes": 567, "time": "6h", "replies": [ { "user": "cv.tok", "text": "exactly. mode collapse, oscillation, divergence — two-player games are tricky", "likes": 145, "time": "5h" } ] },
+      { "user": "discriminative_dana", "text": "discriminative vs generative finally clicked. one predicts labels, the other models the data itself", "likes": 423, "time": "8h", "replies": [ { "user": "cv.tok", "text": "goodfellow et al 2014 in a trench coat", "likes": 98, "time": "7h" } ] },
+      { "user": "fake_art_fan", "text": "i came for the noir aesthetic and stayed for the actually correct ML explanation", "likes": 834, "time": "1d", "replies": [] },
+      { "user": "adversarial_anna", "text": "neither ever wins, both get better. putting that on a t-shirt", "likes": 356, "time": "1d", "replies": [] }
+    ]
+  }
+}

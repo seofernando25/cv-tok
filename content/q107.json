@@ -1,0 +1,61 @@
+{
+  "id": 107,
+  "title": "Same flavor, fraction of the fryers",
+  "format": "food-truck",
+  "module": "g-arch2",
+  "accent": "teal",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "pointwise",
+  "cast": {
+    "OWNER": {
+      "voice": "Fenrir",
+      "style": "Excitable food-truck owner, hype cook-show energy. Fast, punchy, lands hard on every number, proud of the rig.",
+      "label": "OWNER",
+      "color": "teal",
+      "rate": 1.1
+    },
+    "CUSTOMER": {
+      "voice": "Leda",
+      "style": "Youthful customer at the window, skeptical and quick. One short disbelieving question.",
+      "label": "CUSTOMER",
+      "color": "coral",
+      "rate": 1.05
+    }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "OWNER", "narration": "Restaurant flavor. Food-truck equipment. Here is the trick.", "hold": 0.4 },
+    { "key": "standard", "speaker": "OWNER", "narration": "A standard conv: M filters over N input channels, K by K kernel. M times K squared times N weights. Heavy." },
+    { "key": "depthwise", "speaker": "OWNER", "narration": "So prep each ingredient separately. Depthwise: one filter per channel. N times K squared. No mixing yet." },
+    { "key": "pointwise", "speaker": "OWNER", "narration": "Then combine fast at the window. Pointwise, one by one: M times N. Total: N K squared plus M N.", "hold": 0.3 },
+    { "key": "customer", "speaker": "CUSTOMER", "narration": "Wait. That is way cheaper?" },
+    { "key": "owner2", "speaker": "OWNER", "narration": "Way cheaper. Same output, a fraction of the multiply-adds." },
+    { "key": "dials", "speaker": "OWNER", "narration": "Two menu dials: width multiplier scales channels, resolution multiplier scales the image. Both trade accuracy for compute." },
+    { "key": "hardware", "speaker": "OWNER", "narration": "Cheap in multiply-adds, sure. Real latency still depends on your hardware." },
+    { "key": "lock", "speaker": "OWNER", "narration": "Depthwise, then pointwise. Separate the prep, combine at the pass. That is MobileNet v1.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "same flavor, fraction of the fryers",
+    "hashtags": "#mobilenet #depthwise #pointwise #computervision #studytok",
+    "likes": 27800,
+    "saves": 7300,
+    "shares": 1900,
+    "sound": "original sound · cv.tok · Fenrir, Leda",
+    "comments": [
+      { "user": "truck_stop_tina", "text": "depthwise is prep each ingredient alone, pointwise is combine at the window. i will never forget this", "likes": 1533, "time": "4h",
+        "replies": [ { "user": "cv.tok", "text": "that is exactly it. separate, then mix", "likes": 402, "time": "3h" } ] },
+      { "user": "flop_farmer", "text": "wait so the math is n k squared plus m n instead of m k squared n??", "likes": 944, "time": "6h",
+        "replies": [ { "user": "cv.tok", "text": "yep. depthwise costs n times k squared, pointwise costs m times n", "likes": 356, "time": "5h" } ] },
+      { "user": "laptop_larry", "text": "lowkey think standard conv is still cheaper on my laptop", "likes": 487, "time": "8h",
+        "replies": [
+          { "user": "cv.tok", "text": "cheap in multiply-adds, sure. real latency depends on your hardware, that is the caveat", "likes": 265, "time": "7h" },
+          { "user": "laptop_larry", "text": "the generator hum was judgmental", "likes": 102, "time": "6h" }
+        ] },
+      { "user": "menu_board_mike", "text": "the strikethrough price on the menu board hurt my feelings", "likes": 702, "time": "2h", "replies": [] },
+      { "user": "width_wanda", "text": "width multiplier and resolution multiplier are just the two dials on the menu", "likes": 358, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "both trade accuracy for compute. your call how far to turn them", "likes": 140, "time": "1d" } ] },
+      { "user": "pocket_cnn", "text": "mobilenet v1 224 on the course chart, putting it in my pocket literally", "likes": 233, "time": "1d", "replies": [] }
+    ]
+  }
+}

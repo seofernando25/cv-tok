@@ -1,0 +1,52 @@
+{
+  "id": 131,
+  "title": "The window votes",
+  "format": "neighborhood-vote",
+  "module": "g-flow",
+  "accent": "amber",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "lines",
+  "cast": {
+    "COORDINATOR": { "voice": "Orus", "style": "Neighborhood watch coordinator. Firm, warm, procedural — runs the meeting like a tight agenda and lands hard on every number.", "label": "COORDINATOR", "rate": 0.95 },
+    "NEIGHBOR": { "voice": "Umbriel", "style": "A confident skeptic neighbor. Lazy drawl, completely sure of himself, quietly wrong.", "label": "NEIGHBOR", "rate": 1.0 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "COORDINATOR", "narration": "Four houses saw the same car. Not one can say which way it went.", "hold": 0.4 },
+    { "key": "reports", "speaker": "COORDINATOR", "narration": "Every house logs three numbers: the x gradient, the y gradient, and the brightness change." },
+    { "key": "h12", "speaker": "COORDINATOR", "narration": "House one reports one, zero, minus two. House two: zero, one, minus one." },
+    { "key": "h34", "speaker": "COORDINATOR", "narration": "House three: one, one, minus three. House four: two, one, minus five." },
+    { "key": "myth", "speaker": "NEIGHBOR", "narration": "Relax. My own numbers already tell me the car slid along my edge." },
+    { "key": "aperture", "speaker": "COORDINATOR", "narration": "One equation, two unknowns. Your report alone fits a whole line of motions." },
+    { "key": "window", "speaker": "COORDINATOR", "narration": "So the window pools all four houses. Four equations, still two unknowns." },
+    { "key": "lines", "speaker": "COORDINATOR", "narration": "Plot each report as a line in flow space. Watch them converge.", "hold": 0.3 },
+    { "key": "sums", "speaker": "COORDINATOR", "narration": "Least squares adds the evidence: six, three, three. Minus fifteen, minus nine." },
+    { "key": "matrix", "speaker": "COORDINATOR", "narration": "The normal equations: six three, three three, times the flow, equals fifteen, nine." },
+    { "key": "det", "speaker": "COORDINATOR", "narration": "The determinant is nine. That parallelogram really has area nine." },
+    { "key": "solve", "speaker": "COORDINATOR", "narration": "First unknown: eighteen over nine. Two. Second: nine over nine. One." },
+    { "key": "verdict", "speaker": "NEIGHBOR", "narration": "So the car moved two right and one down. Every house agrees?" },
+    { "key": "lock", "speaker": "COORDINATOR", "narration": "One pixel whispers. A window votes. That is Lucas-Kanade.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "the cul-de-sac least-squares department is now accepting ballots",
+    "hashtags": "#opticalflow #lucasKanade #leastsquares #computervision #studytok",
+    "likes": 27800,
+    "saves": 7300,
+    "shares": 1600,
+    "sound": "original sound · cv.tok · Orus, Umbriel",
+    "comments": [
+      { "user": "hoa_helen", "text": "as a actual neighborhood watch coordinator i feel SEEN", "likes": 1502, "time": "2h",
+        "replies": [ { "user": "cv.tok", "text": "your whiteboard has never looked so mathematically powerful", "likes": 301, "time": "1h" } ] },
+      { "user": "aperture_andy", "text": "one equation two unknowns destroyed my whole personality", "likes": 987, "time": "4h", "replies": [] },
+      { "user": "flow_state_flo", "text": "wait so house four alone could also not solve it??", "likes": 644, "time": "6h",
+        "replies": [ { "user": "cv.tok", "text": "nope. every single house fits a whole line of motions. only the window pins it down", "likes": 178, "time": "5h" } ] },
+      { "user": "det_dan", "text": "the parallelogram having area nine is my new favorite fact", "likes": 733, "time": "8h",
+        "replies": [ { "user": "cv.tok", "text": "six times three minus three times three. the board does not lie", "likes": 145, "time": "7h" } ] },
+      { "user": "wrong_way_wendy", "text": "i think the flow is just house four's numbers, (2,1) is a coincidence", "likes": 389, "time": "10h",
+        "replies": [ { "user": "cv.tok", "text": "plug (2,1) into all four equations: every one gives zero. not a coincidence, a vote", "likes": 210, "time": "9h" },
+          { "user": "wrong_way_wendy", "text": "ok the unanimous vote got me", "likes": 92, "time": "8h" } ] },
+      { "user": "exam_cram_2026", "text": "worked 2x2 least squares is literally the 2026 paper but with porch lights", "likes": 588, "time": "1d", "replies": [] }
+    ]
+  }
+}

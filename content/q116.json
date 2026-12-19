@@ -1,0 +1,57 @@
+{
+  "id": 116,
+  "title": "Splats, not rays",
+  "format": "confetti-cannon",
+  "module": "g-arch2",
+  "accent": "pink",
+  "mood": "hype",
+  "captions": "karaoke",
+  "posterBeat": "orbit",
+  "cast": {
+    "BARKER": {
+      "voice": "Laomedeia",
+      "style": "Carnival barker at a night festival, hype and delighted, hands-in-the-air energy. Lands hard on technique words like covariance and Jacobian, tiny pause before each reveal.",
+      "label": "",
+      "rate": 1.05
+    },
+    "RIVAL": {
+      "voice": "Umbriel",
+      "style": "Smug, slow, easy-going ray-marcher who feels sorry for you. Lazy drawl, one word per beat of patience.",
+      "label": "NeRF",
+      "rate": 0.9
+    }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "BARKER", "narration": "Millions of glowing discs. Together, one giant star.", "hold": 0.5 },
+    { "key": "primitive", "speaker": "BARKER", "narration": "Every disc is a three D Gaussian: a center, a covariance, an opacity, and a color." },
+    { "key": "anatomy", "speaker": "BARKER", "narration": "The center places it. The covariance stretches it into an ellipsoid, and eigendecomposition splits that into rotation and scale." },
+    { "key": "project", "speaker": "BARKER", "narration": "Aim the camera. Each Gaussian projects to a flat elliptical splat. That mapping is E W A splatting." },
+    { "key": "depth", "speaker": "BARKER", "narration": "Sort every splat back to front, then alpha composite. Overlap becomes color, and the star appears." },
+    { "key": "orbit", "speaker": "BARKER", "narration": "Orbit the camera and everything re-projects. The colors shift with your view, because color is view dependent." },
+    { "key": "train", "speaker": "BARKER", "narration": "Training is differentiable. Image error flows back through the projection Jacobian and nudges each three D Gaussian." },
+    { "key": "rival", "speaker": "RIVAL", "narration": "NeRF asks a neural network about every single ray. Slow." },
+    { "key": "counter", "speaker": "BARKER", "narration": "We just keep the Gaussians. Explicit, and fast." },
+    { "key": "lock", "speaker": "BARKER", "narration": "No rays marched. Just splats, sorted and blended. That is the whole trick.", "hold": 0.8 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "the confetti cannon that renders a whole scene, one translucent ellipse at a time",
+    "hashtags": "#gaussiansplatting #3dgs #nerf #computervision #studytok #graphics",
+    "likes": 31200,
+    "saves": 8400,
+    "shares": 2100,
+    "sound": "original sound · cv.tok · Laomedeia, Umbriel",
+    "comments": [
+      { "user": "splat_fan", "text": "wait so the star is literally just sorted ellipses?? that should not work", "likes": 1502, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "alpha compositing back to front. overlap becomes color. it really is that", "likes": 402, "time": "2h" } ] },
+      { "user": "ray_march_rick", "text": "nerf stan here. this video hurt my feelings and also made sense", "likes": 987, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "the rival voice was requested by several ray marchers in therapy", "likes": 310, "time": "4h" } ] },
+      { "user": "covariance_kid", "text": "i thought covariance was just a stats word, now it is an ellipsoid??", "likes": 654, "time": "7h",
+        "replies": [ { "user": "cv.tok", "text": "mean places it, covariance shapes it. that is the whole primitive", "likes": 188, "time": "6h" } ] },
+      { "user": "ewa_enjoyer", "text": "EWA splatting dropped with no warning and I respected it", "likes": 431, "time": "9h", "replies": [] },
+      { "user": "confused_carl", "text": "so is the projection head discarded like in simclr or kept??", "likes": 210, "time": "11h",
+        "replies": [ { "user": "cv.tok", "text": "wrong video my friend, that is the mirror maze next door. here we keep the gaussians", "likes": 95, "time": "10h" } ] },
+      { "user": "night_festival_nina", "text": "the ferris wheel in the background was unnecessary and I loved it", "likes": 822, "time": "1d", "replies": [] }
+    ]
+  }
+}

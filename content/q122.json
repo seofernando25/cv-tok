@@ -1,0 +1,41 @@
+{
+  "id": 122,
+  "title": "The Camera That Sees Evidence",
+  "format": "heat-sensor",
+  "module": "g-arch2",
+  "accent": "coral",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "bloom",
+  "cast": {
+    "OP": { "voice": "Iapetus", "style": "Calm, precise thermal-camera operator at a security checkpoint. Clipped technical sentences, quietly impressed by what the sensor reveals.", "label": "OPERATOR", "color": "coral" },
+    "SYS": { "voice": "Rasalgethi", "style": "Flat facility readout voice. Even, emotionless, numbers delivered like a machine.", "label": "", "color": "amber" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "OP", "narration": "This camera doesn't see body heat. It sees what the network looks at.", "hold": 0.4 },
+    { "key": "scan", "speaker": "SYS", "narration": "Target class: cat. Confidence zero point nine seven. Scanning for evidence.", "hold": 0.2 },
+    { "key": "grads", "speaker": "OP", "narration": "Gradients flow backward from the cat score into the last convolutional layer." },
+    { "key": "weights", "speaker": "OP", "narration": "Average the gradients inside each channel. One importance weight per channel." },
+    { "key": "sum", "speaker": "OP", "narration": "Weighted sum of the feature maps, then ReLU. Only positive evidence survives.", "hold": 0.3 },
+    { "key": "bloom", "speaker": "OP", "narration": "The heat blooms where the evidence is. The ears. The face.", "hold": 0.4 },
+    { "key": "caveat", "speaker": "SYS", "narration": "Coarse localization only. Not a segmentation. Not causal proof." },
+    { "key": "lock", "speaker": "OP", "narration": "Grad CAM. Gradients say where to look.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "the camera doesn't see heat, it sees evidence",
+    "hashtags": "#gradcam #explainableai #cnn #computervision #studytok",
+    "likes": 31200,
+    "saves": 7400,
+    "shares": 1900,
+    "sound": "original sound · cv.tok · Iapetus, Rasalgethi",
+    "comments": [
+      { "user": "thermal_tina", "text": "wait so the red bits are where the network was LOOKING??", "likes": 1420, "time": "3h", "replies": [ { "user": "cv.tok", "text": "yep. gradient-weighted evidence for the cat class", "likes": 288, "time": "2h" } ] },
+      { "user": "segfault_sam", "text": "so gradcam is basically a segmentation mask, right?", "likes": 640, "time": "5h", "replies": [ { "user": "cv.tok", "text": "no. coarse heatmap, not pixel-accurate. that's the exam trap", "likes": 301, "time": "4h" }, { "user": "segfault_sam", "text": "deleting my notes immediately", "likes": 150, "time": "4h" } ] },
+      { "user": "ear_detector_ed", "text": "the ears lighting up before the face is so satisfying", "likes": 512, "time": "7h", "replies": [] },
+      { "user": "checkpoint_carl", "text": "a security checkpoint thermal camera but for neural nets. incredible format", "likes": 377, "time": "9h", "replies": [ { "user": "cv.tok", "text": "the viewfinder sells it every time", "likes": 96, "time": "8h" } ] },
+      { "user": "saliency_sue", "text": "how is this different from saliency maps again?", "likes": 289, "time": "1d", "replies": [ { "user": "cv.tok", "text": "saliency perturbs the input. grad-cam weights conv channels by the class gradients", "likes": 140, "time": "1d" } ] },
+      { "user": "exam_cram_2026", "text": "Selvaraju 2017 just became my favorite citation", "likes": 203, "time": "1d", "replies": [] }
+    ]
+  }
+}

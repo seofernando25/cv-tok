@@ -1,0 +1,41 @@
+{
+  "id": 124,
+  "title": "Every Pixel Messages Every Pixel",
+  "format": "pixel-messenger",
+  "module": "g-arch2",
+  "accent": "violet",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "aggregate",
+  "cast": {
+    "MOD": { "voice": "Puck", "style": "Moderator of the pixel group chat. Upbeat, teasing, quick — runs the chat like a hype man, lands hard on key words.", "label": "MOD", "color": "violet" },
+    "PIX": { "voice": "Leda", "style": "Pixel-07, a youthful pixel in the grid. Eager, bright, talks fast, slightly out of breath.", "label": "PIXEL-07", "color": "pink" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "MOD", "narration": "Every pixel can message every other pixel. No more passing notes.", "hold": 0.3 },
+    { "key": "old", "speaker": "MOD", "narration": "A convolution only talks to its three by three neighbors." },
+    { "key": "new", "speaker": "MOD", "narration": "A non-local block lets every location message every location at once." },
+    { "key": "qkv", "speaker": "PIX", "narration": "Each message carries three things. Query, key, value." },
+    { "key": "affinity", "speaker": "MOD", "narration": "Query meets key: the affinity. Softmax turns affinities into weights." },
+    { "key": "aggregate", "speaker": "PIX", "narration": "A weighted sum of values pulls context from everywhere into one pixel." },
+    { "key": "residual", "speaker": "MOD", "narration": "A final projection, added back to the input. A block you can drop into ResNet." },
+    { "key": "lock", "speaker": "MOD", "narration": "Conv asks the neighbors. Non-local asks everyone.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "conv passes notes. non-local starts a group chat",
+    "hashtags": "#nonlocal #selfattention #resnet #computervision #studytok",
+    "likes": 24500,
+    "saves": 5800,
+    "shares": 1600,
+    "sound": "original sound · cv.tok · Puck, Leda",
+    "comments": [
+      { "user": "pixel_pal_99", "text": "36 members and every pixel messaging everyone at once. chaos and I love it", "likes": 980, "time": "2h", "replies": [ { "user": "cv.tok", "text": "that's a non-local block, bestie", "likes": 210, "time": "2h" } ] },
+      { "user": "conv_carl", "text": "wait so a convolution is just passing notes to your neighbors", "likes": 640, "time": "4h", "replies": [ { "user": "cv.tok", "text": "exactly. three by three neighborhood, that's the whole reach", "likes": 175, "time": "3h" } ] },
+      { "user": "softmax_sam", "text": "is the attention weight just a softmax of query dot key?", "likes": 430, "time": "6h", "replies": [ { "user": "cv.tok", "text": "yep. affinities through softmax, then a weighted sum of values", "likes": 160, "time": "5h" } ] },
+      { "user": "wrong_wendy", "text": "so non-local networks are just transformers then", "likes": 350, "time": "8h", "replies": [ { "user": "cv.tok", "text": "related idea, but this is a reusable block inside a conv net, not an end-to-end model", "likes": 190, "time": "7h" } ] },
+      { "user": "resnet_rita", "text": "drop-in block for ResNet-50, not a whole model. noted for the exam", "likes": 275, "time": "1d", "replies": [] },
+      { "user": "exam_cram_2026", "text": "Wang et al 2018. cited.", "likes": 190, "time": "1d", "replies": [] }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": 142,
+  "title": "Attention, calculated live",
+  "format": "attention-calculator",
+  "module": "g-vit",
+  "accent": "sky",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "reveal",
+  "cast": {
+    "HOST": {
+      "voice": "Fenrir",
+      "style": "Excitable TV game-show host running a human calculator final. Fast, dramatic, lands hard on every number, tiny pause before each reveal.",
+      "label": "HOST",
+      "color": "sky",
+      "rate": 1.05
+    },
+    "CALLER": {
+      "voice": "Sadachbia",
+      "style": "Lively audience caller shouting the softmax numbers from the crowd. Bright, competitive, slightly out of breath.",
+      "label": "AUDIENCE",
+      "color": "pink",
+      "rate": 1.1
+    }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "HOST", "narration": "Two tokens enter the attention head. Every number on that wall is real.", "hold": 0.5 },
+    { "key": "setup", "speaker": "HOST", "narration": "Token A holds query one zero, key one zero, value one two. Token B holds zero one, one one, three four. Key dim two." },
+    { "key": "dot", "speaker": "HOST", "narration": "Step one: query dot key. Row one scores one and zero. Row two scores one and one." },
+    { "key": "scale", "speaker": "HOST", "narration": "Step two: divide by the square root of key dim. Root two is one point four one four two. One becomes zero point seven zero seven one." },
+    { "key": "soft1", "speaker": "CALLER", "narration": "Step three, row one! Exponentials: two point zero two eight one, and one. Sum: three point zero two eight one. Weights: zero point six six nine eight, zero point three three zero two!" },
+    { "key": "soft2", "speaker": "HOST", "narration": "Row two: both exponentials are two point zero two eight one. Sum four point zero five six two. Weights: one half, one half." },
+    { "key": "mix1", "speaker": "HOST", "narration": "Step four: weighted sum of the value cards. Row one: zero point six six nine eight times one two, plus zero point three three zero two times three four." },
+    { "key": "mix2", "speaker": "HOST", "narration": "That gives one point six six zero four, two point six six zero four. Row two: half of each value. Two, three." },
+    { "key": "reveal", "speaker": "HOST", "narration": "Final output: one point six six zero four, two point six six zero four. Two, three. Lock it in!", "hold": 0.8 },
+    { "key": "scaleup", "speaker": "HOST", "narration": "This exact maths runs in every head. Our C I F A R one hundred V I T notebook: sixty four tokens, four heads, key dim thirty two, eight layers." },
+    { "key": "lock", "speaker": "HOST", "narration": "Four steps. Every head. Every layer. That is attention.", "hold": 1.0 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "a whole attention head, calculated live on game-show TV with real numbers",
+    "hashtags": "#vit #attention #softmax #computervision #studytok",
+    "likes": 32600,
+    "saves": 8200,
+    "shares": 2100,
+    "sound": "original sound · cv.tok · Fenrir, Sadachbia",
+    "comments": [
+      { "user": "softmax_sam", "text": "the audience calling out the exponentials was unreal", "likes": 2104, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "that's the whole softmax: exp, sum, divide. row one weights came out 0.6698 and 0.3302.", "likes": 402, "time": "2h" } ] },
+      { "user": "dot_product_dana", "text": "wait why do we divide by root two", "likes": 1502, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "scaling by root of key dim keeps the dot products from getting too large before softmax. key dim two, so root two = 1.4142.", "likes": 331, "time": "4h" } ] },
+      { "user": "half_half_hank", "text": "row two being exactly one half and one half is weirdly satisfying", "likes": 987, "time": "6h", "replies": [] },
+      { "user": "wrong_wanda", "text": "shouldn't both rows get weights 0.7 and 0.3?", "likes": 654, "time": "8h",
+        "replies": [ { "user": "cv.tok", "text": "row one is 0.6698 / 0.3302. row two is exactly 0.5 / 0.5 because both scaled scores are equal (0.7071).", "likes": 288, "time": "7h" } ] },
+      { "user": "game_show_gus", "text": "the host voice deserves its own show", "likes": 1733, "time": "2h", "replies": [] },
+      { "user": "cifar_carl", "text": "64 tokens, 4 heads, key dim 32, 8 layers. writing that on my hand for the exam", "likes": 821, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "same four steps in every head of every layer. that's the whole trick.", "likes": 190, "time": "22h" } ] }
+    ]
+  }
+}

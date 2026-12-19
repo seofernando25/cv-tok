@@ -10,13 +10,14 @@
 // appears (and hot-reloads) the moment its files land on disk — no build step, no restart.
 
 import { createServer } from 'node:http';
-import { existsSync, readFileSync, statSync, createReadStream } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, statSync, createReadStream } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, extname, join, normalize, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildEntry } from './lib/timeline.js';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
+const MAX_ID = Math.max(0, ...readdirSync(join(ROOT, 'content')).filter((f) => /^q\d+\.json$/.test(f)).map((f) => parseInt(f.slice(1), 10)));
 const PORT = Number(process.env.PORT || 4173);
 
 const MIME = {
@@ -51,13 +52,13 @@ function fileRev(paths) {
 function catalog() {
   const briefs = readJson(join(ROOT, 'data/briefs.json'), { modules: {}, videos: [] });
   const questions = readJson(join(ROOT, 'data/questions.json'), []);
-  const audioManifest = Object.fromEntries(Array.from({ length: 100 }, (_, i) => [String(i + 1), readJson(join(ROOT, `data/audio/q${String(i + 1).padStart(2, '0')}.json`), null)]));
+  const audioManifest = Object.fromEntries(Array.from({ length: MAX_ID }, (_, i) => [String(i + 1), readJson(join(ROOT, `data/audio/q${String(i + 1).padStart(2, '0')}.json`), null)]));
   const videos = [];
   const pending = [];
   const rev = {};
   let withAudio = 0;
 
-  for (let id = 1; id <= 100; id++) {
+  for (let id = 1; id <= MAX_ID; id++) {
     const nn = String(id).padStart(2, '0');
     const contentPath = join(ROOT, 'content', `q${nn}.json`);
     const scenePath = join(ROOT, 'videos', `q${nn}.js`);
@@ -92,7 +93,7 @@ function catalog() {
   videos.sort((a, b) => (rank.get(a.id) ?? 99) - (rank.get(b.id) ?? 99));
   const formats = readJson(join(ROOT, 'data/formats.json'), { formats: [] }).formats;
   const formatNames = Object.fromEntries(formats.map((f) => [f.slug, { name: f.name, group: f.group }]));
-  return { generatedAt: new Date().toISOString(), total: 100, ready: videos.length, withAudio, pending, rev, modules: briefs.modules, formats: formatNames, videos };
+  return { generatedAt: new Date().toISOString(), total: MAX_ID, ready: videos.length, withAudio, pending, rev, modules: briefs.modules, formats: formatNames, videos };
 }
 
 // ── SSE broadcast: poll stat signatures twice a second, push only when something changes ──

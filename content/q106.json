@@ -1,0 +1,55 @@
+{
+  "id": 106,
+  "title": "Three knobs, one ratio",
+  "format": "volume-knob",
+  "module": "g-arch2",
+  "accent": "amber",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "compound",
+  "cast": {
+    "ENGINEER": {
+      "voice": "Sulafat",
+      "style": "Calm, precise audio engineer. Low and unhurried, lets each demonstration land before naming it. Warm, never rushed.",
+      "label": "",
+      "color": "amber",
+      "rate": 0.95
+    }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "ENGINEER", "narration": "Three knobs. Turn just one, and the music falls apart.", "hold": 0.5 },
+    { "key": "panel", "speaker": "ENGINEER", "narration": "Depth. Width. Resolution. This stereo sounds right only when all three move together." },
+    { "key": "depth-alone", "speaker": "ENGINEER", "narration": "Depth alone. More layers, same width, same image. Hear that smear?" },
+    { "key": "width-alone", "speaker": "ENGINEER", "narration": "Width alone. More channels, same depth. Thin and reedy." },
+    { "key": "res-alone", "speaker": "ENGINEER", "narration": "Resolution alone. A bigger image the network cannot chew. All hiss." },
+    { "key": "compound", "speaker": "ENGINEER", "narration": "EfficientNet does compound scaling. One coefficient turns all three knobs in a fixed ratio.", "hold": 0.3 },
+    { "key": "ladder", "speaker": "ENGINEER", "narration": "B zero is the baseline. B one to B seven scale all three together." },
+    { "key": "b7", "speaker": "ENGINEER", "narration": "B seven, the largest, compounds the NAS-designed B zero." },
+    { "key": "budget", "speaker": "ENGINEER", "narration": "Parameters, memory, detail. All grow together, and the budget buys more accuracy than any single knob." },
+    { "key": "lock", "speaker": "ENGINEER", "narration": "One knob distorts. Three in ratio, perfect audio. That is compound scaling.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "three knobs, one coefficient, zero distortion",
+    "hashtags": "#efficientnet #compoundscaling #cnn #computervision #studytok",
+    "likes": 31200,
+    "saves": 8400,
+    "shares": 2100,
+    "sound": "original sound · cv.tok · Sulafat",
+    "comments": [
+      { "user": "knob_twister", "text": "turned one knob in my head and immediately heard the distortion", "likes": 1402, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "that is the whole paper in one stereo", "likes": 288, "time": "2h" } ] },
+      { "user": "b7_stan", "text": "wait so b7 is just b0 with all three knobs turned??", "likes": 876, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "yep. same baseline, compounded. depth, width, resolution together", "likes": 301, "time": "4h" } ] },
+      { "user": "res_first_ray", "text": "pretty sure you should max resolution first, it sees the most detail", "likes": 523, "time": "7h",
+        "replies": [
+          { "user": "cv.tok", "text": "resolution alone just hands a bigger image to a network that cannot chew it. balance beats any single knob", "likes": 240, "time": "6h" },
+          { "user": "res_first_ray", "text": "ok the hiss sold me", "likes": 88, "time": "5h" }
+        ] },
+      { "user": "hifi_helen", "text": "the vu meters pegging when he turns one knob is too real", "likes": 611, "time": "2h", "replies": [] },
+      { "user": "nas_ned", "text": "b0 came out of a neural architecture search and then they just turned knobs", "likes": 389, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "NAS found the baseline, compound scaling grew the family", "likes": 120, "time": "1d" } ] },
+      { "user": "exam_cram_2026", "text": "screenshot the last frame, that is the exam answer", "likes": 274, "time": "1d", "replies": [] }
+    ]
+  }
+}

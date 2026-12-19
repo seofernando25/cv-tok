@@ -1,0 +1,61 @@
+{
+  "id": 135,
+  "title": "Look close, not everywhere",
+  "format": "recurrent-lookup",
+  "module": "g-flow",
+  "accent": "rose",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "lookup",
+  "cast": {
+    "DETECTIVE": {
+      "voice": "Umbriel",
+      "style": "Low, unhurried noir detective under a desk lamp. Dry humor, long pauses, lands hard on 'lookup' and 'all-pairs'.",
+      "label": "THE DETECTIVE",
+      "color": "rose",
+      "rate": 0.9
+    },
+    "DISPATCH": {
+      "voice": "Schedar",
+      "style": "Flat police-dispatch reader, monotonic case-file updates, no emotion, perfect diction.",
+      "label": "DISPATCH",
+      "color": "amber",
+      "rate": 1.0
+    }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "DETECTIVE", "narration": "He moved between frames. I am not searching every photo twice.", "hold": 0.4 },
+    { "key": "allpairs", "speaker": "DETECTIVE", "narration": "RAFT, 2020. First, correlate everything with everything. Every location in one frame against every location in the other." },
+    { "key": "memory", "speaker": "DETECTIVE", "narration": "That all-pairs volume is accurate. It is also memory-hungry. It stays pinned to the wall, fixed." },
+    { "key": "lookup", "speaker": "DETECTIVE", "narration": "Each iteration, I look only around the current estimate. A small neighborhood, sampled at several pyramid levels." },
+    { "key": "gru", "speaker": "DETECTIVE", "narration": "The GRU reads context, the previous flow, and this lookup. Then it updates the flow field." },
+    { "key": "iter", "speaker": "DISPATCH", "narration": "Iteration four. New estimate: two right, one up. Confidence rising." },
+    { "key": "converge", "speaker": "DETECTIVE", "narration": "Look, update, look again. Twelve iterations, and the estimate walks straight to the truth." },
+    { "key": "contrast", "speaker": "DETECTIVE", "narration": "No coarse-to-fine restart. One high-resolution flow field, refined in place." },
+    { "key": "lock", "speaker": "DETECTIVE", "narration": "Correlate once, everywhere. Then look close, around where you already think he is.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "correlate once, everywhere. then look close (RAFT, 2020)",
+    "hashtags": "#raft #opticalflow #computervision #studytok #noir",
+    "likes": 22100,
+    "saves": 5900,
+    "shares": 980,
+    "sound": "original sound · cv.tok · Umbriel, Schedar",
+    "comments": [
+      { "user": "corkboard_carl", "text": "the red string budget on this video alone", "likes": 743, "time": "2h",
+        "replies": [ { "user": "cv.tok", "text": "every string is a real correlation score", "likes": 181, "time": "1h" } ] },
+      { "user": "gru_greg", "text": "wait the GRU looks at the SAME wall every iteration?", "likes": 512, "time": "4h",
+        "replies": [
+          { "user": "cv.tok", "text": "same wall, different neighborhood. the lookup window moves with the current flow estimate", "likes": 134, "time": "3h" },
+          { "user": "gru_greg", "text": "so the wall is the memory and the magnifier is the query", "likes": 97, "time": "3h" }
+        ] },
+      { "user": "memory_mia", "text": "all-pairs is accurate but memory-hungry is going on my flashcards", "likes": 301, "time": "6h", "replies": [] },
+      { "user": "pyramid_pat", "text": "pretty sure RAFT also uses a pyramid, no?", "likes": 210, "time": "8h",
+        "replies": [ { "user": "cv.tok", "text": "it does! a correlation pyramid for multi-scale lookup. but the flow field itself stays single-scale, high-res, refined in place", "likes": 88, "time": "7h" } ] },
+      { "user": "exam_cram_2026", "text": "look update look again look update look again", "likes": 178, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "twelve times. that's the whole trick", "likes": 59, "time": "1d" } ] },
+      { "user": "noir_nina", "text": "the desk lamp did more for my understanding than my professor", "likes": 156, "time": "1d", "replies": [] }
+    ]
+  }
+}

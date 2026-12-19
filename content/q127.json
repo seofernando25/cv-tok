@@ -1,0 +1,45 @@
+{
+  "id": 127,
+  "title": "Thirty-Two Times Cheaper",
+  "format": "partitioned-office",
+  "module": "g-conv2",
+  "accent": "sky",
+  "mood": "minimal",
+  "captions": "karaoke",
+  "posterBeat": "counter",
+  "cast": {
+    "MANAGER": { "voice": "Alnilam", "style": "Dry, precise office manager. Clipped sentences, treats the floor plan like a budget spreadsheet. Never raises her voice.", "label": "THE MANAGER" },
+    "INTERN": { "voice": "Leda", "style": "Youthful, curious intern. Asks the naive question everyone else is thinking. Slightly out of breath.", "label": "INTERN" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "MANAGER", "narration": "Everyone in this office talks to everyone. It costs a fortune.", "hold": 0.3 },
+    { "key": "open-plan", "speaker": "MANAGER", "narration": "Standard convolution. Two fifty-six channels in, two fifty-six filters out, three by three kernel. Everyone connects to everyone." },
+    { "key": "bill", "speaker": "MANAGER", "narration": "Five hundred eighty-nine thousand, eight hundred twenty-four weights." },
+    { "key": "partitions", "speaker": "MANAGER", "narration": "Now drop the glass. Thirty-two pods. Eight channels each. Conversations stay inside a pod." },
+    { "key": "counter", "speaker": "MANAGER", "narration": "Same kernel, same filters. Eighteen thousand four hundred thirty-two weights. Thirty-two times cheaper.", "hold": 0.3 },
+    { "key": "why", "speaker": "INTERN", "narration": "So each output filter only sees eight input channels?" },
+    { "key": "see", "speaker": "MANAGER", "narration": "Exactly. That is the whole trick. The walls do the sharing." },
+    { "key": "locked", "speaker": "MANAGER", "narration": "But pods cannot share ideas. The mixer door between them stays locked." },
+    { "key": "mixer-q", "speaker": "INTERN", "narration": "Then how does anything cross the glass?" },
+    { "key": "mixer-a", "speaker": "MANAGER", "narration": "A pointwise convolution, or a channel shuffle. That is the mixer. Watch them rotate." },
+    { "key": "depthwise", "speaker": "MANAGER", "narration": "Push it further. One channel per room. That is depthwise. MobileNet lives here." },
+    { "key": "lock", "speaker": "MANAGER", "narration": "Thirty-two times fewer weights. The walls are the point.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "grouped conv is just an office with glass walls and a budget",
+    "hashtags": "#groupedconv #resnext #shufflenet #mobilenet #computervision #studytok",
+    "likes": 18300,
+    "saves": 5400,
+    "shares": 760,
+    "sound": "original sound · cv.tok · Alnilam, Leda",
+    "comments": [
+      { "user": "pod_life_priya", "text": "the mixer door being locked is such a good way to remember the trade-off", "likes": 842, "time": "3h", "replies": [ { "user": "cv.tok", "text": "locked until a pointwise conv or channel shuffle brings the key", "likes": 190, "time": "2h" } ] },
+      { "user": "depthwise_dan", "text": "wait so depthwise is just grouped conv with G equals the channel count??", "likes": 511, "time": "5h", "replies": [ { "user": "cv.tok", "text": "exactly. every channel gets its own room and its own filter", "likes": 143, "time": "4h" } ] },
+      { "user": "param_penny", "text": "pretty sure grouped conv with G=32 gives 256*256*9/32 weights not 256*8*9", "likes": 265, "time": "7h", "replies": [ { "user": "cv.tok", "text": "same number! 256*256*9/32 = 256*8*9 = 18,432. each output channel only sees 8 inputs", "likes": 98, "time": "6h" } ] },
+      { "user": "open_plan_oscar", "text": "i worked in an open plan office once. this video is personally offensive", "likes": 1204, "time": "2h", "replies": [] },
+      { "user": "resnext_rita", "text": "ResNeXt with 32 groups finally makes sense, the pods clicked it for me", "likes": 377, "time": "1d", "replies": [ { "user": "cv.tok", "text": "cardinality is just how many pods you can afford", "likes": 88, "time": "1d" } ] },
+      { "user": "shuffle_sam", "text": "the employees rotating pods at the end was weirdly satisfying", "likes": 290, "time": "1d", "replies": [] }
+    ]
+  }
+}

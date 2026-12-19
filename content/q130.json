@@ -1,0 +1,42 @@
+{
+  "id": 130,
+  "title": "One Pixel Cannot Tell",
+  "format": "chameleon-pixel",
+  "module": "g-flow",
+  "accent": "lime",
+  "mood": "dreamy",
+  "captions": "karaoke",
+  "posterBeat": "ambiguous",
+  "cast": {
+    "NARRATOR": { "voice": "Vindemiatrix", "style": "Hushed nature-documentary narrator. Gentle, wonder-struck, leaves little pauses for the animal to answer.", "label": "NARRATOR" },
+    "CHAMELEON": { "voice": "Enceladus", "style": "Breathy, playful chameleon. Warm and slightly mischievous, speaks in short confident sentences.", "label": "CHAMELEON" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "NARRATOR", "narration": "Watch one spot on this chameleon. Just one. Good luck.", "hold": 0.3 },
+    { "key": "constancy", "speaker": "CHAMELEON", "narration": "I walk. My spots keep their color. Same brightness, new position. That is brightness constancy." },
+    { "key": "equation", "speaker": "NARRATOR", "narration": "Linearize that and you get one constraint: I x times u, plus I y times v, plus I t, equals zero." },
+    { "key": "aperture", "speaker": "NARRATOR", "narration": "Now look through a tiny hole. One spot. One edge." },
+    { "key": "ambiguous", "speaker": "CHAMELEON", "narration": "Inside the hole the edge looks straight. I could slide along it any which way. Every arrow fits." },
+    { "key": "one-eq", "speaker": "NARRATOR", "narration": "One equation. Two unknowns. u and v. That is the aperture problem." },
+    { "key": "fix", "speaker": "NARRATOR", "narration": "So methods borrow context: a window of neighbors, smoothness, learned features." },
+    { "key": "datasets", "speaker": "NARRATOR", "narration": "Middlebury, KITTI, Sintel. Flow datasets all fight this same battle." },
+    { "key": "lock", "speaker": "CHAMELEON", "narration": "One pixel cannot tell you which way it moved. Ask its neighbors.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "brightness constancy is easy. the aperture problem is where one pixel gives up",
+    "hashtags": "#opticalflow #apertureproblem #lucaskanade #computervision #studytok",
+    "likes": 24100,
+    "saves": 7300,
+    "shares": 1300,
+    "sound": "original sound · cv.tok · Vindemiatrix, Enceladus",
+    "comments": [
+      { "user": "flow_fiona", "text": "one equation two unknowns. the chameleon explained the aperture problem better than my textbook", "likes": 1120, "time": "3h", "replies": [ { "user": "cv.tok", "text": "the hole is the whole problem. one pixel sees an edge, not a motion", "likes": 265, "time": "2h" } ] },
+      { "user": "constancy_carl", "text": "wait so brightness constancy is just... the spot keeps its color as it moves??", "likes": 640, "time": "5h", "replies": [ { "user": "cv.tok", "text": "yep. same intensity, new position. linearize that and you get the flow constraint", "likes": 158, "time": "4h" } ] },
+      { "user": "lukas_k", "text": "pretty sure the fix is just more equations not learned features", "likes": 302, "time": "7h", "replies": [ { "user": "cv.tok", "text": "both. a window of neighbors gives more equations, smoothness and learned features add more constraints", "likes": 121, "time": "6h" } ] },
+      { "user": "sintel_sam", "text": "Middlebury KITTI Sintel FlyingThings. name every dataset and I will cry", "likes": 478, "time": "1d", "replies": [] },
+      { "user": "macro_mia", "text": "the nature doc voice for a math concept is unreal. 10/10 would be confused by a chameleon again", "likes": 1560, "time": "2h", "replies": [ { "user": "cv.tok", "text": "david attenborough would want you to know u and v are still undetermined", "likes": 402, "time": "1h" } ] },
+      { "user": "occlusion_olive", "text": "what happens when the spot walks behind the branch? occlusions break the match right", "likes": 233, "time": "1d", "replies": [ { "user": "cv.tok", "text": "exactly. pixels leaving the frame or hiding behind things invalidate the direct match", "likes": 88, "time": "1d" } ] }
+    ]
+  }
+}

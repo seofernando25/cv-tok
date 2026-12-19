@@ -1,0 +1,46 @@
+{
+  "id": 137,
+  "title": "Near trees rush. Far mountains crawl.",
+  "format": "drone-footage",
+  "module": "g-flow",
+  "accent": "emerald",
+  "mood": "epic",
+  "captions": "karaoke",
+  "posterBeat": "focus",
+  "cast": {
+    "PILOT": { "voice": "Charon", "style": "Calm, low, experienced drone pilot narrating over the engine hum. Warm, unhurried, lands hard on the key numbers.", "label": "PILOT" },
+    "ONBOARD": { "voice": "Iapetus", "style": "Flat, precise onboard-computer voice reading telemetry and equations. No emotion, perfect diction, slight pause before each number.", "label": "ONBOARD", "rate": 1.0 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "PILOT", "narration": "Near trees scream past the edges. Far mountains barely move. One camera. Why?", "hold": 0.4 },
+    { "key": "rig", "speaker": "ONBOARD", "narration": "Forward speed zero point one metres per step. Focal length five hundred pixels. Altitude hold." },
+    { "key": "equation", "speaker": "PILOT", "narration": "Image motion has two parts. Translation divides by depth Z. Rotation does not care about depth at all." },
+    { "key": "formula", "speaker": "ONBOARD", "narration": "u equals f T x minus x T z, all over Z. v equals f T y minus y T z, all over Z." },
+    { "key": "example", "speaker": "PILOT", "narration": "Point at five metres, pixel offset one hundred, fifty. u is minus two. v is minus one." },
+    { "key": "focus", "speaker": "PILOT", "narration": "Every arrow points at the principal point. That is the focus of expansion.", "hold": 0.3 },
+    { "key": "half", "speaker": "ONBOARD", "narration": "Same pixel at ten metres. u is minus one, v is minus zero point five. Exactly half." },
+    { "key": "rotation", "speaker": "PILOT", "narration": "Now tilt the camera. Rotational flow swings every pixel around the centre, near or far. Depth cannot save you." },
+    { "key": "total", "speaker": "ONBOARD", "narration": "Total flow is translational plus rotational. Add them, pixel by pixel." },
+    { "key": "lock", "speaker": "PILOT", "narration": "Translation divides by depth. Rotation ignores it. That is how one camera reads a three dimensional world.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "the drone computer is doing geometry at 60 fps and you are doing vibes",
+    "hashtags": "#opticalflow #egomotion #computervision #drone #studytok",
+    "likes": 31200,
+    "saves": 8400,
+    "shares": 2100,
+    "sound": "original sound · cv.tok · Charon, Iapetus",
+    "comments": [
+      { "user": "fpv_fiend", "text": "watched this with my goggles on. the HUD green hit different", "likes": 1402, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "the onboard computer never blinks. respect the grid", "likes": 288, "time": "2h" } ] },
+      { "user": "depth_perception_dan", "text": "wait so rotation ignores depth completely?? then how does the drone know how far the mountain is", "likes": 877, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "it does not from rotation alone. translation gives you the 1 over Z signal, rotation has to be removed first", "likes": 341, "time": "4h" } ] },
+      { "user": "focus_of_expansion_fan", "text": "every arrow pointing at the principal point was weirdly satisfying", "likes": 512, "time": "7h", "replies": [] },
+      { "user": "math_with_marcus", "text": "pretty sure u should be plus 2 not minus 2", "likes": 203, "time": "9h",
+        "replies": [ { "user": "cv.tok", "text": "x is plus 100 and T z is plus 0.1, so f T x minus x T z is 0 minus 10, over 5. minus 2. flow points toward the principal point", "likes": 190, "time": "8h" } ] },
+      { "user": "snow_tyres", "text": "the exactly half at ten metres is the whole video for me", "likes": 640, "time": "1d", "replies": [] },
+      { "user": "exam_cram_2026", "text": "this is literally the flow question on the 2026 paper but with a drone", "likes": 388, "time": "1d", "replies": [] }
+    ]
+  }
+}

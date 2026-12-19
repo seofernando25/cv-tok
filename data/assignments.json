@@ -1,47 +1,89 @@
 {
   "order": [
     24,
+    101,
+    102,
     51,
     32,
+    103,
     52,
     15,
+    104,
+    105,
     53,
+    106,
     50,
+    107,
     54,
+    108,
     6,
+    109,
+    110,
     55,
     56,
+    111,
+    112,
     23,
     30,
+    113,
     57,
+    114,
     3,
+    115,
     58,
+    116,
     27,
+    117,
     59,
+    118,
+    119,
     60,
     35,
+    120,
+    121,
     19,
     61,
+    122,
     62,
+    123,
     5,
+    124,
     14,
     43,
+    125,
+    126,
     63,
+    127,
+    128,
     64,
     65,
+    129,
     34,
+    130,
+    131,
     17,
     66,
+    132,
     36,
+    133,
     67,
     7,
+    134,
+    135,
     68,
+    136,
+    137,
     39,
     69,
     70,
+    138,
+    139,
     37,
+    140,
     21,
     25,
+    141,
+    142,
     71,
     72,
     22,
@@ -601,6 +643,216 @@
       "format": "csi-enhance",
       "group": "story",
       "length": "short"
+    },
+    "101": {
+      "format": "whiteboard-derby",
+      "group": "craft",
+      "length": "mid"
+    },
+    "102": {
+      "format": "snowball-stand",
+      "group": "story",
+      "length": "mid"
+    },
+    "103": {
+      "format": "swiss-army-knife",
+      "group": "craft",
+      "length": "mid"
+    },
+    "104": {
+      "format": "highway-skip",
+      "group": "visual",
+      "length": "long"
+    },
+    "105": {
+      "format": "potluck-dinner",
+      "group": "social",
+      "length": "short"
+    },
+    "106": {
+      "format": "volume-knob",
+      "group": "craft",
+      "length": "short"
+    },
+    "107": {
+      "format": "food-truck",
+      "group": "story",
+      "length": "short"
+    },
+    "108": {
+      "format": "square-dance",
+      "group": "social",
+      "length": "short"
+    },
+    "109": {
+      "format": "security-sweep",
+      "group": "visual",
+      "length": "mid"
+    },
+    "110": {
+      "format": "assembly-line",
+      "group": "craft",
+      "length": "mid"
+    },
+    "111": {
+      "format": "spotlight-floor",
+      "group": "visual",
+      "length": "mid"
+    },
+    "112": {
+      "format": "cookie-cutter",
+      "group": "craft",
+      "length": "mid"
+    },
+    "113": {
+      "format": "paint-by-numbers",
+      "group": "craft",
+      "length": "short"
+    },
+    "114": {
+      "format": "zoom-lens",
+      "group": "visual",
+      "length": "mid"
+    },
+    "115": {
+      "format": "hologram-booth",
+      "group": "visual",
+      "length": "long"
+    },
+    "116": {
+      "format": "confetti-cannon",
+      "group": "game",
+      "length": "mid"
+    },
+    "117": {
+      "format": "mirror-maze",
+      "group": "game",
+      "length": "mid"
+    },
+    "118": {
+      "format": "conveyor-queue",
+      "group": "visual",
+      "length": "short"
+    },
+    "119": {
+      "format": "student-teacher",
+      "group": "story",
+      "length": "short"
+    },
+    "120": {
+      "format": "recipe-card",
+      "group": "craft",
+      "length": "mid"
+    },
+    "121": {
+      "format": "art-forger",
+      "group": "story",
+      "length": "mid"
+    },
+    "122": {
+      "format": "heat-sensor",
+      "group": "visual",
+      "length": "short"
+    },
+    "123": {
+      "format": "dam-and-gates",
+      "group": "visual",
+      "length": "mid"
+    },
+    "124": {
+      "format": "pixel-messenger",
+      "group": "social",
+      "length": "short"
+    },
+    "125": {
+      "format": "stereo-hourglass",
+      "group": "visual",
+      "length": "mid"
+    },
+    "126": {
+      "format": "teacher-student-depth",
+      "group": "story",
+      "length": "short"
+    },
+    "127": {
+      "format": "partitioned-office",
+      "group": "social",
+      "length": "short"
+    },
+    "128": {
+      "format": "rubber-sheet-grid",
+      "group": "visual",
+      "length": "short"
+    },
+    "129": {
+      "format": "voxel-sculptor",
+      "group": "craft",
+      "length": "short"
+    },
+    "130": {
+      "format": "chameleon-pixel",
+      "group": "story",
+      "length": "short"
+    },
+    "131": {
+      "format": "neighborhood-vote",
+      "group": "game",
+      "length": "mid"
+    },
+    "132": {
+      "format": "smooth-jello",
+      "group": "visual",
+      "length": "short"
+    },
+    "133": {
+      "format": "correlation-engine",
+      "group": "craft",
+      "length": "mid"
+    },
+    "134": {
+      "format": "pyramid-warper",
+      "group": "visual",
+      "length": "mid"
+    },
+    "135": {
+      "format": "recurrent-lookup",
+      "group": "game",
+      "length": "mid"
+    },
+    "136": {
+      "format": "cost-tokenizer",
+      "group": "craft",
+      "length": "mid"
+    },
+    "137": {
+      "format": "drone-footage",
+      "group": "visual",
+      "length": "mid"
+    },
+    "138": {
+      "format": "window-vs-whole",
+      "group": "thinking",
+      "length": "short"
+    },
+    "139": {
+      "format": "shifting-puzzle",
+      "group": "game",
+      "length": "mid"
+    },
+    "140": {
+      "format": "tile-merger",
+      "group": "craft",
+      "length": "short"
+    },
+    "141": {
+      "format": "neighbor-bias",
+      "group": "social",
+      "length": "short"
+    },
+    "142": {
+      "format": "attention-calculator",
+      "group": "craft",
+      "length": "mid"
     }
   }
 }

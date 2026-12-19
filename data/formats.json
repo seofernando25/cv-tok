@@ -1960,6 +1960,636 @@
       "visual": "Surveillance operator desk with CRT monitors, scanlines, zoom-enhance boxes snapping onto a grid, a green terminal printing f=500, point clouds snapping together via an alignment animation. Phosphor-green and black.",
       "mood": "noir",
       "captions": "karaoke"
+    },
+    {
+      "slug": "whiteboard-derby",
+      "name": "Whiteboard derby",
+      "group": "craft",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A marker races across a whiteboard computing a full forward and backward pass by hand; erased wrong turns, margin scribbles, a stopwatch.",
+      "structure": [],
+      "cast": {},
+      "visual": "Off-white whiteboard with marker handwriting drawn stroke by stroke, coloured pens for forward (blue) and backward (red), eraser smears, a graph of nodes and arrows drawn live.",
+      "mood": "playful",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "snowball-stand",
+      "name": "Snowball stand",
+      "group": "story",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A lemonade stand that started as a tiny roadside operation and snowballed into winning a city-wide bake-off. Two cash registers (the two GPUs) ring up orders in parallel. The stand owner narrates how going deeper and using GPUs changed everything.",
+      "structure": [],
+      "cast": {},
+      "visual": "Warm 1950s roadside-stand aesthetic: striped awning, chalkboard menu, two brass cash registers side by side, a queue of image cards, a trophy labeled ImageNet 2012, snowball particles growing as the stand scales. Cream, red and teal palette.",
+      "mood": "hype",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "swiss-army-knife",
+      "name": "Swiss army knife",
+      "group": "craft",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A Swiss army knife where every tool (1x1 blade, 3x3 saw, 5x5 file, pool scissors) works on the same piece of material simultaneously, then the results are bundled together. A meticulous craftsman demonstrates each tool.",
+      "structure": [],
+      "cast": {},
+      "visual": "Brushed metal and red enamel, tool implements folding out in parallel from a central handle, each tool leaving a different colored mark on a work piece, then all marks combined into one pattern. Industrial product-photography lighting.",
+      "mood": "playful",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "highway-skip",
+      "name": "Highway skip",
+      "group": "visual",
+      "seconds": [
+        110,
+        180
+      ],
+      "premise": "A mountain highway with local roads (the residual branch F(x)) winding through terrain, plus a straight express tunnel (the identity skip x) bored through the mountain. Traffic (information and gradients) flows through both and merges at the other side. The tunnel is what makes crossing the mountain possible at all.",
+      "structure": [],
+      "cast": {},
+      "visual": "Top-down satellite view of a mountain range, a winding road and a straight glowing tunnel, cars as light particles flowing through both paths and merging, elevation contours, a gradient-flow visualization showing signal strength preserved through the tunnel. Dark terrain with bright road lights.",
+      "mood": "epic",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "potluck-dinner",
+      "name": "Potluck dinner",
+      "group": "social",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A potluck dinner where every guest brings a dish and shares it with everyone who arrived before them. Each new guest adds their dish to the communal table (concatenation) and gets to taste everything already there. The table grows but everyone benefits from everyone else's cooking.",
+      "structure": [],
+      "cast": {},
+      "visual": "Warm overhead view of a long communal table, dishes accumulating as guests arrive, colored steam rising from each dish, hands reaching across to sample earlier dishes, a growth-rate counter on a chalkboard. Cozy amber and deep green palette.",
+      "mood": "playful",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "volume-knob",
+      "name": "Volume knob",
+      "group": "craft",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A hi-fi stereo with three knobs: DEPTH, WIDTH, RESOLUTION. Turning just one knob distorts the sound; turning all three together in the right ratio produces perfect audio. A calm audio engineer demonstrates compound scaling.",
+      "structure": [],
+      "cast": {},
+      "visual": "Minimalist hi-fi aesthetic: brushed aluminum panel, three large rotary knobs with indicator lights, a waveform display that distorts when knobs are unbalanced and clears when balanced, VU meters. Dark charcoal with warm amber accents.",
+      "mood": "minimal",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "food-truck",
+      "name": "Food truck",
+      "group": "story",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A gourmet food truck that serves the same quality as a full restaurant but with a fraction of the equipment. The trick: prep each ingredient separately (depthwise) then combine them quickly at the window (pointwise). The owner explains how this slims down the menu without losing flavor.",
+      "structure": [],
+      "cast": {},
+      "visual": "Vibrant food-truck aesthetic: chrome and teal truck exterior, an open service window, ingredients moving through separate prep stations then combining at the pass, a menu board with strikethrough prices, a generator humming. Sunset orange and teal palette.",
+      "mood": "hype",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "square-dance",
+      "name": "Square dance",
+      "group": "social",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A square dance where dancers are split into groups that only interact within their group (grouped conv), but every few moves the caller yells 'shuffle!' and everyone swaps partners (channel shuffle) so information flows between groups. The caller explains why the shuffle is essential.",
+      "structure": [],
+      "cast": {},
+      "visual": "Warm gymnasium or barn-dance aesthetic: wooden floor, colored dots as dancers in group formations, a caller silhouette with a microphone, arrows showing the shuffle pattern, banner reading 'ShuffleNet'. Warm wood tones with bright group colors.",
+      "mood": "playful",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "security-sweep",
+      "name": "Security sweep",
+      "group": "visual",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A security control room with a single radar sweep that detects all targets in one pass, versus the old method of pointing a camera at each suspicious region one by one. The operator watches the grid light up with bounding boxes in real time.",
+      "structure": [],
+      "cast": {},
+      "visual": "Dark control-room aesthetic: a circular radar display divided into a 7x7 grid, sweeping radar line, blips that resolve into bounding boxes with class labels, a confidence meter, monochrome green phosphor glow with red alert accents.",
+      "mood": "tense",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "assembly-line",
+      "name": "Assembly line",
+      "group": "craft",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A factory assembly line that evolved: first, every part was hand-carried to a separate machine (R-CNN: one CNN pass per region). Then the factory installed a single shared conveyor belt that carries the whole chassis past all stations at once (Fast R-CNN: one CNN pass, RoI pooling). The floor manager narrates the efficiency gain.",
+      "structure": [],
+      "cast": {},
+      "visual": "Industrial factory floor in warm sepia and steel blue, conveyor belts, robotic arms, parts moving along the line, a before/after split screen showing the old slow method vs the new shared-conveyor method, efficiency counter ticking up.",
+      "mood": "lofi",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "spotlight-floor",
+      "name": "Spotlight floor",
+      "group": "visual",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A theater stage with hundreds of background actors (easy negative anchors) and a few principal performers (positive anchors). A spotlight operator uses focal loss as a dimmer: background actors who are confidently correctly classified get dimmed to near-darkness, while uncertain and wrong predictions stay bright. The director explains why this fixes the class imbalance.",
+      "structure": [],
+      "cast": {},
+      "visual": "Dark theater aesthetic: a stage floor crowded with silhouette actors, a moving spotlight cone, actors fading to black as their classification confidence rises, a few hard-example actors staying lit, a loss-meter display. Deep red and gold palette with high contrast.",
+      "mood": "noir",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "cookie-cutter",
+      "name": "Cookie cutter",
+      "group": "craft",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A cookie factory where the machine not only detects each cookie on the conveyor (Faster R-CNN) but also stamps out its exact outline with a custom cookie cutter (mask branch). RoI Align is the precision conveyor that positions each cookie perfectly under the cutter. The floor manager shows how detection, classification, and shaping happen together.",
+      "structure": [],
+      "cast": {},
+      "visual": "Warm bakery-factory aesthetic: stainless steel conveyor, cookie dough shapes, a robotic arm with interchangeable cookie-cutter heads, a mask overlay glowing on each cookie, flour-dust particles. Cream, copper and sage palette.",
+      "mood": "playful",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "paint-by-numbers",
+      "name": "Paint by numbers",
+      "group": "craft",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A paint-by-numbers kit where the outline (coarse semantic map) is first sketched at low resolution, then a detail artist (skip connections) fills in the fine boundaries from the original photo. The result is a fully painted canvas where every pixel has a class.",
+      "structure": [],
+      "cast": {},
+      "visual": "Art-studio aesthetic: an easel with a canvas, paint-by-number outlines gradually filling with color, a detail brush adding fine edges, palette with class-colored paints, soft natural light. Pastel watercolor palette.",
+      "mood": "dreamy",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "zoom-lens",
+      "name": "Zoom lens",
+      "group": "visual",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A professional camera lens with multiple focal lengths (ASPP: 1x1, 3x3, 6x6, 12x12 dilation rates, and global pooling) capturing the scene at different scales simultaneously, plus a detail enhancer (decoder) that sharpens boundaries using low-level features. The photographer explains how multi-scale context plus boundary refinement gives the sharpest segmentation.",
+      "structure": [],
+      "cast": {},
+      "visual": "Sleek camera-lens aesthetic: a large lens barrel with rotating focal-length rings, light rays entering at different angles, an aperture with multiple blades, a split-screen showing coarse semantic map vs refined boundaries. Dark chrome with cyan lens-coating highlights.",
+      "mood": "epic",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "hologram-booth",
+      "name": "Hologram booth",
+      "group": "visual",
+      "seconds": [
+        110,
+        180
+      ],
+      "premise": "A hologram booth at a science fair: you walk around a pedestal and the hologram updates its appearance from every angle. Under the hood, a continuous function (the MLP) answers 'what color and density is at this 3D point viewed from this direction?' for every point along every light ray. The booth operator explains the magic.",
+      "structure": [],
+      "cast": {},
+      "visual": "Dark sci-fi aesthetic: a circular pedestal with a glowing volumetric hologram, light rays fanning out from viewer positions, particles sampling along rays, a wireframe MLP diagram floating beside the pedestal, depth-sorted alpha compositing visualization. Deep violet and cyan palette.",
+      "mood": "dreamy",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "confetti-cannon",
+      "name": "Confetti cannon",
+      "group": "game",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A confetti cannon at a festival that fires thousands of colored translucent discs into the air; from any viewing angle, the discs overlap and blend to form a recognizable 3D object. Each disc is a 3D Gaussian with position, shape, opacity, and color. The operator explains how splatting replaces slow ray-marching.",
+      "structure": [],
+      "cast": {},
+      "visual": "Festive night aesthetic: a confetti cannon on a stage, thousands of glowing translucent ellipses floating in 3D space, camera orbiting to show view-dependent blending, depth-sorted rendering order visualization, particle sparkles. Dark background with vibrant confetti colors.",
+      "mood": "hype",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "mirror-maze",
+      "name": "Mirror maze",
+      "group": "game",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A mirror maze at a carnival: you see two distorted reflections of yourself (two augmented views) and must find your matching reflection among a crowd of other people's reflections (in-batch negatives). The mirror maze owner explains that the crowd (large batch) is what makes the trick work.",
+      "structure": [],
+      "cast": {},
+      "visual": "Carnival mirror-maze aesthetic: curved reflective surfaces, distorted duplicate figures, a crowd of silhouettes, spotlights scanning, a similarity-meter showing positive pairs glowing and negatives dimming. Purple and gold carnival palette with high energy.",
+      "mood": "tense",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "conveyor-queue",
+      "name": "Conveyor queue",
+      "group": "visual",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A sushi conveyor belt where the chef (query encoder) prepares fresh orders while a slow-moving display case (momentum encoder) holds past dishes (the queue). Customers (the loss) match each new order against everything in the display case. The chef explains why the slow-moving case keeps old dishes consistent.",
+      "structure": [],
+      "cast": {},
+      "visual": "Minimalist sushi-bar aesthetic: a wooden conveyor belt circulating, plates moving along, a glass display case with past plates, a chef silhouette, clean lines. Warm wood and white ceramic palette with soft lighting.",
+      "mood": "lofi",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "student-teacher",
+      "name": "Student teacher",
+      "group": "story",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A strict but patient teacher (target network) who slowly updates their expectations, and a student (online network) who must predict what the teacher will say about a different view of the same problem. No other students are involved (no negatives). The teacher explains why the slow update and the predictor head prevent the student from cheating by always giving the same answer.",
+      "structure": [],
+      "cast": {},
+      "visual": "Warm classroom aesthetic: a chalkboard, a teacher silhouette writing slowly, a student desk with notebooks, two different views of the same object on cards, a connection line between student prediction and teacher target. Soft amber and chalk-white palette.",
+      "mood": "dreamy",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "recipe-card",
+      "name": "Recipe card",
+      "group": "craft",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A recipe card that doesn't just list exact measurements but describes a range of acceptable values (a distribution). The chef encodes a dish into a probability distribution over 'recipe space', then samples new variations from that distribution. The reparameterization trick is the secret technique that lets the chef taste-test during training.",
+      "structure": [],
+      "cast": {},
+      "visual": "Cozy kitchen aesthetic: an indexed recipe card box, cards with distribution curves drawn on them, measuring cups with range markings, a dice-roll animation for sampling, steam rising from a pot. Warm cream and terracotta palette.",
+      "mood": "lofi",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "art-forger",
+      "name": "Art forger",
+      "group": "story",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A 1920s art heist film: a brilliant forger (generator) creates fake paintings from pure imagination (noise), and a relentless detective (discriminator) tries to spot the fakes. Each round, the detective gets better at spotting fakes, and the forger gets better at fooling the detective. The narrator explains the adversarial dance.",
+      "structure": [],
+      "cast": {},
+      "visual": "Film-noir aesthetic: dim detective office, easel with a painting, magnifying glass examining brushstrokes, smoke, venetian blind shadows, a 'REAL' or 'FAKE' stamp slamming down. Monochrome with a single red accent.",
+      "mood": "noir",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "heat-sensor",
+      "name": "Heat sensor",
+      "group": "visual",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A thermal imaging camera at a security checkpoint: instead of showing body heat, it shows which parts of an image the neural network 'feels' are evidence for a particular class. The operator scans an image and the heatmap blooms over the discriminative regions.",
+      "structure": [],
+      "cast": {},
+      "visual": "Clean technical aesthetic: a thermal-camera viewfinder overlay, a grayscale image with a heatmap gradient (blue to red) blooming over key regions, crosshair targeting, a class-confidence readout. Dark gray with thermal orange and red highlights.",
+      "mood": "minimal",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "dam-and-gates",
+      "name": "Dam and gates",
+      "group": "visual",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A river dam with controlled gates: the cell state is the reservoir (long-term memory), the hidden state is the water released downstream (short-term output). Three gates (forget, input, output) control what stays, what enters, and what leaves. A dam operator explains how the gates prevent information from flooding away or drying up over long sequences.",
+      "structure": [],
+      "cast": {},
+      "visual": "Top-down dam aesthetic: a reservoir behind a concrete dam, three gate structures with opening/closing animations, water flow visualization, a downstream river, seasonal water-level markers. Deep blue and concrete gray palette.",
+      "mood": "tense",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "pixel-messenger",
+      "name": "Pixel messenger",
+      "group": "social",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A group chat where every person can message every other person directly, not just their neighbors. Each message has a query (what am I looking for?), key (what do I contain?), and value (what I actually say). The chat moderator explains how this replaces the old 'pass the note to your neighbor' approach.",
+      "structure": [],
+      "cast": {},
+      "visual": "Modern messaging-app aesthetic: a dark chat interface, message bubbles flying between avatar dots arranged in a grid, connection lines lighting up between distant pairs, read receipts, typing indicators. Dark mode with vibrant accent colors per 'conversation'.",
+      "mood": "playful",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "stereo-hourglass",
+      "name": "Stereo hourglass",
+      "group": "visual",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A stereo vision laboratory where two cameras feed a massive 3D matching grid (the cost volume). The grid is so large it needs to be refined by hourglass-shaped filtering machines that squeeze it down and expand it back up, repeatedly, until the correct disparity for each pixel emerges. The lab technician explains the memory cost of the 3D grid.",
+      "structure": [],
+      "cast": {},
+      "visual": "High-tech lab aesthetic: dual camera rigs, a translucent 3D grid volume floating in space, hourglass-shaped processing chambers with material flowing through, disparity heatmap output. Cool blue and silver palette with holographic accents.",
+      "mood": "epic",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "teacher-student-depth",
+      "name": "Teacher student depth",
+      "group": "story",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A mentor (teacher model) who has studied a few carefully labeled photographs teaches an eager student (student model) by showing them thousands of unlabeled street scenes and saying 'tell me how far away each thing is.' The student also studies under a frozen art critic (DINOv2 features) to keep their visual understanding sharp.",
+      "structure": [],
+      "cast": {},
+      "visual": "Warm mentorship aesthetic: a teacher figure pointing at depth-labeled photos, a student with a notebook, a stream of unlabeled images flowing past, depth maps materializing as colored gradients, a frozen DINOv2 statue in the background. Soft indigo and amber palette.",
+      "mood": "dreamy",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "partitioned-office",
+      "name": "Partitioned office",
+      "group": "social",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A modern open-plan office split into G independent pods by glass partitions. Each pod has its own team working on its own channel subset. A standard office (standard conv) lets everyone talk to everyone; the partitioned office (grouped conv) is far cheaper to run but teams can't share ideas across pods without a mixer (pointwise conv or channel shuffle). The office manager explains the trade-off.",
+      "structure": [],
+      "cast": {},
+      "visual": "Clean architectural aesthetic: a top-down floor plan with glass-walled pods, colored dots as employees within each pod, communication lines only within pods, a 'mixer' door between pods shown as locked. Minimalist white and gray with one accent color per pod.",
+      "mood": "minimal",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "rubber-sheet-grid",
+      "name": "Rubber sheet grid",
+      "group": "visual",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A rubber sheet with a regular grid printed on it, placed over an object of irregular shape. The grid stretches and bends so its sampling points align with the object's actual features. A technician demonstrates how the learned offsets let the grid conform to any shape, unlike a rigid metal grid (standard conv).",
+      "structure": [],
+      "cast": {},
+      "visual": "Tactile laboratory aesthetic: a translucent rubber sheet with a grid pattern, metal pins at grid intersections, the sheet deforming over a 3D object, offset vectors drawn as arrows from original to displaced positions. Dark background with the rubber sheet in a contrasting bright color.",
+      "mood": "tense",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "voxel-sculptor",
+      "name": "Voxel sculptor",
+      "group": "craft",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A sculptor working in a block of clay (a 3D volume) with a 3D-shaped tool (the kernel) that slides through the block in all three dimensions, carving features at every position. Unlike a 2D chisel that only works on surfaces, the 3D tool captures volumetric patterns. The sculptor explains the parameter cost of working in three dimensions.",
+      "structure": [],
+      "cast": {},
+      "visual": "Warm workshop aesthetic: a translucent voxel grid block, a 3D kernel tool (drawn as a small 3x3x3 cube) sliding through it, carved regions glowing, wood shavings as particles. Amber and deep brown palette.",
+      "mood": "lofi",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "chameleon-pixel",
+      "name": "Chameleon pixel",
+      "group": "story",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A chameleon walking across a textured surface: each of its spots keeps the same color as it moves (brightness constancy). But if you look at just one spot through a tiny hole (the aperture), you can't tell which direction it moved — it could be any motion along the edge. The chameleon narrates why one pixel alone can't determine flow.",
+      "structure": [],
+      "cast": {},
+      "visual": "Natural-history-documentary aesthetic: macro footage of a chameleon on a branch, its skin pattern shifting, a circular aperture mask closing in on a single scale, motion arrows appearing ambiguous within the aperture. Earthy greens and browns with soft focus.",
+      "mood": "dreamy",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "neighborhood-vote",
+      "name": "Neighborhood vote",
+      "group": "game",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A neighborhood watch meeting where 4 houses (a 2x2 window) each report what they saw (their I_x, I_y, I_t values). Individually each report is ambiguous (the aperture problem), but together they vote and the least-squares calculation produces a single confident motion estimate. The neighborhood coordinator walks through the math on a whiteboard.",
+      "structure": [],
+      "cast": {},
+      "visual": "Suburban neighborhood watch aesthetic: a cul-de-sac with 4 houses arranged in a 2x2 grid, each house showing a gauge with its gradient values, a central clubhouse whiteboard with the matrix equation, arrows converging on a single flow vector. Warm suburbia palette with a tense red accent for the math.",
+      "mood": "tense",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "smooth-jello",
+      "name": "Smooth jello",
+      "group": "visual",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A bowl of jello representing the image: when you poke one part (a pixel with strong gradient), the wobble propagates smoothly across the whole bowl (the global smoothness term). A food scientist explains how the jello's connectivity (alpha) controls how far the wobble spreads, and why too much jello (large alpha) blurs sharp motion boundaries.",
+      "structure": [],
+      "cast": {},
+      "visual": "Playful food-science aesthetic: a glass bowl of colorful jello on a lab bench, a poke tool creating ripples, wave propagation visualization, an alpha dial controlling jello firmness, motion vectors embedded in the jello surface. Bright pastel colors with a clean lab backdrop.",
+      "mood": "lofi",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "correlation-engine",
+      "name": "Correlation engine",
+      "group": "craft",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A massive industrial correlation engine in a factory: two conveyor belts feed in image features from frame 1 and frame 2, and a room-sized correlation machine compares every patch against every other patch within a search range, producing a cost volume. The chief engineer explains how this replaced hand-crafted flow algorithms.",
+      "structure": [],
+      "cast": {},
+      "visual": "Retro-futuristic factory aesthetic: brass and steel machinery, two input conveyor belts, a central correlation drum with rotating comparison heads, punch-card output, steam pipes, gauge dials. Sepia and brass palette with glowing indicator lights.",
+      "mood": "hype",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "pyramid-warper",
+      "name": "Pyramid warper",
+      "group": "visual",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A mountain expedition where climbers (the flow estimate) start at base camp (coarse pyramid level), radio their position down, then a helicopter (warping) drops them closer to the next camp, and they re-survey from there. Each level refines the estimate. The expedition leader explains why you never search the whole mountain at once.",
+      "structure": [],
+      "cast": {},
+      "visual": "Alpine expedition aesthetic: a mountain with labeled base camps at different altitudes, climber dots moving up, a helicopter silhouette warping position, contour lines as pyramid levels, a radio-signal visualization. Cool blue and white palette with orange safety accents.",
+      "mood": "epic",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "recurrent-lookup",
+      "name": "Recurrent lookup",
+      "group": "game",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A detective (the GRU) repeatedly revisiting a wall of evidence photos (the all-pairs correlation volume), each time looking at the neighborhood around the current suspect (local lookup), updating the case file (flow field), and looking again. After many iterations the case converges. The detective explains why looking up close around the current estimate beats searching everywhere from scratch.",
+      "structure": [],
+      "cast": {},
+      "visual": "Noir detective aesthetic: a dim office with a corkboard covered in photos and red string, a magnifying glass moving across the board, sticky-note annotations updating each iteration, a case-file counter. Dark brown and deep red palette with harsh desk-lamp light.",
+      "mood": "tense",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "cost-tokenizer",
+      "name": "Cost tokenizer",
+      "group": "craft",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A high-tech library where massive cost volumes (books) are compressed into small summary tokens (the cost memory) by a team of librarians (the transformer encoder). A researcher (the GRU decoder) then repeatedly queries this compressed memory with changing questions (queries) while the books themselves stay fixed (keys and values). The head librarian explains the division of labor.",
+      "structure": [],
+      "cast": {},
+      "visual": "Minimalist modern library aesthetic: floor-to-ceiling bookshelves, books being scanned into glowing tokens, a researcher desk with a query terminal, clean lines and soft lighting. White, gray, and a single accent color.",
+      "mood": "minimal",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "drone-footage",
+      "name": "Drone footage",
+      "group": "visual",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A drone flying forward over a landscape: nearby trees rush past the camera edges while distant mountains barely move. The drone's onboard computer displays the ego-motion flow equations in real time, showing how translational flow divides by depth Z while rotational flow (from camera tilt) affects all pixels equally regardless of depth. The pilot narrates the geometry.",
+      "structure": [],
+      "cast": {},
+      "visual": "Cinematic drone-footage aesthetic: an FPV camera view with a HUD overlay showing flow vectors, altitude and speed readouts, the landscape scrolling with correct 1/Z parallax, equation annotations floating in the HUD. Dark terrain with bright HUD green.",
+      "mood": "epic",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "window-vs-whole",
+      "name": "Window vs whole",
+      "group": "thinking",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A tale of two cities: in the old city (global attention), every resident can talk to every other resident — beautiful but overwhelming as the city grows. In the new city (Swin), residents are organized into neighborhoods (windows) and only talk within their neighborhood, with a monthly neighborhood mixer (shifted windows) letting adjacent neighborhoods exchange visitors. The city planner presents the cost savings.",
+      "structure": [],
+      "cast": {},
+      "visual": "Split-screen urban-planning aesthetic: left side a dense web of connections between all buildings (global), right side clustered neighborhood pods with internal connections and occasional bridges between adjacent pods (windowed). Clean architectural rendering style, blue and orange city zones.",
+      "mood": "minimal",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "shifting-puzzle",
+      "name": "Shifting puzzle",
+      "group": "game",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A sliding puzzle where the tiles are cyclically shifted (rolled) so that edge tiles wrap around to the opposite side. After the shift, some newly-formed groups contain tiles that were never neighbors — a mask (invisible wall) prevents those invalid pairs from interacting. The puzzle master demonstrates the roll, the mask, and the un-roll.",
+      "structure": [],
+      "cast": {},
+      "visual": "Playful puzzle-game aesthetic: a grid of colored tiles on a board, tiles sliding and wrapping around edges, translucent walls appearing between invalid tile pairs, a mask pattern overlay, satisfying click sounds visualized as ripples. Bright primary colors on a dark board.",
+      "mood": "playful",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "tile-merger",
+      "name": "Tile merger",
+      "group": "craft",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A tile factory where four small square tiles (2x2 tokens) are glued together into one larger tile with twice the thickness (channels). The machine halves the floor space needed while doubling the information density. The floor manager shows how repeating this across four stages builds a feature pyramid.",
+      "structure": [],
+      "cast": {},
+      "visual": "Industrial tile-factory aesthetic: a conveyor with 2x2 tile groups entering a merging press, emerging as single thicker tiles, a floor-plan diagram showing resolution halving, channel-depth gauge doubling. Warm clay and steel palette.",
+      "mood": "lofi",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "neighbor-bias",
+      "name": "Neighbor bias",
+      "group": "social",
+      "seconds": [
+        30,
+        55
+      ],
+      "premise": "A neighborhood where what matters is not your absolute address but your relationship to your neighbor: 'the house two doors down' gets a different bias than 'the house directly across the street.' A community organizer explains how Swin learns these relationship biases, unlike ViT which just memorizes each house's address.",
+      "structure": [],
+      "cast": {},
+      "visual": "Warm suburban neighborhood aesthetic: houses on a grid, labeled arrows between houses showing relative offsets ('1 right', '2 up'), a bias-value tag on each arrow, a contrast panel showing ViT's absolute address labels vs Swin's relative relationship tags. Soft pastel suburbia palette.",
+      "mood": "playful",
+      "captions": "karaoke"
+    },
+    {
+      "slug": "attention-calculator",
+      "name": "Attention calculator",
+      "group": "craft",
+      "seconds": [
+        55,
+        110
+      ],
+      "premise": "A human calculator competition on a game show stage: two contestants (tokens) each hold query, key, and value cards. The host walks through each step on an enormous display — dot products, square-root scaling, softmax, weighted sum — with the audience calling out each number. The tension builds as the final output vectors are revealed.",
+      "structure": [],
+      "cast": {},
+      "visual": "TV game-show aesthetic: a giant LED display wall showing each calculation step, two contestant podiums with card holders, a host with a remote, buzzer, dramatic reveal lighting, audience silhouettes. Dark stage with bright cyan and magenta display colors.",
+      "mood": "tense",
+      "captions": "karaoke"
     }
   ]
 }

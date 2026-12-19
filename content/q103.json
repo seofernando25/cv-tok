@@ -1,0 +1,45 @@
+{
+  "id": 103,
+  "title": "One Knife, Four Tools",
+  "format": "swiss-army-knife",
+  "module": "g-arch2",
+  "accent": "coral",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "concat",
+  "cast": {
+    "CRAFTSMAN": { "voice": "Iapetus", "style": "Meticulous craftsman demonstrating a red enamel Swiss army knife. Precise, quietly delighted by his own kit, dry little asides.", "label": "CRAFTSMAN", "color": "coral", "rate": 1.0 },
+    "APPRENTICE": { "voice": "Leda", "style": "Youthful apprentice. Curious, quick questions, easily impressed by the tools.", "label": "APPRENTICE", "color": "sky", "rate": 1.08 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "CRAFTSMAN", "narration": "One knife. Four tools. All cutting at once.", "hold": 0.5 },
+    { "key": "same-input", "speaker": "CRAFTSMAN", "narration": "Same piece of material feeds every tool at the same time. That is the inception module." },
+    { "key": "branches", "speaker": "CRAFTSMAN", "narration": "A one by one blade, a three by three saw, a five by five file, and pool scissors. Four parallel paths." },
+    { "key": "one-by-one", "speaker": "CRAFTSMAN", "narration": "The one by one conv changes depth without changing spatial size. Watch the blade skim the surface." },
+    { "key": "bottleneck-q", "speaker": "APPRENTICE", "narration": "Why slide a one by one in front of the big tools?" },
+    { "key": "bottleneck-a", "speaker": "CRAFTSMAN", "narration": "It cuts the channel count before the expensive spatial filters. Same result, far fewer parameters." },
+    { "key": "concat", "speaker": "CRAFTSMAN", "narration": "Then we bundle every mark together. Concatenate along channels.", "hold": 0.3 },
+    { "key": "stack", "speaker": "CRAFTSMAN", "narration": "Stack these modules and the network goes deep while parameter growth stays controlled." },
+    { "key": "gap", "speaker": "CRAFTSMAN", "narration": "Near the output, global average pooling. Average each final map, and the big dense classifier disappears." },
+    { "key": "aux-q", "speaker": "APPRENTICE", "narration": "And those little side blades mid-handle?" },
+    { "key": "aux-a", "speaker": "CRAFTSMAN", "narration": "Auxiliary classifiers. Extra gradient paths during training. We fold them away at inference." },
+    { "key": "lock", "speaker": "CRAFTSMAN", "narration": "Go deep without going broke. That is the whole trick.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "four tools, one workpiece, zero wasted parameters",
+    "hashtags": "#googlenet #inception #cnn #computervision #studytok",
+    "likes": 26800,
+    "saves": 7200,
+    "shares": 1400,
+    "sound": "original sound · cv.tok · Iapetus, Leda",
+    "comments": [
+      { "user": "sawdust_sam", "text": "the 1x1 blade skimming the surface instead of cutting deep is such a good visual", "likes": 934, "time": "4h", "replies": [ { "user": "cv.tok", "text": "depth changes, footprint does not. that is the whole point", "likes": 210, "time": "3h" } ] },
+      { "user": "param_penny", "text": "wait so the 1x1 conv makes the expensive filters cheaper??", "likes": 587, "time": "6h", "replies": [ { "user": "cv.tok", "text": "yes. fewer channels in, fewer params to learn", "likes": 156, "time": "5h" } ] },
+      { "user": "bottleneck_ben", "text": "so inception just runs four separate networks?", "likes": 342, "time": "8h", "replies": [ { "user": "cv.tok", "text": "one input, four parallel paths, then concatenated back into one tensor", "likes": 198, "time": "7h" } ] },
+      { "user": "aux_andy", "text": "auxiliary classifiers folding away at inference felt like a magic trick", "likes": 401, "time": "2h", "replies": [] },
+      { "user": "gap_gina", "text": "global average pooling deleting the dense classifier is ruthless. respect", "likes": 529, "time": "1d", "replies": [ { "user": "cv.tok", "text": "averaging each final map removes the dense-layer params entirely", "likes": 133, "time": "23h" } ] },
+      { "user": "knife_nick", "text": "industrial product lighting on a neural network. this channel understands the assignment", "likes": 288, "time": "3h", "replies": [] }
+    ]
+  }
+}

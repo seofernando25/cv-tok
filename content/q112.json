@@ -1,0 +1,65 @@
+{
+  "id": 112,
+  "title": "We stamp their outline",
+  "format": "cookie-cutter",
+  "module": "g-arch2",
+  "accent": "coral",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "stamp",
+  "cast": {
+    "MANAGER": {
+      "voice": "Sadachbia",
+      "style": "Lively, warm bakery floor manager. Bouncy and proud of the machines, lands on every number like a fresh batch out of the oven.",
+      "label": "FLOOR MANAGER",
+      "color": "coral",
+      "rate": 1.05
+    },
+    "ROBOT": {
+      "voice": "Fenrir",
+      "style": "Excitable robot cutter arm. Short clipped machine bursts, enormous enthusiasm for stamping, implied beeps.",
+      "label": "CUTTER ARM",
+      "color": "emerald",
+      "rate": 1.1
+    }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "MANAGER", "narration": "We don't just find cookies. We stamp their exact outline.", "hold": 0.4 },
+    { "key": "detect", "speaker": "MANAGER", "narration": "Faster R-CNN already detects every cookie on the belt: a category, and a refined box." },
+    { "key": "rpn", "speaker": "ROBOT", "narration": "Nine anchors per spot! Three scales, three aspect ratios! Scanning!" },
+    { "key": "extend", "speaker": "MANAGER", "narration": "Mask R-CNN, He and colleagues, twenty seventeen, adds one more branch per proposal: a mask head." },
+    { "key": "backbone", "speaker": "MANAGER", "narration": "A shared CNN backbone extracts features once, and the R P N slides over that map scoring anchors." },
+    { "key": "roialign", "speaker": "MANAGER", "narration": "RoI Align is the precision conveyor. It samples each proposal onto a fixed grid, with bilinear interpolation." },
+    { "key": "noquant", "speaker": "ROBOT", "narration": "No snapping to whole cells! Every sample lands exactly where it belongs!" },
+    { "key": "branch", "speaker": "MANAGER", "narration": "Then features split: one head for class and box, one conv-only head for the mask." },
+    { "key": "binary", "speaker": "ROBOT", "narration": "The mask head votes per pixel. Cookie, or not cookie!" },
+    { "key": "stamp", "speaker": "MANAGER", "narration": "And the cutter drops. Detection, classification, and shaping, all together.", "hold": 0.4 },
+    { "key": "loss", "speaker": "MANAGER", "narration": "The total loss adds mask loss on top of classification and box regression." },
+    { "key": "agnostic", "speaker": "ROBOT", "narration": "Class agnostic mask! Same cutter, every category!" },
+    { "key": "lock", "speaker": "MANAGER", "narration": "Find it, name it, trace its outline. That is Mask R-CNN.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "mask r-cnn: find the cookie, name the cookie, stamp the cookie's exact outline",
+    "hashtags": "#maskrcnn #instancesegmentation #computervision #studytok #cookies",
+    "likes": 35600,
+    "saves": 9200,
+    "shares": 2600,
+    "sound": "original sound · cv.tok · Sadachbia, Fenrir",
+    "comments": [
+      { "user": "cookie_carl", "text": "nine anchors per location, three scales times three aspect ratios. the arm was NOT joking", "likes": 1503, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "the RPN slides over the shared feature map scoring every one of them", "likes": 322, "time": "2h" } ] },
+      { "user": "roi_rita", "text": "RoI Align with bilinear interpolation vs old RoI pooling snapping to cells. the precision conveyor!", "likes": 811, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "no quantizing, so pixel masks stay aligned", "likes": 245, "time": "4h" } ] },
+      { "user": "flour_power", "text": "flour dust particles AND correct computer vision. this channel understands me", "likes": 967, "time": "6h", "replies": [] },
+      { "user": "mask_mia", "text": "class agnostic binary mask per pixel, then the total loss adds mask loss to class and box", "likes": 388, "time": "8h",
+        "replies": [ { "user": "cv.tok", "text": "three losses, one backward pass", "likes": 120, "time": "7h" } ] },
+      { "user": "wrong_wanda", "text": "wait the mask branch predicts the class too??", "likes": 274, "time": "10h",
+        "replies": [
+          { "user": "cv.tok", "text": "no, class-agnostic binary per pixel. the class head handles category", "likes": 190, "time": "9h" },
+          { "user": "wrong_wanda", "text": "the cookie cutter knows nothing about categories and yet", "likes": 76, "time": "8h" }
+        ] },
+      { "user": "exam_cram_2026", "text": "He et al 2017. detect, classify, mask. saying it in my sleep", "likes": 431, "time": "1d", "replies": [] }
+    ]
+  }
+}

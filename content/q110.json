@@ -1,0 +1,65 @@
+{
+  "id": 110,
+  "title": "One pass, two thousand answers",
+  "format": "assembly-line",
+  "module": "g-arch2",
+  "accent": "amber",
+  "mood": "lofi",
+  "captions": "karaoke",
+  "posterBeat": "counter",
+  "cast": {
+    "MANAGER": {
+      "voice": "Callirrhoe",
+      "style": "Warm, unhurried lofi floor manager giving an after-hours factory tour. Easy-going, lands gently on every number, tiny satisfied pauses.",
+      "label": "FLOOR MANAGER",
+      "color": "amber",
+      "rate": 1.0
+    },
+    "VETERAN": {
+      "voice": "Algenib",
+      "style": "Gravelly old-timer who worked the old line. Slow, nostalgic, a little bitter about the new shared conveyor.",
+      "label": "OLD LINE",
+      "color": "sky",
+      "rate": 0.92
+    }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "MANAGER", "narration": "Two thousand regions. Two thousand CNN passes. One image. Slow.", "hold": 0.5 },
+    { "key": "proposals", "speaker": "MANAGER", "narration": "Selective Search proposes first: roughly two thousand candidate regions per image." },
+    { "key": "oldline", "speaker": "VETERAN", "narration": "Back then, every region was cropped, warped to a fixed size, and carried to its own AlexNet machine." },
+    { "key": "noshare", "speaker": "VETERAN", "narration": "No sharing between regions. Every crop paid for a full forward pass." },
+    { "key": "score", "speaker": "MANAGER", "narration": "Class-specific SVMs scored each region, and bounding-box regression refined the windows." },
+    { "key": "conveyor", "speaker": "MANAGER", "narration": "Then the factory installed one shared conveyor belt.", "hold": 0.4 },
+    { "key": "once", "speaker": "MANAGER", "narration": "Fast R-CNN encodes the whole image once, through shared conv layers. VGG sixteen, in this course." },
+    { "key": "project", "speaker": "MANAGER", "narration": "The proposals are projected straight onto that one feature map." },
+    { "key": "roi", "speaker": "MANAGER", "narration": "RoI pooling maps each variable-sized proposal onto a fixed-size feature grid." },
+    { "key": "heads", "speaker": "MANAGER", "narration": "Shared fully connected layers feed two heads: class softmax, and box regression. One multi-task loss trains both." },
+    { "key": "counter", "speaker": "MANAGER", "narration": "Two thousand passes became one. Watch the counter." },
+    { "key": "faster", "speaker": "VETERAN", "narration": "Faster R-CNN went further. A learned R P N replaced the external proposal generator." },
+    { "key": "lock", "speaker": "MANAGER", "narration": "One image, one pass, two thousand answers. Share the features.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "two thousand CNN passes walk into a factory. one shared conveyor belt walks out",
+    "hashtags": "#rcnn #fastrcnn #objectdetection #computervision #studytok",
+    "likes": 31200,
+    "saves": 7400,
+    "shares": 2100,
+    "sound": "original sound · cv.tok · Callirrhoe, Algenib",
+    "comments": [
+      { "user": "conveyor_carl", "text": "the counter going from 2000 to 1 broke my brain in the best way", "likes": 1402, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "one image, one pass. that is the whole trick", "likes": 288, "time": "2h" } ] },
+      { "user": "roi_rita", "text": "wait so fast r-cnn still uses selective search for proposals?", "likes": 640, "time": "5h",
+        "replies": [
+          { "user": "cv.tok", "text": "yep, proposals still come from outside. faster r-cnn is the one that learns them with an RPN", "likes": 301, "time": "4h" },
+          { "user": "roi_rita", "text": "ok that distinction finally clicked", "likes": 97, "time": "3h" }
+        ] },
+      { "user": "sepia_sam", "text": "the sepia old line vs steel blue new line split screen is cinema", "likes": 511, "time": "7h", "replies": [] },
+      { "user": "vm_victor", "text": "VGG sixteen as the course backbone, noted for the exam", "likes": 233, "time": "9h",
+        "replies": [ { "user": "cv.tok", "text": "shared conv layers, RoI pooling, two heads, multi-task loss. know all four", "likes": 88, "time": "8h" } ] },
+      { "user": "grandpa_gradient", "text": "back in my day we warped every region by hand", "likes": 876, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "and uphill both ways", "likes": 412, "time": "1d" } ] },
+      { "user": "exam_cram_2026", "text": "2000 regions, 2000 passes, 1 image. writing that on my hand", "likes": 305, "time": "1d", "replies": [] }
+    ]
+  }
+}

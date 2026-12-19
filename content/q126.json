@@ -1,0 +1,48 @@
+{
+  "id": 126,
+  "title": "Pseudo-labels teach depth",
+  "format": "teacher-student-depth",
+  "module": "g-arch2",
+  "accent": "indigo",
+  "mood": "dreamy",
+  "captions": "karaoke",
+  "posterBeat": "cutmix",
+  "cast": {
+    "TEACHER": { "voice": "Sulafat", "style": "Warm, patient mentor, softly proud. Speaks like the last light of dusk — unhurried, encouraging, never rushes the student.", "label": "TEACHER", "rate": 0.95 },
+    "STUDENT": { "voice": "Leda", "style": "Eager and quick, a little awed. Talks slightly faster than the teacher, lands on the fun words.", "label": "STUDENT", "rate": 1.05 },
+    "CRITIC": { "voice": "Gacrux", "style": "A frozen statue. Flat, monumental, unhurried — every word lands like stone that does not blink.", "label": "DINOv2 - FROZEN", "rate": 0.85 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "TEACHER", "narration": "She learned depth from a million photos nobody labeled.", "hold": 0.5 },
+    { "key": "labeled", "speaker": "TEACHER", "narration": "First, a few hundred labeled photos trained the teacher." },
+    { "key": "pseudo", "speaker": "TEACHER", "narration": "Then the teacher guesses depth on every unlabeled street scene.", "hold": 0.3 },
+    { "key": "normalize", "speaker": "TEACHER", "narration": "Each guess gets robustly normalized, so scale cannot cheat." },
+    { "key": "cutmix", "speaker": "STUDENT", "narration": "My photos get chopped and mixed. The pseudo labels get chopped too." },
+    { "key": "learn", "speaker": "STUDENT", "narration": "So I train to match that pseudo depth, patch for patch." },
+    { "key": "statue", "speaker": "CRITIC", "narration": "I never move. Align your features to mine.", "hold": 0.4 },
+    { "key": "result", "speaker": "TEACHER", "narration": "Out comes dense depth for every pixel. Relative, though. Scale stays ambiguous." },
+    { "key": "lock", "speaker": "TEACHER", "narration": "Label a little. Pseudo-label the rest. That is Depth Anything.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "the teacher guesses, the student learns, and the statue never moves",
+    "hashtags": "#depthanything #monoculardepth #distillation #computervision #studytok",
+    "likes": 31200,
+    "saves": 8400,
+    "shares": 1900,
+    "sound": "original sound · cv.tok · Sulafat, Leda, Gacrux",
+    "comments": [
+      { "user": "depth_first_dana", "text": "the statue saying 'i never move' broke me. frozen backbone arc", "likes": 1204, "time": "3h",
+        "replies": [ { "user": "cv.tok", "text": "frozen DINOv2 features. the student aligns to it while learning depth", "likes": 287, "time": "2h" } ] },
+      { "user": "unlabeled_uli", "text": "wait so the teacher's guesses become the student's homework??", "likes": 863, "time": "5h",
+        "replies": [ { "user": "cv.tok", "text": "exactly. pseudo-labels are the homework, and there are a million worksheets", "likes": 190, "time": "4h" } ] },
+      { "user": "scale_ambiguous_sam", "text": "pretty sure the output is metric depth, not relative", "likes": 412, "time": "7h",
+        "replies": [ { "user": "cv.tok", "text": "it is relative unless you add metric supervision. scale ambiguity is the whole caveat", "likes": 156, "time": "6h" },
+          { "user": "scale_ambiguous_sam", "text": "ok that caveat is doing a lot of work", "likes": 88, "time": "5h" } ] },
+      { "user": "cutmix_carl", "text": "chopping the label along with the photo is the part everyone forgets", "likes": 657, "time": "9h", "replies": [] },
+      { "user": "dreamy_dana_2", "text": "the lamp, the dust, the hanging prints. this is a lullaby for my GPU", "likes": 940, "time": "1d", "replies": [] },
+      { "user": "exam_cram_2026", "text": "teacher student pseudo labeling is literally on the 2026 paper", "likes": 521, "time": "1d",
+        "replies": [ { "user": "cv.tok", "text": "label a little, pseudo-label the rest. screenshot the last line", "likes": 143, "time": "1d" } ] }
+    ]
+  }
+}

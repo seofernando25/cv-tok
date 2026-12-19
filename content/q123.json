@@ -1,0 +1,47 @@
+{
+  "id": 123,
+  "title": "The Dam That Remembers",
+  "format": "dam-and-gates",
+  "module": "g-arch2",
+  "accent": "blue",
+  "mood": "tense",
+  "captions": "karaoke",
+  "posterBeat": "output",
+  "cast": {
+    "OP": { "voice": "Orus", "style": "Dam operator on the night shift. Firm, deep, tense — speaks like the water level depends on every word.", "label": "OPERATOR", "color": "blue" },
+    "TECH": { "voice": "Rasalgethi", "style": "Visiting engineer explaining the GRU retrofit. Calm, informative, precise, slightly amused by the drama.", "label": "ENGINEER", "color": "sky" }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "OP", "narration": "This dam is a memory. The river downstream is what it forgets.", "hold": 0.4 },
+    { "key": "setup", "speaker": "OP", "narration": "The reservoir is the cell state, the long-term memory. The river below is the hidden state, the output." },
+    { "key": "vanilla", "speaker": "OP", "narration": "A plain RNN has no gates. Watch the signal drain away, step by step." },
+    { "key": "gates-intro", "speaker": "OP", "narration": "LSTM, nineteen ninety-seven. Three gates bolted onto the wall.", "hold": 0.3 },
+    { "key": "concat", "speaker": "OP", "narration": "Every gate reads the same two inputs: the current input, and the previous hidden state." },
+    { "key": "forget", "speaker": "OP", "narration": "The forget gate chooses what old water stays.", "hold": 0.3 },
+    { "key": "input", "speaker": "OP", "narration": "The input gate writes new candidate water into the reservoir." },
+    { "key": "additive", "speaker": "OP", "narration": "The cell state updates additively, so gradients cross long sequences intact.", "hold": 0.3 },
+    { "key": "output", "speaker": "OP", "narration": "The output gate selects which water leaves as the hidden state." },
+    { "key": "gru", "speaker": "TECH", "narration": "GRU, twenty fourteen. Two gates instead of three." },
+    { "key": "gru-reset", "speaker": "TECH", "narration": "The reset gate scales how much past state feeds the candidate." },
+    { "key": "gru-update", "speaker": "TECH", "narration": "The update gate blends the old hidden state with the candidate." },
+    { "key": "fewer", "speaker": "TECH", "narration": "Fewer components than the LSTM, same control over the flow." },
+    { "key": "lock", "speaker": "OP", "narration": "Three gates or two. Either way, the memory holds.", "hold": 0.6 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "the reservoir is the cell state, the river is what it forgets",
+    "hashtags": "#lstm #gru #rnn #computervision #studytok",
+    "likes": 27800,
+    "saves": 8900,
+    "shares": 2200,
+    "sound": "original sound · cv.tok · Orus, Rasalgethi",
+    "comments": [
+      { "user": "dam_nerd_dan", "text": "cell state = reservoir, hidden state = river. I will never forget this", "likes": 1560, "time": "2h", "replies": [ { "user": "cv.tok", "text": "that's the whole video honestly", "likes": 340, "time": "2h" } ] },
+      { "user": "gradient_gary", "text": "wait why does the additive update help gradients again?", "likes": 720, "time": "4h", "replies": [ { "user": "cv.tok", "text": "the cell state only gets added to, so the gradient path stays open across steps", "likes": 265, "time": "3h" } ] },
+      { "user": "vanilla_vic", "text": "my vanilla RNN was just a leak with extra steps", "likes": 480, "time": "6h", "replies": [ { "user": "cv.tok", "text": "vanishing gradients, to be precise", "likes": 190, "time": "5h" } ] },
+      { "user": "gatekeeper_gwen", "text": "forget gate 0.7, input gate 0.8, the arithmetic on the board sold me", "likes": 355, "time": "8h", "replies": [] },
+      { "user": "gru_greg", "text": "GRU with two gates sitting different", "likes": 290, "time": "1d", "replies": [ { "user": "cv.tok", "text": "fewer parts, same job", "likes": 88, "time": "1d" } ] },
+      { "user": "exam_cram_2026", "text": "Hochreiter and Schmidhuber 1997, Cho 2014. cited.", "likes": 210, "time": "1d", "replies": [] }
+    ]
+  }
+}

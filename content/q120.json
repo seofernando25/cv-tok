@@ -1,0 +1,42 @@
+{
+  "id": 120,
+  "title": "The recipe that gives ranges",
+  "format": "recipe-card",
+  "module": "g-arch2",
+  "accent": "coral",
+  "mood": "lofi",
+  "captions": "karaoke",
+  "posterBeat": "reparam",
+  "cast": {
+    "CHEF": { "voice": "Algieba", "style": "Smooth, warm TV chef. Confident, unhurried, genuinely delighted by the technique. Says 'here's the secret' like he means it.", "label": "", "color": "coral", "rate": 0.95 }
+  },
+  "beats": [
+    { "key": "hook", "speaker": "CHEF", "narration": "This recipe doesn't give exact amounts. It gives ranges.", "hold": 0.4 },
+    { "key": "deterministic", "speaker": "CHEF", "narration": "A plain autoencoder writes exact measurements. One cup. Exactly. No room for creativity." },
+    { "key": "gaps", "speaker": "CHEF", "narration": "Sample between the lines and you get garbage. The latent space has holes." },
+    { "key": "distribution", "speaker": "CHEF", "narration": "A VAE writes a distribution instead. Not one cup, but around one cup, give or take." },
+    { "key": "encoder", "speaker": "CHEF", "narration": "The encoder reads the dish and predicts a mean and a log-variance. A Gaussian over recipe space." },
+    { "key": "reparam", "speaker": "CHEF", "narration": "Here's the secret. To sample, take the mean, add sigma times epsilon. Epsilon is noise from a standard normal.", "hold": 0.3 },
+    { "key": "differentiable", "speaker": "CHEF", "narration": "That trick keeps sampling differentiable. Gradients flow through. The chef can taste-test during training." },
+    { "key": "loss", "speaker": "CHEF", "narration": "Training balances two things. Reconstruction loss keeps the dish recognizable. KL divergence pulls toward a unit Gaussian prior." },
+    { "key": "sampling", "speaker": "CHEF", "narration": "After training, roll the dice on the latent distribution. Decode the sample. A new variation of the dish appears." },
+    { "key": "lock", "speaker": "CHEF", "narration": "Continuous and complete. That's what a useful latent space looks like.", "hold": 0.5 }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "VAE explained as a recipe card that gives ranges instead of exact amounts",
+    "hashtags": "#vae #variationalautoencoder #generativemodels #computervision #studytok",
+    "likes": 19800,
+    "saves": 5800,
+    "shares": 1300,
+    "sound": "original sound · cv.tok · Algieba",
+    "comments": [
+      { "user": "reparam_rita", "text": "z = mu + sigma * eps finally makes sense. the dice roll visual is genius", "likes": 892, "time": "2h", "replies": [ { "user": "cv.tok", "text": "the whole trick is moving the randomness outside so gradients can flow through", "likes": 234, "time": "1h" } ] },
+      { "user": "kl_divergence_kid", "text": "wait so the KL term is just pulling the distribution toward a standard normal??", "likes": 645, "time": "5h", "replies": [ { "user": "cv.tok", "text": "exactly. it keeps the latent space continuous and complete so sampling works", "likes": 178, "time": "4h" } ] },
+      { "user": "cozy_coding", "text": "this is the most relaxing tech explanation i've ever watched", "likes": 1203, "time": "7h", "replies": [] },
+      { "user": "ae_andrew", "text": "the holes in latent space explanation just fixed my understanding of why plain autoencoders can't generate", "likes": 456, "time": "1d", "replies": [ { "user": "cv.tok", "text": "deterministic encoder = gaps between training points = garbage samples", "likes": 123, "time": "1d" } ] },
+      { "user": "latent_larry", "text": "continuous and complete. putting that on a flashcard", "likes": 367, "time": "1d", "replies": [] },
+      { "user": "kingma_stan", "text": "kingma and welling 2013 represent", "likes": 189, "time": "2d", "replies": [] }
+    ]
+  }
+}

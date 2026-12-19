@@ -87,6 +87,36 @@
       "short": "GUIDE 3D",
       "accent": "indigo",
       "set": "guide"
+    },
+    "g-arch2": {
+      "label": "Batch 3: Key Architectures",
+      "short": "ARCH2",
+      "accent": "violet",
+      "set": "batch3"
+    },
+    "g-conv2": {
+      "label": "Batch 3: Convolution Types",
+      "short": "CONV2",
+      "accent": "teal",
+      "set": "batch3"
+    },
+    "g-flow": {
+      "label": "Batch 3: Optical Flow",
+      "short": "FLOW",
+      "accent": "sky",
+      "set": "batch3"
+    },
+    "g-swin": {
+      "label": "Batch 3: Swin Deep Dive",
+      "short": "SWIN",
+      "accent": "rose",
+      "set": "batch3"
+    },
+    "g-vit": {
+      "label": "Batch 3: ViT Worked Attention",
+      "short": "VIT",
+      "accent": "amber",
+      "set": "batch3"
     }
   },
   "videos": [
@@ -839,6 +869,342 @@
       "gist": "From a pointmap to the camera: focal length from u - c_x = fX/Z, relative pose by Procrustes, global alignment",
       "visual": "Surveillance operator desk with CRT monitors, scanlines, zoom-enhance boxes snapping onto a grid, a green terminal printing f=500, point clouds snapping together via an alignment animation. Phosphor-green and black.",
       "facts": "From pointmap points (X,Y,Z) at pixel (u,v) the pinhole model says u-c_x=fX/Z. Example: a pixel offset of 50 px from the centre with X/Z=0.1 gives f=50/0.1=500 px. DUSt3R estimates f robustly over all pixels and relative pose by aligning the two pointmaps with a Procrustes or PnP-RANSAC step. For more than two images, global alignment predicts pairwise pointmaps and then optimises per-pair rigid transforms P_e and scales sigma_e so that all pairs agree on one world-frame point cloud, weighting by predicted confidence. It is the neural analogue of bundle adjustment but optimising 3-D points directly instead of reprojection error."
+    },
+    {
+      "id": 101,
+      "module": "g-autodiff",
+      "title": "Leaky ReLU: forward and backward on a graph",
+      "gist": "Leaky ReLU backprop on a computation graph",
+      "visual": "Whiteboard graph of x,w,b -> z -> leaky relu -> loss",
+      "facts": "Leaky ReLU a=z if z>0 else alpha*z, alpha=0.1; slope 1 for z>0, alpha for z<=0, so a negative pre-activation still passes alpha of the gradient (no dead neuron). Graph: z=w*x+b, a=LReLU(z), L=(a-y)^2. x=2,w=-1,b=-1,y=1,alpha=0.1: forward z=-3, a=-0.3, L=1.69. Backward: dL/da=2(a-y)=-2.6; da/dz=0.1 so dL/dz=-0.26; dL/dw=dL/dz*x=-0.52; dL/db=-0.26; dL/dx=dL/dz*w=0.26. Plain ReLU would give all zeros. Gradient step with lr=1: w=-0.48."
+    },
+    {
+      "id": 102,
+      "module": "g-arch2",
+      "title": "AlexNet: the 2012 ImageNet winner that proved deep CNNs on GPUs",
+      "gist": "AlexNet: the 2012 ImageNet winner that proved deep CNNs on GPUs",
+      "visual": "Warm 1950s roadside-stand aesthetic: striped awning, chalkboard menu, two brass cash registers side by side, a queue of image cards, a trophy labeled ImageNet 2012, snowball particles growing as the stand scales. Cream, red and teal palette.",
+      "facts": "AlexNet (Krizhevsky et al. 2012) won ImageNet 2012 with a deep CNN trained on GPUs, beating hand-designed features. Layer path: image -> 5 convolution stages with max pooling -> flatten -> 3 dense layers -> softmax over 1000 classes. Early convolutions use large receptive fields (11x11, stride 4) to reduce the image quickly; later convolutions use 3x3. ReLU follows learned layers; max pooling reduces spatial size. Local response normalization (LRN) makes neighboring channel activations inhibit each other, biologically inspired, used as regularization (PDF p. 12). Dropout in the classifier. Training split some layers across two GPUs, used random crops and flips for augmentation (PDF p. 11). AlexNet is also the feature extractor in the original R-CNN detector (PDF p. 41). ZFNet is a modified AlexNet used for feature visualization (PDF p. 13)."
+    },
+    {
+      "id": 103,
+      "module": "g-arch2",
+      "title": "GoogLeNet / Inception v1: parallel branches with 1x1 bottlenecks",
+      "gist": "GoogLeNet / Inception v1: parallel branches with 1x1 bottlenecks",
+      "visual": "Brushed metal and red enamel, tool implements folding out in parallel from a central handle, each tool leaving a different colored mark on a work piece, then all marks combined into one pattern. Industrial product-photography lighting.",
+      "facts": "GoogLeNet (Inception v1, Szegedy et al. 2014) deepens the CNN while controlling parameter growth through parallel branches and 1x1 bottlenecks (PDF p. 16). Inception module: for the same input feature map, compute several paths in parallel - a 1x1 convolution, 3x3 and 5x5 receptive-field paths, and a pooling path; concatenate outputs along channels (PDF p. 17). A 1x1 projection reduces channel count before expensive spatial filters; a 1x1 conv changes depth without changing spatial size (PDF p. 19). The full network stacks these modules and uses global average pooling near the output instead of large dense classifiers; averaging each final feature map removes dense-layer parameters (PDF p. 20). Auxiliary classifiers during training provide additional gradient paths; they are discarded at inference. Lecture PyTorch pseudocode builds parallel 1x1, 3x3, 5x5, and pooled branches before channel concatenation (PDF p. 18)."
+    },
+    {
+      "id": 104,
+      "module": "g-arch2",
+      "title": "ResNet: very deep networks via identity skip connections",
+      "gist": "ResNet: very deep networks via identity skip connections",
+      "visual": "Top-down satellite view of a mountain range, a winding road and a straight glowing tunnel, cars as light particles flowing through both paths and merging, elevation contours, a gradient-flow visualization showing signal strength preserved through the tunnel. Dark terrain with bright road lights.",
+      "facts": "ResNet (He et al. 2015) makes very deep CNNs optimizable by learning a correction to an identity path instead of the full mapping (PDF p. 21). Residual block: input x passes through conv -> norm -> activation -> conv -> norm, and the block returns F(x) + x followed by activation; the residual branch learns F(x). The identity skip preserves signal and gradient when the learned residual is small (PDF p. 22). When shapes differ, a learned projection (often 1x1 strided conv) matches dimensions; the projection shortcut handles blocks that change spatial scale or channel depth (PDF p. 23). Deeper bottleneck blocks reduce channels, process narrower, then expand (PDF p. 24). The identity shortcut supports 50-, 101-, and 152-layer variants. Residual connections are now a general pattern used in CNNs, flow models, and Vision Transformers."
+    },
+    {
+      "id": 105,
+      "module": "g-arch2",
+      "title": "DenseNet: every layer connects to every earlier layer",
+      "gist": "DenseNet: every layer connects to every earlier layer",
+      "visual": "Warm overhead view of a long communal table, dishes accumulating as guests arrive, colored steam rising from each dish, hands reaching across to sample earlier dishes, a growth-rate counter on a chalkboard. Cozy amber and deep green palette.",
+      "facts": "DenseNet (Huang et al. 2017) connects each layer to every earlier layer within a dense block. A layer receives the concatenated feature maps produced so far and contributes a small number of new maps, encouraging feature reuse and giving short paths for information and gradients. A growth rate k controls how many feature maps each layer adds. Transition layers compress channels and reduce spatial resolution between dense blocks, limiting feature-map growth. The course backbone chart names DenseNet-121 and DenseNet-264 (PDF p. 31). Dense connectivity improves feature reuse, but concatenated activations can make memory use a practical constraint."
+    },
+    {
+      "id": 106,
+      "module": "g-arch2",
+      "title": "EfficientNet: compound scaling of depth, width, and resolution",
+      "gist": "EfficientNet: compound scaling of depth, width, and resolution",
+      "visual": "Minimalist hi-fi aesthetic: brushed aluminum panel, three large rotary knobs with indicator lights, a waveform display that distorts when knobs are unbalanced and clears when balanced, VU meters. Dark charcoal with warm amber accents.",
+      "facts": "EfficientNet (Tan & Le 2019) scales a baseline CNN by coordinating depth, width, and input resolution. The central idea is compound scaling: increasing all three in a balanced way uses a compute budget more effectively than expanding only one dimension (PDF p. 29). EfficientNet-B0 is the baseline; higher variants (B1-B7) apply a scaling coefficient to layer depth, channel width, and image size together. Scaling changes parameter count, activation memory, and the amount of detail the model sees. EfficientNet-B7 is the largest of the original B0-B7 series, applying compound scaling to the NAS-designed B0 baseline (PDF p. 31). EfficientDet later uses EfficientNet as a detection backbone (PDF p. 59)."
+    },
+    {
+      "id": 107,
+      "module": "g-arch2",
+      "title": "MobileNet v1: depthwise-separable convolutions for mobile",
+      "gist": "MobileNet v1: depthwise-separable convolutions for mobile",
+      "visual": "Vibrant food-truck aesthetic: chrome and teal truck exterior, an open service window, ingredients moving through separate prep stations then combining at the pass, a menu board with strikethrough prices, a generator humming. Sunset orange and teal palette.",
+      "facts": "MobileNet v1 (Howard et al. 2017) is designed for mobile and embedded inference. It replaces each standard spatial convolution with a depthwise filter per input channel followed by a pointwise 1x1 convolution that mixes channels. A standard M-filter conv over N input channels costs M*K^2*N weights; the depthwise-separable version costs N*K^2 + M*N (PDF p. 28). The width multiplier scales channels across layers; the resolution multiplier changes input and intermediate spatial size; both give explicit accuracy/compute trade-offs. Depthwise-separable ops are cheap in multiply-adds, but actual latency depends on hardware. The course chart labels MobileNet-v1-224 (PDF p. 31)."
+    },
+    {
+      "id": 108,
+      "module": "g-arch2",
+      "title": "ShuffleNet: pointwise group conv + channel shuffle",
+      "gist": "ShuffleNet: pointwise group conv + channel shuffle",
+      "visual": "Warm gymnasium or barn-dance aesthetic: wooden floor, colored dots as dancers in group formations, a caller silhouette with a microphone, arrows showing the shuffle pattern, banner reading 'ShuffleNet'. Warm wood tones with bright group colors.",
+      "facts": "ShuffleNet (Zhang et al. 2017) is built for low-compute devices. ShuffleNet v1 reduces costly 1x1 channel mixing with pointwise group convolutions; grouping alone isolates channel groups, so the block shuffles channels between grouped layers to restore cross-group information flow. The v1 unit path: grouped pointwise conv (reduces channel-mixing computation), channel shuffle (reorders channels so the next group conv can combine information from prior groups), depthwise conv (spatial filtering without dense channel interaction), and a shortcut/downsampling path. ShuffleNet v2 redesigns around measured speed and memory access, not just FLOPs. A stride-1 v2 unit splits channels: one branch is identity, the other transforms; outputs are concatenated and shuffled (PDF p. 31)."
+    },
+    {
+      "id": 109,
+      "module": "g-arch2",
+      "title": "YOLO v1: one-pass grid detection, 7x7x30 output",
+      "gist": "YOLO v1: one-pass grid detection, 7x7x30 output",
+      "visual": "Dark control-room aesthetic: a circular radar display divided into a 7x7 grid, sweeping radar line, blips that resolve into bounding boxes with class labels, a confidence meter, monochrome green phosphor glow with red alert accents.",
+      "facts": "YOLO (Redmon et al. 2016) predicts boxes and class scores for the entire image in one network pass. The image is divided into an S x S grid; each cell predicts B boxes (each with x, y, w, h and a confidence) plus C class probabilities shared by that cell (PDF p. 50). Multiplying confidence by class probability gives class-specific scores; thresholding and NMS select final detections (PDF p. 51). The course's Pascal VOC worked example uses a 7x7 grid, 2 boxes per cell, and 20 classes, yielding 7x7x(2*5+20) = 7x7x30 outputs (PDF p. 51). One-pass formulation supports fast inference; grid assignment can make small or crowded objects harder. Later YOLO versions vary in backbone and head design (PDF p. 59)."
+    },
+    {
+      "id": 110,
+      "module": "g-arch2",
+      "title": "R-CNN to Fast R-CNN: from per-region CNN to shared features",
+      "gist": "R-CNN to Fast R-CNN: from per-region CNN to shared features",
+      "visual": "Industrial factory floor in warm sepia and steel blue, conveyor belts, robotic arms, parts moving along the line, a before/after split screen showing the old slow method vs the new shared-conveyor method, efficiency counter ticking up.",
+      "facts": "R-CNN (Girshick et al. 2014) bridges classification backbones to detection (PDF p. 41). Selective Search proposes roughly 2,000 candidate regions (PDF p. 42). Each region is cropped, warped to a fixed size, and processed by a separate AlexNet pass; R-CNN does not share convolutional features across proposals. Class-specific SVMs score regions; bounding-box regression refines windows (PDF p. 43). Fast R-CNN (Girshick 2015) shares computation: the image is encoded once by shared conv layers, proposals are projected onto that feature map, and RoI pooling maps each variable-sized proposal to a fixed-size feature grid (PDF p. 45). Shared FC layers feed class-softmax and box-regression outputs, trained with a multi-task loss (PDF p. 46). The course specifies VGG-16 as the backbone. Faster R-CNN later removes the external proposal generator with a learned RPN (PDF p. 47-49)."
+    },
+    {
+      "id": 111,
+      "module": "g-arch2",
+      "title": "RetinaNet and Focal Loss: down-weighting easy background anchors",
+      "gist": "RetinaNet and Focal Loss: down-weighting easy background anchors",
+      "visual": "Dark theater aesthetic: a stage floor crowded with silhouette actors, a moving spotlight cone, actors fading to black as their classification confidence rises, a few hard-example actors staying lit, a loss-meter display. Deep red and gold palette with high contrast.",
+      "facts": "RetinaNet (Lin et al. 2017) addresses foreground/background class imbalance in one-stage detection using a feature pyramid and focal loss (PDF p. 55-56). Architecture: ResNet backbone, FPN with levels P3-P7, classification and box-regression subnets at each level sharing weights across levels. Focal loss: FL = alpha_t * (1 - p_t)^gamma * [-log(p_t)], where p_t is the probability of the correct class. The focusing factor (1-p_t)^gamma shrinks loss for confidently correct examples. Worked values with gamma=2: factor is 0.01 at p_t=0.90, 0.25 at p_t=0.50, 0.81 at p_t=0.10. At gamma=0 it reduces to weighted cross-entropy. Course slide uses alpha=0.5, gamma=2; the original paper uses alpha=0.25, gamma=2 (PDF p. 55). Focal loss reweights rather than discards anchors, so easy background anchors contribute far less."
+    },
+    {
+      "id": 112,
+      "module": "g-arch2",
+      "title": "Mask R-CNN: detect, classify, and pixel-mask each instance",
+      "gist": "Mask R-CNN: detect, classify, and pixel-mask each instance",
+      "visual": "Warm bakery-factory aesthetic: stainless steel conveyor, cookie dough shapes, a robotic arm with interchangeable cookie-cutter heads, a mask overlay glowing on each cookie, flour-dust particles. Cream, copper and sage palette.",
+      "facts": "Mask R-CNN (He et al. 2017) extends Faster R-CNN with a per-proposal mask branch; it predicts category, box refinement, and a pixel mask for each instance (PDF p. 20). Flow: shared CNN backbone extracts features; RPN slides over the feature map scoring anchors; RoI Align samples each proposal onto a fixed grid using bilinear interpolation, preserving spatial alignment for pixel masks and improving on quantized RoI pooling (PDF p. 22); features branch into a class-and-box head and a conv-only mask branch. The mask branch predicts a class-agnostic binary value per mask pixel. Total loss adds mask loss to classification and box regression losses (PDF p. 21). RPN evaluates nine anchors per location (3 scales x 3 aspect ratios)."
+    },
+    {
+      "id": 113,
+      "module": "g-arch2",
+      "title": "FCN: fully convolutional networks for dense prediction",
+      "gist": "FCN: fully convolutional networks for dense prediction",
+      "visual": "Art-studio aesthetic: an easel with a canvas, paint-by-number outlines gradually filling with color, a detail brush adding fine edges, palette with class-colored paints, soft natural light. Pastel watercolor palette.",
+      "facts": "FCN (Long et al. 2015) converts a classification CNN into a dense predictor by replacing fully connected layers with convolutions and upsampling the coarse output; skip connections fuse semantics with spatial detail (PDF p. 23). The encoder downsamples while building semantic features, losing fine location detail; a coarse score map gives low-resolution class evidence; upsampling via transposed convolution or interpolation enlarges the map; skip fusion combines coarse deep features with earlier high-resolution maps to refine boundaries (PDF p. 26). Convolutionalization means replacing dense classifier layers with convs so the network handles varying image sizes; FCN trains end-to-end (PDF p. 24). The lecture notes that 'deconvolution' is a loose name for transposed convolution (PDF p. 25)."
+    },
+    {
+      "id": 114,
+      "module": "g-arch2",
+      "title": "DeepLab v3+: ASPP encoder plus decoder for sharp boundaries",
+      "gist": "DeepLab v3+: ASPP encoder plus decoder for sharp boundaries",
+      "visual": "Sleek camera-lens aesthetic: a large lens barrel with rotating focal-length rings, light rays entering at different angles, an aperture with multiple blades, a split-screen showing coarse semantic map vs refined boundaries. Dark chrome with cyan lens-coating highlights.",
+      "facts": "DeepLab v3+ (Chen et al. 2018) combines DeepLab v3's atrous multi-scale encoder with a decoder that restores boundary detail (PDF p. 37). Flow: image -> atrous encoder with ASPP -> decoder fusion with low-level features -> atrous separable conv refinement -> pixel labels. ASPP (Atrous Spatial Pyramid Pooling) gathers multi-scale and image-level context via parallel dilated conv branches. The decoder fuses upsampled semantic features with low-level spatial features to restore detail. Refinement uses atrous depthwise-separable convolution. Background: atrous convolution spaces filter taps apart to enlarge receptive field without adding weights (PDF p. 34); v1 used atrous VGG + CRF (PDF p. 33); v2 added multi-rate ASPP (PDF p. 35); v3 uses ResNet multi-grid with ASPP combining 1x1, dilated 3x3, and global-average-pooling branches, no CRF (PDF p. 36)."
+    },
+    {
+      "id": 115,
+      "module": "g-arch2",
+      "title": "NeRF: continuous radiance field for novel-view synthesis",
+      "gist": "NeRF: continuous radiance field for novel-view synthesis",
+      "visual": "Dark sci-fi aesthetic: a circular pedestal with a glowing volumetric hologram, light rays fanning out from viewer positions, particles sampling along rays, a wireframe MLP diagram floating beside the pedestal, depth-sorted alpha compositing visualization. Deep violet and cyan palette.",
+      "facts": "NeRF (Mildenhall et al. 2020) represents a scene as a learned continuous function mapping 3D position x and viewing direction d to density sigma and view-dependent color c; rendering integrates predictions along camera rays (PDF p. 10). Pipeline: 3D position + viewing direction -> positional encoding -> MLP -> density sigma and color c -> volume rendering along each ray. Volume rendering samples 3D points along each camera ray, accumulates color and opacity front-to-back to produce pixel color, and compares rendered pixels with observed training pixels via photometric loss (PDF p. 12). Camera poses are assumed known. Color is conditioned on viewing direction for specular effects (PDF p. 13). Standard NeRF samples many points per ray, making training and inference expensive. NeRF is an implicit/continuous representation, unlike explicit point clouds, voxels, or meshes (PDF p. 6)."
+    },
+    {
+      "id": 116,
+      "module": "g-arch2",
+      "title": "3D Gaussian Splatting: explicit radiance field via splats",
+      "gist": "3D Gaussian Splatting: explicit radiance field via splats",
+      "visual": "Festive night aesthetic: a confetti cannon on a stage, thousands of glowing translucent ellipses floating in 3D space, camera orbiting to show view-dependent blending, depth-sorted rendering order visualization, particle sparkles. Dark background with vibrant confetti colors.",
+      "facts": "3D Gaussian Splatting (Kerbl et al. 2023) represents a scene as many oriented, translucent 3D Gaussian primitives with view-dependent color (PDF p. 14). Each Gaussian has a center (mean), covariance, opacity, and color. Pipeline: 3D Gaussians -> camera-space projection -> 2D elliptical splats -> depth-ordered alpha compositing -> image loss. A Gaussian's mean sets its center; covariance sets ellipsoid size and orientation; eigendecomposition separates rotation and scale (PDF p. 16-17). EWA splatting maps a 3D Gaussian to its screen-space footprint (PDF p. 17). Differentiable rendering transforms the 3D covariance through camera rotation and a projection Jacobian so image errors update the 3D splats (PDF p. 21). Visible elliptical footprints are drawn in depth order and alpha-composited. Compared with NeRF, the representation is explicit and renders quickly (PDF p. 15)."
+    },
+    {
+      "id": 117,
+      "module": "g-arch2",
+      "title": "SimCLR: contrastive learning with in-batch negatives",
+      "gist": "SimCLR: contrastive learning with in-batch negatives",
+      "visual": "Carnival mirror-maze aesthetic: curved reflective surfaces, distorted duplicate figures, a crowd of silhouettes, spotlights scanning, a similarity-meter showing positive pairs glowing and negatives dimming. Purple and gold carnival palette with high energy.",
+      "facts": "SimCLR (Chen et al. 2020) learns visual features by making two augmented views of the same image agree while separating them from other images in the batch. Pipeline: image -> two random augmentations -> shared backbone encoder f -> projection MLP head g -> normalized embeddings -> in-batch InfoNCE contrastive loss (PDF p. 21-22). The projection head is discarded for downstream use; the backbone is kept. InfoNCE expresses the task as softmax cross-entropy classification over the positive match and negatives (PDF p. 20). The augmentation policy encodes desired invariances (PDF p. 23). Strong results depend on wide encoders and large batches (PDF p. 24). Batch negatives prevent collapsed constant representations."
+    },
+    {
+      "id": 118,
+      "module": "g-arch2",
+      "title": "MoCo: momentum encoder plus queue of negatives",
+      "gist": "MoCo: momentum encoder plus queue of negatives",
+      "visual": "Minimalist sushi-bar aesthetic: a wooden conveyor belt circulating, plates moving along, a glass display case with past plates, a chef silhouette, clean lines. Warm wood and white ceramic palette with soft lighting.",
+      "facts": "MoCo (He et al. 2020) uses a slowly updated key encoder and a queue of encoded examples to provide many comparison targets without a huge minibatch (PDF p. 25). Pipeline: query view -> online trainable encoder produces query q; key view -> momentum key encoder produces keys k stored in a queue; contrastive loss classifies the matching key among queued alternatives. The momentum key encoder is an exponential moving average of the query encoder weights, keeping queued representations consistent (PDF p. 25-26). The queue stores representations from recent minibatches, providing many negatives with bounded memory. Unlike SimCLR which needs large batches, MoCo decouples the negative pool size from batch size (PDF p. 26). The lecture's version uses crop/flip augmentation without a projection head (PDF p. 27)."
+    },
+    {
+      "id": 119,
+      "module": "g-arch2",
+      "title": "BYOL: self-distillation with no negative pairs",
+      "gist": "BYOL: self-distillation with no negative pairs",
+      "visual": "Warm classroom aesthetic: a chalkboard, a teacher silhouette writing slowly, a student desk with notebooks, two different views of the same object on cards, a connection line between student prediction and teacher target. Soft amber and chalk-white palette.",
+      "facts": "BYOL (Grill et al. 2020) learns from two views of the same image using an online network that predicts a slowly updated target network; it uses no negative examples, removing the need for huge batches (PDF p. 28). Pipeline: view A -> online encoder + projector + predictor -> prediction; view B -> momentum target encoder + projector -> stop-gradient target; symmetric loss matches normalized online prediction to target projection (PDF p. 29). The target branch is an EMA copy of the online weights. Stop-gradient, predictor, and momentum update together prevent collapse to constant representations (PDF p. 30). BYOL matches SimCLR's ImageNet performance without large batches (PDF p. 31)."
+    },
+    {
+      "id": 120,
+      "module": "g-arch2",
+      "title": "VAE: probabilistic encoder-decoder with reparameterization",
+      "gist": "VAE: probabilistic encoder-decoder with reparameterization",
+      "visual": "Cozy kitchen aesthetic: an indexed recipe card box, cards with distribution curves drawn on them, measuring cups with range markings, a dice-roll animation for sampling, steam rising from a pot. Warm cream and terracotta palette.",
+      "facts": "A VAE (Kingma & Welling 2013) is a probabilistic encoder-decoder that samples new examples from a modeled latent distribution (PDF p. 18). The encoder predicts a Gaussian mean mu and log-variance for the approximate posterior q(z|x); the decoder maps a sampled latent z to a likelihood over reconstructed data (PDF p. 19, 25). Pipeline: image -> encoder -> mu and log-variance -> reparameterized sample z = mu + sigma * eps (eps from standard normal) -> decoder -> reconstructed image. The reparameterization trick keeps sampling differentiable so gradients pass through (PDF p. 26-27). Training balances reconstruction loss with KL divergence to a unit Gaussian prior (PDF p. 28). A deterministic autoencoder alone leaves gaps in latent space that decode to meaningless samples (PDF p. 22). A useful latent space should be continuous and complete (PDF p. 23)."
+    },
+    {
+      "id": 121,
+      "module": "g-arch2",
+      "title": "GAN: adversarial training between generator and discriminator",
+      "gist": "GAN: adversarial training between generator and discriminator",
+      "visual": "Film-noir aesthetic: dim detective office, easel with a painting, magnifying glass examining brushstrokes, smoke, venetian blind shadows, a 'REAL' or 'FAKE' stamp slamming down. Monochrome with a single red accent.",
+      "facts": "A GAN (Goodfellow et al. 2014) trains two models in opposition: a generator G mapping random noise z to synthetic samples, and a discriminator D predicting whether a sample is real or generated (PDF p. 31). Architecture: noise z -> G -> synthetic image; real images or G(z) -> D -> real/fake score (PDF p. 32). Training alternates: train D on real/fake batches, then train G to fool D (PDF p. 33). The generator receives feedback only through the discriminator's learned distinction. This adversarial objective can produce sharp samples but the two-player optimization may be unstable. Context: discriminative models predict labels conditioned on inputs; generative models model the data distribution itself (PDF p. 3-4)."
+    },
+    {
+      "id": 122,
+      "module": "g-arch2",
+      "title": "Grad-CAM: gradient-weighted class activation maps",
+      "gist": "Grad-CAM: gradient-weighted class activation maps",
+      "visual": "Clean technical aesthetic: a thermal-camera viewfinder overlay, a grayscale image with a heatmap gradient (blue to red) blooming over key regions, crosshair targeting, a class-confidence readout. Dark gray with thermal orange and red highlights.",
+      "facts": "Grad-CAM (Selvaraju et al. 2017) creates a coarse class-conditioned heatmap by weighting convolutional feature channels according to the target class score's gradients; highlighted regions indicate where the representation provides positive evidence for that class (PDF p. 44). Procedure: target class score -> gradients at conv feature maps -> channel importance weights -> weighted feature-map sum -> spatial heatmap. The result is a localization aid, not a pixel-accurate segmentation or causal proof. It differs from saliency maps (input sensitivity via perturbation, PDF p. 47-49) and deconvnet visualization (reverse activations through pooling switches, PDF p. 33-36). Grad-CAM supports debugging, checking expected evidence, and safety analysis (PDF p. 50)."
+    },
+    {
+      "id": 123,
+      "module": "g-arch2",
+      "title": "LSTM and GRU: gated recurrent units for sequence modeling",
+      "gist": "LSTM and GRU: gated recurrent units for sequence modeling",
+      "visual": "Top-down dam aesthetic: a reservoir behind a concrete dam, three gate structures with opening/closing animations, water flow visualization, a downstream river, seasonal water-level markers. Deep blue and concrete gray palette.",
+      "facts": "LSTM (Hochreiter & Schmidhuber 1997) maintains both a hidden state and a cell state, using forget, input, and output gates to control information flow (PDF p. 7-8). Gate inputs concatenate current input x_t and previous hidden state h_{t-1}. The forget gate chooses what old cell information to keep; the input gate controls what new candidate information to write; the cell state updates additively, helping gradients pass across steps. The output gate selects which parts of c_t become visible in h_t. GRU (Cho et al. 2014) uses update and reset gates as a compact alternative (PDF p. 9-10): the reset gate controls how much previous state contributes to the candidate; the update gate interpolates between old h_{t-1} and the candidate. GRUs have fewer components than LSTMs. A vanilla RNN struggles with vanishing/exploding gradients over long sequences (PDF p. 4-6)."
+    },
+    {
+      "id": 124,
+      "module": "g-arch2",
+      "title": "Non-Local Networks: every pixel messages every other pixel",
+      "gist": "Non-Local Networks: every pixel messages every other pixel",
+      "visual": "Modern messaging-app aesthetic: a dark chat interface, message bubbles flying between avatar dots arranged in a grid, connection lines lighting up between distant pairs, read receipts, typing indicators. Dark mode with vibrant accent colors per 'conversation'.",
+      "facts": "A non-local block (Wang et al. 2018) lets each output location combine information from distant locations in the same feature map; it is a self-attention block inserted into a larger network like ResNet-50, including video models where locations span space and time (PDF p. 29). Architecture: feature tensor X passes through theta, phi, and g 1x1x1 projections (query-like, key-like, value-like); pairwise theta-phi affinities are computed; softmax turns affinities into weights; a weighted sum of g features aggregates context; a final 1x1x1 projection is followed by residual addition with X. Applications include video classification and COCO detection, segmentation, and pose estimation. This is a reusable block, not an end-to-end model."
+    },
+    {
+      "id": 125,
+      "module": "g-arch2",
+      "title": "PSMNet: spatial pyramid pooling plus 3D hourglass cost volume",
+      "gist": "PSMNet: spatial pyramid pooling plus 3D hourglass cost volume",
+      "visual": "High-tech lab aesthetic: dual camera rigs, a translucent 3D grid volume floating in space, hourglass-shaped processing chambers with material flowing through, disparity heatmap output. Cool blue and silver palette with holographic accents.",
+      "facts": "PSMNet (Chang & Chen 2018) estimates disparity by combining multi-scale context with 3D convolution over a stereo cost volume (PDF p. 8-11). Pipeline: left/right images -> Siamese CNN feature encoder with shared weights -> spatial pyramid pooling fusing multi-scale context -> 3D cost volume (concatenating candidate right features across disparities) -> stacked 3D hourglass modules (3D encoder-decoders) regularizing the volume -> disparity regression. Spatial pyramid pooling adds scene-level context for ambiguous matches. The cost volume spans height, width, and disparity, making it expressive but memory-intensive. Intermediate hourglass stages can be supervised. The pipeline assumes rectified stereo pairs and a bounded disparity range (PDF p. 10)."
+    },
+    {
+      "id": 126,
+      "module": "g-arch2",
+      "title": "Depth Anything: teacher-student pseudo-labeling for monocular depth",
+      "gist": "Depth Anything: teacher-student pseudo-labeling for monocular depth",
+      "visual": "Warm mentorship aesthetic: a teacher figure pointing at depth-labeled photos, a student with a notebook, a stream of unlabeled images flowing past, depth maps materializing as colored gradients, a frozen DINOv2 statue in the background. Soft indigo and amber palette.",
+      "facts": "Depth Anything (Yang et al. 2024) is a monocular depth foundation model trained using labeled depth and a much larger pool of unlabeled images via a teacher-student pipeline (PDF p. 20-22). Pipeline: labeled images train a teacher depth model, which predicts robustly normalized pseudo-depths; unlabeled images receive strong augmentation (e.g. CutMix) and are paired with pseudo-label targets; a student learns depth under the pseudo-label objective while aligning features with frozen DINOv2. The output is a dense relative or metric-like depth map. Depth Anything V2 replaces real-data labels with synthetic training data for improved accuracy. Dataset quality and scale ambiguity remain central challenges."
+    },
+    {
+      "id": 127,
+      "module": "g-conv2",
+      "title": "Grouped convolution: splitting channels into independent groups",
+      "gist": "Grouped convolution: splitting channels into independent groups",
+      "visual": "Clean architectural aesthetic: a top-down floor plan with glass-walled pods, colored dots as employees within each pod, communication lines only within pods, a 'mixer' door between pods shown as locked. Minimalist white and gray with one accent color per pod.",
+      "facts": "Grouped convolution splits input channels into G groups and applies a separate set of filters to each group, reducing parameters by a factor of G. A standard conv with C_out filters over C_in input channels and a kxk kernel has C_out * C_in * k * k weights. Grouped conv with G groups has C_out * (C_in/G) * k * k weights: each output channel only sees C_in/G input channels. When G = C_in = C_out, grouped conv becomes depthwise convolution (each channel filtered independently). Used in ResNeXt (G=32), ShuffleNet (pointwise group conv), and MobileNet. Worked example: 256 input channels, 256 output channels, 3x3 kernel. Standard: 256*256*9 = 589,824 weights. Grouped with G=32: 256*8*9 = 18,432 weights, 32x fewer. The trade-off: groups cannot share information across group boundaries unless a subsequent layer mixes them (e.g. channel shuffle or pointwise conv)."
+    },
+    {
+      "id": 128,
+      "module": "g-conv2",
+      "title": "Deformable convolution: learned sampling offsets",
+      "gist": "Deformable convolution: learned sampling offsets",
+      "visual": "Tactile laboratory aesthetic: a translucent rubber sheet with a grid pattern, metal pins at grid intersections, the sheet deforming over a 3D object, offset vectors drawn as arrows from original to displaced positions. Dark background with the rubber sheet in a contrasting bright color.",
+      "facts": "Deformable convolution (Dai et al. 2017) adds learned 2D offsets to each kernel sampling location. A standard conv samples at fixed grid positions p_n; deformable conv learns offsets delta_p_n for each kernel position n, so sampling locations become p_n + delta_p_n. The offsets are predicted by a separate conv layer from the input features. Bilinear interpolation samples at non-integer positions. This lets the receptive field adapt to object shape, scale, and pose — a 3x3 deformable conv has 9 standard positions plus 18 learned offset values (9 positions x 2 coordinates) per output location. Used in Deformable DETR and deformable ResNet variants. The key insight: standard conv is rigid; deformable conv lets the sampling grid stretch and bend to match the object."
+    },
+    {
+      "id": 129,
+      "module": "g-conv2",
+      "title": "3D convolution: kernels that slide through volumes",
+      "gist": "3D convolution: kernels that slide through volumes",
+      "visual": "Warm workshop aesthetic: a translucent voxel grid block, a 3D kernel tool (drawn as a small 3x3x3 cube) sliding through it, carved regions glowing, wood shavings as particles. Amber and deep brown palette.",
+      "facts": "3D convolution extends 2D convolution to volumetric data: a kxkxk kernel slides through a 3D volume (e.g. video frames stacked as depth, or a voxel grid). Each output voxel is computed from a kxkxk neighborhood. Parameter count for a 3D conv: C_out * C_in * k * k * k weights. Used in video action recognition (C3D, I3D), medical imaging (voxel segmentation), and stereo matching (PSMNet uses 3D convs over a cost volume spanning height, width, and disparity — PDF p. 10). A 3D cost volume for stereo spans H x W x D_max, making 3D convs memory-intensive. Lecture 09 notes that voxel grids are convenient for 3D conv but wasteful in empty space; octrees store sparse structure more efficiently (09_geometry.pdf p. 9). Worked example: a 3x3x3 kernel over a 32x32x32 volume with 16 input and 32 output channels: 32*16*27 = 13,824 weights."
+    },
+    {
+      "id": 130,
+      "module": "g-flow",
+      "title": "Brightness constancy and the aperture problem",
+      "gist": "Brightness constancy and the aperture problem",
+      "visual": "Natural-history-documentary aesthetic: macro footage of a chameleon on a branch, its skin pattern shifting, a circular aperture mask closing in on a single scale, motion arrows appearing ambiguous within the aperture. Earthy greens and browns with soft focus.",
+      "facts": "Optical flow estimates apparent 2D motion of image content between frames (PDF p. 35). Unlike stereo, frames are captured at different times, objects may move, and there is no fixed epipolar constraint. Under brightness constancy, a pixel keeps roughly the same intensity as it moves; linearizing gives the optical-flow constraint I_x*u + I_y*v + I_t = 0, where (u,v) is the flow (PDF p. 38). The aperture problem: one equation cannot determine two unknowns (u and v) at a single pixel, so methods add spatial context, learned features, smoothness, or matching costs. Flow datasets include Middlebury, KITTI, Sintel, Flying Chairs, and FlyingThings3D (PDF p. 39). Occlusions and pixels leaving the image invalidate direct photometric matches (PDF p. 60)."
+    },
+    {
+      "id": 131,
+      "module": "g-flow",
+      "title": "Lucas-Kanade: worked 2x2 least-squares with numbers",
+      "gist": "Lucas-Kanade: worked 2x2 least-squares with numbers",
+      "visual": "Suburban neighborhood watch aesthetic: a cul-de-sac with 4 houses arranged in a 2x2 grid, each house showing a gauge with its gradient values, a central clubhouse whiteboard with the matrix equation, arrows converging on a single flow vector. Warm suburbia palette with a tense red accent for the math.",
+      "facts": "Lucas-Kanade (1981) assumes flow (u,v) is constant within a small window. For each pixel in the window: I_x*u + I_y*v + I_t = 0. Stacking W pixels gives W equations in 2 unknowns; least squares minimizes sum (I_x*u + I_y*v + I_t)^2. The normal equations are A^T A [u,v]^T = -A^T b where each row of A is [I_x, I_y] and b is I_t. A^T A is 2x2: [[sum(I_x^2), sum(I_x*I_y)], [sum(I_x*I_y), sum(I_y^2)]]. Worked 2x2 example with 4 pixels: (I_x,I_y,I_t) = (1,0,-2), (0,1,-1), (1,1,-3), (2,1,-5). sum(I_x^2)=1+0+1+4=6, sum(I_y^2)=0+1+1+1=3, sum(I_x*I_y)=0+0+1+2=3, sum(I_x*I_t)=-2+0-3-10=-15, sum(I_y*I_t)=0-1-3-5=-9. System: [6 3; 3 3][u;v] = [15;9]. Determinant = 18-9 = 9. u = (15*3 - 3*9)/9 = 18/9 = 2. v = (6*9 - 3*15)/9 = 9/9 = 1. Flow = (2,1). The window resolves the aperture problem by pooling evidence across neighboring pixels."
+    },
+    {
+      "id": 132,
+      "module": "g-flow",
+      "title": "Horn-Schunck: global smoothness constraint",
+      "gist": "Horn-Schunck: global smoothness constraint",
+      "visual": "Playful food-science aesthetic: a glass bowl of colorful jello on a lab bench, a poke tool creating ripples, wave propagation visualization, an alpha dial controlling jello firmness, motion vectors embedded in the jello surface. Bright pastel colors with a clean lab backdrop.",
+      "facts": "Horn-Schunck (1981) adds a global smoothness term to the brightness constancy constraint. The energy is E = sum (I_x*u + I_y*v + I_t)^2 + alpha^2 * (||grad u||^2 + ||grad v||^2), summed over the whole image. The smoothness term penalizes flow variations between neighboring pixels. Iterative update: u^(k+1) = u_bar - I_x*(I_x*u_bar + I_y*v_bar + I_t)/(alpha^2 + I_x^2 + I_y^2), and similarly for v, where u_bar is the local average of u. Alpha controls smoothness: larger alpha gives smoother flow. Unlike Lucas-Kanade (local window), Horn-Schunck is global — every pixel's flow affects all others through the smoothness term. The method produces dense flow but can over-smooth at motion boundaries."
+    },
+    {
+      "id": 133,
+      "module": "g-flow",
+      "title": "FlowNet: first end-to-end CNN for optical flow",
+      "gist": "FlowNet: first end-to-end CNN for optical flow",
+      "visual": "Retro-futuristic factory aesthetic: brass and steel machinery, two input conveyor belts, a central correlation drum with rotating comparison heads, punch-card output, steam pipes, gauge dials. Sepia and brass palette with glowing indicator lights.",
+      "facts": "FlowNet (Dosovitskiy et al. 2015) introduced the first end-to-end convolutional networks for dense optical flow (PDF p. 40). Two input designs: concatenate the two images into one stack (FlowNetS), or use separate siamese encoders and correlate the encoded features (FlowNetC) (PDF p. 40). The correlation layer compares feature patches over a limited flow range to build a tractable cost volume (PDF p. 43). An encoder-decoder with skip connections and upsampling refines flow predictions (PDF p. 41): coarse flow is regressed at low resolution, then the decoder upsamples and fuses encoder features at finer scales. An optional variational refinement step improves boundary accuracy (PDF p. 42). Flying Chairs and other synthetic datasets provide dense training labels (PDF p. 39). FlowNet established the learned baseline later refined by PWC-Net, RAFT, and FlowFormer."
+    },
+    {
+      "id": 134,
+      "module": "g-flow",
+      "title": "PWC-Net: pyramid, warping, and cost volume, coarse-to-fine",
+      "gist": "PWC-Net: pyramid, warping, and cost volume, coarse-to-fine",
+      "visual": "Alpine expedition aesthetic: a mountain with labeled base camps at different altitudes, climber dots moving up, a helicopter silhouette warping position, contour lines as pyramid levels, a radio-signal visualization. Cool blue and white palette with orange safety accents.",
+      "facts": "PWC-Net (Sun et al. 2018) estimates optical flow coarse-to-fine using a feature pyramid, warping, and cost volumes (PDF p. 44). Pipeline: two frames -> feature pyramids -> coarse flow at the top level -> warp second-image features using current flow -> local cost volume at the next finer level -> flow estimator -> upsample and refine. The pyramid makes large motions smaller at coarser levels (PDF p. 45). Warping uses the current flow to align second-frame features, centering the next comparison near the current match. The local cost volume compares feature neighborhoods over a limited search range. A context network with dilated convolutions refines flow with broad spatial context (PDF p. 47). The repeated coarse-to-fine loop keeps matching local and computationally manageable."
+    },
+    {
+      "id": 135,
+      "module": "g-flow",
+      "title": "RAFT: all-pairs correlation with recurrent refinement",
+      "gist": "RAFT: all-pairs correlation with recurrent refinement",
+      "visual": "Noir detective aesthetic: a dim office with a corkboard covered in photos and red string, a magnifying glass moving across the board, sticky-note annotations updating each iteration, a case-file counter. Dark brown and deep red palette with harsh desk-lamp light.",
+      "facts": "RAFT (Teed & Deng 2020) builds an all-pairs feature correlation volume, then iteratively updates a dense flow field with a recurrent unit (PDF p. 48). Pipeline: two frames -> feature and context encoders -> all-pairs correlation pyramid -> local lookup around current flow -> ConvGRU updates -> upsampled flow. All-pairs correlation computes similarities between every feature location in one image and every location in the other (PDF p. 50). Cost lookup queries correlation neighborhoods around the current flow estimate at multiple pyramid levels (PDF p. 49). A GRU uses context, previous flow, and correlation lookup to update motion over repeated steps (PDF p. 51). Unlike coarse-to-fine pyramid methods, RAFT retains one high-resolution flow field and refines it repeatedly. The all-pairs representation is accurate but memory-heavy."
+    },
+    {
+      "id": 136,
+      "module": "g-flow",
+      "title": "FlowFormer: transformer-encoded cost volume with recurrent decoder",
+      "gist": "FlowFormer: transformer-encoded cost volume with recurrent decoder",
+      "visual": "Minimalist modern library aesthetic: floor-to-ceiling bookshelves, books being scanned into glowing tokens, a researcher desk with a query terminal, clean lines and soft lighting. White, gray, and a single accent color.",
+      "facts": "FlowFormer (Huang et al. 2022) uses transformer components to encode cost volumes while a recurrent decoder estimates flow (PDF p. 52). Pipeline: two frames -> feature/context encoders -> all-pairs cost maps -> patchify and encode into cost memory -> recurrent cost lookup/GRU -> flow. Cost-volume patchification partitions cost maps into patches using strided convolutions, making large cost volumes easier to tokenize (PDF p. 54). Cost-patch embedding uses shared codewords and attention to compress each local cost map into latent tokens (PDF p. 55). The Alternate Group Transformer alternates attention across tokens at each pixel and across pixels at each token position (PDF p. 56). The decoder is a GRU that iteratively predicts flow using the compressed cost memory (PDF p. 57). At lookup, the current flow selects a local cost crop; keys and values stay fixed while queries change (PDF p. 58). FlowFormer separates a fixed encoded cost memory from changing decoder queries."
+    },
+    {
+      "id": 137,
+      "module": "g-flow",
+      "title": "Flow from camera motion and depth: the geometric calculation",
+      "gist": "Flow from camera motion and depth: the geometric calculation",
+      "visual": "Cinematic drone-footage aesthetic: an FPV camera view with a HUD overlay showing flow vectors, altitude and speed readouts, the landscape scrolling with correct 1/Z parallax, equation annotations floating in the HUD. Dark terrain with bright HUD green.",
+      "facts": "For a camera with focal length f moving with translation (T_x, T_y, T_z) and rotation (w_x, w_y, w_z), the image motion (optical flow) at pixel (x,y) with scene depth Z is given by the ego-motion flow equations. The translational component: u_trans = (f*T_x - x*T_z)/Z, v_trans = (f*T_y - y*T_z)/Z. The rotational component: u_rot = (x*y/f)*w_x - (f + x^2/f)*w_y + y*w_z, v_rot = (f + y^2/f)*w_x - (x*y/f)*w_y - x*w_z. Total flow = translational + rotational. Key insight: translational flow scales as 1/Z (closer points move more in the image), while rotational flow is independent of depth. Worked example: f=500 px, camera moving forward T_z=0.1 m, point at Z=5 m, pixel offset (x,y)=(100,50) from principal point, no rotation. u = (0 - 100*0.1)/5 = -2 px, v = (0 - 50*0.1)/5 = -1 px. Flow points toward the principal point (the focus of expansion). At Z=10 m: u=-1, v=-0.5, exactly half the flow. This geometric relationship underlies structure-from-motion, visual odometry, and flow-based depth estimation."
+    },
+    {
+      "id": 138,
+      "module": "g-swin",
+      "title": "Global attention vs W-MSA vs SW-MSA: the cost comparison",
+      "gist": "Global attention vs W-MSA vs SW-MSA: the cost comparison",
+      "visual": "Split-screen urban-planning aesthetic: left side a dense web of connections between all buildings (global), right side clustered neighborhood pods with internal connections and occasional bridges between adjacent pods (windowed). Clean architectural rendering style, blue and orange city zones.",
+      "facts": "Swin Transformer computes self-attention inside local windows instead of over the full image (PDF p. 36). Full global attention over N tokens forms N x N query-key pairs, growing quadratically (PDF p. 32, 51). Window-based multi-head self-attention (W-MSA) restricts each token to attend only within its local window of w tokens, giving about N x w interactions instead of N x N (PDF p. 37). Shifted-window MSA (SW-MSA) moves the window partition so tokens previously separated by a boundary can exchange information (PDF p. 37). Blocks alternate W-MSA and SW-MSA. A single window block cannot pass information across window boundaries; shifting lets information cross between neighboring windows only over successive blocks. Cost comparison for N=4096 tokens, window size w=49 (7x7): global attention = 4096^2 = 16,777,216 pairs; window attention = 4096 * 49 = 200,704 pairs, about 84x fewer. Local window attention bounds interactions spatially, much like a convolution's receptive field (PDF p. 30)."
+    },
+    {
+      "id": 139,
+      "module": "g-swin",
+      "title": "Swin cyclic shift and attention mask",
+      "gist": "Swin cyclic shift and attention mask",
+      "visual": "Playful puzzle-game aesthetic: a grid of colored tiles on a board, tiles sliding and wrapping around edges, translucent walls appearing between invalid tile pairs, a mask pattern overlay, satisfying click sounds visualized as ripples. Bright primary colors on a dark board.",
+      "facts": "Swin's shifted-window mechanism (SW-MSA) moves the window partition so tokens previously separated by a boundary can exchange information (PDF p. 37). The efficient implementation uses a cyclic shift: the feature map is rolled by half a window size in each spatial dimension, then regular window partitioning is applied. After rolling, some windows contain tokens from non-adjacent original regions; an attention mask prevents these invalid cross-region interactions by setting their attention logits to negative infinity before softmax. The mask is precomputed from the shift pattern. After attention, the cyclic shift is reversed. This trick lets Swin use the same efficient windowed-attention kernel for both regular and shifted windows. The vault notes describe the partition-level mechanism (PDF p. 37) and point to the Swin paper (arXiv 2103.14030) for the cyclic-shift details. Shift size is typically half the window size (e.g. 3 for a 7x7 window)."
+    },
+    {
+      "id": 140,
+      "module": "g-swin",
+      "title": "Swin patch merging: hierarchical feature construction",
+      "gist": "Swin patch merging: hierarchical feature construction",
+      "visual": "Industrial tile-factory aesthetic: a conveyor with 2x2 tile groups entering a merging press, emerging as single thicker tiles, a floor-plan diagram showing resolution halving, channel-depth gauge doubling. Warm clay and steel palette.",
+      "facts": "Patch merging is the operation between Swin stages that joins nearby tokens, reduces spatial resolution, and increases channel width, building a four-stage feature hierarchy (PDF p. 36, 38). Pipeline: image -> patch partition/embedding -> stage 1 -> patch merging -> stages 2-4 -> multi-resolution features. In the standard Swin implementation, patch merging groups each 2x2 neighborhood of tokens, concatenates their features (4x channel dimension), and applies a linear layer to project to 2x the original channel dimension, halving spatial resolution in each dimension. For example, a stage with HxW tokens and C channels becomes H/2 x W/2 tokens with 2C channels after merging. The four stage outputs form a multi-resolution feature pyramid useful as a backbone for detection and segmentation (PDF p. 36, 39). This hierarchical design contrasts with ViT's single-resolution output."
+    },
+    {
+      "id": 141,
+      "module": "g-swin",
+      "title": "Swin relative position bias vs ViT absolute position",
+      "gist": "Swin relative position bias vs ViT absolute position",
+      "visual": "Warm suburban neighborhood aesthetic: houses on a grid, labeled arrows between houses showing relative offsets ('1 right', '2 up'), a bias-value tag on each arrow, a contrast panel showing ViT's absolute address labels vs Swin's relative relationship tags. Soft pastel suburbia palette.",
+      "facts": "Swin uses a learned relative-position bias: a trainable adjustment for the offset between a query patch and a key patch, added directly to that pair's attention logit (PDF p. 46). The bias belongs to a pair of patches within a window, not to a single token: an offset such as 'one patch to the right' selects a learned bias value added to the corresponding attention score, so attention can favor or disfavor particular local spatial relationships. This contrasts with ViT, which adds one learned absolute position vector to each patch embedding before the transformer (token_i = patch_content_i + position_vector_i) (PDF p. 44-45). The lecture compares three schemes: fixed sinusoidal absolute encoding (PDF p. 41-42), learned absolute embeddings used by ViT (PDF p. 43-45), and learned relative-position bias used by Swin inside local windows (PDF p. 44, 46). Absolute position is attached to a token's grid location; relative bias is attached to a relationship between two tokens. For a window of M x M patches, the relative bias table has (2M-1)^2 entries (all possible 2D offsets)."
+    },
+    {
+      "id": 142,
+      "module": "g-vit",
+      "title": "Worked ViT attention: QK^T, scale, softmax, weighted sum with numbers",
+      "gist": "Worked ViT attention: QK^T, scale, softmax, weighted sum with numbers",
+      "visual": "TV game-show aesthetic: a giant LED display wall showing each calculation step, two contestant podiums with card holders, a host with a remote, buzzer, dramatic reveal lighting, audience silhouettes. Dark stage with bright cyan and magenta display colors.",
+      "facts": "Worked self-attention example with small numbers. Given query, key, and value vectors for 2 tokens with d_k = 2: Q = [[1,0],[0,1]], K = [[1,0],[1,1]], V = [[1,2],[3,4]]. Step 1 — dot products QK^T: row 1 = (1*1+0*1, 1*0+0*1) = (1,0); row 2 = (0*1+1*1, 0*0+1*1) = (1,1). So QK^T = [[1,0],[1,1]]. Step 2 — scale by sqrt(d_k) = sqrt(2) = 1.4142: [[0.7071, 0], [0.7071, 0.7071]]. Step 3 — softmax per row. Row 1: exp(0.7071)=2.0281, exp(0)=1, sum=3.0281, weights = (0.6698, 0.3302). Row 2: exp(0.7071)=2.0281, exp(0.7071)=2.0281, sum=4.0562, weights = (0.5, 0.5). Step 4 — weighted sum of values. Output row 1 = 0.6698*(1,2) + 0.3302*(3,4) = (0.6698+0.9906, 1.3396+1.3208) = (1.6604, 2.6604). Output row 2 = 0.5*(1,2) + 0.5*(3,4) = (2,3). The full attention output is [[1.6604, 2.6604], [2, 3]]. This is the exact computation inside every attention head of a Vision Transformer, just with larger vectors and more tokens. The vault's CIFAR-100 ViT notebook uses 64 tokens, 4 heads, key_dim=32, and 8 layers (CIFAR100ViT.ipynb cells 14-31). Canonical ViT adds a class token and learned absolute position embeddings (PDF p. 33-35, 45)."
     }
   ]
 }

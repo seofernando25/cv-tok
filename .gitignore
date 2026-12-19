@@ -6,3 +6,6 @@ qa/
 audio/*.wav
 .DS_Store
 .claude/
+__pycache__/
+*_tmp.mjs
+dbg_*.mjs
