@@ -37,19 +37,17 @@ function slideHtml(entry) {
       <div class="handle">@${escapeHtml(social.handle || 'cv.tok')} <span class="fmt">${escapeHtml(fmt)}</span></div>
       <div class="cap">${escapeHtml(social.caption || entry.title)}</div>
       <div class="tags">${escapeHtml(social.hashtags || '#computervision')}</div>
-      <div class="sound">${icon('music', 14)}<div class="marq"><span>${escapeHtml(social.sound || `original sound · ${entry.title}`)}</span></div></div>
+      <div class="sound" role="button" tabindex="0" aria-label="Sound gallery">${icon('music', 14)}<div class="marq"><span>${escapeHtml(social.sound || `original sound · ${entry.title}`)}</span></div></div>
     </div>
     <div class="pause-icon"></div>
     <span class="time"></span>
     <div class="progress" role="slider" aria-label="Seek (drag or scroll)"><i><b></b><u></u></i><span class="tip"></span></div>
   </div>
   <aside class="rail" style="--a:${a}">
-    <div class="avatar">cv</div>
     <button class="like" type="button" aria-label="Like (L)"><span class="ico">${icon('heart', 26)}</span><span class="n">${formatCount(social.likes || 0)}</span></button>
     <button class="talk" type="button" aria-label="Comments (C)"><span class="ico">${icon('comment', 26)}</span><span>${formatCount(countComments(social.comments))}</span></button>
     <button class="saved" type="button" aria-label="Save"><span class="ico">${icon('bookmark', 24)}</span><span>${formatCount(social.saves || 0)}</span></button>
-    <button class="share" type="button" aria-label="Copy link"><span class="ico">${icon('share', 24)}</span><span>${formatCount(social.shares || 0)}</span></button>
-    <button class="music" type="button" aria-label="Toggle music bed (N)"><span class="ico">${icon('music', 22)}</span><span>bed</span></button>
+    <button class="share" type="button" aria-label="Share"><span class="ico">${icon('share', 24)}</span><span>${formatCount(social.shares || 0)}</span></button>
     <div class="disc"></div>
   </aside>`;
 }
@@ -88,6 +86,7 @@ function wireSlide(slide) {
   let lastTap = 0;
   player.addEventListener('click', (event) => {
     if (event.target.closest('.progress')) return;
+    if (event.target.closest('.sound')) return;
     const now = performance.now();
     if (now - lastTap < 280) {
       like(slide, true, event);
@@ -103,11 +102,8 @@ function wireSlide(slide) {
   $('.like', el).addEventListener('click', () => like(slide));
   $('.saved', el).addEventListener('click', (e) => e.currentTarget.classList.toggle('on', state.toggle('saved', entry.id)));
   $('.talk', el).addEventListener('click', () => openComments(entry));
-  $('.share', el).addEventListener('click', () => {
-    navigator.clipboard?.writeText(`${location.origin}${location.pathname}#q${pad(entry.id)}`);
-    toast('Link copied');
-  });
-  $('.music', el).addEventListener('click', (e) => e.currentTarget.classList.toggle('on', !bed.toggle()));
+  $('.share', el).addEventListener('click', () => shareVideo(entry));
+  $('.sound', el).addEventListener('click', (e) => { e.stopPropagation(); openSoundGallery(entry); });
 }
 
 /** Timeline: click or drag to seek (with a time bubble), mouse wheel / trackpad to scrub. */
@@ -386,7 +382,25 @@ function activate(index) {
   });
   slide.t = 0;
   slide.captionKey = '';
-  if (started) play(slide); else drawFrame(slide, posterT(slide.entry));
+  if (started) {
+    play(slide);
+    // Browsers may block audio.play() from IntersectionObserver (not a user gesture).
+    // Retry on the next scroll/touch/click event.
+    const audio = slide.audio;
+    if (audio && audio.paused) {
+      const retry = () => {
+        audio.play().catch(() => {});
+        feed.removeEventListener('scroll', retry);
+        document.removeEventListener('touchstart', retry);
+        document.removeEventListener('click', retry);
+      };
+      feed.addEventListener('scroll', retry, { passive: true, once: true });
+      document.addEventListener('touchstart', retry, { passive: true, once: true });
+      document.addEventListener('click', retry, { once: true });
+    }
+  } else {
+    drawFrame(slide, posterT(slide.entry));
+  }
 }
 
 function go(index) {
@@ -446,13 +460,65 @@ function toggleBrowse(open) {
 }
 function updateBrowseChip() { const b = $('#browse-btn'); if (b && slides.length) b.textContent = `${Math.max(active, 0) + 1} / ${slides.length} ☰`; }
 
+// ── share, sound gallery, settings, notifications ──────────────────────────
+
+function shareVideo(entry) {
+  const url = `${location.origin}${location.pathname}#q${pad(entry.id)}`;
+  const title = entry.title;
+  if (navigator.share) {
+    navigator.share({ title, url }).catch(() => {});
+  } else {
+    navigator.clipboard?.writeText(url);
+    showModal('Share', `<p class="modal-url">${escapeHtml(url)}</p><p class="modal-hint">Link copied to clipboard</p>`);
+  }
+}
+
+function openSoundGallery(entry) {
+  const social = entry.content.social || {};
+  const sound = social.sound || `original sound · ${entry.title}`;
+  const voices = Object.values(entry.content.cast || {}).map((c) => c.voice).filter(Boolean);
+  showModal('Sound', `
+    <div class="sound-gallery">
+      <div class="sound-disc" style="--a:${neon(entry.accent)}"></div>
+      <p class="sound-name">${escapeHtml(sound)}</p>
+      ${voices.length ? `<p class="sound-voices">Voices: ${voices.map(escapeHtml).join(', ')}</p>` : ''}
+      <p class="sound-mood">Mood: ${escapeHtml(entry.mood || '—')}</p>
+    </div>
+  `);
+}
+
+function showModal(title, bodyHtml) {
+  let overlay = $('#modal-overlay');
+  if (!overlay) {
+    overlay = document.createElement('div');
+    overlay.id = 'modal-overlay';
+    overlay.className = 'modal-overlay';
+    overlay.innerHTML = '<div class="modal-box"><header><b></b><button type="button" aria-label="Close">×</button></header><div class="modal-body"></div></div>';
+    document.body.appendChild(overlay);
+    overlay.addEventListener('click', (e) => { if (e.target === overlay || e.target.closest('header button')) closeModal(); });
+  }
+  $('header b', overlay).textContent = title;
+  $('.modal-body', overlay).innerHTML = bodyHtml;
+  overlay.classList.add('open');
+}
+
+function closeModal() {
+  $('#modal-overlay')?.classList.remove('open');
+}
+
+// Lightweight toast — replaces the old #live blinking indicator
+let toastEl = null;
 let toastTimer = 0;
 function toast(msg) {
-  const live = $('#live');
-  live.hidden = false;
-  $('span', live).textContent = msg;
+  if (!toastEl) {
+    toastEl = document.createElement('div');
+    toastEl.className = 'toast';
+    document.body.appendChild(toastEl);
+  }
+  toastEl.textContent = msg;
+  toastEl.classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => { live.hidden = true; }, 2600);
+  toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
 }
 
 // ── live reload ─────────────────────────────────────────────────────────────
@@ -491,12 +557,18 @@ function keys(event) {
   else if (k === 'ArrowRight' && slide) setTime(slide, Math.min(slide.entry.duration, now(slide) + 5));
   else if (k === 'ArrowLeft' && slide) setTime(slide, Math.max(0, now(slide) - 5));
   else if (k === 'm') { muted = !muted; if (slide?.audio) slide.audio.muted = muted; toast(muted ? 'Muted' : 'Sound on'); }
-  else if (k === 'n') { const on = bed.toggle(); toast(on ? 'Music bed on' : 'Music bed off'); }
-  else if (k === 'a') { autoAdvance = !autoAdvance; toast(autoAdvance ? 'Auto-advance on' : 'Loop this video'); }
+  else if (k === 'a') { toggleAutoAdvance(); }
   else if (k === 'l' && slide) like(slide);
   else if (k === 'c' && slide) ($('#comments').classList.contains('open') ? closeComments() : openComments(slide.entry));
   else if (k === 'b') toggleBrowse();
-  else if (k === 'Escape') { closeComments(); toggleBrowse(false); }
+  else if (k === 'Escape') { closeComments(); toggleBrowse(false); closeModal(); }
+}
+
+function toggleAutoAdvance() {
+  autoAdvance = !autoAdvance;
+  const btn = $('#auto-scroll-btn');
+  if (btn) btn.classList.toggle('on', autoAdvance);
+  toast(autoAdvance ? 'Auto-scroll on' : 'Auto-scroll off');
 }
 
 function start() {
@@ -524,6 +596,7 @@ async function boot() {
   $('#gate button').addEventListener('click', start);
   $('#prev').addEventListener('click', () => go(active - 1));
   $('#next').addEventListener('click', () => go(active + 1));
+  $('#auto-scroll-btn')?.addEventListener('click', toggleAutoAdvance);
   $('#comments-close').addEventListener('click', closeComments);
   $('#browse-btn').addEventListener('click', () => toggleBrowse(true));
   $('#browse-close').addEventListener('click', () => toggleBrowse(false));
