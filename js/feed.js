@@ -34,11 +34,25 @@ function slideHtml(entry) {
   const social = entry.content.social || {};
   const fmt = catalog.formats?.[entry.format]?.name || entry.format;
   const a = neon(entry.accent);
+  const isQuiz = entry.content.type === 'quiz' && entry.content.quiz;
+  const quizHtml = isQuiz ? `
+    <div class="quiz-overlay" aria-hidden="true">
+      <div class="quiz-prompt">${escapeHtml(entry.content.quiz.question || 'Pick one')}</div>
+      <div class="quiz-options">
+        ${(entry.content.quiz.options || []).map((o) => `
+          <button class="quiz-opt" data-letter="${escapeHtml(o.letter)}" type="button">
+            <span class="quiz-letter">${escapeHtml(o.letter)}</span>
+            <span class="quiz-text">${escapeHtml(o.text)}</span>
+          </button>
+        `).join('')}
+      </div>
+    </div>` : '';
   return `
   <div class="player" style="--a:${a}">
     <div class="placeholder">${escapeHtml(entry.title)}<small>${escapeHtml(fmt)}</small></div>
     <div class="shade"></div>
     <div class="captions ${entry.captions === 'off' ? 'off' : entry.captions === 'top' ? 'top' : ''}" aria-live="off"></div>
+    ${quizHtml}
     <div class="meta">
       <div class="handle">@${escapeHtml(social.handle || 'cv.tok')} <span class="fmt">${escapeHtml(fmt)}</span></div>
       <div class="cap">${escapeHtml(social.caption || entry.title)}</div>
@@ -78,8 +92,10 @@ function buildSlides() {
       time: $('.time', el),
       canvas: null, ctx: null,
       t: 0, playing: false, clock0: 0, lastBeat: -1, captionKey: '',
+      quizAnswer: null, quizPaused: false,
     };
     wireSlide(slide);
+    wireQuiz(slide);
     if (state.liked.has(entry.id)) $('.like', el).classList.add('on');
     if (state.saved.has(entry.id)) $('.saved', el).classList.add('on');
     return slide;
@@ -109,6 +125,44 @@ function wireSlide(slide) {
   $('.talk', el).addEventListener('click', () => openComments(entry));
   $('.share', el).addEventListener('click', () => shareVideo(entry));
   $('.sound', el).addEventListener('click', (e) => { e.stopPropagation(); openSoundGallery(entry); });
+}
+
+/** Quiz videos: pause at the question beat, show option buttons, resume on pick. */
+function wireQuiz(slide) {
+  const overlay = $('.quiz-overlay', slide.el);
+  if (!overlay) return;
+  overlay.addEventListener('click', (e) => {
+    const btn = e.target.closest('.quiz-opt');
+    if (!btn || slide.quizAnswer) return;
+    e.stopPropagation();
+    slide.quizAnswer = btn.dataset.letter;
+    slide.quizPaused = false;
+    overlay.classList.remove('open');
+    overlay.setAttribute('aria-hidden', 'true');
+    // Mark the chosen option visually
+    overlay.querySelectorAll('.quiz-opt').forEach((b) => {
+      b.classList.toggle('picked', b.dataset.letter === slide.quizAnswer);
+    });
+    // Resume playback from where we paused
+    play(slide);
+  });
+}
+
+/** Check if we've hit a quiz pause point and should stop for user input. */
+function checkQuizPause(slide, env) {
+  if (slide.entry.content.type !== 'quiz') return;
+  if (slide.quizAnswer || slide.quizPaused) return;
+  const beat = env.current;
+  if (!beat.quizPause) return;
+  // Pause once the question's speech is done (+ small buffer for natural feel)
+  if (env.t < beat.speechEnd + 0.3) return;
+  slide.quizPaused = true;
+  pause(slide);
+  const overlay = $('.quiz-overlay', slide.el);
+  if (overlay) {
+    overlay.classList.add('open');
+    overlay.setAttribute('aria-hidden', 'false');
+  }
 }
 
 /** Timeline: click or drag to seek (with a time bubble), mouse wheel / trackpad to scrub. */
@@ -212,6 +266,7 @@ async function drawFrame(slide, t) {
   if (!slide.ctx) return;
   const env = makeEnv(slide.entry, def, t);
   env.embedded = true;
+  env.quizAnswer = slide.quizAnswer || null;
   slide.ctx.setTransform(1, 0, 0, 1, 0, 0);
   try {
     renderVideo(slide.ctx, def, t, env);
@@ -362,7 +417,10 @@ async function loop() {
     }
     if (slide.playing) slide.t = t;
     const env = await drawFrame(slide, Math.min(t, slide.entry.duration));
-    if (env) updateOverlay(slide, env);
+    if (env) {
+      updateOverlay(slide, env);
+      checkQuizPause(slide, env);
+    }
     if (++ambientFrame % 6 === 0 && slide.canvas) actx.drawImage(slide.canvas, 0, 0, ambient.width, ambient.height);
   }
   requestAnimationFrame(loop);
@@ -396,6 +454,14 @@ function activate(index) {
   });
   slide.t = 0;
   slide.captionKey = '';
+  slide.quizAnswer = null;
+  slide.quizPaused = false;
+  const quizOverlay = $('.quiz-overlay', slide.el);
+  if (quizOverlay) {
+    quizOverlay.classList.remove('open');
+    quizOverlay.setAttribute('aria-hidden', 'true');
+    quizOverlay.querySelectorAll('.quiz-opt').forEach((b) => b.classList.remove('picked'));
+  }
   if (started) {
     play(slide);
   } else {

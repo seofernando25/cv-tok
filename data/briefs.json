@@ -123,6 +123,11 @@
       "short": "EXAM",
       "accent": "amber",
       "set": "batch4"
+    },
+    "g-quiz": {
+      "name": "Interactive Quizzes",
+      "short": "Quiz",
+      "description": "Company-framed interview questions with interactive answer selection."
     }
   },
   "videos": [
@@ -131,27 +136,27 @@
       "module": "filtering",
       "title": "One pixel in, one pixel out",
       "gist": "Point processing maps each pixel independently: s = T(r).",
-      "visual": "3D pixel slab: an 8×8 grid of columns whose heights encode intensity. One column lifts through a glowing curved transfer function s = T(r); only that column changes. Show a gamma curve (r^γ, bending) and a hard threshold step curve as 3D ribbons beside the slab. Neighbor columns stay flat to prove no local patch is involved."
+      "visual": "3D pixel slab: an 8\u00d78 grid of columns whose heights encode intensity. One column lifts through a glowing curved transfer function s = T(r); only that column changes. Show a gamma curve (r^\u03b3, bending) and a hard threshold step curve as 3D ribbons beside the slab. Neighbor columns stay flat to prove no local patch is involved."
     },
     {
       "id": 2,
       "module": "filtering",
       "title": "Median is a different beast",
       "gist": "Order-statistic ranking breaks additivity, so the median filter is non-linear.",
-      "visual": "A 3×3 neighborhood lattice of bars hovers over an image plane; the 9 values are pulled into a vertical sorting tower, reorder, and the 5th (median) drops into the center cell. Split view: two 1D signals each carry an outlier; the median of their sum is NOT the sum of their medians (ladder bars won't add up)."
+      "visual": "A 3\u00d73 neighborhood lattice of bars hovers over an image plane; the 9 values are pulled into a vertical sorting tower, reorder, and the 5th (median) drops into the center cell. Split view: two 1D signals each carry an outlier; the median of their sum is NOT the sum of their medians (ladder bars won't add up)."
     },
     {
       "id": 3,
       "module": "filtering",
       "title": "Flip the kernel",
-      "gist": "Formal convolution flips the kernel 180° on both axes; cross-correlation does not.",
-      "visual": "Isometric 3D feature plane with a glowing 3×3 kernel chip above it. In the convolution path the chip rotates 180° about both axes (ghost outline shows the unflipped original), then slides and projects to an output cell. The cross-correlation path slides the same chip unflipped. Small tags show the flipped vs unflipped index signs."
+      "gist": "Formal convolution flips the kernel 180\u00b0 on both axes; cross-correlation does not.",
+      "visual": "Isometric 3D feature plane with a glowing 3\u00d73 kernel chip above it. In the convolution path the chip rotates 180\u00b0 about both axes (ghost outline shows the unflipped original), then slides and projects to an output cell. The cross-correlation path slides the same chip unflipped. Small tags show the flipped vs unflipped index signs."
     },
     {
       "id": 4,
       "module": "filtering",
       "title": "Fuse before you filter",
-      "gist": "(I * F1) * F2 * F3 = I * (F1 * F2 * F3) — combining tiny kernels first saves full-image passes.",
+      "gist": "(I * F1) * F2 * F3 = I * (F1 * F2 * F3) \u2014 combining tiny kernels first saves full-image passes.",
       "visual": "Huge 3D image plane on a pedestal. Path A: three small kernel stamps hit the whole plane one after another with a costly pass counter. Path B: the three small kernels rise and fuse into one slightly larger kernel, which stamps the image once. Compare pass-cost bars (3 sweeps vs 1)."
     },
     {
@@ -165,7 +170,7 @@
       "id": 6,
       "module": "learning",
       "title": "The open half-space trap",
-      "gist": "A linear boundary wᵀx+b=0 assumes a closed world; unseen inputs far on the positive side are still accepted.",
+      "gist": "A linear boundary w\u1d40x+b=0 assumes a closed world; unseen inputs far on the positive side are still accepted.",
       "visual": "3D decision plane slicing space. Leaf data points cluster near the origin on both sides. Orbit the camera to reveal the positive side is an infinite open half-space stretching past the data: far unseen inputs get long positive score arrows and are falsely flagged. A small wire cage around the training points represents the 'closed world' assumption."
     },
     {
@@ -200,8 +205,8 @@
       "id": 11,
       "module": "learning",
       "title": "Balance the two losses",
-      "gist": "λ rescales box regression so tiny coordinate gradients are not drowned out by classification cross-entropy.",
-      "visual": "Two gradient streams feeding a shared loss mixer: classification CE is a fat bright stream (log 43 scale); box Smooth L1 is a thin trickle. A dial λ turns up and the box stream widens. Two stacked ribbons merge into L_cls + λ·L_box. Show the formulas in plain text: L_cls + lambda * L_box."
+      "gist": "\u03bb rescales box regression so tiny coordinate gradients are not drowned out by classification cross-entropy.",
+      "visual": "Two gradient streams feeding a shared loss mixer: classification CE is a fat bright stream (log 43 scale); box Smooth L1 is a thin trickle. A dial \u03bb turns up and the box stream widens. Two stacked ribbons merge into L_cls + \u03bb\u00b7L_box. Show the formulas in plain text: L_cls + lambda * L_box."
     },
     {
       "id": 12,
@@ -221,7 +226,7 @@
       "id": 14,
       "module": "backprop",
       "title": "Push vs pull",
-      "gist": "Forward mode is cheap with few inputs → many outputs; reverse mode (backprop) is cheap with many inputs → one output.",
+      "gist": "Forward mode is cheap with few inputs \u2192 many outputs; reverse mode (backprop) is cheap with many inputs \u2192 one output.",
       "visual": "A 3D computational graph with 2 inputs on the left and 6 outputs on the right. Forward mode: one input perturbation lights a cone of arrows sweeping left to right, repeated per input. Reverse mode: one scalar loss on the right sends a single sweep backward through all nodes. Flip to a neural-net regime (millions of inputs, 1 loss) to show why reverse mode wins."
     },
     {
@@ -229,14 +234,14 @@
       "module": "backprop",
       "title": "The vanishing product",
       "gist": "Sigmoid derivatives are at most 0.25; multiplying them through depth crushes gradients exponentially.",
-      "visual": "A chain of six sigmoid curves floating in 3D depth, one per layer, with flat tails highlighted. A bright gradient packet enters from the right and gets multiplied by σ′(z) at each layer: its beam width/opacity shrinks by about a quarter per step until it is a faint spark at layer one. Tag the product 0.25^6 ≈ 2.4×10⁻⁴."
+      "visual": "A chain of six sigmoid curves floating in 3D depth, one per layer, with flat tails highlighted. A bright gradient packet enters from the right and gets multiplied by \u03c3\u2032(z) at each layer: its beam width/opacity shrinks by about a quarter per step until it is a faint spark at layer one. Tag the product 0.25^6 \u2248 2.4\u00d710\u207b\u2074."
     },
     {
       "id": 16,
       "module": "backprop",
       "title": "A small slope saves the signal",
-      "gist": "PReLU keeps a learnable slope a·v on negative inputs, so gradients don't die like they do with ReLU.",
-      "visual": "Side-by-side 3D activation plots: ReLU is flat at 0 for v<0; PReLU continues as a thin negative slope (a = 0.1). A point moves to the negative side: ReLU's gate slams to zero and the backward arrow stops; PReLU passes a scaled arrow (×0.1) through. Rotate the camera to reveal the slope."
+      "gist": "PReLU keeps a learnable slope a\u00b7v on negative inputs, so gradients don't die like they do with ReLU.",
+      "visual": "Side-by-side 3D activation plots: ReLU is flat at 0 for v<0; PReLU continues as a thin negative slope (a = 0.1). A point moves to the negative side: ReLU's gate slams to zero and the backward arrow stops; PReLU passes a scaled arrow (\u00d70.1) through. Rotate the camera to reveal the slope."
     },
     {
       "id": 17,
@@ -249,7 +254,7 @@
       "id": 18,
       "module": "backprop",
       "title": "Peek ahead first",
-      "gist": "Nesterov evaluates the gradient at a lookahead point θ + μv instead of the current weights.",
+      "gist": "Nesterov evaluates the gradient at a lookahead point \u03b8 + \u03bcv instead of the current weights.",
       "visual": "A curved 3D valley; a ball carries a velocity arrow v. A ghost ball jumps ahead to the lookahead point, the gradient is sampled there, and the update bends earlier than classical momentum. Two parallel tracks animate: classical momentum overshoots the far wall; Nesterov turns in sooner. Inset compares the two gradient sample points."
     },
     {
@@ -257,84 +262,84 @@
       "module": "cnn",
       "title": "Dense web vs local stamp",
       "gist": "Convolution = sparse local connectivity + shared weights, giving translation equivariance with few parameters.",
-      "visual": "Two 3D wiring diagrams. Fully connected: every input node wires to every output node in a dense glowing web with an edge counter exploding. Conv: a small 3×3 colored window wires to one output and the same colored stamp repeats across neighboring outputs; most possible weights are zero. Pull back to show a repeating rainbow pattern = shared weights."
+      "visual": "Two 3D wiring diagrams. Fully connected: every input node wires to every output node in a dense glowing web with an edge counter exploding. Conv: a small 3\u00d73 colored window wires to one output and the same colored stamp repeats across neighboring outputs; most possible weights are zero. Pull back to show a repeating rainbow pattern = shared weights."
     },
     {
       "id": 20,
       "module": "cnn",
       "title": "Tiles, not snowflakes",
       "gist": "Tiled convolution reuses a small bank of t kernels modulo t across space: a compromise between shared and unshared weights.",
-      "visual": "A 3D grid of spatial positions, each with a kernel stack above it. Locally connected layer: every column holds a uniquely colored random kernel (visually noisy, no repeats). Tiled conv: colors cycle through a small palette K0..K(t−1) in a periodic modulo-t pattern, e.g. t = 3 stripes. Standard conv is the t = 1 special case."
+      "visual": "A 3D grid of spatial positions, each with a kernel stack above it. Locally connected layer: every column holds a uniquely colored random kernel (visually noisy, no repeats). Tiled conv: colors cycle through a small palette K0..K(t\u22121) in a periodic modulo-t pattern, e.g. t = 3 stripes. Standard conv is the t = 1 special case."
     },
     {
       "id": 21,
       "module": "cnn",
       "title": "Not really deconvolution",
       "gist": "Transposed convolution is a learnable upsampling via the transposed sparse matrix, not an inverse filter.",
-      "visual": "A 2×2 input grid on a glass plate; each input value stamps a scaled, flipped kernel stencil onto a larger 4×4 output grid below, with overlapping stamps summing. Inset: Fourier true deconvolution G/H is crossed out. Label it 'learned upsampling', and show the transpose-of-convolution-matrix picture."
+      "visual": "A 2\u00d72 input grid on a glass plate; each input value stamps a scaled, flipped kernel stencil onto a larger 4\u00d74 output grid below, with overlapping stamps summing. Inset: Fourier true deconvolution G/H is crossed out. Label it 'learned upsampling', and show the transpose-of-convolution-matrix picture."
     },
     {
       "id": 22,
       "module": "cnn",
       "title": "Split space and depth",
-      "gist": "Depthwise-separable conv = per-channel spatial filter, then 1×1 pointwise mixing: huge parameter savings.",
-      "visual": "A 3D tensor block with 64 channels. Top: standard 5×5 conv wires every output channel to all 64 input channels with thick sheets → 102,464 parameters. Bottom: depthwise stage (one 5×5 slab per channel, no cross-channel beams) then a pointwise 1×1 mixing hub → 1,664 + 4,160 = 5,824. A giant bar shrinks roughly 17.5×."
+      "gist": "Depthwise-separable conv = per-channel spatial filter, then 1\u00d71 pointwise mixing: huge parameter savings.",
+      "visual": "A 3D tensor block with 64 channels. Top: standard 5\u00d75 conv wires every output channel to all 64 input channels with thick sheets \u2192 102,464 parameters. Bottom: depthwise stage (one 5\u00d75 slab per channel, no cross-channel beams) then a pointwise 1\u00d71 mixing hub \u2192 1,664 + 4,160 = 5,824. A giant bar shrinks roughly 17.5\u00d7."
     },
     {
       "id": 23,
       "module": "cnn",
       "title": "See wider, stay sharp",
       "gist": "Atrous (dilated) convolutions widen the receptive field with no resolution loss and no extra parameters.",
-      "visual": "A full-resolution tiled pixel floor in 3D. A 3×3 kernel with gaps (dilation rate 2) samples spaced taps; stacked layers spread coverage to 5×5 and 7×7 while the floor grid never shrinks. Compare a pooling branch where 2×2 blocks collapse into coarse tiles, blurring a segmentation mask's boundaries."
+      "visual": "A full-resolution tiled pixel floor in 3D. A 3\u00d73 kernel with gaps (dilation rate 2) samples spaced taps; stacked layers spread coverage to 5\u00d75 and 7\u00d77 while the floor grid never shrinks. Compare a pooling branch where 2\u00d72 blocks collapse into coarse tiles, blurring a segmentation mask's boundaries."
     },
     {
       "id": 24,
       "module": "cnn",
-      "title": "Three 3×3 beat one 7×7",
-      "gist": "Three stacked 3×3 convs cover a 7×7 field with 27C² weights instead of 49C², and add two extra ReLUs.",
-      "visual": "A 3D cone of three stacked 3×3 kernel planes projecting to a 7×7 footprint on the input grid. Weight counter reads 27C²; beside it a single thick 7×7 slab counts 49C², visibly heavier. Three little ReLU bends light up along the stacked path versus one bend on the single 7×7 path."
+      "title": "Three 3\u00d73 beat one 7\u00d77",
+      "gist": "Three stacked 3\u00d73 convs cover a 7\u00d77 field with 27C\u00b2 weights instead of 49C\u00b2, and add two extra ReLUs.",
+      "visual": "A 3D cone of three stacked 3\u00d73 kernel planes projecting to a 7\u00d77 footprint on the input grid. Weight counter reads 27C\u00b2; beside it a single thick 7\u00d77 slab counts 49C\u00b2, visibly heavier. Three little ReLU bends light up along the stacked path versus one bend on the single 7\u00d77 path."
     },
     {
       "id": 25,
       "module": "cnn",
       "title": "Remember where the max was",
       "gist": "Saved max-pooling switches record argmax positions so unpooling can place activations back sharply.",
-      "visual": "Forward: a 4×4 activation grid splits into 2×2 pooling windows; in each window the winning cell lights up and a switch token records its position (1–4), while a pooled 2×2 grid forms below. Backward (unpooling): beams travel from each pooled value through its switch token back to the exact winning cell; all other cells stay dark. Contrast with a blurred random unpool."
+      "visual": "Forward: a 4\u00d74 activation grid splits into 2\u00d72 pooling windows; in each window the winning cell lights up and a switch token records its position (1\u20134), while a pooled 2\u00d72 grid forms below. Backward (unpooling): beams travel from each pooled value through its switch token back to the exact winning cell; all other cells stay dark. Contrast with a blurred random unpool."
     },
     {
       "id": 26,
       "module": "cnn",
       "title": "Halved by ReLU",
       "gist": "ReLU zeroes half the pre-activation distribution, so He initialization scales variance up to keep signals alive.",
-      "visual": "Vertical stacks of 3D activation histograms across layers. Left with Xavier: each layer chops the negative half to zero and the histogram halves, shrinking to a sliver at the top. Right with He: variance is scaled up (×2) so histograms stay similarly wide all the way up. Small symmetric tanh curve inset labelled 'Xavier's assumption'."
+      "visual": "Vertical stacks of 3D activation histograms across layers. Left with Xavier: each layer chops the negative half to zero and the histogram halves, shrinking to a sliver at the top. Right with He: variance is scaled up (\u00d72) so histograms stay similarly wide all the way up. Small symmetric tanh curve inset labelled 'Xavier's assumption'."
     },
     {
       "id": 27,
       "module": "arch",
       "title": "The giant head",
       "gist": "VGG-16's final fully connected layers hold roughly four-fifths of its weights (~138M parameters).",
-      "visual": "VGG-16 as a 3D corridor: small conv blocks (64→128→256→512 channels) on the left, then three colossal fully connected towers (4096, 4096, 1000) that dwarf everything. Camera pulls back to show scale. A stacked bar splits dense FC weights (~102M) against conv weights (~14.7M). Tag 7×7×512×4096 = 102.8M."
+      "visual": "VGG-16 as a 3D corridor: small conv blocks (64\u2192128\u2192256\u2192512 channels) on the left, then three colossal fully connected towers (4096, 4096, 1000) that dwarf everything. Camera pulls back to show scale. A stacked bar splits dense FC weights (~102M) against conv weights (~14.7M). Tag 7\u00d77\u00d7512\u00d74096 = 102.8M."
     },
     {
       "id": 28,
       "module": "arch",
       "title": "Bottleneck before the wide kernels",
-      "gist": "1×1 convolutions shrink channel depth before expensive 3×3 / 5×5 branches inside Inception modules, cutting cost.",
-      "visual": "An Inception module: an input tensor block travels along a glass track and splits into four parallel branches (1×1, 1×1→3×3, 1×1→5×5, pool→1×1). Each branch passes through a slim 1×1 'neck' that squeezes channel thickness before the wide kernel runs; cost meters drop. Branches merge into the output. A toggle ghost shows the fat no-bottleneck version."
+      "gist": "1\u00d71 convolutions shrink channel depth before expensive 3\u00d73 / 5\u00d75 branches inside Inception modules, cutting cost.",
+      "visual": "An Inception module: an input tensor block travels along a glass track and splits into four parallel branches (1\u00d71, 1\u00d71\u21923\u00d73, 1\u00d71\u21925\u00d75, pool\u21921\u00d71). Each branch passes through a slim 1\u00d71 'neck' that squeezes channel thickness before the wide kernel runs; cost meters drop. Branches merge into the output. A toggle ghost shows the fat no-bottleneck version."
     },
     {
       "id": 29,
       "module": "arch",
       "title": "When shapes refuse to add",
-      "gist": "ResNet uses a projection shortcut (1×1 conv, stride 2) when spatial size or channel depth changes, so F(x) + x is valid.",
-      "visual": "A residual block: F(x) flows through two 3×3 conv sheets while an identity skip arc aims for the ⊕ addition node. Case 1 (same shapes): the two glass tensors click together. Case 2 (size or channels change): the identity tensor is the wrong block size and bounces off; a 1×1 strided projection bridge reshapes it to match, then both slide into ⊕."
+      "gist": "ResNet uses a projection shortcut (1\u00d71 conv, stride 2) when spatial size or channel depth changes, so F(x) + x is valid.",
+      "visual": "A residual block: F(x) flows through two 3\u00d73 conv sheets while an identity skip arc aims for the \u2295 addition node. Case 1 (same shapes): the two glass tensors click together. Case 2 (size or channels change): the identity tensor is the wrong block size and bounces off; a 1\u00d71 strided projection bridge reshapes it to match, then both slide into \u2295."
     },
     {
       "id": 30,
       "module": "arch",
       "title": "ResNet gets a transformer-era facelift",
-      "gist": "ConvNeXt modernizes ResNet with inverted bottlenecks, 7×7 depthwise convs, GELU, LayerNorm and fewer activations.",
-      "visual": "A ResNet bottleneck block on a conveyor morphs into a ConvNeXt block: wide-narrow-wide proportions flip to narrow-wide-narrow inverted bottleneck; the 3×3 conv grows into a 7×7 depthwise slab; the ReLU bend becomes a smooth GELU curve; BatchNorm tile swaps for LayerNorm; extra activation tiles drop away. Stage gates show macro changes: patchify stem and 4 stages."
+      "gist": "ConvNeXt modernizes ResNet with inverted bottlenecks, 7\u00d77 depthwise convs, GELU, LayerNorm and fewer activations.",
+      "visual": "A ResNet bottleneck block on a conveyor morphs into a ConvNeXt block: wide-narrow-wide proportions flip to narrow-wide-narrow inverted bottleneck; the 3\u00d73 conv grows into a 7\u00d77 depthwise slab; the ReLU bend becomes a smooth GELU curve; BatchNorm tile swaps for LayerNorm; extra activation tiles drop away. Stage gates show macro changes: patchify stem and 4 stages."
     },
     {
       "id": 31,
@@ -348,14 +353,14 @@
       "module": "arch",
       "title": "Train vs inference switch",
       "gist": "Dropout turns off at inference; BatchNorm switches to stored running mean and variance.",
-      "visual": "Two vertical rails, Training and Inference, connected by a large toggle. Dropout layer: in Training, random neurons grey out under XOR masks; in Inference every neuron is alive and deterministic. BN layer: in Training, batch dots feed a live mean/σ meter; in Inference that meter dims and a locked gauge labelled 'running mean / var' takes over."
+      "visual": "Two vertical rails, Training and Inference, connected by a large toggle. Dropout layer: in Training, random neurons grey out under XOR masks; in Inference every neuron is alive and deterministic. BN layer: in Training, batch dots feed a live mean/\u03c3 meter; in Inference that meter dims and a locked gauge labelled 'running mean / var' takes over."
     },
     {
       "id": 33,
       "module": "arch",
       "title": "High plateau = underfitting",
       "gist": "When both training and validation losses plateau high, the model cannot even fit the training data.",
-      "visual": "3D loss-vs-epoch axes with two curves: train (ink) and validation (accent). Main panel: both drop slightly then flatline high; beside it a 2D straight-line model visibly fails to fit a U-shaped point cloud. Small comparison panel: overfitting curves diverge (train → 0, validation climbs)."
+      "visual": "3D loss-vs-epoch axes with two curves: train (ink) and validation (accent). Main panel: both drop slightly then flatline high; beside it a 2D straight-line model visibly fails to fit a U-shaped point cloud. Small comparison panel: overfitting curves diverge (train \u2192 0, validation climbs)."
     },
     {
       "id": 34,
@@ -369,7 +374,7 @@
       "module": "detect",
       "title": "One pass, many scales",
       "gist": "SSD scores default anchors on multi-scale feature maps: fine maps catch small objects, coarse maps catch large ones.",
-      "visual": "A 3D pyramid of feature-map slabs shrinking 8×8 → 4×4 → 2×2 → 1×1. A small car and a large bus sit on the input image. Anchor boxes of varied aspect ratios hover over each level; arrows assign the small object's match to the fine map and the large object's match to a coarse map. Detections from all levels funnel into one merged list."
+      "visual": "A 3D pyramid of feature-map slabs shrinking 8\u00d78 \u2192 4\u00d74 \u2192 2\u00d72 \u2192 1\u00d71. A small car and a large bus sit on the input image. Anchor boxes of varied aspect ratios hover over each level; arrows assign the small object's match to the fine map and the large object's match to a coarse map. Detections from all levels funnel into one merged list."
     },
     {
       "id": 36,
@@ -383,7 +388,7 @@
       "module": "detect",
       "title": "No anchors, no NMS",
       "gist": "DETR uses learned object queries and one-to-one bipartite matching to predict a set of objects directly, removing anchors and NMS.",
-      "visual": "Left: the old pipeline — a dense anchor grid and duplicate boxes needing NMS — is crossed out. Right: CNN feature maps plus positional encodings feed a transformer encoder-decoder; colored object-query tokens exit and bipartite matching lines pair each ground-truth object to exactly one query. An extra query predicts 'no object' and fades. Final boxes appear with no NMS stage."
+      "visual": "Left: the old pipeline \u2014 a dense anchor grid and duplicate boxes needing NMS \u2014 is crossed out. Right: CNN feature maps plus positional encodings feed a transformer encoder-decoder; colored object-query tokens exit and bipartite matching lines pair each ground-truth object to exactly one query. An extra query predicts 'no object' and fades. Final boxes appear with no NMS stage."
     },
     {
       "id": 38,
@@ -404,21 +409,21 @@
       "module": "transformers",
       "title": "Global from layer one",
       "gist": "ViT self-attention connects every patch to every other patch immediately; CNNs grow their receptive field only gradually.",
-      "visual": "Split stage. Left: a patch-token grid where one patch radiates attention arcs to every other patch. Right: a CNN pixel grid where layer 1 lights only a 3×3 neighborhood, layer 2 widens the halo, layer 3 widens it further. Labels: 'global mixing, weak spatial prior' vs 'locality bias, slow growth'."
+      "visual": "Split stage. Left: a patch-token grid where one patch radiates attention arcs to every other patch. Right: a CNN pixel grid where layer 1 lights only a 3\u00d73 neighborhood, layer 2 widens the halo, layer 3 widens it further. Labels: 'global mixing, weak spatial prior' vs 'locality bias, slow growth'."
     },
     {
       "id": 41,
       "module": "transformers",
       "title": "Windows that shift",
       "gist": "Swin alternates fixed-window and shifted-window attention: linear cost while still letting neighboring windows talk.",
-      "visual": "A token grid in 3D. Layer L partitions tokens into colored windows (e.g. 4×4); attention arcs stay inside each tile. Layer L+1 shifts the partition grid by half a window, so new tiles span old boundaries; arcs now connect previously separated tokens. Cycle the two frames and compare linear area cost with the quadratic full-attention mesh."
+      "visual": "A token grid in 3D. Layer L partitions tokens into colored windows (e.g. 4\u00d74); attention arcs stay inside each tile. Layer L+1 shifts the partition grid by half a window, so new tiles span old boundaries; arcs now connect previously separated tokens. Cycle the two frames and compare linear area cost with the quadratic full-attention mesh."
     },
     {
       "id": 42,
       "module": "transformers",
       "title": "Order matters",
       "gist": "Without positional encodings, self-attention is permutation-invariant: interior class cues survive but precise boundary location blurs.",
-      "visual": "A 9×9 grid of sign tokens is flattened into a bag of identical cards. Shuffle the cards: attention arcs reconnect but the output stays identical (tokens swap, output bars do not move). A class heatmap glows on the sign body while a thin box-IoU outline blurs. Then attach numbered positional-encoding tags to tokens and watch spatial order return."
+      "visual": "A 9\u00d79 grid of sign tokens is flattened into a bag of identical cards. Shuffle the cards: attention arcs reconnect but the output stays identical (tokens swap, output bars do not move). A class heatmap glows on the sign body while a thin box-IoU outline blurs. Then attach numbered positional-encoding tags to tokens and watch spatial order return."
     },
     {
       "id": 43,
@@ -431,15 +436,15 @@
       "id": 44,
       "module": "geometry",
       "title": "Near moves more",
-      "gist": "Disparity d = x_L − x_R is inversely proportional to depth: closer points show larger horizontal shifts.",
-      "visual": "A stereo rig with baseline b and two image planes. Two scene points: a near coral sphere and a far teal sphere. Rays from both cameras hit each point; on the image planes the near point's projections land far apart (large d), while the far point's projections nearly coincide. Beside it, a Z ∝ 1/d curve and a slider move the point farther as the disparity bar shrinks."
+      "gist": "Disparity d = x_L \u2212 x_R is inversely proportional to depth: closer points show larger horizontal shifts.",
+      "visual": "A stereo rig with baseline b and two image planes. Two scene points: a near coral sphere and a far teal sphere. Rays from both cameras hit each point; on the image planes the near point's projections land far apart (large d), while the far point's projections nearly coincide. Beside it, a Z \u221d 1/d curve and a slider move the point farther as the disparity bar shrinks."
     },
     {
       "id": 45,
       "module": "geometry",
       "title": "Where stereo goes blind",
       "gist": "Textureless and reflective regions give ambiguous matches, so stereo depth maps have holes and cannot be trusted blindly as ground truth.",
-      "visual": "A 3D scene strip with left and right stereo views. Textured wall: a 5×5 patch finds one clear best match along the scanline, good depth column. Glossy mirror sphere: the patch is uniform; the similarity curve is flat with many tied candidates, and that depth cell drops to a black hole. Pan across a depth map with holes and sparkle noise."
+      "visual": "A 3D scene strip with left and right stereo views. Textured wall: a 5\u00d75 patch finds one clear best match along the scanline, good depth column. Glossy mirror sphere: the patch is uniform; the similarity curve is flat with many tied candidates, and that depth cell drops to a black hole. Pan across a depth map with holes and sparkle noise."
     },
     {
       "id": 46,
@@ -460,13 +465,13 @@
       "module": "geometry",
       "title": "Attention replaces the cube",
       "gist": "STTR replaces heavy 3D/4D cost volumes with cross-attention between left and right epipolar-line tokens, avoiding fixed disparity windows.",
-      "visual": "Left: a classical cost volume as a huge translucent 3D cube (disparity × height × width) growing heavier next to a fixed max-disparity slider. Right: left and right epipolar lines each become a chain of tokens; soft cross-attention beams connect matching tokens dynamically with no fixed window. The heavy cube dissolves into light lines."
+      "visual": "Left: a classical cost volume as a huge translucent 3D cube (disparity \u00d7 height \u00d7 width) growing heavier next to a fixed max-disparity slider. Right: left and right epipolar lines each become a chain of tokens; soft cross-attention beams connect matching tokens dynamically with no fixed window. The heavy cube dissolves into light lines."
     },
     {
       "id": 49,
       "module": "transformers",
       "title": "No negatives, no collapse",
-      "gist": "DINO prevents collapse with teacher centering and sharpening, using an EMA teacher — no negative pairs or predictor head.",
+      "gist": "DINO prevents collapse with teacher centering and sharpening, using an EMA teacher \u2014 no negative pairs or predictor head.",
       "visual": "Student network (left) sees two augmented crops; teacher (right) is an EMA copy linked by a slow dotted sync beam. Two 3D output-distribution plots: without centering one blue bar wins everything (collapse); centering subtracts a running mean. Without sharpening every bar is equal and flat (collapse); low temperature sharpens peaks. Both problems fixed side by side; no negative queue, no predictor."
     },
     {
@@ -474,7 +479,7 @@
       "module": "transformers",
       "title": "Hard to guess, easy to see",
       "gist": "Image patches are spatially redundant, so MAE masks ~75% of patches to make reconstruction non-trivial.",
-      "visual": "A photo tiled into a 4×4 (or 7×7) patch grid in 3D. 25% of patches glow visible and enter the encoder; 75% become uniform mask tokens. The encoder sees only visible tokens; a lightweight decoder combines mask tokens with encoded visible patches to paint the missing patches back. Side comparison: a text sentence with a few masked words is hard to guess because words have little spatial redundancy."
+      "visual": "A photo tiled into a 4\u00d74 (or 7\u00d77) patch grid in 3D. 25% of patches glow visible and enter the encoder; 75% become uniform mask tokens. The encoder sees only visible tokens; a lightweight decoder combines mask tokens with encoded visible patches to paint the missing patches back. Side comparison: a text sentence with a few masked words is hard to guess because words have little spatial redundancy."
     },
     {
       "id": 51,
@@ -857,7 +862,7 @@
       "module": "g-3d",
       "title": "VGGT: alternating frame attention and global attention, and why global costs S times more",
       "gist": "VGGT: alternating frame attention and global attention, and why global costs S times more",
-      "visual": "Isometric city-block map: each building is an image with a ring of token dots, local chatter lines inside rooms, a huge dome hall with a web of lines to every token from every room, a handshake-count meter (x10 → x100), warm civic palette of terracotta and teal.",
+      "visual": "Isometric city-block map: each building is an image with a ring of token dots, local chatter lines inside rooms, a huge dome hall with a web of lines to every token from every room, a handshake-count meter (x10 \u2192 x100), warm civic palette of terracotta and teal.",
       "facts": "VGGT (Visual Geometry Grounded Transformer, Wang et al., CVPR 2025) is a large feed-forward Transformer that directly infers camera parameters, depth maps, pointmaps and 3-D point tracks from one, a few or hundreds of images, in a single forward pass with no optimisation afterwards. Each of S images is split into patch tokens by a DINO-style ViT (N tokens per image); each frame gets a camera token (and a few register tokens), the first frame uses a distinct token and defines the world coordinate frame. Blocks alternate frame-wise self-attention (tokens attend within their own image) and global self-attention (all tokens of all images attend to each other). Heads: camera tokens -> camera head (extrinsics, intrinsics); image tokens -> a DPT head for depth, pointmaps and track features. Loss: weighted camera, depth, pointmap, tracking with uncertainty-weighted regression as in DUSt3R. Cost per head per layer: frame attention S*N^2; global (S*N)^2. Example 518x518, patch 14: 37x37=1,369 tokens. S=10: frame-wise 10*1,369^2=18,741,610; global 13,690^2=187,416,100 entries, exactly 10x more. For S=100 global is 100x frame attention, so memory-efficient attention is needed for hundreds of views."
     },
     {
@@ -1098,7 +1103,7 @@
       "title": "Deformable convolution: learned sampling offsets",
       "gist": "Deformable convolution: learned sampling offsets",
       "visual": "Tactile laboratory aesthetic: a translucent rubber sheet with a grid pattern, metal pins at grid intersections, the sheet deforming over a 3D object, offset vectors drawn as arrows from original to displaced positions. Dark background with the rubber sheet in a contrasting bright color.",
-      "facts": "Deformable convolution (Dai et al. 2017) adds learned 2D offsets to each kernel sampling location. A standard conv samples at fixed grid positions p_n; deformable conv learns offsets delta_p_n for each kernel position n, so sampling locations become p_n + delta_p_n. The offsets are predicted by a separate conv layer from the input features. Bilinear interpolation samples at non-integer positions. This lets the receptive field adapt to object shape, scale, and pose — a 3x3 deformable conv has 9 standard positions plus 18 learned offset values (9 positions x 2 coordinates) per output location. Used in Deformable DETR and deformable ResNet variants. The key insight: standard conv is rigid; deformable conv lets the sampling grid stretch and bend to match the object."
+      "facts": "Deformable convolution (Dai et al. 2017) adds learned 2D offsets to each kernel sampling location. A standard conv samples at fixed grid positions p_n; deformable conv learns offsets delta_p_n for each kernel position n, so sampling locations become p_n + delta_p_n. The offsets are predicted by a separate conv layer from the input features. Bilinear interpolation samples at non-integer positions. This lets the receptive field adapt to object shape, scale, and pose \u2014 a 3x3 deformable conv has 9 standard positions plus 18 learned offset values (9 positions x 2 coordinates) per output location. Used in Deformable DETR and deformable ResNet variants. The key insight: standard conv is rigid; deformable conv lets the sampling grid stretch and bend to match the object."
     },
     {
       "id": 129,
@@ -1106,7 +1111,7 @@
       "title": "3D convolution: kernels that slide through volumes",
       "gist": "3D convolution: kernels that slide through volumes",
       "visual": "Warm workshop aesthetic: a translucent voxel grid block, a 3D kernel tool (drawn as a small 3x3x3 cube) sliding through it, carved regions glowing, wood shavings as particles. Amber and deep brown palette.",
-      "facts": "3D convolution extends 2D convolution to volumetric data: a kxkxk kernel slides through a 3D volume (e.g. video frames stacked as depth, or a voxel grid). Each output voxel is computed from a kxkxk neighborhood. Parameter count for a 3D conv: C_out * C_in * k * k * k weights. Used in video action recognition (C3D, I3D), medical imaging (voxel segmentation), and stereo matching (PSMNet uses 3D convs over a cost volume spanning height, width, and disparity — PDF p. 10). A 3D cost volume for stereo spans H x W x D_max, making 3D convs memory-intensive. Lecture 09 notes that voxel grids are convenient for 3D conv but wasteful in empty space; octrees store sparse structure more efficiently (09_geometry.pdf p. 9). Worked example: a 3x3x3 kernel over a 32x32x32 volume with 16 input and 32 output channels: 32*16*27 = 13,824 weights."
+      "facts": "3D convolution extends 2D convolution to volumetric data: a kxkxk kernel slides through a 3D volume (e.g. video frames stacked as depth, or a voxel grid). Each output voxel is computed from a kxkxk neighborhood. Parameter count for a 3D conv: C_out * C_in * k * k * k weights. Used in video action recognition (C3D, I3D), medical imaging (voxel segmentation), and stereo matching (PSMNet uses 3D convs over a cost volume spanning height, width, and disparity \u2014 PDF p. 10). A 3D cost volume for stereo spans H x W x D_max, making 3D convs memory-intensive. Lecture 09 notes that voxel grids are convenient for 3D conv but wasteful in empty space; octrees store sparse structure more efficiently (09_geometry.pdf p. 9). Worked example: a 3x3x3 kernel over a 32x32x32 volume with 16 input and 32 output channels: 32*16*27 = 13,824 weights."
     },
     {
       "id": 130,
@@ -1130,7 +1135,7 @@
       "title": "Horn-Schunck: global smoothness constraint",
       "gist": "Horn-Schunck: global smoothness constraint",
       "visual": "Playful food-science aesthetic: a glass bowl of colorful jello on a lab bench, a poke tool creating ripples, wave propagation visualization, an alpha dial controlling jello firmness, motion vectors embedded in the jello surface. Bright pastel colors with a clean lab backdrop.",
-      "facts": "Horn-Schunck (1981) adds a global smoothness term to the brightness constancy constraint. The energy is E = sum (I_x*u + I_y*v + I_t)^2 + alpha^2 * (||grad u||^2 + ||grad v||^2), summed over the whole image. The smoothness term penalizes flow variations between neighboring pixels. Iterative update: u^(k+1) = u_bar - I_x*(I_x*u_bar + I_y*v_bar + I_t)/(alpha^2 + I_x^2 + I_y^2), and similarly for v, where u_bar is the local average of u. Alpha controls smoothness: larger alpha gives smoother flow. Unlike Lucas-Kanade (local window), Horn-Schunck is global — every pixel's flow affects all others through the smoothness term. The method produces dense flow but can over-smooth at motion boundaries."
+      "facts": "Horn-Schunck (1981) adds a global smoothness term to the brightness constancy constraint. The energy is E = sum (I_x*u + I_y*v + I_t)^2 + alpha^2 * (||grad u||^2 + ||grad v||^2), summed over the whole image. The smoothness term penalizes flow variations between neighboring pixels. Iterative update: u^(k+1) = u_bar - I_x*(I_x*u_bar + I_y*v_bar + I_t)/(alpha^2 + I_x^2 + I_y^2), and similarly for v, where u_bar is the local average of u. Alpha controls smoothness: larger alpha gives smoother flow. Unlike Lucas-Kanade (local window), Horn-Schunck is global \u2014 every pixel's flow affects all others through the smoothness term. The method produces dense flow but can over-smooth at motion boundaries."
     },
     {
       "id": 133,
@@ -1210,7 +1215,7 @@
       "title": "Worked ViT attention: QK^T, scale, softmax, weighted sum with numbers",
       "gist": "Worked ViT attention: QK^T, scale, softmax, weighted sum with numbers",
       "visual": "TV game-show aesthetic: a giant LED display wall showing each calculation step, two contestant podiums with card holders, a host with a remote, buzzer, dramatic reveal lighting, audience silhouettes. Dark stage with bright cyan and magenta display colors.",
-      "facts": "Worked self-attention example with small numbers. Given query, key, and value vectors for 2 tokens with d_k = 2: Q = [[1,0],[0,1]], K = [[1,0],[1,1]], V = [[1,2],[3,4]]. Step 1 — dot products QK^T: row 1 = (1*1+0*1, 1*0+0*1) = (1,0); row 2 = (0*1+1*1, 0*0+1*1) = (1,1). So QK^T = [[1,0],[1,1]]. Step 2 — scale by sqrt(d_k) = sqrt(2) = 1.4142: [[0.7071, 0], [0.7071, 0.7071]]. Step 3 — softmax per row. Row 1: exp(0.7071)=2.0281, exp(0)=1, sum=3.0281, weights = (0.6698, 0.3302). Row 2: exp(0.7071)=2.0281, exp(0.7071)=2.0281, sum=4.0562, weights = (0.5, 0.5). Step 4 — weighted sum of values. Output row 1 = 0.6698*(1,2) + 0.3302*(3,4) = (0.6698+0.9906, 1.3396+1.3208) = (1.6604, 2.6604). Output row 2 = 0.5*(1,2) + 0.5*(3,4) = (2,3). The full attention output is [[1.6604, 2.6604], [2, 3]]. This is the exact computation inside every attention head of a Vision Transformer, just with larger vectors and more tokens. The vault's CIFAR-100 ViT notebook uses 64 tokens, 4 heads, key_dim=32, and 8 layers (CIFAR100ViT.ipynb cells 14-31). Canonical ViT adds a class token and learned absolute position embeddings (PDF p. 33-35, 45)."
+      "facts": "Worked self-attention example with small numbers. Given query, key, and value vectors for 2 tokens with d_k = 2: Q = [[1,0],[0,1]], K = [[1,0],[1,1]], V = [[1,2],[3,4]]. Step 1 \u2014 dot products QK^T: row 1 = (1*1+0*1, 1*0+0*1) = (1,0); row 2 = (0*1+1*1, 0*0+1*1) = (1,1). So QK^T = [[1,0],[1,1]]. Step 2 \u2014 scale by sqrt(d_k) = sqrt(2) = 1.4142: [[0.7071, 0], [0.7071, 0.7071]]. Step 3 \u2014 softmax per row. Row 1: exp(0.7071)=2.0281, exp(0)=1, sum=3.0281, weights = (0.6698, 0.3302). Row 2: exp(0.7071)=2.0281, exp(0.7071)=2.0281, sum=4.0562, weights = (0.5, 0.5). Step 4 \u2014 weighted sum of values. Output row 1 = 0.6698*(1,2) + 0.3302*(3,4) = (0.6698+0.9906, 1.3396+1.3208) = (1.6604, 2.6604). Output row 2 = 0.5*(1,2) + 0.5*(3,4) = (2,3). The full attention output is [[1.6604, 2.6604], [2, 3]]. This is the exact computation inside every attention head of a Vision Transformer, just with larger vectors and more tokens. The vault's CIFAR-100 ViT notebook uses 64 tokens, 4 heads, key_dim=32, and 8 layers (CIFAR100ViT.ipynb cells 14-31). Canonical ViT adds a class token and learned absolute position embeddings (PDF p. 33-35, 45)."
     },
     {
       "id": 143,
@@ -1234,7 +1239,7 @@
       "title": "Self-supervised optical flow: photometric loss with occlusion masking",
       "gist": "Self-supervised optical flow: photometric loss with occlusion masking",
       "visual": "Video-editing suite aesthetic: two video frames side by side, a warping grid transforming one into the other, difference heatmap showing photometric error, occlusion regions highlighted in red and masked out, edge-aware smoothness visualization. Dark editor UI with timeline scrubber.",
-      "facts": "Self-supervised optical flow (Lecture 10 pp. 59-67, Exam 2026 Q8.2). Motivation: accurate real flow labels are scarce; synthetic data creates domain gap. Image warping: flow maps one frame into another for photometric comparison. Photometric loss: L_photo = Sum_p rho(I1(p) - I2(p + flow(p))) with robust penalty rho (e.g. Charbonnier or SSIM). Must be explicit about flow DIRECTION: O01 maps frame 0 to frame 1, so we warp I1 by O01 and compare to I0. Occlusions and pixels leaving the image invalidate direct photometric matches — need occlusion/boundary mask. Edge-aware smoothness: L_smooth = Sum_p |grad flow(p)| * exp(-|grad I(p)|) — penalizes flow variation less at image edges. Methods: UFlow (modified PWC-Net with photometric + smoothness + occlusion + self-teaching losses), ARFlow (learning by analogy with augmented geometry/appearance/occlusion), SMURF (occlusion-aware photometric, edge-aware smoothness, full-resolution self-supervision, recurrent sequence losses), DepthStillation (monocular depth + novel-view synthesis on still images), RealFlow (EM alternating flow estimation and realistic warping)."
+      "facts": "Self-supervised optical flow (Lecture 10 pp. 59-67, Exam 2026 Q8.2). Motivation: accurate real flow labels are scarce; synthetic data creates domain gap. Image warping: flow maps one frame into another for photometric comparison. Photometric loss: L_photo = Sum_p rho(I1(p) - I2(p + flow(p))) with robust penalty rho (e.g. Charbonnier or SSIM). Must be explicit about flow DIRECTION: O01 maps frame 0 to frame 1, so we warp I1 by O01 and compare to I0. Occlusions and pixels leaving the image invalidate direct photometric matches \u2014 need occlusion/boundary mask. Edge-aware smoothness: L_smooth = Sum_p |grad flow(p)| * exp(-|grad I(p)|) \u2014 penalizes flow variation less at image edges. Methods: UFlow (modified PWC-Net with photometric + smoothness + occlusion + self-teaching losses), ARFlow (learning by analogy with augmented geometry/appearance/occlusion), SMURF (occlusion-aware photometric, edge-aware smoothness, full-resolution self-supervision, recurrent sequence losses), DepthStillation (monocular depth + novel-view synthesis on still images), RealFlow (EM alternating flow estimation and realistic warping)."
     },
     {
       "id": 146,
@@ -1250,7 +1255,7 @@
       "title": "Semantic vs instance vs panoptic segmentation",
       "gist": "Semantic vs instance vs panoptic segmentation",
       "visual": "Split-screen art-studio aesthetic: same street scene shown three ways side by side, semantic (flat class colors), instance (unique object colors), panoptic (every pixel colored). Clean labels under each panel. White background with primary colors.",
-      "facts": "Segmentation task types (Lecture 08 pp. 13-14, Exam 2024 p.6). Semantic segmentation: label each pixel with a class (e.g. all road pixels labeled 'road'). No object identity — two cars of the same class merge into one region. Instance segmentation: separate individual object instances (each car gets its own mask). Instance masks do not label every pixel unless remaining pixels are assigned to background/stuff. Panoptic segmentation: combines object instances (things) with background/stuff classes so EVERY pixel is labeled. Union of semantic + instance. Exam question: distinguish the three mask types and reason about training from two different human segmentations (annotation ambiguity/consensus — humans disagree on one correct partition)."
+      "facts": "Segmentation task types (Lecture 08 pp. 13-14, Exam 2024 p.6). Semantic segmentation: label each pixel with a class (e.g. all road pixels labeled 'road'). No object identity \u2014 two cars of the same class merge into one region. Instance segmentation: separate individual object instances (each car gets its own mask). Instance masks do not label every pixel unless remaining pixels are assigned to background/stuff. Panoptic segmentation: combines object instances (things) with background/stuff classes so EVERY pixel is labeled. Union of semantic + instance. Exam question: distinguish the three mask types and reason about training from two different human segmentations (annotation ambiguity/consensus \u2014 humans disagree on one correct partition)."
     },
     {
       "id": 148,
@@ -1266,7 +1271,7 @@
       "title": "Pseudo-ground-truth flow from monocular depth and focal length",
       "gist": "Pseudo-ground-truth flow from monocular depth and focal length",
       "visual": "3D-workspace aesthetic: a pixel being lifted into 3D space by its depth value, camera frustum moving between two positions, reprojection arrows, failure case showing a moving object breaking the assumption. Dark 3D viewport with grid and gizmos.",
-      "facts": "Pseudo-GT flow from monocular depth (Exam 2026 Q8.3, hard, 3 marks). A foundation model like MoGe supplies single-image depth d and focal length f. Pipeline to derive partial pseudo-GT for optical flow: (1) Back-project pixels with depth and focal length: X = d * K^-1 * [u,v,1]^T where K is the intrinsic matrix from f. (2) Obtain relative camera pose (R,t) between the two frames — NOTE: MoGe alone does NOT supply relative pose; it must be estimated or assumed separately. (3) Reproject into second view: p' = K * (R*X + t) / z'. (4) Flow = p' - p. FAILS when an object moves INDEPENDENTLY or the surface is NON-RIGID — flow then contains object motion, not just ego-motion. 'Partial' refers to missing depth pixels (holes in the depth map). Errata: MoGe alone does not supply relative pose."
+      "facts": "Pseudo-GT flow from monocular depth (Exam 2026 Q8.3, hard, 3 marks). A foundation model like MoGe supplies single-image depth d and focal length f. Pipeline to derive partial pseudo-GT for optical flow: (1) Back-project pixels with depth and focal length: X = d * K^-1 * [u,v,1]^T where K is the intrinsic matrix from f. (2) Obtain relative camera pose (R,t) between the two frames \u2014 NOTE: MoGe alone does NOT supply relative pose; it must be estimated or assumed separately. (3) Reproject into second view: p' = K * (R*X + t) / z'. (4) Flow = p' - p. FAILS when an object moves INDEPENDENTLY or the surface is NON-RIGID \u2014 flow then contains object motion, not just ego-motion. 'Partial' refers to missing depth pixels (holes in the depth map). Errata: MoGe alone does not supply relative pose."
     },
     {
       "id": 150,
@@ -1274,7 +1279,7 @@
       "title": "Entropy, KL divergence, and cross-entropy: why loss functions work",
       "gist": "Entropy, KL divergence, and cross-entropy: why loss functions work",
       "visual": "Warm library aesthetic: bookshelves with books of varying rarity, a catalog card system, entropy as disorder visualized, KL divergence as gap between two distributions, cross-entropy decomposition diagram. Amber and deep green palette.",
-      "facts": "Information theory for loss functions (Lecture 02 pp. 21-27). Self-information: I(x) = -log P(x) — rarer events carry more information. Entropy: H(P) = -Sum_x P(x) log P(x) — measures distributional uncertainty. KL divergence: D_KL(P||Q) = Sum_x P(x) log(P(x)/Q(x)) >= 0 — measures mismatch between distributions, always nonnegative. Cross-entropy: H(P,Q) = -Sum_x P(x) log Q(x) = H(P) + D_KL(P||Q). With data distribution P fixed, minimizing cross-entropy also minimizes KL divergence to model Q. Maximum likelihood: w* = argmax_w Prod_i P(y_i|x_i;w) = argmax_w Sum_i log P(y_i|x_i;w). Taking logs preserves maximizing parameters while turning products into sums. Averaging log likelihood turns MLE into minimizing expected cross-entropy. One-hot targets yield multiclass log loss. Softmax+CE gradient: dL/dz_k = p_k - y_k."
+      "facts": "Information theory for loss functions (Lecture 02 pp. 21-27). Self-information: I(x) = -log P(x) \u2014 rarer events carry more information. Entropy: H(P) = -Sum_x P(x) log P(x) \u2014 measures distributional uncertainty. KL divergence: D_KL(P||Q) = Sum_x P(x) log(P(x)/Q(x)) >= 0 \u2014 measures mismatch between distributions, always nonnegative. Cross-entropy: H(P,Q) = -Sum_x P(x) log Q(x) = H(P) + D_KL(P||Q). With data distribution P fixed, minimizing cross-entropy also minimizes KL divergence to model Q. Maximum likelihood: w* = argmax_w Prod_i P(y_i|x_i;w) = argmax_w Sum_i log P(y_i|x_i;w). Taking logs preserves maximizing parameters while turning products into sums. Averaging log likelihood turns MLE into minimizing expected cross-entropy. One-hot targets yield multiclass log loss. Softmax+CE gradient: dL/dz_k = p_k - y_k."
     },
     {
       "id": 151,
@@ -1282,7 +1287,7 @@
       "title": "Multitask learning: weighted sum of task losses",
       "gist": "Multitask learning: weighted sum of task losses",
       "visual": "Busy kitchen aesthetic: shared prep counter (trunk), two cooking stations (heads), ingredient flow splitting, weight dials for each dish, loss meters showing one task dominating. Warm kitchen colors with steel accents.",
-      "facts": "Multitask learning (Exam 2019 p.12, dSprites notebook, Lecture 05 pp. 12-18). Shared parameters let a related task constrain the representation used by the primary task. Joint loss: L = Sum_t lambda_t * L_t — weighted sum of per-task losses. Typical: L = L_ce(shape) + lambda * L_mse(position) for joint classification + regression. From dSprites notebook: multi-task model with shared conv trunk and two heads (shape classification + position regression), compiled with loss_weights=[0.995, 0.005] — total loss DOMINATED by regression term. The weighting is a hand choice, not tuned. MTCNN example: cascade jointly predicting face presence (classification), bounding-box adjustments (regression), and five landmark locations. Challenge: balancing tasks with different loss scales."
+      "facts": "Multitask learning (Exam 2019 p.12, dSprites notebook, Lecture 05 pp. 12-18). Shared parameters let a related task constrain the representation used by the primary task. Joint loss: L = Sum_t lambda_t * L_t \u2014 weighted sum of per-task losses. Typical: L = L_ce(shape) + lambda * L_mse(position) for joint classification + regression. From dSprites notebook: multi-task model with shared conv trunk and two heads (shape classification + position regression), compiled with loss_weights=[0.995, 0.005] \u2014 total loss DOMINATED by regression term. The weighting is a hand choice, not tuned. MTCNN example: cascade jointly predicting face presence (classification), bounding-box adjustments (regression), and five landmark locations. Challenge: balancing tasks with different loss scales."
     },
     {
       "id": 152,
@@ -1290,14 +1295,14 @@
       "title": "Global average pooling: replacing flatten+dense with zero parameters",
       "gist": "Global average pooling: replacing flatten+dense with zero parameters",
       "visual": "Minimalist factory aesthetic: conveyor belts with bins, each bin's contents averaged into one glowing number, a parameter counter dropping from millions to zero, clean comparison chart. White and steel gray with one accent color.",
-      "facts": "Global average pooling (Lecture 06 p.20, Exam 2024 p.7). GAP averages each final feature map to a single number: f_c = (1/(H*W)) * Sum_{x,y} F_c(x,y). Removes dense-layer parameters entirely — zero trainable parameters. Requires final feature maps to encode class evidence directly (one map per class). Used in GoogLeNet and modern backbones. Contrast with flatten+dense: flatten preserves all spatial positions (H*W*C features) then dense layer has (H*W*C)*num_classes params. GAP reduces to C features then softmax — massive parameter savings. Trade-off: loses spatial information, requires feature maps to be class-specific. Worked: VGG-16 first FC layer has 25,088*4,096 = 102.8M params; GAP would reduce this to near zero."
+      "facts": "Global average pooling (Lecture 06 p.20, Exam 2024 p.7). GAP averages each final feature map to a single number: f_c = (1/(H*W)) * Sum_{x,y} F_c(x,y). Removes dense-layer parameters entirely \u2014 zero trainable parameters. Requires final feature maps to encode class evidence directly (one map per class). Used in GoogLeNet and modern backbones. Contrast with flatten+dense: flatten preserves all spatial positions (H*W*C features) then dense layer has (H*W*C)*num_classes params. GAP reduces to C features then softmax \u2014 massive parameter savings. Trade-off: loses spatial information, requires feature maps to be class-specific. Worked: VGG-16 first FC layer has 25,088*4,096 = 102.8M params; GAP would reduce this to near zero."
     },
     {
       "id": 153,
       "module": "g-exam",
       "title": "Identifying optimizers from contour plots: GD vs momentum vs Newton",
       "gist": "Identifying optimizers from contour plots: GD vs momentum vs Newton",
-      "visual": "Topographic-map aesthetic: contour lines of a quadratic bowl, three colored paths traced from the same starting point, each with distinct character — straight (GD), oscillating (momentum), direct jump (Newton). Clean cartographic style.",
+      "visual": "Topographic-map aesthetic: contour lines of a quadratic bowl, three colored paths traced from the same starting point, each with distinct character \u2014 straight (GD), oscillating (momentum), direct jump (Newton). Clean cartographic style.",
       "facts": "Optimizer identification from contour plots (Exam 2019 p.11, optimization.ipynb). Given a contour plot of a quadratic loss with three optimization paths, identify which is gradient descent, momentum, and Newton's method. GD: slow, steady, perpendicular to contours (follows negative gradient). Momentum: overshoots and oscillates across the valley, builds velocity. Newton: jumps directly to the minimum in ONE step (exact for quadratic loss). From optimization notebook: on H=diag(1, 6/17), Newton converges in 1 step from any starting point. GD with eta=0.5 contracts beta_0 error by 0.5/step and beta_1 error by 14/17 per step. Momentum with alpha=0.4, gamma=0.5 overshoots before settling. Nesterov evaluates gradient at look-ahead point, dampening overshoot. Convergence bound: 0 < eta < 2/lambda_max."
     },
     {
@@ -1330,7 +1335,7 @@
       "title": "Inception bottleneck arithmetic: the 10x parameter reduction",
       "gist": "Inception bottleneck arithmetic: the 10x parameter reduction",
       "visual": "Restaurant-kitchen aesthetic: ingredient bins labeled with channel counts, a prep station (1x1 bottleneck) reducing volume, a chopping station (5x5 conv), before/after ingredient counters, chalkboard arithmetic. Warm kitchen colors with steel surfaces.",
-      "facts": "Inception bottleneck arithmetic (Lecture 06 pp. 16-19). Classic worked example: a 5x5 conv mapping 192 to 32 channels costs 5*5*192*32 = 153,600 weights. Inserting a 1x1 bottleneck 192->16 then 5x5 16->32 costs 192*16 + 5*5*16*32 = 3,072 + 12,800 = 15,872 weights — roughly 10x fewer. The 1x1 conv changes depth without changing spatial size. Inception module: parallel 1x1, 3x3, 5x5, and pooling branches concatenated along channels. Output channels = depth[0]+depth[1]+depth[2]+bottleneck[2]. From fmnistCNN notebook: Inception block 1 (32->64 channels) = 9,468 params; block 2 (64->128) = 37,688 params. GoogLeNet also uses global average pooling instead of dense classifier."
+      "facts": "Inception bottleneck arithmetic (Lecture 06 pp. 16-19). Classic worked example: a 5x5 conv mapping 192 to 32 channels costs 5*5*192*32 = 153,600 weights. Inserting a 1x1 bottleneck 192->16 then 5x5 16->32 costs 192*16 + 5*5*16*32 = 3,072 + 12,800 = 15,872 weights \u2014 roughly 10x fewer. The 1x1 conv changes depth without changing spatial size. Inception module: parallel 1x1, 3x3, 5x5, and pooling branches concatenated along channels. Output channels = depth[0]+depth[1]+depth[2]+bottleneck[2]. From fmnistCNN notebook: Inception block 1 (32->64 channels) = 9,468 params; block 2 (64->128) = 37,688 params. GoogLeNet also uses global average pooling instead of dense classifier."
     },
     {
       "id": 158,
@@ -1338,7 +1343,7 @@
       "title": "ResNet identity gradient: why dy/dx = dF/dx + 1 saves deep networks",
       "gist": "ResNet identity gradient: why dy/dx = dF/dx + 1 saves deep networks",
       "visual": "Track-and-field aesthetic: relay race track with direct lanes (identity) and detour lanes (residual), baton passing visualized, gradient meter showing signal strength preserved through the direct lane, depth counter showing 152 layers. Stadium lighting with lane markers.",
-      "facts": "ResNet identity gradient (Lecture 06 pp. 21-25, Exam 2024 p.7). Residual block: y = F(x) + x. The identity skip means dy/dx = dF/dx + 1. Even if the learned residual F(x) has near-zero gradient (dF/dx approx 0), the +1 term ensures gradient flows through unchanged. This is why very deep ResNets (50, 101, 152 layers) remain trainable while plain deep networks suffer vanishing gradients. Projection shortcut: when shapes differ, y = F(x) + W_s*x where W_s is a 1x1 strided conv. Bottleneck block: 1x1 reduces channels, 3x3 processes, 1x1 expands. Worked: if F(x) is near zero, y approx x and dy/dx approx 1 — signal and gradient pass through unchanged. From fmnistCNN notebook: residual model has 1,210,762 params (largest), almost all in 3x3 convs."
+      "facts": "ResNet identity gradient (Lecture 06 pp. 21-25, Exam 2024 p.7). Residual block: y = F(x) + x. The identity skip means dy/dx = dF/dx + 1. Even if the learned residual F(x) has near-zero gradient (dF/dx approx 0), the +1 term ensures gradient flows through unchanged. This is why very deep ResNets (50, 101, 152 layers) remain trainable while plain deep networks suffer vanishing gradients. Projection shortcut: when shapes differ, y = F(x) + W_s*x where W_s is a 1x1 strided conv. Bottleneck block: 1x1 reduces channels, 3x3 processes, 1x1 expands. Worked: if F(x) is near zero, y approx x and dy/dx approx 1 \u2014 signal and gradient pass through unchanged. From fmnistCNN notebook: residual model has 1,210,762 params (largest), almost all in 3x3 convs."
     },
     {
       "id": 159,
@@ -1346,7 +1351,7 @@
       "title": "Transformer attention tensor shapes: the 2026 Q1.1 format",
       "gist": "Transformer attention tensor shapes: the 2026 Q1.1 format",
       "visual": "Puzzle-game aesthetic: feature map cubes being disassembled into tokens, attention matrices as grids, head-splitting animations, shape quizzes with reveal animations. Bright game-show colors with dramatic timing.",
-      "facts": "Transformer attention tensor shapes (Exam 2026 Q1.1, 2024 p.2, Lecture 07 pp. 16-23). Key trap: token count = number of SPATIAL POSITIONS, not channel count. Worked 2026 Q1.1: 64x4x4 feature map, projection dim 32, 8 heads. Token count N = 4*4 = 16 (NOT 64 — channels are not tokens). Attention matrix per head = N x N = 16x16. Each query-key score (attention entry) is a SCALAR. Per-head value width = d_model / n_heads = 32/8 = 4. From 2024 p.2: 8x8 feature map -> 64 tokens -> 64x64 attention matrix per head. Multi-head: MHA(Q,K,V) = Concat(head_1,...,head_h) W_O. Each head_i = Attention(Q W_i^Q, K W_i^K, V W_i^V). Attention cost: O(N^2 * d) for N tokens and width d."
+      "facts": "Transformer attention tensor shapes (Exam 2026 Q1.1, 2024 p.2, Lecture 07 pp. 16-23). Key trap: token count = number of SPATIAL POSITIONS, not channel count. Worked 2026 Q1.1: 64x4x4 feature map, projection dim 32, 8 heads. Token count N = 4*4 = 16 (NOT 64 \u2014 channels are not tokens). Attention matrix per head = N x N = 16x16. Each query-key score (attention entry) is a SCALAR. Per-head value width = d_model / n_heads = 32/8 = 4. From 2024 p.2: 8x8 feature map -> 64 tokens -> 64x64 attention matrix per head. Multi-head: MHA(Q,K,V) = Concat(head_1,...,head_h) W_O. Each head_i = Attention(Q W_i^Q, K W_i^K, V W_i^V). Attention cost: O(N^2 * d) for N tokens and width d."
     },
     {
       "id": 160,
@@ -1354,7 +1359,7 @@
       "title": "Fractionally strided (transposed) convolution: output size and zero-insertion",
       "gist": "Fractionally strided (transposed) convolution: output size and zero-insertion",
       "visual": "Photography-darkroom aesthetic: an image being expanded by inserting blank pixels, a filter smoothing the result, before/after size comparison, the transpose matrix shown as a flipped version of the forward conv matrix. Red safelight and hanging film strips.",
-      "facts": "Fractionally strided / transposed convolution (Lecture 04 pp. 16-27, Lecture 08 pp. 23-26, Exam 2026 Q3.2.1, 2019 p.7). Purpose: learned upsampling for decoders and segmentation. Mechanism: insert S-1 zeros between input pixels (fractional stride), then apply normal convolution. Also called transpose convolution because it equals the gradient of convolution w.r.t. input (backprop through conv = multiplication by transposed conv matrix). Output size: for input n, kernel k, stride s, padding p: n_out = s*(n-1) + k - 2p. Worked 2019 p.7: hand-compute upsampled output and state resulting size. 'Deconvolution' is a loose name — it is NOT mathematical inversion of convolution. Used in FCN decoders, U-Net, any architecture that needs to expand feature maps. Contrast with mathematical deconvolution which recovers signal from convolution."
+      "facts": "Fractionally strided / transposed convolution (Lecture 04 pp. 16-27, Lecture 08 pp. 23-26, Exam 2026 Q3.2.1, 2019 p.7). Purpose: learned upsampling for decoders and segmentation. Mechanism: insert S-1 zeros between input pixels (fractional stride), then apply normal convolution. Also called transpose convolution because it equals the gradient of convolution w.r.t. input (backprop through conv = multiplication by transposed conv matrix). Output size: for input n, kernel k, stride s, padding p: n_out = s*(n-1) + k - 2p. Worked 2019 p.7: hand-compute upsampled output and state resulting size. 'Deconvolution' is a loose name \u2014 it is NOT mathematical inversion of convolution. Used in FCN decoders, U-Net, any architecture that needs to expand feature maps. Contrast with mathematical deconvolution which recovers signal from convolution."
     },
     {
       "id": 161,
@@ -1362,7 +1367,7 @@
       "title": "Atrous convolution: effective kernel size k_eff = k + (k-1)(r-1)",
       "gist": "Atrous convolution: effective kernel size k_eff = k + (k-1)(r-1)",
       "visual": "Landscaping aesthetic: fence posts with adjustable gaps, coverage area expanding as gaps widen, weight counter staying constant, comparison chart of k_eff vs r. Clean outdoor palette with green and brown.",
-      "facts": "Atrous/dilated convolution effective kernel size (Lecture 08 pp. 33-37, Exam 2026 Q3.2.3). Formula: k_eff = k + (k-1)*(r-1) where k is kernel size and r is dilation rate. Worked: k=3, r=2 gives k_eff = 3 + 2*1 = 5 — a 3x3 kernel behaves like 5x5 while keeping only 9 weights. k=3, r=1 gives k_eff=3 (standard conv). Larger r inserts more gaps between kernel taps. Purpose: enlarge receptive field WITHOUT adding weights or losing resolution. Used in DeepLab for segmentation. ASPP (Atrous Spatial Pyramid Pooling): parallel branches with different rates r1<r2<r3 plus 1x1 and global pooling, concatenated. DeepLab v3+ adds encoder-decoder. Exam trap: state the PURPOSE (larger receptive field, no extra params, no resolution loss) in 1-3 sentences."
+      "facts": "Atrous/dilated convolution effective kernel size (Lecture 08 pp. 33-37, Exam 2026 Q3.2.3). Formula: k_eff = k + (k-1)*(r-1) where k is kernel size and r is dilation rate. Worked: k=3, r=2 gives k_eff = 3 + 2*1 = 5 \u2014 a 3x3 kernel behaves like 5x5 while keeping only 9 weights. k=3, r=1 gives k_eff=3 (standard conv). Larger r inserts more gaps between kernel taps. Purpose: enlarge receptive field WITHOUT adding weights or losing resolution. Used in DeepLab for segmentation. ASPP (Atrous Spatial Pyramid Pooling): parallel branches with different rates r1<r2<r3 plus 1x1 and global pooling, concatenated. DeepLab v3+ adds encoder-decoder. Exam trap: state the PURPOSE (larger receptive field, no extra params, no resolution loss) in 1-3 sentences."
     },
     {
       "id": 162,
@@ -1371,6 +1376,13 @@
       "gist": "Depthwise-separable parameter counting: the slide misprint and the correct formula",
       "visual": "University-lecture aesthetic: projection slide with the misprint circled in red, whiteboard derivation of the correct formula, parameter count comparison chart, savings ratio calculator. Academic but engaging with humor about the typo.",
       "facts": "Depthwise-separable convolution parameter counting (Lecture 06 pp. 26-28, Source Clarifications, Exam 2024 p.7, 2026 Q3.2.2). STANDARD conv: M filters over N input channels, KxK kernel: M*K^2*N weights (plus M biases). DEPTHWISE SEPARABLE: N*K^2 (depthwise, one KxK filter per channel) + M*N (pointwise 1x1 mixing) weights. SLIDE MISPRINT: Lecture 06 p.28 prints the separable count as N*K^2 + M, but each of the M pointwise 1x1 filters spans N channels, so the dimensionally consistent count is N*K^2 + M*N (equivalently K^2*C_in + C_in*C_out). Savings ratio: (N*K^2 + M*N)/(M*K^2*N) = 1/M + 1/K^2. Worked: K=3, N=M=256: standard = 589,824; separable = 2,304 + 65,536 = 67,840 (8.7x fewer). Used in MobileNet, Xception. Exam skill: know the correct formula and spot the misprint."
+    },
+    {
+      "id": 201,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz on depthwise-separable convolutions, framed as a Google/MobileNet interview question.",
+      "facts": "Depthwise-separable convolution (Howard et al. 2017, MobileNet) splits a standard conv into depthwise (per-channel spatial) + pointwise (1x1 channel mixing). Cost: KxKxCin + CinxCout vs KxKxCinxCout. ~8-9x cheaper for 3x3, 256 channels."
     }
   ]
 }

@@ -1,0 +1,56 @@
+{
+  "id": 201,
+  "type": "quiz",
+  "title": "Can you solve this Google interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#4DA8FF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-a",
+  "company": "Google",
+  "quiz": {
+    "scenario": "You are on the MobileNet team at Google. The year is 2017. Your model needs to run real-time on a phone with no GPU. A standard 3x3 convolution over 256 channels is too expensive. Howard's team just published a trick. What is it?",
+    "question": "How does depthwise-separable convolution cut the compute?",
+    "options": [
+      {"letter": "A", "text": "Replace learned weights with fixed Haar masks", "correct": false, "explanation": "Both depthwise and pointwise kernels stay fully trainable. Nothing is fixed."},
+      {"letter": "B", "text": "Split spatial filtering from 1x1 channel mixing", "correct": true, "explanation": "One KxK filter per input channel first, then 1x1 pointwise convs combine channels. Two cheap steps instead of one expensive one."},
+      {"letter": "C", "text": "Force one kernel to cover all output depths", "correct": false, "explanation": "Pointwise projections still produce distinct combinations per output channel. Depth is not collapsed."},
+      {"letter": "D", "text": "Apply max pooling ahead of standard convs", "correct": false, "explanation": "Pooling shrinks resolution. It does not factorize the spatial and channel dimensions of a filter."}
+    ]
+  },
+  "cast": {
+    "HOST": {"voice": "Charon", "style": "urgent, smart, slightly playful — like a tech recruiter who actually understands the math", "label": "INTERVIEWER", "color": "#4DA8FF"}
+  },
+  "beats": [
+    {"key": "hook", "speaker": "HOST", "narration": "Can you solve this Google interview question?"},
+    {"key": "setup-a", "speaker": "HOST", "narration": "You are on the MobileNet team. It is 2017. Your model must run real-time on a phone with no GPU."},
+    {"key": "setup-b", "speaker": "HOST", "narration": "A standard three by three convolution over two hundred fifty six channels is too expensive. Andrew Howard just published a trick. What is it?"},
+    {"key": "question", "speaker": "HOST", "narration": "How does depthwise separable convolution cut the compute?", "hold": 1.5, "quizPause": true},
+    {"key": "opt-a", "speaker": "HOST", "narration": "Option A. Replace learned weights with fixed Haar masks. Wrong. Both kernels stay fully trainable. Nothing is fixed."},
+    {"key": "opt-b-a", "speaker": "HOST", "narration": "Option B. Split spatial filtering from one by one channel mixing. Correct."},
+    {"key": "opt-b-b", "speaker": "HOST", "narration": "One K by K filter per input channel first, then pointwise convolutions combine the channels. Two cheap steps instead of one expensive one. That is the whole trick."},
+    {"key": "opt-c", "speaker": "HOST", "narration": "Option C. Force one kernel to cover all output depths. Wrong. Pointwise projections still produce distinct combinations per output channel."},
+    {"key": "opt-d", "speaker": "HOST", "narration": "Option D. Apply max pooling ahead of standard convolutions. Wrong. Pooling shrinks resolution. It does not factorize the filter."},
+    {"key": "outro-a", "speaker": "HOST", "narration": "The math. A standard conv costs K times K times Cin times Cout. Depthwise separable costs K times K times Cin plus Cin times Cout."},
+    {"key": "outro-b", "speaker": "HOST", "narration": "For K equals three and two hundred fifty six channels, that is roughly eight to nine times cheaper. MobileNet shipped because of this. Now you know."}
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Google interview question · MobileNet depthwise-separable conv · drop your answer below",
+    "hashtags": "#computervision #machinelearning #google #interviewprep #mobilenet",
+    "likes": 12400,
+    "saves": 3200,
+    "shares": 890,
+    "sound": "original sound · cv.tok",
+    "comments": [
+      {"user": "grad.student.wav", "text": "B because spatial and channel mixing are separable?? am I cook", "likes": 234, "time": "2h"},
+      {"user": "notsurejustguessing", "text": "D?? pooling makes everything smaller so it must be cheaper right", "likes": 89, "time": "3h", "replies": [
+        {"user": "cv.tok", "text": "pooling shrinks resolution not params bestie", "likes": 156, "time": "2h"}
+      ]},
+      {"user": "mobile_net_stan", "text": "howard really said 'what if we just did it in two steps instead of one' and got a paper out of it", "likes": 567, "time": "5h"},
+      {"user": "interview_prep_acct", "text": "my interviewer asked this exact question last week. i said 'uint8 quantization' and he just stare at me for 10 seconds", "likes": 892, "time": "1h"},
+      {"user": "deep_fried_weights", "text": "A sounds like something a Haar cascade would do. throwing up a little", "likes": 45, "time": "4h"}
+    ]
+  }
+}

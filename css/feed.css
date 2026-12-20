@@ -186,3 +186,15 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .sound-name { font: 700 16px var(--display); margin: 0 0 8px; }
 .sound-voices { font: 500 13px var(--mono); color: var(--dim); margin: 4px 0; }
 .sound-mood { font: 600 12px var(--mono); color: var(--dim); text-transform: uppercase; letter-spacing: 1px; margin-top: 8px; }
+
+/* quiz overlay: option buttons shown when a quiz video pauses for input */
+.quiz-overlay { position: absolute; inset: 0; z-index: 5; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 20px; padding: 40px 32px; background: rgba(5,6,10,0.82); backdrop-filter: blur(12px); opacity: 0; pointer-events: none; transition: opacity 0.25s; }
+.quiz-overlay.open { opacity: 1; pointer-events: auto; }
+.quiz-prompt { font: 800 calc(var(--player-w) * 0.052)/1.15 var(--display); color: #fff; text-align: center; text-shadow: 0 2px 12px rgba(0,0,0,0.8); max-width: 90%; }
+.quiz-options { display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 92%; }
+.quiz-opt { display: flex; align-items: center; gap: 14px; padding: 16px 20px; border-radius: 16px; background: rgba(255,255,255,0.08); border: 2px solid rgba(255,255,255,0.12); color: #fff; font: 600 calc(var(--player-w) * 0.032)/1.3 var(--body); text-align: left; cursor: pointer; transition: background 0.15s, border-color 0.15s, transform 0.1s; backdrop-filter: blur(8px); }
+.quiz-opt:hover { background: rgba(255,255,255,0.16); border-color: var(--a, #8b8cff); }
+.quiz-opt:active { transform: scale(0.97); }
+.quiz-opt.picked { background: color-mix(in srgb, var(--a, #8b8cff) 30%, rgba(255,255,255,0.1)); border-color: var(--a, #8b8cff); }
+.quiz-letter { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font: 800 20px var(--display); background: var(--a, #8b8cff); color: #000; }
+.quiz-text { flex: 1; }

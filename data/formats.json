@@ -43,7 +43,7 @@
         "fix + aftertaste line"
       ],
       "cast": {
-        "NARRATOR": "Fenrir — 'tense, urgent, like a thriller trailer voice; clipped sentences'"
+        "NARRATOR": "Fenrir \u2014 'tense, urgent, like a thriller trailer voice; clipped sentences'"
       },
       "visual": "Red alert HUD, timestamps in corner (T-minus), a rewind VHS-scrub effect between acts, glitch transitions.",
       "mood": "tense",
@@ -67,8 +67,8 @@
         "post-credits tease"
       ],
       "cast": {
-        "NARRATOR": "Algenib — 'gravelly, dramatic, comic-book narrator, savouring every word'",
-        "VILLAIN": "Orus — 'menacing, slow, amused'"
+        "NARRATOR": "Algenib \u2014 'gravelly, dramatic, comic-book narrator, savouring every word'",
+        "VILLAIN": "Orus \u2014 'menacing, slow, amused'"
       },
       "visual": "Comic-panel framing, halftone dots, hero/villain colour split, impact frames with radial speed lines.",
       "mood": "epic",
@@ -91,7 +91,7 @@
         "night: reflection = the rule"
       ],
       "cast": {
-        "VLOGGER": "Leda — 'youthful vlogger, chatty, bright, slightly breathless'"
+        "VLOGGER": "Leda \u2014 'youthful vlogger, chatty, bright, slightly breathless'"
       },
       "visual": "Vlog UI: REC dot, handheld camera wobble, cute character with face, timestamps 7:02 AM etc.",
       "mood": "playful",
@@ -114,8 +114,8 @@
         "absolution: what to use instead / the lesson"
       ],
       "cast": {
-        "CONFESSOR": "Enceladus — 'breathy, hushed, nervous, ashamed but honest'",
-        "INTERVIEWER": "Achernar — 'soft, calm'"
+        "CONFESSOR": "Enceladus \u2014 'breathy, hushed, nervous, ashamed but honest'",
+        "INTERVIEWER": "Achernar \u2014 'soft, calm'"
       },
       "visual": "Backlit silhouette, warm practical light, rain on glass, frosted panel blur, subtitles in the confessional style.",
       "mood": "noir",
@@ -139,8 +139,8 @@
         "the one-line moral"
       ],
       "cast": {
-        "NARRATOR": "Gacrux — 'mature documentary narrator, warm gravitas'",
-        "QUOTE": "Iapetus — 'clear, as if reading a historical quote'"
+        "NARRATOR": "Gacrux \u2014 'mature documentary narrator, warm gravitas'",
+        "QUOTE": "Iapetus \u2014 'clear, as if reading a historical quote'"
       },
       "visual": "Sepia-to-colour grading, year slates, archival paper textures, timeline ruler moving left.",
       "mood": "epic",
@@ -164,8 +164,8 @@
         "the lesson as a heist rule"
       ],
       "cast": {
-        "BOSS": "Algieba — 'smooth, confident heist leader'",
-        "NARRATOR": "Zubenelgenubi — 'casual, wry'"
+        "BOSS": "Algieba \u2014 'smooth, confident heist leader'",
+        "NARRATOR": "Zubenelgenubi \u2014 'casual, wry'"
       },
       "visual": "Blueprint lines in cyan on black, lower-third crew intros, laser grids, split screens.",
       "mood": "noir",
@@ -189,7 +189,7 @@
         "case closed line"
       ],
       "cast": {
-        "DETECTIVE": "Charon — 'world-weary 1940s noir detective, low and dry'"
+        "DETECTIVE": "Charon \u2014 'world-weary 1940s noir detective, low and dry'"
       },
       "visual": "Venetian-blind shadows, red string pinboard, smoke, monochrome with one accent colour for evidence.",
       "mood": "noir",
@@ -212,7 +212,7 @@
         "the circle of life takeaway"
       ],
       "cast": {
-        "NARRATOR": "Sadaltager — 'hushed British-wildlife-documentary whisper, reverent'"
+        "NARRATOR": "Sadaltager \u2014 'hushed British-wildlife-documentary whisper, reverent'"
       },
       "visual": "Telephoto feel: shallow depth of field, slow pans, field-camera HUD, specimen labels in italic Latin-ish names.",
       "mood": "dreamy",
@@ -235,8 +235,8 @@
         "post-match analysis"
       ],
       "cast": {
-        "PLAY": "Puck — 'excited play-by-play commentator, fast'",
-        "COLOR": "Kore — 'calm analyst colour commentator'"
+        "PLAY": "Puck \u2014 'excited play-by-play commentator, fast'",
+        "COLOR": "Kore \u2014 'calm analyst colour commentator'"
       },
       "visual": "Broadcast scorebug, lanes, live leaderboard, instant-replay wipe, slow-mo with telestrator circles.",
       "mood": "hype",
@@ -259,9 +259,9 @@
         "the verdict + sentence"
       ],
       "cast": {
-        "JUDGE": "Gacrux — 'stern judge'",
-        "PROSECUTOR": "Alnilam — 'firm, cutting'",
-        "DEFENCE": "Aoede — 'breezy, persuasive'"
+        "JUDGE": "Gacrux \u2014 'stern judge'",
+        "PROSECUTOR": "Alnilam \u2014 'firm, cutting'",
+        "DEFENCE": "Aoede \u2014 'breezy, persuasive'"
       },
       "visual": "Wood-panel dark room, exhibit cards, gavel impacts, courtroom sketch-style line drawings.",
       "mood": "tense",
@@ -284,7 +284,7 @@
         "what's actually true"
       ],
       "cast": {
-        "HOST": "Fenrir — 'energetic sceptical host'"
+        "HOST": "Fenrir \u2014 'energetic sceptical host'"
       },
       "visual": "Red BUSTED / CONFIRMED stamps, lab bench, before/after meters.",
       "mood": "hype",
@@ -307,7 +307,7 @@
         "why your gut was wrong/right"
       ],
       "cast": {
-        "HOST": "Zephyr — 'bright, teasing, playful'"
+        "HOST": "Zephyr \u2014 'bright, teasing, playful'"
       },
       "visual": "Freeze-frame with paused-film grain, huge countdown digits, a 'did you get it?' tally.",
       "mood": "minimal",
@@ -330,7 +330,7 @@
         "the fix + why"
       ],
       "cast": {
-        "DEV": "Achird — 'friendly senior engineer, dry humour'"
+        "DEV": "Achird \u2014 'friendly senior engineer, dry humour'"
       },
       "visual": "Dark IDE look, line numbers, red squiggles, terminal error output, diff-green fix.",
       "mood": "lofi",
@@ -353,7 +353,7 @@
         "the role it was playing all along"
       ],
       "cast": {
-        "NARRATOR": "Umbriel — 'curious, mischievous'"
+        "NARRATOR": "Umbriel \u2014 'curious, mischievous'"
       },
       "visual": "Glitch-on-delete, red X overlays, a mirrored 'with vs without' world.",
       "mood": "tense",
@@ -376,7 +376,7 @@
         "resolution in one line"
       ],
       "cast": {
-        "NARRATOR": "Vindemiatrix — 'gentle, intrigued, philosophical'"
+        "NARRATOR": "Vindemiatrix \u2014 'gentle, intrigued, philosophical'"
       },
       "visual": "Split mirror composition, Penrose/impossible-object motifs, slow rotation.",
       "mood": "dreamy",
@@ -400,8 +400,8 @@
         "the insight lands"
       ],
       "cast": {
-        "ASKER": "Autonoe — 'bright, curious questioner'",
-        "ANSWER": "Schedar — 'even, patient'"
+        "ASKER": "Autonoe \u2014 'bright, curious questioner'",
+        "ANSWER": "Schedar \u2014 'even, patient'"
       },
       "visual": "Each question as a huge ? card that flips; a breadcrumb trail of answered questions at the top.",
       "mood": "minimal",
@@ -424,7 +424,7 @@
         "the idea, stated"
       ],
       "cast": {
-        "NARRATOR": "Despina — 'smooth, dreamy, inviting'"
+        "NARRATOR": "Despina \u2014 'smooth, dreamy, inviting'"
       },
       "visual": "Soft floating 3D objects in void, pastel neon, dreamy depth fog.",
       "mood": "dreamy",
@@ -442,13 +442,13 @@
       "structure": [
         "the goal",
         "naive attempt",
-        "problem 1 → fix 1",
-        "problem 2 → fix 2",
+        "problem 1 \u2192 fix 1",
+        "problem 2 \u2192 fix 2",
         "you just reinvented X",
         "the name drop"
       ],
       "cast": {
-        "NARRATOR": "Rasalgethi — 'informative, confident engineer'"
+        "NARRATOR": "Rasalgethi \u2014 'informative, confident engineer'"
       },
       "visual": "Blueprint that accumulates pieces; each fix bolts on with a satisfying snap; version tags v0, v1, v2.",
       "mood": "lofi",
@@ -471,7 +471,7 @@
         "what it means"
       ],
       "cast": {
-        "HOST": "Kore — 'firm, punchy, numbers-person'"
+        "HOST": "Kore \u2014 'firm, punchy, numbers-person'"
       },
       "visual": "Giant numerals with odometer roll, arithmetic assembling like LEGO, ratios as bars.",
       "mood": "hype",
@@ -494,7 +494,7 @@
         "why it matters"
       ],
       "cast": {
-        "NARRATOR": "Achernar — 'soft, almost whispering, detail-obsessed'"
+        "NARRATOR": "Achernar \u2014 'soft, almost whispering, detail-obsessed'"
       },
       "visual": "Magnifying loupe, macro-zoom, diff highlighter, slow push-ins.",
       "mood": "minimal",
@@ -517,7 +517,7 @@
         "loop continues"
       ],
       "cast": {
-        "NARRATOR": "Sulafat — 'warm, slow, calm, ASMR-adjacent'"
+        "NARRATOR": "Sulafat \u2014 'warm, slow, calm, ASMR-adjacent'"
       },
       "visual": "Perfect loop, symmetric geometry, smooth easing, soft glow, minimal text.",
       "mood": "dreamy",
@@ -540,9 +540,9 @@
         "pull back out with new eyes"
       ],
       "cast": {
-        "NARRATOR": "Iapetus — 'clear, wonder-filled'"
+        "NARRATOR": "Iapetus \u2014 'clear, wonder-filled'"
       },
-      "visual": "Seamless recursive zoom, depth labels (×10, ×100), scale bar.",
+      "visual": "Seamless recursive zoom, depth labels (\u00d710, \u00d7100), scale bar.",
       "mood": "dreamy",
       "captions": "karaoke"
     },
@@ -557,15 +557,15 @@
       "premise": "One operation shown at full speed, then replayed at 0.25x and 0.05x with telestrator annotations.",
       "structure": [
         "real time: blink and you miss it",
-        "replay ¼ speed",
+        "replay \u00bc speed",
         "freeze, annotate",
         "ultra slow",
         "back to real time, now you can see it"
       ],
       "cast": {
-        "NARRATOR": "Orus — 'firm, sports-analyst calm'"
+        "NARRATOR": "Orus \u2014 'firm, sports-analyst calm'"
       },
-      "visual": "Speed indicator (1x → 0.25x), motion trails, telestrator circles/arrows drawn live.",
+      "visual": "Speed indicator (1x \u2192 0.25x), motion trails, telestrator circles/arrows drawn live.",
       "mood": "tense",
       "captions": "karaoke"
     },
@@ -586,7 +586,7 @@
         "the rule"
       ],
       "cast": {
-        "HOST": "Laomedeia — 'upbeat, show-and-tell'"
+        "HOST": "Laomedeia \u2014 'upbeat, show-and-tell'"
       },
       "visual": "Vertical wipe slider with handle, BEFORE/AFTER tags, satisfying sweep.",
       "mood": "playful",
@@ -606,11 +606,11 @@
         "piece 1 snaps",
         "piece 2",
         "piece 3",
-        "complete — admire it",
+        "complete \u2014 admire it",
         "one-line takeaway"
       ],
       "cast": {
-        "NARRATOR": "Callirrhoe — 'easy-going, satisfied'"
+        "NARRATOR": "Callirrhoe \u2014 'easy-going, satisfied'"
       },
       "visual": "Clean isometric blocks, magnetic snaps, counters ticking, ASMR click visuals.",
       "mood": "lofi",
@@ -634,7 +634,7 @@
         "diagnosis"
       ],
       "cast": {
-        "TECH": "Erinome — 'clear, clinical radiologist'"
+        "TECH": "Erinome \u2014 'clear, clinical radiologist'"
       },
       "visual": "Cyan scan beam, inverted X-ray look, depth slices, medical HUD.",
       "mood": "tense",
@@ -657,7 +657,7 @@
         "arrival and route summary"
       ],
       "cast": {
-        "CONDUCTOR": "Pulcherrima — 'forward, friendly announcer'"
+        "CONDUCTOR": "Pulcherrima \u2014 'forward, friendly announcer'"
       },
       "visual": "Metro map lines, station dots, a moving train, platform announcements.",
       "mood": "lofi",
@@ -680,7 +680,7 @@
         "why it won"
       ],
       "cast": {
-        "ANNOUNCER": "Puck — 'excited race announcer'"
+        "ANNOUNCER": "Puck \u2014 'excited race announcer'"
       },
       "visual": "Hard vertical split, lane colours, live counters, finish-line flash.",
       "mood": "hype",
@@ -703,7 +703,7 @@
         "the best shadow = the answer"
       ],
       "cast": {
-        "NARRATOR": "Despina — 'smooth, contemplative'"
+        "NARRATOR": "Despina \u2014 'smooth, contemplative'"
       },
       "visual": "Single hard light source, long shadows, wall projection, rotating 3D object.",
       "mood": "dreamy",
@@ -726,7 +726,7 @@
         "the final phrase locks"
       ],
       "cast": {
-        "NARRATOR": "Alnilam — 'firm, rhythmic, spoken-word cadence'"
+        "NARRATOR": "Alnilam \u2014 'firm, rhythmic, spoken-word cadence'"
       },
       "visual": "Massive type, hard cuts on the beat, words as objects, inverted colours.",
       "mood": "hype",
@@ -740,7 +740,7 @@
         30,
         55
       ],
-      "premise": "'POV: you are the ___' — second person, viewer is the thing experiencing the mechanism.",
+      "premise": "'POV: you are the ___' \u2014 second person, viewer is the thing experiencing the mechanism.",
       "structure": [
         "POV caption",
         "what you see",
@@ -749,7 +749,7 @@
         "lesson"
       ],
       "cast": {
-        "NARRATOR": "Zephyr — 'bright, second-person, conspiratorial'"
+        "NARRATOR": "Zephyr \u2014 'bright, second-person, conspiratorial'"
       },
       "visual": "First-person camera, POV text at top, motion blur when 'you' move.",
       "mood": "playful",
@@ -772,8 +772,8 @@
         "truce: the synthesis"
       ],
       "cast": {
-        "A": "Puck — 'upbeat, cocky'",
-        "B": "Kore — 'firm, unimpressed'"
+        "A": "Puck \u2014 'upbeat, cocky'",
+        "B": "Kore \u2014 'firm, unimpressed'"
       },
       "visual": "Split avatars with speaking glow, versus bar that shifts, quote cards.",
       "mood": "playful",
@@ -797,8 +797,8 @@
         "host's 'wait that's wild'"
       ],
       "cast": {
-        "HOST": "Achird — 'friendly podcast host'",
-        "GUEST": "Sadaltager — 'knowledgeable guest, relaxed'"
+        "HOST": "Achird \u2014 'friendly podcast host'",
+        "GUEST": "Sadaltager \u2014 'knowledgeable guest, relaxed'"
       },
       "visual": "Two mic cards with live waveforms, episode title, captions in podcast-clip style.",
       "mood": "lofi",
@@ -822,8 +822,8 @@
         "sign-off"
       ],
       "cast": {
-        "INTERVIEWER": "Aoede — 'breezy journalist'",
-        "GUEST": "Fenrir — 'excitable, proud component'"
+        "INTERVIEWER": "Aoede \u2014 'breezy journalist'",
+        "GUEST": "Fenrir \u2014 'excitable, proud component'"
       },
       "visual": "Talk-show set, lower thirds, guest as a glowing object in a chair.",
       "mood": "playful",
@@ -847,7 +847,7 @@
         "controversial take"
       ],
       "cast": {
-        "HOST": "Sadachbia — 'lively, opinionated'"
+        "HOST": "Sadachbia \u2014 'lively, opinionated'"
       },
       "visual": "Tier rows S-A-B-C-F, items flying into place, 'controversial' sticker.",
       "mood": "hype",
@@ -870,9 +870,9 @@
         "reactions / last message"
       ],
       "cast": {
-        "NARRATOR": "Leda — 'reads messages, youthful, amused'",
-        "A": "Puck — 'chaotic'",
-        "B": "Kore — 'sensible'"
+        "NARRATOR": "Leda \u2014 'reads messages, youthful, amused'",
+        "A": "Puck \u2014 'chaotic'",
+        "B": "Kore \u2014 'sensible'"
       },
       "visual": "Phone-messenger UI, typing indicators, reactions, read receipts.",
       "mood": "playful",
@@ -895,8 +895,8 @@
         "sign-off"
       ],
       "cast": {
-        "WRONG": "Laomedeia — 'overconfident influencer'",
-        "ME": "Charon — 'calm, amused correction'"
+        "WRONG": "Laomedeia \u2014 'overconfident influencer'",
+        "ME": "Charon \u2014 'calm, amused correction'"
       },
       "visual": "Picture-in-picture clip with 'stitched from @...' tag, red underline on wrong words.",
       "mood": "playful",
@@ -919,11 +919,11 @@
         "the real answer"
       ],
       "cast": {
-        "HOST": "Zubenelgenubi — 'casual street interviewer'",
-        "P1": "Puck — 'unsure'",
-        "P2": "Leda — 'confident'",
-        "P3": "Algenib — 'gruff'",
-        "EXPERT": "Rasalgethi — 'informative'"
+        "HOST": "Zubenelgenubi \u2014 'casual street interviewer'",
+        "P1": "Puck \u2014 'unsure'",
+        "P2": "Leda \u2014 'confident'",
+        "P3": "Algenib \u2014 'gruff'",
+        "EXPERT": "Rasalgethi \u2014 'informative'"
       },
       "visual": "Mic flag, city-night bokeh, quick cuts with name/age-style tags ('Kernel, 3x3').",
       "mood": "playful",
@@ -946,8 +946,8 @@
         "the choice and why"
       ],
       "cast": {
-        "HOST": "Pulcherrima — 'game-show host'",
-        "CONTESTANT": "Aoede — 'breezy'"
+        "HOST": "Pulcherrima \u2014 'game-show host'",
+        "CONTESTANT": "Aoede \u2014 'breezy'"
       },
       "visual": "Glossy game-show lights, heart meters, suitor cards behind doors.",
       "mood": "playful",
@@ -971,7 +971,7 @@
         "verdict"
       ],
       "cast": {
-        "REVIEWER": "Iapetus — 'clear tech reviewer'"
+        "REVIEWER": "Iapetus \u2014 'clear tech reviewer'"
       },
       "visual": "Matte-black box, lid lift, spec cards, a scale weighing parts.",
       "mood": "lofi",
@@ -995,7 +995,7 @@
         "run summary"
       ],
       "cast": {
-        "RUNNER": "Fenrir — 'fast, hyped speedrunner'"
+        "RUNNER": "Fenrir \u2014 'fast, hyped speedrunner'"
       },
       "visual": "Split timer HUD (green/red), route map, frame-perfect callouts.",
       "mood": "hype",
@@ -1019,7 +1019,7 @@
         "score"
       ],
       "cast": {
-        "HOST": "Sadachbia — 'lively quiz host'"
+        "HOST": "Sadachbia \u2014 'lively quiz host'"
       },
       "visual": "Big circular timer, cases as cards, buzzer flash.",
       "mood": "hype",
@@ -1042,7 +1042,7 @@
         "the shared property"
       ],
       "cast": {
-        "HOST": "Autonoe — 'bright, playful'"
+        "HOST": "Autonoe \u2014 'bright, playful'"
       },
       "visual": "2x2 grid of cards, the odd one slides off, connecting lines for the three.",
       "mood": "playful",
@@ -1065,7 +1065,7 @@
         "the answer depends on..."
       ],
       "cast": {
-        "HOST": "Laomedeia — 'upbeat'"
+        "HOST": "Laomedeia \u2014 'upbeat'"
       },
       "visual": "Red vs blue halves, vote bars animating, VS badge.",
       "mood": "playful",
@@ -1088,7 +1088,7 @@
         "door opens"
       ],
       "cast": {
-        "GAMEMASTER": "Umbriel — 'mysterious game master'"
+        "GAMEMASTER": "Umbriel \u2014 'mysterious game master'"
       },
       "visual": "Dim room, padlocks, keypad, glowing clue, door crack of light.",
       "mood": "tense",
@@ -1112,7 +1112,7 @@
         "taste test"
       ],
       "cast": {
-        "CHEF": "Algieba — 'smooth, warm TV chef'"
+        "CHEF": "Algieba \u2014 'smooth, warm TV chef'"
       },
       "visual": "Top-down kitchen counter, ingredient cards, mixing bowls, steam particles.",
       "mood": "lofi",
@@ -1134,11 +1134,11 @@
         "the thread connecting all three"
       ],
       "cast": {
-        "NARRATOR": "Vindemiatrix — 'gentle'",
-        "KID": "Leda — 'youthful'",
-        "EXPERT": "Gacrux — 'mature'"
+        "NARRATOR": "Vindemiatrix \u2014 'gentle'",
+        "KID": "Leda \u2014 'youthful'",
+        "EXPERT": "Gacrux \u2014 'mature'"
       },
-      "visual": "Level badges 1/2/3, crayon → diagram → equations, chalk to blueprint transitions.",
+      "visual": "Level badges 1/2/3, crayon \u2192 diagram \u2192 equations, chalk to blueprint transitions.",
       "mood": "minimal",
       "captions": "karaoke"
     },
@@ -1159,7 +1159,7 @@
         "where the analogy breaks"
       ],
       "cast": {
-        "NARRATOR": "Sulafat — 'warm storyteller'"
+        "NARRATOR": "Sulafat \u2014 'warm storyteller'"
       },
       "visual": "Two-layer illustration: analogy world on top, technical diagram fading in underneath with mapping lines.",
       "mood": "dreamy",
@@ -1182,7 +1182,7 @@
         "use it"
       ],
       "cast": {
-        "HOST": "Puck — 'hype gamer'"
+        "HOST": "Puck \u2014 'hype gamer'"
       },
       "visual": "8-bit pixel UI, button combo, power-up sound bed, XP bar.",
       "mood": "hype",
@@ -1205,7 +1205,7 @@
         "boxed result"
       ],
       "cast": {
-        "NARRATOR": "Achernar — 'soft, calm, close-mic'"
+        "NARRATOR": "Achernar \u2014 'soft, calm, close-mic'"
       },
       "visual": "Chalk/neon-marker strokes drawn progressively (neonPath with p), handwriting feel.",
       "mood": "lofi",
@@ -1927,7 +1927,7 @@
       "premise": "A town with S neighbourhood rooms (frames) and one big town hall (global). Frame attention is gossip within your own room; global attention is the whole town in one hall: S times more handshakes. Alternate them and information spreads across views.",
       "structure": [],
       "cast": {},
-      "visual": "Isometric city-block map: each building is an image with a ring of token dots, local chatter lines inside rooms, a huge dome hall with a web of lines to every token from every room, a handshake-count meter (x10 → x100), warm civic palette of terracotta and teal.",
+      "visual": "Isometric city-block map: each building is an image with a ring of token dots, local chatter lines inside rooms, a huge dome hall with a web of lines to every token from every room, a handshake-count meter (x10 \u2192 x100), warm civic palette of terracotta and teal.",
       "mood": "epic",
       "captions": "karaoke"
     },
@@ -2404,7 +2404,7 @@
         30,
         55
       ],
-      "premise": "A chameleon walking across a textured surface: each of its spots keeps the same color as it moves (brightness constancy). But if you look at just one spot through a tiny hole (the aperture), you can't tell which direction it moved — it could be any motion along the edge. The chameleon narrates why one pixel alone can't determine flow.",
+      "premise": "A chameleon walking across a textured surface: each of its spots keeps the same color as it moves (brightness constancy). But if you look at just one spot through a tiny hole (the aperture), you can't tell which direction it moved \u2014 it could be any motion along the edge. The chameleon narrates why one pixel alone can't determine flow.",
       "structure": [],
       "cast": {},
       "visual": "Natural-history-documentary aesthetic: macro footage of a chameleon on a branch, its skin pattern shifting, a circular aperture mask closing in on a single scale, motion arrows appearing ambiguous within the aperture. Earthy greens and browns with soft focus.",
@@ -2524,7 +2524,7 @@
         30,
         55
       ],
-      "premise": "A tale of two cities: in the old city (global attention), every resident can talk to every other resident — beautiful but overwhelming as the city grows. In the new city (Swin), residents are organized into neighborhoods (windows) and only talk within their neighborhood, with a monthly neighborhood mixer (shifted windows) letting adjacent neighborhoods exchange visitors. The city planner presents the cost savings.",
+      "premise": "A tale of two cities: in the old city (global attention), every resident can talk to every other resident \u2014 beautiful but overwhelming as the city grows. In the new city (Swin), residents are organized into neighborhoods (windows) and only talk within their neighborhood, with a monthly neighborhood mixer (shifted windows) letting adjacent neighborhoods exchange visitors. The city planner presents the cost savings.",
       "structure": [],
       "cast": {},
       "visual": "Split-screen urban-planning aesthetic: left side a dense web of connections between all buildings (global), right side clustered neighborhood pods with internal connections and occasional bridges between adjacent pods (windowed). Clean architectural rendering style, blue and orange city zones.",
@@ -2539,7 +2539,7 @@
         55,
         110
       ],
-      "premise": "A sliding puzzle where the tiles are cyclically shifted (rolled) so that edge tiles wrap around to the opposite side. After the shift, some newly-formed groups contain tiles that were never neighbors — a mask (invisible wall) prevents those invalid pairs from interacting. The puzzle master demonstrates the roll, the mask, and the un-roll.",
+      "premise": "A sliding puzzle where the tiles are cyclically shifted (rolled) so that edge tiles wrap around to the opposite side. After the shift, some newly-formed groups contain tiles that were never neighbors \u2014 a mask (invisible wall) prevents those invalid pairs from interacting. The puzzle master demonstrates the roll, the mask, and the un-roll.",
       "structure": [],
       "cast": {},
       "visual": "Playful puzzle-game aesthetic: a grid of colored tiles on a board, tiles sliding and wrapping around edges, translucent walls appearing between invalid tile pairs, a mask pattern overlay, satisfying click sounds visualized as ripples. Bright primary colors on a dark board.",
@@ -2584,7 +2584,7 @@
         55,
         110
       ],
-      "premise": "A human calculator competition on a game show stage: two contestants (tokens) each hold query, key, and value cards. The host walks through each step on an enormous display — dot products, square-root scaling, softmax, weighted sum — with the audience calling out each number. The tension builds as the final output vectors are revealed.",
+      "premise": "A human calculator competition on a game show stage: two contestants (tokens) each hold query, key, and value cards. The host walks through each step on an enormous display \u2014 dot products, square-root scaling, softmax, weighted sum \u2014 with the audience calling out each number. The tension builds as the final output vectors are revealed.",
       "structure": [],
       "cast": {},
       "visual": "TV game-show aesthetic: a giant LED display wall showing each calculation step, two contestant podiums with card holders, a host with a remote, buzzer, dramatic reveal lighting, audience silhouettes. Dark stage with bright cyan and magenta display colors.",
@@ -2629,7 +2629,7 @@
         55,
         110
       ],
-      "premise": "A video editor trying to align two frames of footage without any motion tracking data. The trick: warp frame 1 by the predicted flow and compare pixel intensities to frame 0. Where they match, the flow is probably right. But at occlusions (things that appear/disappear) and image boundaries, the comparison is meaningless — so those pixels get masked out. The editor explains the robust penalty and edge-aware smoothness.",
+      "premise": "A video editor trying to align two frames of footage without any motion tracking data. The trick: warp frame 1 by the predicted flow and compare pixel intensities to frame 0. Where they match, the flow is probably right. But at occlusions (things that appear/disappear) and image boundaries, the comparison is meaningless \u2014 so those pixels get masked out. The editor explains the robust penalty and edge-aware smoothness.",
       "structure": [],
       "cast": {},
       "visual": "Video-editing suite aesthetic: two video frames side by side, a warping grid transforming one into the other, difference heatmap showing photometric error, occlusion regions highlighted in red and masked out, edge-aware smoothness visualization. Dark editor UI with timeline scrubber.",
@@ -2644,7 +2644,7 @@
         110,
         180
       ],
-      "premise": "A competition judge scoring object detectors. Detections are ranked by confidence. As the judge lowers the acceptance threshold, more detections are accepted — recall goes up but precision goes down. The PR curve traces this trade-off. AP summarizes the curve as a single number. Two scoring methods (VOC 11-point vs interpolated) give different results for the same data. mAP averages across all classes.",
+      "premise": "A competition judge scoring object detectors. Detections are ranked by confidence. As the judge lowers the acceptance threshold, more detections are accepted \u2014 recall goes up but precision goes down. The PR curve traces this trade-off. AP summarizes the curve as a single number. Two scoring methods (VOC 11-point vs interpolated) give different results for the same data. mAP averages across all classes.",
       "structure": [],
       "cast": {},
       "visual": "Competition-scoreboard aesthetic: detections as cards ranked by confidence, a threshold slider moving down the ranking, TP/FP markers, PR curve being traced in real time, AP calculator showing VOC vs interpolated methods side by side, mAP leaderboard. Dark arena with bright score displays.",
@@ -2659,7 +2659,7 @@
         30,
         55
       ],
-      "premise": "Three artists labeling the same street scene. Artist 1 (semantic) paints all cars the same color. Artist 2 (instance) gives each car a unique color. Artist 3 (panoptic) colors every pixel — cars get unique colors, road/sky/buildings get stuff colors. The three results look completely different but all are valid.",
+      "premise": "Three artists labeling the same street scene. Artist 1 (semantic) paints all cars the same color. Artist 2 (instance) gives each car a unique color. Artist 3 (panoptic) colors every pixel \u2014 cars get unique colors, road/sky/buildings get stuff colors. The three results look completely different but all are valid.",
       "structure": [],
       "cast": {},
       "visual": "Split-screen art-studio aesthetic: same street scene shown three ways side by side, semantic (flat class colors), instance (unique object colors), panoptic (every pixel colored). Clean labels under each panel. White background with primary colors.",
@@ -2674,7 +2674,7 @@
         30,
         55
       ],
-      "premise": "A game show where 400 contestants are split into 8 teams. Each round, one team sits out as judges (validation) while the other 7 teams compete (training). After 8 rounds, every team has been judges once. The host explains why you don't just divide 400 by 8 to get the team size — one team always sits out.",
+      "premise": "A game show where 400 contestants are split into 8 teams. Each round, one team sits out as judges (validation) while the other 7 teams compete (training). After 8 rounds, every team has been judges once. The host explains why you don't just divide 400 by 8 to get the team size \u2014 one team always sits out.",
       "structure": [],
       "cast": {},
       "visual": "Game-show aesthetic: 8 team podiums, one highlighted as 'judges' each round, rotating spotlight, scoreboard tracking fold scores, mean and std dev displayed. Bright lights and bold colors.",
@@ -2689,7 +2689,7 @@
         55,
         110
       ],
-      "premise": "A 3D artist who only has a depth map and a camera focal length, trying to figure out how pixels moved between two frames. The process: lift pixels into 3D using depth, figure out how the camera moved, then project back into the second frame. The catch: this only works for static scenes — if a car drives through, its motion is not from the camera.",
+      "premise": "A 3D artist who only has a depth map and a camera focal length, trying to figure out how pixels moved between two frames. The process: lift pixels into 3D using depth, figure out how the camera moved, then project back into the second frame. The catch: this only works for static scenes \u2014 if a car drives through, its motion is not from the camera.",
       "structure": [],
       "cast": {},
       "visual": "3D-workspace aesthetic: a pixel being lifted into 3D space by its depth value, camera frustum moving between two positions, reprojection arrows, failure case showing a moving object breaking the assumption. Dark 3D viewport with grid and gizmos.",
@@ -2704,7 +2704,7 @@
         55,
         110
       ],
-      "premise": "A library where books (events) have different rarities. Rare books carry more information (self-information). The library's catalog (model distribution Q) tries to match the real collection (data distribution P). KL divergence measures how wrong the catalog is. Cross-entropy is what you actually compute — and minimizing it automatically minimizes KL divergence. The librarian explains why 'prediction minus target' is the gradient.",
+      "premise": "A library where books (events) have different rarities. Rare books carry more information (self-information). The library's catalog (model distribution Q) tries to match the real collection (data distribution P). KL divergence measures how wrong the catalog is. Cross-entropy is what you actually compute \u2014 and minimizing it automatically minimizes KL divergence. The librarian explains why 'prediction minus target' is the gradient.",
       "structure": [],
       "cast": {},
       "visual": "Warm library aesthetic: bookshelves with books of varying rarity, a catalog card system, entropy as disorder visualized, KL divergence as gap between two distributions, cross-entropy decomposition diagram. Amber and deep green palette.",
@@ -2752,7 +2752,7 @@
       "premise": "A ski slope with contour lines (like a topo map). Three skiers take different paths down: one goes straight down the fall line (GD), one zigzags building speed (momentum), one teleports straight to the bottom (Newton). The ski instructor explains how to tell them apart from their tracks.",
       "structure": [],
       "cast": {},
-      "visual": "Topographic-map aesthetic: contour lines of a quadratic bowl, three colored paths traced from the same starting point, each with distinct character — straight (GD), oscillating (momentum), direct jump (Newton). Clean cartographic style.",
+      "visual": "Topographic-map aesthetic: contour lines of a quadratic bowl, three colored paths traced from the same starting point, each with distinct character \u2014 straight (GD), oscillating (momentum), direct jump (Newton). Clean cartographic style.",
       "mood": "tense",
       "captions": "karaoke"
     },
@@ -2779,7 +2779,7 @@
         30,
         55
       ],
-      "premise": "A treasure hunt on a coordinate plane. The L1 diamond has sharp corners on the axes — the optimal solution often lands exactly on a corner, zeroing out one variable. The L2 circle is smooth — the solution lands on the edge, shrinking all variables but rarely to zero. A geometer explains why diamonds create sparse solutions.",
+      "premise": "A treasure hunt on a coordinate plane. The L1 diamond has sharp corners on the axes \u2014 the optimal solution often lands exactly on a corner, zeroing out one variable. The L2 circle is smooth \u2014 the solution lands on the edge, shrinking all variables but rarely to zero. A geometer explains why diamonds create sparse solutions.",
       "structure": [],
       "cast": {},
       "visual": "Geometric-aesthetic: coordinate plane with contour ellipses, L1 diamond and L2 circle overlaid, optimization paths traced to their respective constraint boundaries, corner vs edge contact highlighted. Clean mathematical illustration style.",
@@ -2809,7 +2809,7 @@
         30,
         55
       ],
-      "premise": "A restaurant kitchen optimizing a recipe. The original recipe (5x5 conv on 192 channels) uses 153,600 units of ingredients. The chef inserts a prep step (1x1 bottleneck) that reduces 192 ingredients to 16 before the expensive chopping (5x5 conv), cutting total ingredients to 15,872 — 10x less. The head chef demonstrates the arithmetic on a chalkboard.",
+      "premise": "A restaurant kitchen optimizing a recipe. The original recipe (5x5 conv on 192 channels) uses 153,600 units of ingredients. The chef inserts a prep step (1x1 bottleneck) that reduces 192 ingredients to 16 before the expensive chopping (5x5 conv), cutting total ingredients to 15,872 \u2014 10x less. The head chef demonstrates the arithmetic on a chalkboard.",
       "structure": [],
       "cast": {},
       "visual": "Restaurant-kitchen aesthetic: ingredient bins labeled with channel counts, a prep station (1x1 bottleneck) reducing volume, a chopping station (5x5 conv), before/after ingredient counters, chalkboard arithmetic. Warm kitchen colors with steel surfaces.",
@@ -2890,6 +2890,14 @@
       "visual": "University-lecture aesthetic: projection slide with the misprint circled in red, whiteboard derivation of the correct formula, parameter count comparison chart, savings ratio calculator. Academic but engaging with humor about the typo.",
       "mood": "tense",
       "captions": "karaoke"
+    },
+    {
+      "slug": "interview-quiz",
+      "name": "Interview Quiz",
+      "mood": "tense",
+      "premise": "A fake tech company interview question. The host presents a real problem the company faced, then pauses for you to pick an answer. After you choose, the host explains every option.",
+      "visual": "Dark tech aesthetic with company-colored accents. Phone mockups, architecture diagrams, math breakdowns. Option result badges appear after answering.",
+      "length": "short"
     }
   ]
 }
