@@ -3217,6 +3217,706 @@
       "title": "Can you solve this Tesla interview question?",
       "gist": "Interactive quiz: Why does Masked Autoencoder (MAE) pretraining mask out about 75% of image patche",
       "facts": "MCQ #50. Correct: D. Neighboring image pixels correlate strongly, so low masking allows trivial interpolation instead of semantic learning."
+    },
+    {
+      "id": 202,
+      "module": "g-quiz",
+      "title": "Can you solve this Lockheed Martin interview question?",
+      "gist": "Interactive quiz: Which property defines a classical point-processing operation such as gamma corr",
+      "facts": "MCQ #1. Correct: D. Point processing applies a mapping s = T(r) independently to every individual pixel intensity."
+    },
+    {
+      "id": 203,
+      "module": "g-quiz",
+      "title": "Can you solve this Nvidia interview question?",
+      "gist": "Interactive quiz: Why is the median filter classified as a non-linear spatial filter?",
+      "facts": "MCQ #2. Correct: A. Order-statistic ranking does not obey F(ax1 + bx2) = aF(x1) + bF(x2)."
+    },
+    {
+      "id": 204,
+      "module": "g-quiz",
+      "title": "Can you solve this Waymo interview question?",
+      "gist": "Interactive quiz: What distinguishes formal mathematical 2D convolution from cross-correlation?",
+      "facts": "MCQ #3. Correct: C. Flipping horizontally and vertically gives formal convolution commutativity and associativity."
+    },
+    {
+      "id": 205,
+      "module": "g-quiz",
+      "title": "Can you solve this Apple interview question?",
+      "gist": "Interactive quiz: Suppose three small linear kernels are formally convolved sequentially with a la",
+      "facts": "MCQ #4. Correct: C. Because (I * F1) * F2 * F3 = I * (F1 * F2 * F3), combining tiny filters first avoids repeated full-image passes."
+    },
+    {
+      "id": 206,
+      "module": "g-quiz",
+      "title": "Can you solve this Meta interview question?",
+      "gist": "Interactive quiz: Why is Normalized Cross-Correlation (NCC) often preferred over Sum of Squared Di",
+      "facts": "MCQ #5. Correct: B. Normalization makes NCC resemble cosine similarity, protecting against uniform lighting shifts."
+    },
+    {
+      "id": 207,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: In Assignment 1, a linear binary classifier achieved high closed-world accuracy ",
+      "facts": "MCQ #6. Correct: B. A linear hyperplane w^T x + b = 0 assumes a closed world and leaves unbounded regions mapped to positive."
+    },
+    {
+      "id": 208,
+      "module": "g-quiz",
+      "title": "Can you solve this Tesla interview question?",
+      "gist": "Interactive quiz: How do discriminative and generative models differ in the probability distributi",
+      "facts": "MCQ #7. Correct: A. Discriminative models learn posterior boundaries directly while generative models model the joint or data likelihood."
+    },
+    {
+      "id": 209,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: If you lower the positive probability threshold of a trained binary classifier, ",
+      "facts": "MCQ #8. Correct: D. More samples are labeled positive, capturing true positives at least as often while typically adding false positives."
+    },
+    {
+      "id": 210,
+      "module": "g-quiz",
+      "title": "Can you solve this Microsoft interview question?",
+      "gist": "Interactive quiz: Why is Intersection over Union (IoU) generally preferred over raw pixel accuracy",
+      "facts": "MCQ #9. Correct: B. Predicting background everywhere can yield high accuracy while IoU for the foreground class collapses toward zero."
+    },
+    {
+      "id": 211,
+      "module": "g-quiz",
+      "title": "Can you solve this Amazon interview question?",
+      "gist": "Interactive quiz: Why must Assignment 2 (stoneflies) and Assignment 3 (GTSRB traffic signs) be spl",
+      "facts": "MCQ #10. Correct: A. Frames from the same track or specimen share lighting and backgrounds, letting models memorize instances instead of generalizing."
+    },
+    {
+      "id": 212,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: In Assignment 3's multi-task loss $\\mathcal{L}_{\\text{cls}} + \\lambda \\mathcal{L",
+      "facts": "MCQ #11. Correct: A. Normalized coordinate residuals are much smaller than multi-class log-loss values, so $\\lambda$ balances gradient magnitudes."
+    },
+    {
+      "id": 213,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: Which sequence follows the standard transfer-learning workflow for adapting a pr",
+      "facts": "MCQ #12. Correct: A. Freezing preserves general visual features while optimizing only the newly sized task-specific output layers."
+    },
+    {
+      "id": 214,
+      "module": "g-quiz",
+      "title": "Can you solve this Microsoft interview question?",
+      "gist": "Interactive quiz: What happens mathematically if every hidden layer in a deep MLP uses a purely li",
+      "facts": "MCQ #13. Correct: B. Composing affine transformations yields W_eff X + b_eff, adding no non-linear boundary capacity."
+    },
+    {
+      "id": 215,
+      "module": "g-quiz",
+      "title": "Can you solve this Lockheed Martin interview question?",
+      "gist": "Interactive quiz: When is forward-mode automatic differentiation more efficient than reverse-mode ",
+      "facts": "MCQ #14. Correct: A. Forward-mode computes a Jacobian column per input in one forward sweep, scaling with input count."
+    },
+    {
+      "id": 216,
+      "module": "g-quiz",
+      "title": "Can you solve this Amazon interview question?",
+      "gist": "Interactive quiz: Why do saturating activations like sigmoid contribute to vanishing gradients in ",
+      "facts": "MCQ #15. Correct: D. Multiplying repeated small local derivatives along the chain rule shrinks gradients exponentially toward early layers."
+    },
+    {
+      "id": 217,
+      "module": "g-quiz",
+      "title": "Can you solve this Lockheed Martin interview question?",
+      "gist": "Interactive quiz: Why is Parametric ReLU (PReLU) often used instead of standard ReLU for neurons t",
+      "facts": "MCQ #16. Correct: A. Instead of multiplying backward error by zero for v <= 0, PReLU passes a scaled gradient through."
+    },
+    {
+      "id": 218,
+      "module": "g-quiz",
+      "title": "Can you solve this Waymo interview question?",
+      "gist": "Interactive quiz: Which optimization method generally converges fastest near a smooth quadratic mi",
+      "facts": "MCQ #17. Correct: C. Second-order curvature rescaling points directly toward a quadratic minimum in dramatically fewer steps."
+    },
+    {
+      "id": 219,
+      "module": "g-quiz",
+      "title": "Can you solve this Apple interview question?",
+      "gist": "Interactive quiz: How does Nesterov accelerated momentum conceptually differ from classical moment",
+      "facts": "MCQ #18. Correct: D. By peeking ahead along the momentum vector first, Nesterov corrects overshoots earlier."
+    },
+    {
+      "id": 220,
+      "module": "g-quiz",
+      "title": "Can you solve this Meta interview question?",
+      "gist": "Interactive quiz: Which structural prior distinguishes a standard convolutional layer from a fully",
+      "facts": "MCQ #19. Correct: D. Forcing zero weights outside the kernel and tying them across positions yields translation equivariance."
+    },
+    {
+      "id": 221,
+      "module": "g-quiz",
+      "title": "Can you solve this Nvidia interview question?",
+      "gist": "Interactive quiz: How does a tiled convolutional layer differ from an unshared locally connected l",
+      "facts": "MCQ #20. Correct: C. Neighboring positions use distinct filters, but the kernel set repeats periodically across space."
+    },
+    {
+      "id": 222,
+      "module": "g-quiz",
+      "title": "Can you solve this Lockheed Martin interview question?",
+      "gist": "Interactive quiz: Why is 'deconvolution' considered a misnomer for transposed (fractionally stride",
+      "facts": "MCQ #21. Correct: A. A fractionally strided conv applies the backward-pass matrix transpose with learnable weights rather than inverting a filter."
+    },
+    {
+      "id": 223,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: How does a depthwise-separable convolution (used in MobileNet and Xception) cut ",
+      "facts": "MCQ #22. Correct: B. One K\u00d7K filter acts per input channel first, followed by 1\u00d71 pointwise convs combining channels."
+    },
+    {
+      "id": 224,
+      "module": "g-quiz",
+      "title": "Can you solve this Apple interview question?",
+      "gist": "Interactive quiz: Why are atrous (dilated) convolutions favored over repeated pooling in dense sem",
+      "facts": "MCQ #23. Correct: C. Inserting gaps between kernel taps aggregates wide context without throwing away spatial pixel coordinates."
+    },
+    {
+      "id": 225,
+      "module": "g-quiz",
+      "title": "Can you solve this Amazon interview question?",
+      "gist": "Interactive quiz: Why did VGGNet stack three 3\u00d73 convolutional layers instead of using a single 7\u00d7",
+      "facts": "MCQ #24. Correct: C. Three 3\u00d73 layers cover the same 7\u00d77 receptive field with fewer parameters (27C^2 vs 49C^2) and extra non-linearities."
+    },
+    {
+      "id": 226,
+      "module": "g-quiz",
+      "title": "Can you solve this Nvidia interview question?",
+      "gist": "Interactive quiz: In Zeiler and Fergus's Deconvnet visualization method, what is the role of saved",
+      "facts": "MCQ #25. Correct: C. Switches route pooled activations back to their exact winning coordinates; randomizing them blurs reconstructions."
+    },
+    {
+      "id": 227,
+      "module": "g-quiz",
+      "title": "Can you solve this Meta interview question?",
+      "gist": "Interactive quiz: Why does standard Xavier (Glorot) initialization underperform compared to He (Ka",
+      "facts": "MCQ #26. Correct: B. Because ReLU kills half the pre-activation distribution, He initialization scales variance up to preserve signal flow."
+    },
+    {
+      "id": 228,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: In VGG-16, which portion of the network holds the vast majority of its trainable",
+      "facts": "MCQ #27. Correct: D. Flattening the 7\u00d77\u00d7512 map into dense 4096-unit layers accounts for roughly four-fifths of VGG-16's weights."
+    },
+    {
+      "id": 229,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: What is the main purpose of placing 1\u00d71 convolutions ahead of 3\u00d73 and 5\u00d75 branch",
+      "facts": "MCQ #28. Correct: D. Projecting down incoming channels before wide spatial convolutions drastically lowers compute and parameters."
+    },
+    {
+      "id": 230,
+      "module": "g-quiz",
+      "title": "Can you solve this Microsoft interview question?",
+      "gist": "Interactive quiz: In ResNet, when is a projection shortcut used instead of a pure identity skip co",
+      "facts": "MCQ #29. Correct: B. Adding F(x) + W(x) requires a 1\u00d71 strided projection so both tensors match shapes for element-wise addition."
+    },
+    {
+      "id": 231,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: Which combination of design choices reflects how ConvNeXt modernized ResNet usin",
+      "facts": "MCQ #30. Correct: A. ConvNeXt pairs larger 7\u00d77 depthwise convs with inverted bottlenecks, fewer activations, GELU, and LayerNorm."
+    },
+    {
+      "id": 232,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: What classical method is mathematically equivalent to an undercomplete linear au",
+      "facts": "MCQ #31. Correct: C. A linear bottleneck trained with L2 loss spans the same variance-maximizing principal directions as SVD/PCA."
+    },
+    {
+      "id": 233,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: How do Dropout and Batch Normalization typically change behavior when switching ",
+      "facts": "MCQ #32. Correct: B. Disabling Dropout yields deterministic full-capacity predictions, and running mean/variance avoid batch dependence."
+    },
+    {
+      "id": 234,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: Which training and validation loss curve pattern signals underfitting?",
+      "facts": "MCQ #33. Correct: A. When both losses remain high and stop improving, the model lacks capacity or optimization progress."
+    },
+    {
+      "id": 235,
+      "module": "g-quiz",
+      "title": "Can you solve this Meta interview question?",
+      "gist": "Interactive quiz: In the R-CNN family, what replaced the slow external Selective Search proposal s",
+      "facts": "MCQ #34. Correct: D. Faster R-CNN slides a small conv RPN over shared feature maps using multi-aspect anchor boxes."
+    },
+    {
+      "id": 236,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: How does SSD (Single Shot MultiBox Detector) detect both small and large objects",
+      "facts": "MCQ #35. Correct: C. High-resolution early maps catch small objects while coarser deep maps hold anchors suited for large objects."
+    },
+    {
+      "id": 237,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: How does CornerNet formulate object detection without relying on pre-defined anc",
+      "facts": "MCQ #36. Correct: D. It predicts top-left and bottom-right corner heatmaps, offsets, and embeddings to group corners of each object."
+    },
+    {
+      "id": 238,
+      "module": "g-quiz",
+      "title": "Can you solve this Amazon interview question?",
+      "gist": "Interactive quiz: Which two hand-designed components of classical object detection pipelines does ",
+      "facts": "MCQ #37. Correct: B. Learned object queries and set-based bipartite matching assign one prediction per ground-truth object directly."
+    },
+    {
+      "id": 239,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: What is the main purpose of U-Net's skip connections linking encoder stages dire",
+      "facts": "MCQ #38. Correct: C. Concatenating high-resolution encoder maps supplies crisp edge detail alongside deep semantic context."
+    },
+    {
+      "id": 240,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: Why does the Segment Anything Model (SAM) separate a heavy image encoder from a ",
+      "facts": "MCQ #39. Correct: B. Computing the heavy image embedding once lets the lightweight decoder update masks rapidly across interactive prompts."
+    },
+    {
+      "id": 241,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: How does a Vision Transformer's (ViT) core spatial inductive bias contrast with ",
+      "facts": "MCQ #40. Correct: A. Self-attention connects all patch tokens immediately, whereas CNNs expand receptive fields gradually through depth."
+    },
+    {
+      "id": 242,
+      "module": "g-quiz",
+      "title": "Can you solve this Apple interview question?",
+      "gist": "Interactive quiz: Why does the Swin Transformer alternate W-MSA (windowed) and SW-MSA (shifted-win",
+      "facts": "MCQ #41. Correct: D. Local windows avoid full global quadratic scaling, and shifting lets neighboring windows exchange context."
+    },
+    {
+      "id": 243,
+      "module": "g-quiz",
+      "title": "Can you solve this Microsoft interview question?",
+      "gist": "Interactive quiz: In Assignment 3, adding spatial self-attention without positional encodings boos",
+      "facts": "MCQ #42. Correct: C. Global token mixing helps recognize interior pictograms while diluting exact spatial coordinate awareness."
+    },
+    {
+      "id": 244,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: In rectified stereo with parallel optical axes, what is the computational advant",
+      "facts": "MCQ #43. Correct: A. The matching pixel for a point in one image lies along the same row in the opposing camera view."
+    },
+    {
+      "id": 245,
+      "module": "g-quiz",
+      "title": "Can you solve this Waymo interview question?",
+      "gist": "Interactive quiz: In a rectified stereo pair, how does pixel disparity relate qualitatively to a 3",
+      "facts": "MCQ #44. Correct: A. Because Z is proportional to 1/d, nearby points project further apart horizontally between left and right views."
+    },
+    {
+      "id": 246,
+      "module": "g-quiz",
+      "title": "Can you solve this Microsoft interview question?",
+      "gist": "Interactive quiz: Which issue makes commercial binocular stereo depth maps challenging as ground-t",
+      "facts": "MCQ #45. Correct: B. Missing pixels on uniform or shiny surfaces, occlusion borders, and sensor noise corrupt supervision."
+    },
+    {
+      "id": 247,
+      "module": "g-quiz",
+      "title": "Can you solve this Meta interview question?",
+      "gist": "Interactive quiz: When training optical flow with a photometric warping loss between frames I0 and",
+      "facts": "MCQ #46. Correct: D. A pixel hidden in the other frame has no true correspondence, so penalizing color mismatch injects false error."
+    },
+    {
+      "id": 248,
+      "module": "g-quiz",
+      "title": "Can you solve this Apple interview question?",
+      "gist": "Interactive quiz: What is the key limitation of generating optical flow by unprojecting MoGe singl",
+      "facts": "MCQ #47. Correct: B. Reprojection captures ego-motion only and cannot account for independently moving objects in the scene."
+    },
+    {
+      "id": 249,
+      "module": "g-quiz",
+      "title": "Can you solve this Nvidia interview question?",
+      "gist": "Interactive quiz: Why does STTR (Stereo Transformer) replace the classical 3D/4D stereo cost volum",
+      "facts": "MCQ #48. Correct: D. Cross-attention matches left-right epipolar tokens dynamically without hard-coding a maximum disparity range."
+    },
+    {
+      "id": 250,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: How does DINO prevent representation collapse during self-distillation without n",
+      "facts": "MCQ #49. Correct: C. Subtracting a running center prevents one dimension from dominating, and sharpening avoids uniform trivial outputs."
+    },
+    {
+      "id": 251,
+      "module": "g-quiz",
+      "title": "Can you solve this Tesla interview question?",
+      "gist": "Interactive quiz: Why does Masked Autoencoder (MAE) pretraining mask out about 75% of image patche",
+      "facts": "MCQ #50. Correct: D. Neighboring image pixels correlate strongly, so low masking allows trivial interpolation instead of semantic learning."
+    },
+    {
+      "id": 202,
+      "module": "g-quiz",
+      "title": "Can you solve this Lockheed Martin interview question?",
+      "gist": "Interactive quiz: Which property defines a classical point-processing operation such as gamma corr",
+      "facts": "MCQ #1. Correct: D. Point processing applies a mapping s = T(r) independently to every individual pixel intensity."
+    },
+    {
+      "id": 203,
+      "module": "g-quiz",
+      "title": "Can you solve this Nvidia interview question?",
+      "gist": "Interactive quiz: Why is the median filter classified as a non-linear spatial filter?",
+      "facts": "MCQ #2. Correct: A. Order-statistic ranking does not obey F(ax1 + bx2) = aF(x1) + bF(x2)."
+    },
+    {
+      "id": 204,
+      "module": "g-quiz",
+      "title": "Can you solve this Waymo interview question?",
+      "gist": "Interactive quiz: What distinguishes formal mathematical 2D convolution from cross-correlation?",
+      "facts": "MCQ #3. Correct: C. Flipping horizontally and vertically gives formal convolution commutativity and associativity."
+    },
+    {
+      "id": 205,
+      "module": "g-quiz",
+      "title": "Can you solve this Apple interview question?",
+      "gist": "Interactive quiz: Suppose three small linear kernels are formally convolved sequentially with a la",
+      "facts": "MCQ #4. Correct: C. Because (I * F1) * F2 * F3 = I * (F1 * F2 * F3), combining tiny filters first avoids repeated full-image passes."
+    },
+    {
+      "id": 206,
+      "module": "g-quiz",
+      "title": "Can you solve this Meta interview question?",
+      "gist": "Interactive quiz: Why is Normalized Cross-Correlation (NCC) often preferred over Sum of Squared Di",
+      "facts": "MCQ #5. Correct: B. Normalization makes NCC resemble cosine similarity, protecting against uniform lighting shifts."
+    },
+    {
+      "id": 207,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: In Assignment 1, a linear binary classifier achieved high closed-world accuracy ",
+      "facts": "MCQ #6. Correct: B. A linear hyperplane w^T x + b = 0 assumes a closed world and leaves unbounded regions mapped to positive."
+    },
+    {
+      "id": 208,
+      "module": "g-quiz",
+      "title": "Can you solve this Tesla interview question?",
+      "gist": "Interactive quiz: How do discriminative and generative models differ in the probability distributi",
+      "facts": "MCQ #7. Correct: A. Discriminative models learn posterior boundaries directly while generative models model the joint or data likelihood."
+    },
+    {
+      "id": 209,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: If you lower the positive probability threshold of a trained binary classifier, ",
+      "facts": "MCQ #8. Correct: D. More samples are labeled positive, capturing true positives at least as often while typically adding false positives."
+    },
+    {
+      "id": 210,
+      "module": "g-quiz",
+      "title": "Can you solve this Microsoft interview question?",
+      "gist": "Interactive quiz: Why is Intersection over Union (IoU) generally preferred over raw pixel accuracy",
+      "facts": "MCQ #9. Correct: B. Predicting background everywhere can yield high accuracy while IoU for the foreground class collapses toward zero."
+    },
+    {
+      "id": 211,
+      "module": "g-quiz",
+      "title": "Can you solve this Amazon interview question?",
+      "gist": "Interactive quiz: Why must Assignment 2 (stoneflies) and Assignment 3 (GTSRB traffic signs) be spl",
+      "facts": "MCQ #10. Correct: A. Frames from the same track or specimen share lighting and backgrounds, letting models memorize instances instead of generalizing."
+    },
+    {
+      "id": 212,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: In Assignment 3's multi-task loss $\\mathcal{L}_{\\text{cls}} + \\lambda \\mathcal{L",
+      "facts": "MCQ #11. Correct: A. Normalized coordinate residuals are much smaller than multi-class log-loss values, so $\\lambda$ balances gradient magnitudes."
+    },
+    {
+      "id": 213,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: Which sequence follows the standard transfer-learning workflow for adapting a pr",
+      "facts": "MCQ #12. Correct: A. Freezing preserves general visual features while optimizing only the newly sized task-specific output layers."
+    },
+    {
+      "id": 214,
+      "module": "g-quiz",
+      "title": "Can you solve this Microsoft interview question?",
+      "gist": "Interactive quiz: What happens mathematically if every hidden layer in a deep MLP uses a purely li",
+      "facts": "MCQ #13. Correct: B. Composing affine transformations yields W_eff X + b_eff, adding no non-linear boundary capacity."
+    },
+    {
+      "id": 215,
+      "module": "g-quiz",
+      "title": "Can you solve this Lockheed Martin interview question?",
+      "gist": "Interactive quiz: When is forward-mode automatic differentiation more efficient than reverse-mode ",
+      "facts": "MCQ #14. Correct: A. Forward-mode computes a Jacobian column per input in one forward sweep, scaling with input count."
+    },
+    {
+      "id": 216,
+      "module": "g-quiz",
+      "title": "Can you solve this Amazon interview question?",
+      "gist": "Interactive quiz: Why do saturating activations like sigmoid contribute to vanishing gradients in ",
+      "facts": "MCQ #15. Correct: D. Multiplying repeated small local derivatives along the chain rule shrinks gradients exponentially toward early layers."
+    },
+    {
+      "id": 217,
+      "module": "g-quiz",
+      "title": "Can you solve this Lockheed Martin interview question?",
+      "gist": "Interactive quiz: Why is Parametric ReLU (PReLU) often used instead of standard ReLU for neurons t",
+      "facts": "MCQ #16. Correct: A. Instead of multiplying backward error by zero for v <= 0, PReLU passes a scaled gradient through."
+    },
+    {
+      "id": 218,
+      "module": "g-quiz",
+      "title": "Can you solve this Waymo interview question?",
+      "gist": "Interactive quiz: Which optimization method generally converges fastest near a smooth quadratic mi",
+      "facts": "MCQ #17. Correct: C. Second-order curvature rescaling points directly toward a quadratic minimum in dramatically fewer steps."
+    },
+    {
+      "id": 219,
+      "module": "g-quiz",
+      "title": "Can you solve this Apple interview question?",
+      "gist": "Interactive quiz: How does Nesterov accelerated momentum conceptually differ from classical moment",
+      "facts": "MCQ #18. Correct: D. By peeking ahead along the momentum vector first, Nesterov corrects overshoots earlier."
+    },
+    {
+      "id": 220,
+      "module": "g-quiz",
+      "title": "Can you solve this Meta interview question?",
+      "gist": "Interactive quiz: Which structural prior distinguishes a standard convolutional layer from a fully",
+      "facts": "MCQ #19. Correct: D. Forcing zero weights outside the kernel and tying them across positions yields translation equivariance."
+    },
+    {
+      "id": 221,
+      "module": "g-quiz",
+      "title": "Can you solve this Nvidia interview question?",
+      "gist": "Interactive quiz: How does a tiled convolutional layer differ from an unshared locally connected l",
+      "facts": "MCQ #20. Correct: C. Neighboring positions use distinct filters, but the kernel set repeats periodically across space."
+    },
+    {
+      "id": 222,
+      "module": "g-quiz",
+      "title": "Can you solve this Lockheed Martin interview question?",
+      "gist": "Interactive quiz: Why is 'deconvolution' considered a misnomer for transposed (fractionally stride",
+      "facts": "MCQ #21. Correct: A. A fractionally strided conv applies the backward-pass matrix transpose with learnable weights rather than inverting a filter."
+    },
+    {
+      "id": 223,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: How does a depthwise-separable convolution (used in MobileNet and Xception) cut ",
+      "facts": "MCQ #22. Correct: B. One K\u00d7K filter acts per input channel first, followed by 1\u00d71 pointwise convs combining channels."
+    },
+    {
+      "id": 224,
+      "module": "g-quiz",
+      "title": "Can you solve this Apple interview question?",
+      "gist": "Interactive quiz: Why are atrous (dilated) convolutions favored over repeated pooling in dense sem",
+      "facts": "MCQ #23. Correct: C. Inserting gaps between kernel taps aggregates wide context without throwing away spatial pixel coordinates."
+    },
+    {
+      "id": 225,
+      "module": "g-quiz",
+      "title": "Can you solve this Amazon interview question?",
+      "gist": "Interactive quiz: Why did VGGNet stack three 3\u00d73 convolutional layers instead of using a single 7\u00d7",
+      "facts": "MCQ #24. Correct: C. Three 3\u00d73 layers cover the same 7\u00d77 receptive field with fewer parameters (27C^2 vs 49C^2) and extra non-linearities."
+    },
+    {
+      "id": 226,
+      "module": "g-quiz",
+      "title": "Can you solve this Nvidia interview question?",
+      "gist": "Interactive quiz: In Zeiler and Fergus's Deconvnet visualization method, what is the role of saved",
+      "facts": "MCQ #25. Correct: C. Switches route pooled activations back to their exact winning coordinates; randomizing them blurs reconstructions."
+    },
+    {
+      "id": 227,
+      "module": "g-quiz",
+      "title": "Can you solve this Meta interview question?",
+      "gist": "Interactive quiz: Why does standard Xavier (Glorot) initialization underperform compared to He (Ka",
+      "facts": "MCQ #26. Correct: B. Because ReLU kills half the pre-activation distribution, He initialization scales variance up to preserve signal flow."
+    },
+    {
+      "id": 228,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: In VGG-16, which portion of the network holds the vast majority of its trainable",
+      "facts": "MCQ #27. Correct: D. Flattening the 7\u00d77\u00d7512 map into dense 4096-unit layers accounts for roughly four-fifths of VGG-16's weights."
+    },
+    {
+      "id": 229,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: What is the main purpose of placing 1\u00d71 convolutions ahead of 3\u00d73 and 5\u00d75 branch",
+      "facts": "MCQ #28. Correct: D. Projecting down incoming channels before wide spatial convolutions drastically lowers compute and parameters."
+    },
+    {
+      "id": 230,
+      "module": "g-quiz",
+      "title": "Can you solve this Microsoft interview question?",
+      "gist": "Interactive quiz: In ResNet, when is a projection shortcut used instead of a pure identity skip co",
+      "facts": "MCQ #29. Correct: B. Adding F(x) + W(x) requires a 1\u00d71 strided projection so both tensors match shapes for element-wise addition."
+    },
+    {
+      "id": 231,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: Which combination of design choices reflects how ConvNeXt modernized ResNet usin",
+      "facts": "MCQ #30. Correct: A. ConvNeXt pairs larger 7\u00d77 depthwise convs with inverted bottlenecks, fewer activations, GELU, and LayerNorm."
+    },
+    {
+      "id": 232,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: What classical method is mathematically equivalent to an undercomplete linear au",
+      "facts": "MCQ #31. Correct: C. A linear bottleneck trained with L2 loss spans the same variance-maximizing principal directions as SVD/PCA."
+    },
+    {
+      "id": 233,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: How do Dropout and Batch Normalization typically change behavior when switching ",
+      "facts": "MCQ #32. Correct: B. Disabling Dropout yields deterministic full-capacity predictions, and running mean/variance avoid batch dependence."
+    },
+    {
+      "id": 234,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: Which training and validation loss curve pattern signals underfitting?",
+      "facts": "MCQ #33. Correct: A. When both losses remain high and stop improving, the model lacks capacity or optimization progress."
+    },
+    {
+      "id": 235,
+      "module": "g-quiz",
+      "title": "Can you solve this Meta interview question?",
+      "gist": "Interactive quiz: In the R-CNN family, what replaced the slow external Selective Search proposal s",
+      "facts": "MCQ #34. Correct: D. Faster R-CNN slides a small conv RPN over shared feature maps using multi-aspect anchor boxes."
+    },
+    {
+      "id": 236,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: How does SSD (Single Shot MultiBox Detector) detect both small and large objects",
+      "facts": "MCQ #35. Correct: C. High-resolution early maps catch small objects while coarser deep maps hold anchors suited for large objects."
+    },
+    {
+      "id": 237,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: How does CornerNet formulate object detection without relying on pre-defined anc",
+      "facts": "MCQ #36. Correct: D. It predicts top-left and bottom-right corner heatmaps, offsets, and embeddings to group corners of each object."
+    },
+    {
+      "id": 238,
+      "module": "g-quiz",
+      "title": "Can you solve this Amazon interview question?",
+      "gist": "Interactive quiz: Which two hand-designed components of classical object detection pipelines does ",
+      "facts": "MCQ #37. Correct: B. Learned object queries and set-based bipartite matching assign one prediction per ground-truth object directly."
+    },
+    {
+      "id": 239,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: What is the main purpose of U-Net's skip connections linking encoder stages dire",
+      "facts": "MCQ #38. Correct: C. Concatenating high-resolution encoder maps supplies crisp edge detail alongside deep semantic context."
+    },
+    {
+      "id": 240,
+      "module": "g-quiz",
+      "title": "Can you solve this Anduril interview question?",
+      "gist": "Interactive quiz: Why does the Segment Anything Model (SAM) separate a heavy image encoder from a ",
+      "facts": "MCQ #39. Correct: B. Computing the heavy image embedding once lets the lightweight decoder update masks rapidly across interactive prompts."
+    },
+    {
+      "id": 241,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: How does a Vision Transformer's (ViT) core spatial inductive bias contrast with ",
+      "facts": "MCQ #40. Correct: A. Self-attention connects all patch tokens immediately, whereas CNNs expand receptive fields gradually through depth."
+    },
+    {
+      "id": 242,
+      "module": "g-quiz",
+      "title": "Can you solve this Apple interview question?",
+      "gist": "Interactive quiz: Why does the Swin Transformer alternate W-MSA (windowed) and SW-MSA (shifted-win",
+      "facts": "MCQ #41. Correct: D. Local windows avoid full global quadratic scaling, and shifting lets neighboring windows exchange context."
+    },
+    {
+      "id": 243,
+      "module": "g-quiz",
+      "title": "Can you solve this Microsoft interview question?",
+      "gist": "Interactive quiz: In Assignment 3, adding spatial self-attention without positional encodings boos",
+      "facts": "MCQ #42. Correct: C. Global token mixing helps recognize interior pictograms while diluting exact spatial coordinate awareness."
+    },
+    {
+      "id": 244,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: In rectified stereo with parallel optical axes, what is the computational advant",
+      "facts": "MCQ #43. Correct: A. The matching pixel for a point in one image lies along the same row in the opposing camera view."
+    },
+    {
+      "id": 245,
+      "module": "g-quiz",
+      "title": "Can you solve this Waymo interview question?",
+      "gist": "Interactive quiz: In a rectified stereo pair, how does pixel disparity relate qualitatively to a 3",
+      "facts": "MCQ #44. Correct: A. Because Z is proportional to 1/d, nearby points project further apart horizontally between left and right views."
+    },
+    {
+      "id": 246,
+      "module": "g-quiz",
+      "title": "Can you solve this Microsoft interview question?",
+      "gist": "Interactive quiz: Which issue makes commercial binocular stereo depth maps challenging as ground-t",
+      "facts": "MCQ #45. Correct: B. Missing pixels on uniform or shiny surfaces, occlusion borders, and sensor noise corrupt supervision."
+    },
+    {
+      "id": 247,
+      "module": "g-quiz",
+      "title": "Can you solve this Meta interview question?",
+      "gist": "Interactive quiz: When training optical flow with a photometric warping loss between frames I0 and",
+      "facts": "MCQ #46. Correct: D. A pixel hidden in the other frame has no true correspondence, so penalizing color mismatch injects false error."
+    },
+    {
+      "id": 248,
+      "module": "g-quiz",
+      "title": "Can you solve this Apple interview question?",
+      "gist": "Interactive quiz: What is the key limitation of generating optical flow by unprojecting MoGe singl",
+      "facts": "MCQ #47. Correct: B. Reprojection captures ego-motion only and cannot account for independently moving objects in the scene."
+    },
+    {
+      "id": 249,
+      "module": "g-quiz",
+      "title": "Can you solve this Nvidia interview question?",
+      "gist": "Interactive quiz: Why does STTR (Stereo Transformer) replace the classical 3D/4D stereo cost volum",
+      "facts": "MCQ #48. Correct: D. Cross-attention matches left-right epipolar tokens dynamically without hard-coding a maximum disparity range."
+    },
+    {
+      "id": 250,
+      "module": "g-quiz",
+      "title": "Can you solve this Google interview question?",
+      "gist": "Interactive quiz: How does DINO prevent representation collapse during self-distillation without n",
+      "facts": "MCQ #49. Correct: C. Subtracting a running center prevents one dimension from dominating, and sharpening avoids uniform trivial outputs."
+    },
+    {
+      "id": 251,
+      "module": "g-quiz",
+      "title": "Can you solve this Tesla interview question?",
+      "gist": "Interactive quiz: Why does Masked Autoencoder (MAE) pretraining mask out about 75% of image patche",
+      "facts": "MCQ #50. Correct: D. Neighboring image pixels correlate strongly, so low masking allows trivial interpolation instead of semantic learning."
     }
   ]
 }

@@ -34,7 +34,8 @@ function slideHtml(entry) {
   const social = entry.content.social || {};
   const fmt = catalog.formats?.[entry.format]?.name || entry.format;
   const a = neon(entry.accent);
-  const isQuiz = entry.content.type === 'quiz' && entry.content.quiz;
+  // Quiz detection: check content.type, format slug, or presence of quiz object
+  const isQuiz = (entry.content.type === 'quiz' || entry.format === 'interview-quiz') && entry.content.quiz;
   const quizHtml = isQuiz ? `
     <div class="quiz-overlay" aria-hidden="true">
       <div class="quiz-prompt">${escapeHtml(entry.content.quiz.question || 'Pick one')}</div>
@@ -147,13 +148,15 @@ function wireQuiz(slide) {
     play(slide);
   });
 }
-
-/** Check if we've hit a quiz pause point and should stop for user input. */
 function checkQuizPause(slide, env) {
-  if (slide.entry.content.type !== 'quiz') return;
+  const entry = slide.entry;
+  const isQuiz = entry.content.type === 'quiz' || entry.format === 'interview-quiz';
+  if (!isQuiz) return;
   if (slide.quizAnswer || slide.quizPaused) return;
   const beat = env.current;
-  if (!beat.quizPause) return;
+  // Check quizPause flag OR beat key === 'question' as fallback
+  const isQuestionBeat = beat.quizPause || beat.key === 'question';
+  if (!isQuestionBeat) return;
   // Pause once the question's speech is done (+ small buffer for natural feel)
   if (env.t < beat.speechEnd + 0.3) return;
   slide.quizPaused = true;
