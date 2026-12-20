@@ -1,0 +1,143 @@
+{
+  "id": 242,
+  "type": "quiz",
+  "title": "Can you solve this Apple interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#A2AAAD",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Apple",
+  "quiz": {
+    "scenario": "your neural engine runs vision models on device",
+    "question": "Why does the Swin Transformer alternate W-MSA (windowed) and SW-MSA (shifted-window) attention across consecutive blocks?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "To turn attention cost exponential in pixels",
+        "correct": false,
+        "explanation": "Window partitioning reduces cost from quadratic to linear in image size, not exponential."
+      },
+      {
+        "letter": "B",
+        "text": "To swap attention out for 5\u00d75 depthwise convs",
+        "correct": false,
+        "explanation": "SW-MSA remains multi-head self-attention evaluated on shifted spatial windows."
+      },
+      {
+        "letter": "C",
+        "text": "To discard positional bias from deeper layers",
+        "correct": false,
+        "explanation": "Swin retains relative position biases inside windows across its stages."
+      },
+      {
+        "letter": "D",
+        "text": "To keep linear cost while linking windows",
+        "correct": true,
+        "explanation": "Local windows avoid full global quadratic scaling, and shifting lets neighboring windows exchange context."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#A2AAAD"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Apple interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the on-device ML team at Apple. Your neural engine runs vision models on device. The stakes are high. What do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Why does the Swin Transformer alternate W-MSA (windowed) and SW-MSA (shifted-window) attention across consecutive blocks?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. To turn attention cost exponential in pixels. Wrong. Window partitioning reduces cost from quadratic to linear in image size, not exponential."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. To swap attention out for 5 times 5 depthwise convs. Wrong. SW-MSA remains multi-head self-attention evaluated on shifted spatial windows."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. To discard positional bias from deeper layers. Wrong. Swin retains relative position biases inside windows across its stages."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. To keep linear cost while linking windows. Correct. Local windows avoid full global quadratic scaling, and shifting lets neighboring windows exchange context."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is D. Local windows avoid full global quadratic scaling, and shifting lets neighboring windows exchange context. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Apple interview question \u00b7 on-device ML \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #apple #interviewprep",
+    "likes": 26977,
+    "saves": 9612,
+    "shares": 2985,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "B because to swap attention out for 5\u00d75 depthwise ?? am I cook",
+        "likes": 246,
+        "time": "3h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "C?? it is faster right",
+        "likes": 100,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the math says otherwise",
+            "likes": 121,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'more data' and he just stared at me for 10 seconds",
+        "likes": 1191,
+        "time": "3h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "D sounds like something a LSTM would do. throwing up a little",
+        "likes": 79,
+        "time": "6h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped on-device ML to production: A is the only answer that makes sense",
+        "likes": 683,
+        "time": "3h"
+      }
+    ]
+  }
+}

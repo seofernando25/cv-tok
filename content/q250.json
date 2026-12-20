@@ -1,0 +1,140 @@
+{
+  "id": 250,
+  "type": "quiz",
+  "title": "Can you solve this Google interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#4DA8FF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Google",
+  "quiz": {
+    "scenario": "your model must run real-time on a phone with no GPU",
+    "question": "How does DINO prevent representation collapse during self-distillation without negative pairs or BYOL's extra predictor network?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Huge batch negatives plus an MLP predictor",
+        "correct": false,
+        "explanation": "Large in-batch negative queues belong to SimCLR/MoCo, and an asymmetric predictor belongs to BYOL."
+      },
+      {
+        "letter": "B",
+        "text": "Normalized pixel MSE on masked image patches",
+        "correct": false,
+        "explanation": "Reconstructing masked pixel patches via MSE describes Masked Autoencoders (MAE), not DINO."
+      },
+      {
+        "letter": "C",
+        "text": "Teacher centering and sharpening with EMA",
+        "correct": true,
+        "explanation": "Subtracting a running center prevents one dimension from dominating, and sharpening avoids uniform trivial outputs."
+      },
+      {
+        "letter": "D",
+        "text": "Supervised cross-entropy on ImageNet labels",
+        "correct": false,
+        "explanation": "DINO is self-supervised and trains student-teacher views without ground-truth class labels."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#4DA8FF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Google interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the mobile ML team at Google. Your model must run real-time on a phone with no gpu. The stakes are high. What"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "How does DINO prevent representation collapse during self-distillation without negative pairs or BYOL's extra predictor network?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Huge batch negatives plus an MLP predictor. Wrong. Large in-batch negative queues belong to SimCLR/MoCo, and an asymmetric predictor belongs to BYOL."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Normalized pixel MSE on masked image patches. Wrong. Reconstructing masked pixel patches via MSE describes Masked Autoencoders (MAE), not DINO."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Teacher centering and sharpening with EMA. Correct. Subtracting a running center prevents one dimension from dominating, and sharpening avoids uniform trivial outputs."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Supervised cross-entropy on ImageNet labels. Wrong. DINO is self-supervised and trains student-teacher views without ground-truth class labels."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is C. Subtracting a running center prevents one dimension from dominating, and sharpening avoids uniform trivial outputs. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Google interview question \u00b7 mobile ML \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #google #interviewprep",
+    "likes": 30398,
+    "saves": 8287,
+    "shares": 2747,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "B because normalized pixel mse on masked image pat?? am I cook",
+        "likes": 214,
+        "time": "6h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "C?? i read it on a blog right",
+        "likes": 93,
+        "time": "6h"
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'batch normalization' and he just stared at me for 10 seconds",
+        "likes": 1487,
+        "time": "5h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "B sounds like something a XGBoost would do. throwing up a little",
+        "likes": 60,
+        "time": "5h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped mobile ML to production: B is the only answer that makes sense",
+        "likes": 604,
+        "time": "6h"
+      }
+    ]
+  }
+}

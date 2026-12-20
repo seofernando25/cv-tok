@@ -1,0 +1,148 @@
+{
+  "id": 216,
+  "type": "quiz",
+  "title": "Can you solve this Amazon interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#FF9900",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Amazon",
+  "quiz": {
+    "scenario": "your robot needs to grasp objects from a cluttered bin",
+    "question": "Why do saturating activations like sigmoid contribute to vanishing gradients in deep networks trained with backpropagation?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Their positive outputs grow without any bound",
+        "correct": false,
+        "explanation": "Sigmoid outputs stay strictly bounded inside (0, 1); unbounded growth belongs to activations like ReLU."
+      },
+      {
+        "letter": "B",
+        "text": "Their zero output kills all upstream bias terms",
+        "correct": false,
+        "explanation": "Sigmoid approaches zero asymptotically only for very negative inputs, not because of bias cancellation."
+      },
+      {
+        "letter": "C",
+        "text": "Their derivatives flip sign on negative inputs",
+        "correct": false,
+        "explanation": "The sigmoid derivative is always strictly positive everywhere on the real line."
+      },
+      {
+        "letter": "D",
+        "text": "Their flat tails yield near-zero derivatives",
+        "correct": true,
+        "explanation": "Multiplying repeated small local derivatives along the chain rule shrinks gradients exponentially toward early layers."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#FF9900"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Amazon interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the warehouse robotics team at Amazon. Your robot needs to grasp objects from a cluttered bin. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Why do saturating activations like sigmoid contribute to vanishing gradients in deep networks trained with backpropagation?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Their positive outputs grow without any bound. Wrong. Sigmoid outputs stay strictly bounded inside (0, 1); unbounded growth belongs to activations like ReLU."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Their zero output kills all upstream bias terms. Wrong. Sigmoid approaches zero asymptotically only for very negative inputs, not because of bias cancellation."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Their derivatives flip sign on negative inputs. Wrong. The sigmoid derivative is always strictly positive everywhere on the real line."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Their flat tails yield near-zero derivatives. Correct. Multiplying repeated small local derivatives along the chain rule shrinks gradients exponentially toward early layers."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is D. Multiplying repeated small local derivatives along the chain rule shrinks gradients exponentially toward early layers. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Amazon interview question \u00b7 warehouse robotics \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #amazon #interviewprep",
+    "likes": 18611,
+    "saves": 5696,
+    "shares": 1430,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because their positive outputs grow without any ?? am I cook",
+        "likes": 305,
+        "time": "6h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "B?? it is faster right",
+        "likes": 107,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "read option B again",
+            "likes": 101,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'uint8 quantization' and he just stared at me for 10 seconds",
+        "likes": 812,
+        "time": "3h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "B sounds like something a Haar cascade would do. throwing up a little",
+        "likes": 71,
+        "time": "6h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped warehouse robotics to production: A is the only answer that makes sense",
+        "likes": 769,
+        "time": "3h"
+      }
+    ]
+  }
+}

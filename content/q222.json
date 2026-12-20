@@ -1,0 +1,148 @@
+{
+  "id": 222,
+  "type": "quiz",
+  "title": "Can you solve this Lockheed Martin interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#005EB8",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Lockheed Martin",
+  "quiz": {
+    "scenario": "your satellite processes imagery on orbit with limited power",
+    "question": "Why is 'deconvolution' considered a misnomer for transposed (fractionally strided) convolutions inside CNN decoders?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "It performs learned upsampling via transpose",
+        "correct": true,
+        "explanation": "A fractionally strided conv applies the backward-pass matrix transpose with learnable weights rather than inverting a filter."
+      },
+      {
+        "letter": "B",
+        "text": "It recovers exact lost pre-convolution pixels",
+        "correct": false,
+        "explanation": "Standard CNN upsampling cannot invert lossy downsampling or non-linearities exactly."
+      },
+      {
+        "letter": "C",
+        "text": "It divides Fourier spectra to invert blurring",
+        "correct": false,
+        "explanation": "Fourier division F = G / H is true mathematical deconvolution, not what CNN transposed conv layers perform."
+      },
+      {
+        "letter": "D",
+        "text": "It unpools ReLU maps via saved switch indices",
+        "correct": false,
+        "explanation": "Max-unpooling with saved argmax switches is the Deconvnet visualization trick, not a learned transposed conv."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#005EB8"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Lockheed Martin interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the aerospace team at Lockheed Martin. Your satellite processes imagery on orbit with limited power. The stakes are high. What do you"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Why is 'deconvolution' considered a misnomer for transposed (fractionally strided) convolutions inside CNN decoders?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. It performs learned upsampling via transpose. Correct. A fractionally strided conv applies the backward-pass matrix transpose with learnable weights rather than inverting a filter."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. It recovers exact lost pre-convolution pixels. Wrong. Standard CNN upsampling cannot invert lossy downsampling or non-linearities exactly."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. It divides Fourier spectra to invert blurring. Wrong. Fourier division F = G / H is true mathematical deconvolution, not what CNN transposed conv layers perform."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. It unpools ReLU maps via saved switch indices. Wrong. Max-unpooling with saved argmax switches is the Deconvnet visualization trick, not a learned transposed conv."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is A. A fractionally strided conv applies the backward-pass matrix transpose with learnable weights rather than inverting a filter. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Lockheed Martin interview question \u00b7 aerospace \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #lockheed martin #interviewprep",
+    "likes": 12071,
+    "saves": 6441,
+    "shares": 461,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "B because it recovers exact lost pre-convolution p?? am I cook",
+        "likes": 258,
+        "time": "3h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "B?? everyone knows this right",
+        "likes": 114,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "close but no",
+            "likes": 68,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'uint8 quantization' and he just stared at me for 10 seconds",
+        "likes": 637,
+        "time": "4h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "B sounds like something a Haar cascade would do. throwing up a little",
+        "likes": 74,
+        "time": "5h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped aerospace to production: A is the only answer that makes sense",
+        "likes": 508,
+        "time": "4h"
+      }
+    ]
+  }
+}

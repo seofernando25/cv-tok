@@ -1,0 +1,140 @@
+{
+  "id": 209,
+  "type": "quiz",
+  "title": "Can you solve this Anduril interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#FF5C38",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Anduril",
+  "quiz": {
+    "scenario": "your drone must detect threats at the edge with no cloud",
+    "question": "If you lower the positive probability threshold of a trained binary classifier, how do Recall and Precision generally shift?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Recall drops while precision usually increases",
+        "correct": false,
+        "explanation": "This happens when raising the threshold, which makes positive predictions stricter."
+      },
+      {
+        "letter": "B",
+        "text": "Both recall and precision drop together sharply",
+        "correct": false,
+        "explanation": "Lowering the threshold cannot create additional false negatives, so recall cannot decrease."
+      },
+      {
+        "letter": "C",
+        "text": "True positive rate stays fixed at every cutoff",
+        "correct": false,
+        "explanation": "True positive rate equals recall, which responds directly to threshold adjustments."
+      },
+      {
+        "letter": "D",
+        "text": "Recall rises or holds; precision usually falls",
+        "correct": true,
+        "explanation": "More samples are labeled positive, capturing true positives at least as often while typically adding false positives."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#FF5C38"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Anduril interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the defense team at Anduril. Your drone must detect threats at the edge with no cloud. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "If you lower the positive probability threshold of a trained binary classifier, how do Recall and Precision generally shift?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Recall drops while precision usually increases. Wrong. This happens when raising the threshold, which makes positive predictions stricter."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Both recall and precision drop together sharply. Wrong. Lowering the threshold cannot create additional false negatives, so recall cannot decrease."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. True positive rate stays fixed at every cutoff. Wrong. True positive rate equals recall, which responds directly to threshold adjustments."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Recall rises or holds; precision usually falls. Correct. More samples are labeled positive, capturing true positives at least as often while typically adding false positives."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is D. More samples are labeled positive, capturing true positives at least as often while typically adding false positives. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Anduril interview question \u00b7 defense \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #anduril #interviewprep",
+    "likes": 41506,
+    "saves": 7302,
+    "shares": 2513,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because recall drops while precision usually inc?? am I cook",
+        "likes": 120,
+        "time": "2h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "D?? it is cheaper right",
+        "likes": 69,
+        "time": "6h"
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'more data' and he just stared at me for 10 seconds",
+        "likes": 1187,
+        "time": "2h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "C sounds like something a quantum would do. throwing up a little",
+        "likes": 36,
+        "time": "4h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped defense to production: B is the only answer that makes sense",
+        "likes": 815,
+        "time": "3h"
+      }
+    ]
+  }
+}

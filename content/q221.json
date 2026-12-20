@@ -1,0 +1,148 @@
+{
+  "id": 221,
+  "type": "quiz",
+  "title": "Can you solve this Nvidia interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#76B900",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Nvidia",
+  "quiz": {
+    "scenario": "you are optimizing a vision model for tensor core throughput",
+    "question": "How does a tiled convolutional layer differ from an unshared locally connected layer?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Locally connected layers preserve shift equivariance",
+        "correct": false,
+        "explanation": "Without weight sharing across positions, strict shift equivariance is lost."
+      },
+      {
+        "letter": "B",
+        "text": "Locally connected layers share weights globally",
+        "correct": false,
+        "explanation": "Locally connected layers do the opposite: every spatial location holds unique weights."
+      },
+      {
+        "letter": "C",
+        "text": "Tiled conv reuses a small bank of kernels modulo t",
+        "correct": true,
+        "explanation": "Neighboring positions use distinct filters, but the kernel set repeats periodically across space."
+      },
+      {
+        "letter": "D",
+        "text": "Tiled conv flips filters before applying strides",
+        "correct": false,
+        "explanation": "Kernel flipping distinguishes formal convolution from cross-correlation, not tiled layouts."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#76B900"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Nvidia interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the GPU inference team at Nvidia. You are optimizing a vision model for tensor core throughput. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "How does a tiled convolutional layer differ from an unshared locally connected layer?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Locally connected layers preserve shift equivariance. Wrong. Without weight sharing across positions, strict shift equivariance is lost."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Locally connected layers share weights globally. Wrong. Locally connected layers do the opposite: every spatial location holds unique weights."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Tiled conv reuses a small bank of kernels modulo t. Correct. Neighboring positions use distinct filters, but the kernel set repeats periodically across space."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Tiled conv flips filters before applying strides. Wrong. Kernel flipping distinguishes formal convolution from cross-correlation, not tiled layouts."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is C. Neighboring positions use distinct filters, but the kernel set repeats periodically across space. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Nvidia interview question \u00b7 GPU inference \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #nvidia #interviewprep",
+    "likes": 21086,
+    "saves": 2767,
+    "shares": 1560,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "C because tiled conv reuses a small bank of kernel?? am I cook",
+        "likes": 354,
+        "time": "2h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "A?? it is cheaper right",
+        "likes": 81,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "read option B again",
+            "likes": 180,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'batch normalization' and he just stared at me for 10 seconds",
+        "likes": 429,
+        "time": "1h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "C sounds like something a blockchain would do. throwing up a little",
+        "likes": 56,
+        "time": "2h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped GPU inference to production: D is the only answer that makes sense",
+        "likes": 698,
+        "time": "6h"
+      }
+    ]
+  }
+}

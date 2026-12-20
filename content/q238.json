@@ -1,0 +1,140 @@
+{
+  "id": 238,
+  "type": "quiz",
+  "title": "Can you solve this Amazon interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#FF9900",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Amazon",
+  "quiz": {
+    "scenario": "your robot needs to grasp objects from a cluttered bin",
+    "question": "Which two hand-designed components of classical object detection pipelines does DETR largely remove?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Bounding-box coordinate regression loss terms",
+        "correct": false,
+        "explanation": "DETR explicitly trains bounding-box regression losses (L1 and GIoU) inside its matching loss."
+      },
+      {
+        "letter": "B",
+        "text": "Hand-crafted anchors and NMS post-processing",
+        "correct": true,
+        "explanation": "Learned object queries and set-based bipartite matching assign one prediction per ground-truth object directly."
+      },
+      {
+        "letter": "C",
+        "text": "Convolutional image feature extraction backbones",
+        "correct": false,
+        "explanation": "DETR still extracts initial visual feature maps with a CNN backbone such as ResNet."
+      },
+      {
+        "letter": "D",
+        "text": "Positional encodings and multi-head attention",
+        "correct": false,
+        "explanation": "DETR relies directly on spatial positional encodings and transformer attention layers."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#FF9900"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Amazon interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the warehouse robotics team at Amazon. Your robot needs to grasp objects from a cluttered bin. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Which two hand-designed components of classical object detection pipelines does DETR largely remove?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Bounding-box coordinate regression loss terms. Wrong. DETR explicitly trains bounding-box regression losses (L1 and GIoU) inside its matching loss."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Hand-crafted anchors and NMS post-processing. Correct. Learned object queries and set-based bipartite matching assign one prediction per ground-truth object directly."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Convolutional image feature extraction backbones. Wrong. DETR still extracts initial visual feature maps with a CNN backbone such as ResNet."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Positional encodings and multi-head attention. Wrong. DETR relies directly on spatial positional encodings and transformer attention layers."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is B. Learned object queries and set-based bipartite matching assign one prediction per ground-truth object directly. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Amazon interview question \u00b7 warehouse robotics \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #amazon #interviewprep",
+    "likes": 29322,
+    "saves": 2945,
+    "shares": 2724,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "C because convolutional image feature extraction b?? am I cook",
+        "likes": 282,
+        "time": "3h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "B?? it is cheaper right",
+        "likes": 93,
+        "time": "2h"
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'more data' and he just stared at me for 10 seconds",
+        "likes": 970,
+        "time": "2h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "A sounds like something a random forest would do. throwing up a little",
+        "likes": 53,
+        "time": "5h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped warehouse robotics to production: D is the only answer that makes sense",
+        "likes": 621,
+        "time": "5h"
+      }
+    ]
+  }
+}

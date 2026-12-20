@@ -1,0 +1,148 @@
+{
+  "id": 230,
+  "type": "quiz",
+  "title": "Can you solve this Microsoft interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#00A4EF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Microsoft",
+  "quiz": {
+    "scenario": "you are serving a vision API to millions of users",
+    "question": "In ResNet, when is a projection shortcut used instead of a pure identity skip connection?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Only inside the final softmax output block",
+        "correct": false,
+        "explanation": "Projection shortcuts appear between residual stages inside the backbone rather than at softmax."
+      },
+      {
+        "letter": "B",
+        "text": "When spatial size or channel depth changes",
+        "correct": true,
+        "explanation": "Adding F(x) + W(x) requires a 1\u00d71 strided projection so both tensors match shapes for element-wise addition."
+      },
+      {
+        "letter": "C",
+        "text": "Every time a block uses batch normalization",
+        "correct": false,
+        "explanation": "Identity shortcuts work seamlessly alongside BatchNorm whenever tensor shapes stay equal."
+      },
+      {
+        "letter": "D",
+        "text": "Whenever ReLU outputs zero on negative batches",
+        "correct": false,
+        "explanation": "Zero activations occur routinely across ReLU networks and do not require changing the shortcut type."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#00A4EF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Microsoft interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the cloud AI team at Microsoft. You are serving a vision api to millions of users. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "In ResNet, when is a projection shortcut used instead of a pure identity skip connection?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Only inside the final softmax output block. Wrong. Projection shortcuts appear between residual stages inside the backbone rather than at softmax."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. When spatial size or channel depth changes. Correct. Adding F(x) + W(x) requires a 1 times 1 strided projection so both tensors match shapes for element-wise addition."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Every time a block uses batch normalization. Wrong. Identity shortcuts work seamlessly alongside BatchNorm whenever tensor shapes stay equal."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Whenever ReLU outputs zero on negative batches. Wrong. Zero activations occur routinely across ReLU networks and do not require changing the shortcut type."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is B. Adding F(x) + W(x) requires a 1 times 1 strided projection so both tensors match shapes for element-wise addition. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Microsoft interview question \u00b7 cloud AI \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #microsoft #interviewprep",
+    "likes": 15605,
+    "saves": 1357,
+    "shares": 1351,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "C because every time a block uses batch normalizat?? am I cook",
+        "likes": 129,
+        "time": "4h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "A?? it is cheaper right",
+        "likes": 123,
+        "time": "1h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the math says otherwise",
+            "likes": 127,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'uint8 quantization' and he just stared at me for 10 seconds",
+        "likes": 1501,
+        "time": "1h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "A sounds like something a random forest would do. throwing up a little",
+        "likes": 44,
+        "time": "1h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped cloud AI to production: B is the only answer that makes sense",
+        "likes": 879,
+        "time": "1h"
+      }
+    ]
+  }
+}

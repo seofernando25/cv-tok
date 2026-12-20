@@ -1,0 +1,140 @@
+{
+  "id": 224,
+  "type": "quiz",
+  "title": "Can you solve this Apple interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#A2AAAD",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Apple",
+  "quiz": {
+    "scenario": "your neural engine runs vision models on device",
+    "question": "Why are atrous (dilated) convolutions favored over repeated pooling in dense semantic segmentation backbones?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "They shrink weight counts below 1\u00d71 kernels",
+        "correct": false,
+        "explanation": "Dilating a K\u00d7K kernel keeps the exact same parameter count as the standard K\u00d7K kernel."
+      },
+      {
+        "letter": "B",
+        "text": "They eliminate border padding on input maps",
+        "correct": false,
+        "explanation": "Larger dilated footprints actually require wider padding to preserve spatial dimensions."
+      },
+      {
+        "letter": "C",
+        "text": "They widen receptive fields at full resolution",
+        "correct": true,
+        "explanation": "Inserting gaps between kernel taps aggregates wide context without throwing away spatial pixel coordinates."
+      },
+      {
+        "letter": "D",
+        "text": "They make outputs invariant to object rotation",
+        "correct": false,
+        "explanation": "Spacing kernel taps apart enlarges coverage but does not confer rotation invariance."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#A2AAAD"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Apple interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the on-device ML team at Apple. Your neural engine runs vision models on device. The stakes are high. What do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Why are atrous (dilated) convolutions favored over repeated pooling in dense semantic segmentation backbones?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. They shrink weight counts below 1 times 1 kernels. Wrong. Dilating a K times K kernel keeps the exact same parameter count as the standard K times K"
+    },
+    {
+      "key": "opt-a-1",
+      "speaker": "HOST",
+      "narration": "kernel."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. They eliminate border padding on input maps. Wrong. Larger dilated footprints actually require wider padding to preserve spatial dimensions."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. They widen receptive fields at full resolution. Correct. Inserting gaps between kernel taps aggregates wide context without throwing away spatial pixel coordinates."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. They make outputs invariant to object rotation. Wrong. Spacing kernel taps apart enlarges coverage but does not confer rotation invariance."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is C. Inserting gaps between kernel taps aggregates wide context without throwing away spatial pixel coordinates. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Apple interview question \u00b7 on-device ML \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #apple #interviewprep",
+    "likes": 9180,
+    "saves": 4923,
+    "shares": 2182,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "D because they make outputs invariant to object ro?? am I cook",
+        "likes": 114,
+        "time": "5h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "C?? i read it on a blog right",
+        "likes": 133,
+        "time": "6h"
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'just use a bigger model' and he just stared at me for 10 seconds",
+        "likes": 610,
+        "time": "4h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "D sounds like something a Haar cascade would do. throwing up a little",
+        "likes": 22,
+        "time": "5h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped on-device ML to production: D is the only answer that makes sense",
+        "likes": 615,
+        "time": "6h"
+      }
+    ]
+  }
+}

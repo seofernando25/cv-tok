@@ -1,0 +1,140 @@
+{
+  "id": 246,
+  "type": "quiz",
+  "title": "Can you solve this Microsoft interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#00A4EF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Microsoft",
+  "quiz": {
+    "scenario": "you are serving a vision API to millions of users",
+    "question": "Which issue makes commercial binocular stereo depth maps challenging as ground-truth supervision for monocular depth models?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Lack of perspective projection in rectified views",
+        "correct": false,
+        "explanation": "Rectified stereo cameras remain perspective pinhole cameras."
+      },
+      {
+        "letter": "B",
+        "text": "Holes on textureless or reflective regions",
+        "correct": true,
+        "explanation": "Missing pixels on uniform or shiny surfaces, occlusion borders, and sensor noise corrupt supervision."
+      },
+      {
+        "letter": "C",
+        "text": "Exact metric depth over-constraining focal cues",
+        "correct": false,
+        "explanation": "Binocular stereo often suffers from noise, holes, and scale ambiguity rather than overly exact labels."
+      },
+      {
+        "letter": "D",
+        "text": "Overly dense labels across flat glossy mirrors",
+        "correct": false,
+        "explanation": "Glossy, reflective, and mirror-like surfaces typically produce missing or erroneous stereo matches."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#00A4EF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Microsoft interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the cloud AI team at Microsoft. You are serving a vision api to millions of users. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Which issue makes commercial binocular stereo depth maps challenging as ground-truth supervision for monocular depth models?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Lack of perspective projection in rectified views. Wrong. Rectified stereo cameras remain perspective pinhole cameras."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Holes on textureless or reflective regions. Correct. Missing pixels on uniform or shiny surfaces, occlusion borders, and sensor noise corrupt supervision."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Exact metric depth over-constraining focal cues. Wrong. Binocular stereo often suffers from noise, holes, and scale ambiguity rather than overly exact labels."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Overly dense labels across flat glossy mirrors. Wrong. Glossy, reflective, and mirror-like surfaces typically produce missing or erroneous stereo matches."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is B. Missing pixels on uniform or shiny surfaces, occlusion borders, and sensor noise corrupt supervision. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Microsoft interview question \u00b7 cloud AI \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #microsoft #interviewprep",
+    "likes": 8949,
+    "saves": 8508,
+    "shares": 1903,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "C because exact metric depth over-constraining foc?? am I cook",
+        "likes": 136,
+        "time": "5h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "B?? i read it on a blog right",
+        "likes": 87,
+        "time": "5h"
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'batch normalization' and he just stared at me for 10 seconds",
+        "likes": 1550,
+        "time": "3h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "A sounds like something a LSTM would do. throwing up a little",
+        "likes": 39,
+        "time": "2h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped cloud AI to production: C is the only answer that makes sense",
+        "likes": 991,
+        "time": "3h"
+      }
+    ]
+  }
+}

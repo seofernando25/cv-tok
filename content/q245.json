@@ -1,0 +1,148 @@
+{
+  "id": 245,
+  "type": "quiz",
+  "title": "Can you solve this Waymo interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#00A7E1",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Waymo",
+  "quiz": {
+    "scenario": "your car must fuse lidar and camera in real time",
+    "question": "In a rectified stereo pair, how does pixel disparity relate qualitatively to a 3D point's distance (depth) from the cameras?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Closer points exhibit larger disparity shifts",
+        "correct": true,
+        "explanation": "Because Z is proportional to 1/d, nearby points project further apart horizontally between left and right views."
+      },
+      {
+        "letter": "B",
+        "text": "Distant points show larger disparity than near",
+        "correct": false,
+        "explanation": "Disparity is inversely proportional to depth, so very distant objects exhibit almost zero shift."
+      },
+      {
+        "letter": "C",
+        "text": "Disparity depends solely on vertical row height",
+        "correct": false,
+        "explanation": "Horizontal disparity is governed by baseline, focal length, and depth, not row index."
+      },
+      {
+        "letter": "D",
+        "text": "Disparity stays constant at all scene depths",
+        "correct": false,
+        "explanation": "If disparity were constant, stereo triangulation could not distinguish near objects from far ones."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#00A7E1"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Waymo interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the autonomous driving team at Waymo. Your car must fuse lidar and camera in real time. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "In a rectified stereo pair, how does pixel disparity relate qualitatively to a 3D point's distance (depth) from the cameras?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Closer points exhibit larger disparity shifts. Correct. Because Z is proportional to 1/d, nearby points project further apart horizontally between left and right views."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Distant points show larger disparity than near. Wrong. Disparity is inversely proportional to depth, so very distant objects exhibit almost zero shift."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Disparity depends solely on vertical row height. Wrong. Horizontal disparity is governed by baseline, focal length, and depth, not row index."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Disparity stays constant at all scene depths. Wrong. If disparity were constant, stereo triangulation could not distinguish near objects from far ones."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is A. Because Z is proportional to 1/d, nearby points project further apart horizontally between left and right views. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Waymo interview question \u00b7 autonomous driving \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #waymo #interviewprep",
+    "likes": 13245,
+    "saves": 1987,
+    "shares": 2077,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "B because distant points show larger disparity tha?? am I cook",
+        "likes": 362,
+        "time": "5h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "C?? it is cheaper right",
+        "likes": 122,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "read option B again",
+            "likes": 72,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'batch normalization' and he just stared at me for 10 seconds",
+        "likes": 484,
+        "time": "6h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "A sounds like something a SVM would do. throwing up a little",
+        "likes": 40,
+        "time": "5h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped autonomous driving to production: C is the only answer that makes sense",
+        "likes": 684,
+        "time": "2h"
+      }
+    ]
+  }
+}

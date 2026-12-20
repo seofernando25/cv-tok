@@ -1,0 +1,148 @@
+{
+  "id": 228,
+  "type": "quiz",
+  "title": "Can you solve this Google interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#4DA8FF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Google",
+  "quiz": {
+    "scenario": "your model must run real-time on a phone with no GPU",
+    "question": "In VGG-16, which portion of the network holds the vast majority of its trainable parameters?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The depthwise normalization layers after ReLU",
+        "correct": false,
+        "explanation": "Standard VGG-16 uses no BatchNorm layers, and even with BN, affine terms are tiny relative to dense layers."
+      },
+      {
+        "letter": "B",
+        "text": "The stacked max-pooling downsampling layers",
+        "correct": false,
+        "explanation": "Pooling layers contain zero trainable parameters."
+      },
+      {
+        "letter": "C",
+        "text": "The early 3\u00d73 RGB convolutional filter banks",
+        "correct": false,
+        "explanation": "Early spatial layers have tiny kernels and relatively few channels, keeping weights small."
+      },
+      {
+        "letter": "D",
+        "text": "The final fully connected classification head",
+        "correct": true,
+        "explanation": "Flattening the 7\u00d77\u00d7512 map into dense 4096-unit layers accounts for roughly four-fifths of VGG-16's weights."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#4DA8FF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Google interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the mobile ML team at Google. Your model must run real-time on a phone with no gpu. The stakes are high. What"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "In VGG-16, which portion of the network holds the vast majority of its trainable parameters?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. The depthwise normalization layers after ReLU. Wrong. Standard VGG-16 uses no BatchNorm layers, and even with BN, affine terms are tiny relative to dense layers."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. The stacked max-pooling downsampling layers. Wrong. Pooling layers contain zero trainable parameters."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. The early 3 times 3 RGB convolutional filter banks. Wrong. Early spatial layers have tiny kernels and relatively few channels, keeping weights small."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. The final fully connected classification head. Correct. Flattening the 7 times 7 times 512 map into dense 4096-unit layers accounts for roughly four-fifths of VGG-16's weights."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is D. Flattening the 7 times 7 times 512 map into dense 4096-unit layers accounts for roughly four-fifths of VGG-16's weights. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Google interview question \u00b7 mobile ML \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #google #interviewprep",
+    "likes": 48028,
+    "saves": 9663,
+    "shares": 862,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "C because the early 3\u00d73 rgb convolutional filter b?? am I cook",
+        "likes": 186,
+        "time": "2h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "A?? it is cheaper right",
+        "likes": 146,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "not quite bestie",
+            "likes": 123,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'more data' and he just stared at me for 10 seconds",
+        "likes": 521,
+        "time": "6h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "B sounds like something a Haar cascade would do. throwing up a little",
+        "likes": 73,
+        "time": "3h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped mobile ML to production: B is the only answer that makes sense",
+        "likes": 789,
+        "time": "2h"
+      }
+    ]
+  }
+}

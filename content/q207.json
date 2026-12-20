@@ -1,0 +1,153 @@
+{
+  "id": 207,
+  "type": "quiz",
+  "title": "Can you solve this Google interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#4DA8FF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Google",
+  "quiz": {
+    "scenario": "your model must run real-time on a phone with no GPU",
+    "question": "In Assignment 1, a linear binary classifier achieved high closed-world accuracy yet flagged most unseen leaf species as positive. What caused this collapse?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Linear boundaries collapse to zero far out",
+        "correct": false,
+        "explanation": "Linear decision margins grow linearly in magnitude away from the hyperplane rather than collapsing."
+      },
+      {
+        "letter": "B",
+        "text": "Open positive half-spaces catch unseen inputs",
+        "correct": true,
+        "explanation": "A linear hyperplane w^T x + b = 0 assumes a closed world and leaves unbounded regions mapped to positive."
+      },
+      {
+        "letter": "C",
+        "text": "Cross-entropy updates halt on new leaf textures",
+        "correct": false,
+        "explanation": "The collapse occurred at test time when weights were fixed, not from training updates."
+      },
+      {
+        "letter": "D",
+        "text": "Binary classifiers reject all out-of-distribution data",
+        "correct": false,
+        "explanation": "Out-of-distribution samples were falsely accepted as positive rather than rejected."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#4DA8FF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Google interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the mobile ML team at Google. Your model must run real-time on a phone with no gpu. The stakes are high. What"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "In Assignment 1, a linear binary classifier achieved high closed-world accuracy yet flagged most unseen leaf species as positive. What caused this collapse?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Linear boundaries collapse to zero far out. Wrong. Linear decision margins grow linearly in magnitude away from the hyperplane rather than collapsing."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Open positive half-spaces catch unseen inputs. Correct. A linear hyperplane w to the T x + b = 0 assumes a closed world and leaves unbounded regions mapped"
+    },
+    {
+      "key": "opt-b-1",
+      "speaker": "HOST",
+      "narration": "to positive."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Cross-entropy updates halt on new leaf textures. Wrong. The collapse occurred at test time when weights were fixed, not from training updates."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Binary classifiers reject all out-of-distribution data. Wrong. Out-of-distribution samples were falsely accepted as positive rather than rejected."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is B. A linear hyperplane w to the T x + b = 0 assumes a closed world and leaves unbounded regions mapped to positive. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Google interview question \u00b7 mobile ML \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #google #interviewprep",
+    "likes": 38159,
+    "saves": 5572,
+    "shares": 2481,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because linear boundaries collapse to zero far o?? am I cook",
+        "likes": 395,
+        "time": "5h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "A?? it is cheaper right",
+        "likes": 47,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "close but no",
+            "likes": 112,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'just use a bigger model' and he just stared at me for 10 seconds",
+        "likes": 1538,
+        "time": "1h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "B sounds like something a LSTM would do. throwing up a little",
+        "likes": 52,
+        "time": "3h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped mobile ML to production: A is the only answer that makes sense",
+        "likes": 579,
+        "time": "2h"
+      }
+    ]
+  }
+}

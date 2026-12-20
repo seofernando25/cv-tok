@@ -1,0 +1,140 @@
+{
+  "id": 243,
+  "type": "quiz",
+  "title": "Can you solve this Microsoft interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#00A4EF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Microsoft",
+  "quiz": {
+    "scenario": "you are serving a vision API to millions of users",
+    "question": "In Assignment 3, adding spatial self-attention without positional encodings boosted sign classification accuracy yet slightly lowered bounding-box IoU. Why?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Attention removes channels before the box head",
+        "correct": false,
+        "explanation": "Self-attention preserves embedding channel dimensions (96 in that block) rather than dropping them."
+      },
+      {
+        "letter": "B",
+        "text": "Tokenization turns Sigmoid outputs unbounded",
+        "correct": false,
+        "explanation": "The Sigmoid activation at the regression head still bounds coordinates strictly within [0, 1]."
+      },
+      {
+        "letter": "C",
+        "text": "Permutation invariance blurs boundary cues",
+        "correct": true,
+        "explanation": "Global token mixing helps recognize interior pictograms while diluting exact spatial coordinate awareness."
+      },
+      {
+        "letter": "D",
+        "text": "Smooth L1 ignores gradients from self-attention",
+        "correct": false,
+        "explanation": "Backpropagation flows normally through attention weights into earlier features."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#00A4EF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Microsoft interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the cloud AI team at Microsoft. You are serving a vision api to millions of users. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "In Assignment 3, adding spatial self-attention without positional encodings boosted sign classification accuracy yet slightly lowered bounding-box IoU. Why?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Attention removes channels before the box head. Wrong. Self-attention preserves embedding channel dimensions (96 in that block) rather than dropping them."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Tokenization turns Sigmoid outputs unbounded. Wrong. The Sigmoid activation at the regression head still bounds coordinates strictly within [0, 1]."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Permutation invariance blurs boundary cues. Correct. Global token mixing helps recognize interior pictograms while diluting exact spatial coordinate awareness."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Smooth L1 ignores gradients from self-attention. Wrong. Backpropagation flows normally through attention weights into earlier features."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is C. Global token mixing helps recognize interior pictograms while diluting exact spatial coordinate awareness. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Microsoft interview question \u00b7 cloud AI \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #microsoft #interviewprep",
+    "likes": 39450,
+    "saves": 7699,
+    "shares": 715,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because attention removes channels before the bo?? am I cook",
+        "likes": 235,
+        "time": "1h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "C?? i read it on a blog right",
+        "likes": 64,
+        "time": "2h"
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'uint8 quantization' and he just stared at me for 10 seconds",
+        "likes": 1377,
+        "time": "2h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "A sounds like something a Haar cascade would do. throwing up a little",
+        "likes": 48,
+        "time": "4h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped cloud AI to production: C is the only answer that makes sense",
+        "likes": 796,
+        "time": "2h"
+      }
+    ]
+  }
+}

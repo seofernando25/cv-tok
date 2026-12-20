@@ -1,0 +1,153 @@
+{
+  "id": 225,
+  "type": "quiz",
+  "title": "Can you solve this Amazon interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#FF9900",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Amazon",
+  "quiz": {
+    "scenario": "your robot needs to grasp objects from a cluttered bin",
+    "question": "Why did VGGNet stack three 3\u00d73 convolutional layers instead of using a single 7\u00d77 convolutional layer?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Built-in identity skips bridging shallow blocks",
+        "correct": false,
+        "explanation": "VGGNet is purely sequential and lacks the residual skip connections introduced later in ResNet."
+      },
+      {
+        "letter": "B",
+        "text": "Identical weight count with smaller activations",
+        "correct": false,
+        "explanation": "Parameter count drops substantially, and stacking three layers actually stores more intermediate activations."
+      },
+      {
+        "letter": "C",
+        "text": "Fewer weights and three ReLUs for same field",
+        "correct": true,
+        "explanation": "Three 3\u00d73 layers cover the same 7\u00d77 receptive field with fewer parameters (27C^2 vs 49C^2) and extra non-linearities."
+      },
+      {
+        "letter": "D",
+        "text": "Faster downsampling via larger built-in strides",
+        "correct": false,
+        "explanation": "VGG keeps stride 1 in conv stacks and delegates spatial downsampling to separate max-pooling layers."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#FF9900"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Amazon interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the warehouse robotics team at Amazon. Your robot needs to grasp objects from a cluttered bin. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Why did VGGNet stack three 3 times 3 convolutional layers instead of using a single 7 times 7 convolutional layer?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Built-in identity skips bridging shallow blocks. Wrong. VGGNet is purely sequential and lacks the residual skip connections introduced later in ResNet."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Identical weight count with smaller activations. Wrong. Parameter count drops substantially, and stacking three layers actually stores more intermediate activations."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Fewer weights and three ReLUs for same field. Correct. Three 3 times 3 layers cover the same 7 times 7 receptive field with fewer parameters (27C to the"
+    },
+    {
+      "key": "opt-c-1",
+      "speaker": "HOST",
+      "narration": "2 vs 49C^2) and extra non-linearities."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Faster downsampling via larger built-in strides. Wrong. VGG keeps stride 1 in conv stacks and delegates spatial downsampling to separate max-pooling layers."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is C. Three 3 times 3 layers cover the same 7 times 7 receptive field with fewer parameters (27C to the 2 vs 49C to the 2) and extra non-linearities. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Amazon interview question \u00b7 warehouse robotics \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #amazon #interviewprep",
+    "likes": 20694,
+    "saves": 8930,
+    "shares": 1834,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "D because faster downsampling via larger built-in ?? am I cook",
+        "likes": 338,
+        "time": "3h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "A?? i read it on a blog right",
+        "likes": 148,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "close but no",
+            "likes": 70,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'more data' and he just stared at me for 10 seconds",
+        "likes": 1012,
+        "time": "3h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "D sounds like something a Haar cascade would do. throwing up a little",
+        "likes": 72,
+        "time": "3h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped warehouse robotics to production: A is the only answer that makes sense",
+        "likes": 347,
+        "time": "3h"
+      }
+    ]
+  }
+}

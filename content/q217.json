@@ -1,0 +1,153 @@
+{
+  "id": 217,
+  "type": "quiz",
+  "title": "Can you solve this Lockheed Martin interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#005EB8",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Lockheed Martin",
+  "quiz": {
+    "scenario": "your satellite processes imagery on orbit with limited power",
+    "question": "Why is Parametric ReLU (PReLU) often used instead of standard ReLU for neurons that receive negative pre-activations?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Its non-zero negative slope keeps gradients alive",
+        "correct": true,
+        "explanation": "Instead of multiplying backward error by zero for v <= 0, PReLU passes a scaled gradient through."
+      },
+      {
+        "letter": "B",
+        "text": "It eliminates bias parameters from dense heads",
+        "correct": false,
+        "explanation": "PReLU actually introduces a slope parameter instead of removing layer biases."
+      },
+      {
+        "letter": "C",
+        "text": "It squashes large positive logits under one",
+        "correct": false,
+        "explanation": "PReLU remains the identity function for positive inputs and never bounds them."
+      },
+      {
+        "letter": "D",
+        "text": "It guarantees convex training loss surfaces",
+        "correct": false,
+        "explanation": "Deep networks remain non-convex regardless of whether ReLU or PReLU is used."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#005EB8"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Lockheed Martin interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the aerospace team at Lockheed Martin. Your satellite processes imagery on orbit with limited power. The stakes are high. What do you"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Why is Parametric ReLU (PReLU) often used instead of standard ReLU for neurons that receive negative pre-activations?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Its non-zero negative slope keeps gradients alive. Correct. Instead of multiplying backward error by zero for v less than or equal to 0, PReLU passes a scaled gradient"
+    },
+    {
+      "key": "opt-a-1",
+      "speaker": "HOST",
+      "narration": "through."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. It eliminates bias parameters from dense heads. Wrong. PReLU actually introduces a slope parameter instead of removing layer biases."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. It squashes large positive logits under one. Wrong. PReLU remains the identity function for positive inputs and never bounds them."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. It guarantees convex training loss surfaces. Wrong. Deep networks remain non-convex regardless of whether ReLU or PReLU is used."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is A. Instead of multiplying backward error by zero for v less than or equal to 0, PReLU passes a scaled gradient through. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Lockheed Martin interview question \u00b7 aerospace \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #lockheed martin #interviewprep",
+    "likes": 23784,
+    "saves": 5921,
+    "shares": 2810,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "D because it guarantees convex training loss surfa?? am I cook",
+        "likes": 242,
+        "time": "5h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "B?? it is cheaper right",
+        "likes": 142,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "close but no",
+            "likes": 143,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'more data' and he just stared at me for 10 seconds",
+        "likes": 553,
+        "time": "5h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "C sounds like something a SVM would do. throwing up a little",
+        "likes": 59,
+        "time": "6h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped aerospace to production: C is the only answer that makes sense",
+        "likes": 485,
+        "time": "4h"
+      }
+    ]
+  }
+}

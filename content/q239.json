@@ -1,0 +1,148 @@
+{
+  "id": 239,
+  "type": "quiz",
+  "title": "Can you solve this Anduril interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#FF5C38",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Anduril",
+  "quiz": {
+    "scenario": "your drone must detect threats at the edge with no cloud",
+    "question": "What is the main purpose of U-Net's skip connections linking encoder stages directly to matching decoder stages?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Enforce global shift invariance across output masks",
+        "correct": false,
+        "explanation": "Segmentation aims for pixel-accurate alignment (equivariance), not throwing away positions."
+      },
+      {
+        "letter": "B",
+        "text": "Replace transposed convs with bilinear smoothing",
+        "correct": false,
+        "explanation": "Skip connections complement upsampling paths rather than replacing them with smoothing."
+      },
+      {
+        "letter": "C",
+        "text": "Restore fine boundaries lost while downsampling",
+        "correct": true,
+        "explanation": "Concatenating high-resolution encoder maps supplies crisp edge detail alongside deep semantic context."
+      },
+      {
+        "letter": "D",
+        "text": "Compress output channels for image-level labels",
+        "correct": false,
+        "explanation": "U-Net outputs full-resolution spatial masks rather than a single image-level classification vector."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#FF5C38"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Anduril interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the defense team at Anduril. Your drone must detect threats at the edge with no cloud. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "What is the main purpose of U-Net's skip connections linking encoder stages directly to matching decoder stages?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Enforce global shift invariance across output masks. Wrong. Segmentation aims for pixel-accurate alignment (equivariance), not throwing away positions."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Replace transposed convs with bilinear smoothing. Wrong. Skip connections complement upsampling paths rather than replacing them with smoothing."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Restore fine boundaries lost while downsampling. Correct. Concatenating high-resolution encoder maps supplies crisp edge detail alongside deep semantic context."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Compress output channels for image-level labels. Wrong. U-Net outputs full-resolution spatial masks rather than a single image-level classification vector."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is C. Concatenating high-resolution encoder maps supplies crisp edge detail alongside deep semantic context. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Anduril interview question \u00b7 defense \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #anduril #interviewprep",
+    "likes": 12780,
+    "saves": 1961,
+    "shares": 2386,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because enforce global shift invariance across o?? am I cook",
+        "likes": 351,
+        "time": "2h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "D?? it is cheaper right",
+        "likes": 85,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "close but no",
+            "likes": 84,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'batch normalization' and he just stared at me for 10 seconds",
+        "likes": 970,
+        "time": "6h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "D sounds like something a quantum would do. throwing up a little",
+        "likes": 30,
+        "time": "6h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped defense to production: D is the only answer that makes sense",
+        "likes": 724,
+        "time": "5h"
+      }
+    ]
+  }
+}

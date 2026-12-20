@@ -1,0 +1,148 @@
+{
+  "id": 226,
+  "type": "quiz",
+  "title": "Can you solve this Nvidia interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#76B900",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Nvidia",
+  "quiz": {
+    "scenario": "you are optimizing a vision model for tensor core throughput",
+    "question": "In Zeiler and Fergus's Deconvnet visualization method, what is the role of saved max-pooling 'switches'?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Store batch means for evaluation normalization",
+        "correct": false,
+        "explanation": "Running statistics belong to BatchNorm, which was introduced after the Deconvnet paper."
+      },
+      {
+        "letter": "B",
+        "text": "Track which neurons survived random dropout",
+        "correct": false,
+        "explanation": "Dropout masks are used during training regularization rather than inverting max-pooling."
+      },
+      {
+        "letter": "C",
+        "text": "Record argmax positions for sharp unpooling",
+        "correct": true,
+        "explanation": "Switches route pooled activations back to their exact winning coordinates; randomizing them blurs reconstructions."
+      },
+      {
+        "letter": "D",
+        "text": "Select which color channels receive zero-padding",
+        "correct": false,
+        "explanation": "Switches capture spatial locations inside pooling windows rather than channel padding rules."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#76B900"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Nvidia interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the GPU inference team at Nvidia. You are optimizing a vision model for tensor core throughput. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "In Zeiler and Fergus's Deconvnet visualization method, what is the role of saved max-pooling 'switches'?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Store batch means for evaluation normalization. Wrong. Running statistics belong to BatchNorm, which was introduced after the Deconvnet paper."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Track which neurons survived random dropout. Wrong. Dropout masks are used during training regularization rather than inverting max-pooling."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Record argmax positions for sharp unpooling. Correct. Switches route pooled activations back to their exact winning coordinates; randomizing them blurs reconstructions."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Select which color channels receive zero-padding. Wrong. Switches capture spatial locations inside pooling windows rather than channel padding rules."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is C. Switches route pooled activations back to their exact winning coordinates; randomizing them blurs reconstructions. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Nvidia interview question \u00b7 GPU inference \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #nvidia #interviewprep",
+    "likes": 36722,
+    "saves": 7538,
+    "shares": 2889,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "D because select which color channels receive zero?? am I cook",
+        "likes": 339,
+        "time": "6h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "A?? it is faster right",
+        "likes": 81,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "not quite bestie",
+            "likes": 174,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'more data' and he just stared at me for 10 seconds",
+        "likes": 509,
+        "time": "4h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "B sounds like something a LSTM would do. throwing up a little",
+        "likes": 26,
+        "time": "1h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped GPU inference to production: C is the only answer that makes sense",
+        "likes": 763,
+        "time": "2h"
+      }
+    ]
+  }
+}

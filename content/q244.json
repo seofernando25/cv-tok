@@ -1,0 +1,148 @@
+{
+  "id": 244,
+  "type": "quiz",
+  "title": "Can you solve this Google interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#4DA8FF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Google",
+  "quiz": {
+    "scenario": "your model must run real-time on a phone with no GPU",
+    "question": "In rectified stereo with parallel optical axes, what is the computational advantage of epipolar lines aligning horizontally?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Horizontal scanlines turn 2D search into 1D",
+        "correct": true,
+        "explanation": "The matching pixel for a point in one image lies along the same row in the opposing camera view."
+      },
+      {
+        "letter": "B",
+        "text": "Curved epipolar arcs remove camera calibration",
+        "correct": false,
+        "explanation": "Rectified stereo relies on calibrated camera geometry to achieve parallel scanline alignment."
+      },
+      {
+        "letter": "C",
+        "text": "Vertical epipolar bands require full 2D search",
+        "correct": false,
+        "explanation": "The key advantage is avoiding 2D search altogether by locking matches onto the same horizontal row."
+      },
+      {
+        "letter": "D",
+        "text": "Epipolar circles switch search to polar grids",
+        "correct": false,
+        "explanation": "Parallel optical axes push epipoles to infinity, turning epipolar lines straight and horizontal rather than circular."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#4DA8FF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Google interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the mobile ML team at Google. Your model must run real-time on a phone with no gpu. The stakes are high. What"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "In rectified stereo with parallel optical axes, what is the computational advantage of epipolar lines aligning horizontally?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Horizontal scanlines turn 2D search into 1D. Correct. The matching pixel for a point in one image lies along the same row in the opposing camera view."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Curved epipolar arcs remove camera calibration. Wrong. Rectified stereo relies on calibrated camera geometry to achieve parallel scanline alignment."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Vertical epipolar bands require full 2D search. Wrong. The key advantage is avoiding 2D search altogether by locking matches onto the same horizontal row."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Epipolar circles switch search to polar grids. Wrong. Parallel optical axes push epipoles to infinity, turning epipolar lines straight and horizontal rather than circular."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is A. The matching pixel for a point in one image lies along the same row in the opposing camera view. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Google interview question \u00b7 mobile ML \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #google #interviewprep",
+    "likes": 49570,
+    "saves": 3061,
+    "shares": 446,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because horizontal scanlines turn 2d search into?? am I cook",
+        "likes": 315,
+        "time": "6h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "C?? it is cheaper right",
+        "likes": 72,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "read option B again",
+            "likes": 111,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'uint8 quantization' and he just stared at me for 10 seconds",
+        "likes": 1160,
+        "time": "6h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "C sounds like something a quantum would do. throwing up a little",
+        "likes": 48,
+        "time": "6h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped mobile ML to production: D is the only answer that makes sense",
+        "likes": 823,
+        "time": "1h"
+      }
+    ]
+  }
+}

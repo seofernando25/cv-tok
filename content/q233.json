@@ -1,0 +1,140 @@
+{
+  "id": 233,
+  "type": "quiz",
+  "title": "Can you solve this Google interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#4DA8FF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Google",
+  "quiz": {
+    "scenario": "your model must run real-time on a phone with no GPU",
+    "question": "How do Dropout and Batch Normalization typically change behavior when switching from training to inference?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Dropout injects noise; BN zeroes half the units",
+        "correct": false,
+        "explanation": "Noise injection and unit dropping do not describe inference behavior for either layer."
+      },
+      {
+        "letter": "B",
+        "text": "Dropout turns off; BN uses running stats",
+        "correct": true,
+        "explanation": "Disabling Dropout yields deterministic full-capacity predictions, and running mean/variance avoid batch dependence."
+      },
+      {
+        "letter": "C",
+        "text": "Dropout stays active; BN drops affine scales",
+        "correct": false,
+        "explanation": "Keeping Dropout active corrupts test predictions stochastically, and BN keeps its learned gamma and beta."
+      },
+      {
+        "letter": "D",
+        "text": "Both recompute statistics per single image",
+        "correct": false,
+        "explanation": "Single-image statistics cannot form a batch estimate in BatchNorm and ignore Dropout's test-time identity behavior."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#4DA8FF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Google interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the mobile ML team at Google. Your model must run real-time on a phone with no gpu. The stakes are high. What"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "How do Dropout and Batch Normalization typically change behavior when switching from training to inference?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Dropout injects noise; BN zeroes half the units. Wrong. Noise injection and unit dropping do not describe inference behavior for either layer."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Dropout turns off; BN uses running stats. Correct. Disabling Dropout yields deterministic full-capacity predictions, and running mean/variance avoid batch dependence."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Dropout stays active; BN drops affine scales. Wrong. Keeping Dropout active corrupts test predictions stochastically, and BN keeps its learned gamma and beta."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Both recompute statistics per single image. Wrong. Single-image statistics cannot form a batch estimate in BatchNorm and ignore Dropout's test-time identity behavior."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is B. Disabling Dropout yields deterministic full-capacity predictions, and running mean/variance avoid batch dependence. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Google interview question \u00b7 mobile ML \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #google #interviewprep",
+    "likes": 49726,
+    "saves": 6600,
+    "shares": 1620,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because dropout injects noise; bn zeroes half th?? am I cook",
+        "likes": 337,
+        "time": "6h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "B?? everyone knows this right",
+        "likes": 92,
+        "time": "6h"
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'just use a bigger model' and he just stared at me for 10 seconds",
+        "likes": 1456,
+        "time": "4h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "B sounds like something a random forest would do. throwing up a little",
+        "likes": 43,
+        "time": "6h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped mobile ML to production: D is the only answer that makes sense",
+        "likes": 402,
+        "time": "5h"
+      }
+    ]
+  }
+}

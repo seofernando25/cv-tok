@@ -1,0 +1,148 @@
+{
+  "id": 231,
+  "type": "quiz",
+  "title": "Can you solve this Anduril interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#FF5C38",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Anduril",
+  "quiz": {
+    "scenario": "your drone must detect threats at the edge with no cloud",
+    "question": "Which combination of design choices reflects how ConvNeXt modernized ResNet using transformer-era insights?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Inverted bottlenecks, GELU, and LayerNorm",
+        "correct": true,
+        "explanation": "ConvNeXt pairs larger 7\u00d77 depthwise convs with inverted bottlenecks, fewer activations, GELU, and LayerNorm."
+      },
+      {
+        "letter": "B",
+        "text": "Local Response Normalization and 11\u00d711 kernels",
+        "correct": false,
+        "explanation": "LRN and 11\u00d711 input filters are legacy AlexNet choices that modern CNNs retired."
+      },
+      {
+        "letter": "C",
+        "text": "Stacked hourglass decoders with corner pooling",
+        "correct": false,
+        "explanation": "Hourglass backbones and corner pooling characterize CornerNet rather than ConvNeXt."
+      },
+      {
+        "letter": "D",
+        "text": "Haar integral filters with AdaBoost cascades",
+        "correct": false,
+        "explanation": "Integral images and AdaBoost cascades belong to the classical Viola-Jones face detector."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#FF5C38"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Anduril interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the defense team at Anduril. Your drone must detect threats at the edge with no cloud. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Which combination of design choices reflects how ConvNeXt modernized ResNet using transformer-era insights?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Inverted bottlenecks, GELU, and LayerNorm. Correct. ConvNeXt pairs larger 7 times 7 depthwise convs with inverted bottlenecks, fewer activations, GELU, and LayerNorm."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Local Response Normalization and 11 times 11 kernels. Wrong. LRN and 11 times 11 input filters are legacy AlexNet choices that modern CNNs retired."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Stacked hourglass decoders with corner pooling. Wrong. Hourglass backbones and corner pooling characterize CornerNet rather than ConvNeXt."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Haar integral filters with AdaBoost cascades. Wrong. Integral images and AdaBoost cascades belong to the classical Viola-Jones face detector."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is A. ConvNeXt pairs larger 7 times 7 depthwise convs with inverted bottlenecks, fewer activations, GELU, and LayerNorm. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Anduril interview question \u00b7 defense \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #anduril #interviewprep",
+    "likes": 6428,
+    "saves": 5604,
+    "shares": 2995,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because inverted bottlenecks, gelu, and layernor?? am I cook",
+        "likes": 188,
+        "time": "4h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "C?? i read it on a blog right",
+        "likes": 62,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the math says otherwise",
+            "likes": 88,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'more data' and he just stared at me for 10 seconds",
+        "likes": 678,
+        "time": "4h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "D sounds like something a XGBoost would do. throwing up a little",
+        "likes": 62,
+        "time": "5h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped defense to production: C is the only answer that makes sense",
+        "likes": 585,
+        "time": "4h"
+      }
+    ]
+  }
+}

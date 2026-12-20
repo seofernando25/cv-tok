@@ -1,0 +1,148 @@
+{
+  "id": 208,
+  "type": "quiz",
+  "title": "Can you solve this Tesla interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#E82127",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Tesla",
+  "quiz": {
+    "scenario": "your perception team needs to detect pedestrians in rain at night",
+    "question": "How do discriminative and generative models differ in the probability distributions they learn?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Discriminative fits P(y|x); generative fits P(x,y)",
+        "correct": true,
+        "explanation": "Discriminative models learn posterior boundaries directly while generative models model the joint or data likelihood."
+      },
+      {
+        "letter": "B",
+        "text": "Discriminative models maximize latent variance",
+        "correct": false,
+        "explanation": "Maximizing projected variance describes PCA rather than general discriminative classifiers."
+      },
+      {
+        "letter": "C",
+        "text": "Generative models emit only discrete class IDs",
+        "correct": false,
+        "explanation": "Generative models estimate continuous or discrete data distributions and can sample new inputs."
+      },
+      {
+        "letter": "D",
+        "text": "Generative models never accept labeled datasets",
+        "correct": false,
+        "explanation": "Class-conditional generative models routinely use labels to learn P(x|y) and P(y)."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#E82127"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Tesla interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the self-driving perception team at Tesla. Your perception team needs to detect pedestrians in rain at night. The stakes are high. What"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "How do discriminative and generative models differ in the probability distributions they learn?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Discriminative fits P(y|x); generative fits P(x,y). Correct. Discriminative models learn posterior boundaries directly while generative models model the joint or data likelihood."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Discriminative models maximize latent variance. Wrong. Maximizing projected variance describes PCA rather than general discriminative classifiers."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Generative models emit only discrete class IDs. Wrong. Generative models estimate continuous or discrete data distributions and can sample new inputs."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Generative models never accept labeled datasets. Wrong. Class-conditional generative models routinely use labels to learn P(x|y) and P(y)."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is A. Discriminative models learn posterior boundaries directly while generative models model the joint or data likelihood. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Tesla interview question \u00b7 self-driving perception \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #tesla #interviewprep",
+    "likes": 23288,
+    "saves": 1382,
+    "shares": 1775,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "C because generative models emit only discrete cla?? am I cook",
+        "likes": 276,
+        "time": "5h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "B?? i read it on a blog right",
+        "likes": 49,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the math says otherwise",
+            "likes": 199,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'just use a bigger model' and he just stared at me for 10 seconds",
+        "likes": 825,
+        "time": "2h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "C sounds like something a quantum would do. throwing up a little",
+        "likes": 54,
+        "time": "5h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped self-driving perception to production: C is the only answer that makes sense",
+        "likes": 949,
+        "time": "2h"
+      }
+    ]
+  }
+}

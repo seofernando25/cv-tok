@@ -1,0 +1,135 @@
+{
+  "id": 235,
+  "type": "quiz",
+  "title": "Can you solve this Meta interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#0866FF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Meta",
+  "quiz": {
+    "scenario": "your headset needs to track hands in real time",
+    "question": "In the R-CNN family, what replaced the slow external Selective Search proposal step inside Faster R-CNN?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "A Haar-feature cascade across image pyramids",
+        "correct": false,
+        "explanation": "Haar cascades belong to classical Viola-Jones detection rather than Faster R-CNN."
+      },
+      {
+        "letter": "B",
+        "text": "Paired corner pooling and embedding heatmaps",
+        "correct": false,
+        "explanation": "Corner pooling with paired heatmaps is the hallmark of anchor-free CornerNet."
+      },
+      {
+        "letter": "C",
+        "text": "Global average pooling on raw RGB patches",
+        "correct": false,
+        "explanation": "Global pooling collapses spatial coordinates required for proposing candidate boxes."
+      },
+      {
+        "letter": "D",
+        "text": "A learned Region Proposal Network with anchors",
+        "correct": true,
+        "explanation": "Faster R-CNN slides a small conv RPN over shared feature maps using multi-aspect anchor boxes."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#0866FF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Meta interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the AR/VR team at Meta. Your headset needs to track hands in real time. The stakes are high. What do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "In the R-CNN family, what replaced the slow external Selective Search proposal step inside Faster R-CNN?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. A Haar-feature cascade across image pyramids. Wrong. Haar cascades belong to classical Viola-Jones detection rather than Faster R-CNN."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Paired corner pooling and embedding heatmaps. Wrong. Corner pooling with paired heatmaps is the hallmark of anchor-free CornerNet."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Global average pooling on raw RGB patches. Wrong. Global pooling collapses spatial coordinates required for proposing candidate boxes."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. A learned Region Proposal Network with anchors. Correct. Faster R-CNN slides a small conv RPN over shared feature maps using multi-aspect anchor boxes."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is D. Faster R-CNN slides a small conv RPN over shared feature maps using multi-aspect anchor boxes. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Meta interview question \u00b7 AR/VR \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #meta #interviewprep",
+    "likes": 27729,
+    "saves": 7072,
+    "shares": 2749,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because a haar-feature cascade across image pyra?? am I cook",
+        "likes": 300,
+        "time": "2h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "D?? i read it on a blog right",
+        "likes": 74,
+        "time": "6h"
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'batch normalization' and he just stared at me for 10 seconds",
+        "likes": 1457,
+        "time": "4h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "A sounds like something a Haar cascade would do. throwing up a little",
+        "likes": 35,
+        "time": "2h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped AR/VR to production: B is the only answer that makes sense",
+        "likes": 970,
+        "time": "1h"
+      }
+    ]
+  }
+}

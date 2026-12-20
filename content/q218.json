@@ -1,0 +1,148 @@
+{
+  "id": 218,
+  "type": "quiz",
+  "title": "Can you solve this Waymo interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#00A7E1",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Waymo",
+  "quiz": {
+    "scenario": "your car must fuse lidar and camera in real time",
+    "question": "Which optimization method generally converges fastest near a smooth quadratic minimum when curvature varies sharply across axes?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Adam using diagonal gradient-variance scaling",
+        "correct": false,
+        "explanation": "Adam scales axes diagonally using first-order moments rather than capturing full off-diagonal Hessian curvature."
+      },
+      {
+        "letter": "B",
+        "text": "Fixed-rate SGD without momentum accumulation",
+        "correct": false,
+        "explanation": "First-order SGD zig-zags across steep narrow valleys without curvature information."
+      },
+      {
+        "letter": "C",
+        "text": "Newton's method using Hessian curvature steps",
+        "correct": true,
+        "explanation": "Second-order curvature rescaling points directly toward a quadratic minimum in dramatically fewer steps."
+      },
+      {
+        "letter": "D",
+        "text": "Heavy-ball momentum with cosine rate decay",
+        "correct": false,
+        "explanation": "Momentum dampens oscillations yet still relies purely on first-order gradient information."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#00A7E1"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Waymo interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the autonomous driving team at Waymo. Your car must fuse lidar and camera in real time. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Which optimization method generally converges fastest near a smooth quadratic minimum when curvature varies sharply across axes?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Adam using diagonal gradient-variance scaling. Wrong. Adam scales axes diagonally using first-order moments rather than capturing full off-diagonal Hessian curvature."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Fixed-rate SGD without momentum accumulation. Wrong. First-order SGD zig-zags across steep narrow valleys without curvature information."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Newton's method using Hessian curvature steps. Correct. Second-order curvature rescaling points directly toward a quadratic minimum in dramatically fewer steps."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Heavy-ball momentum with cosine rate decay. Wrong. Momentum dampens oscillations yet still relies purely on first-order gradient information."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is C. Second-order curvature rescaling points directly toward a quadratic minimum in dramatically fewer steps. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Waymo interview question \u00b7 autonomous driving \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #waymo #interviewprep",
+    "likes": 24684,
+    "saves": 6574,
+    "shares": 1154,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "D because heavy-ball momentum with cosine rate dec?? am I cook",
+        "likes": 311,
+        "time": "5h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "A?? i read it on a blog right",
+        "likes": 53,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the math says otherwise",
+            "likes": 51,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'more data' and he just stared at me for 10 seconds",
+        "likes": 1341,
+        "time": "5h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "A sounds like something a quantum would do. throwing up a little",
+        "likes": 60,
+        "time": "2h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped autonomous driving to production: A is the only answer that makes sense",
+        "likes": 348,
+        "time": "5h"
+      }
+    ]
+  }
+}

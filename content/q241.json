@@ -1,0 +1,148 @@
+{
+  "id": 241,
+  "type": "quiz",
+  "title": "Can you solve this Google interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#4DA8FF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Google",
+  "quiz": {
+    "scenario": "your model must run real-time on a phone with no GPU",
+    "question": "How does a Vision Transformer's (ViT) core spatial inductive bias contrast with a standard CNN?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "ViTs attend globally; CNNs focus locally first",
+        "correct": true,
+        "explanation": "Self-attention connects all patch tokens immediately, whereas CNNs expand receptive fields gradually through depth."
+      },
+      {
+        "letter": "B",
+        "text": "ViTs need less data due to strict spatial priors",
+        "correct": false,
+        "explanation": "Because ViTs have weaker spatial priors than CNNs, they typically need more data or stronger pretraining."
+      },
+      {
+        "letter": "C",
+        "text": "CNNs mix every distant pixel in layer one",
+        "correct": false,
+        "explanation": "Early convolutional kernels span only tiny local neighborhoods such as 3\u00d73 or 5\u00d75."
+      },
+      {
+        "letter": "D",
+        "text": "ViTs hard-code translation equivariance first",
+        "correct": false,
+        "explanation": "CNNs hard-code local translation equivariance via weight sharing; ViTs learn spatial patterns weakly from positions."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#4DA8FF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Google interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the mobile ML team at Google. Your model must run real-time on a phone with no gpu. The stakes are high. What"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "How does a Vision Transformer's (ViT) core spatial inductive bias contrast with a standard CNN?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. ViTs attend globally; CNNs focus locally first. Correct. Self-attention connects all patch tokens immediately, whereas CNNs expand receptive fields gradually through depth."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. ViTs need less data due to strict spatial priors. Wrong. Because ViTs have weaker spatial priors than CNNs, they typically need more data or stronger pretraining."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. CNNs mix every distant pixel in layer one. Wrong. Early convolutional kernels span only tiny local neighborhoods such as 3 times 3 or 5 times 5."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. ViTs hard-code translation equivariance first. Wrong. CNNs hard-code local translation equivariance via weight sharing; ViTs learn spatial patterns weakly from positions."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is A. Self-attention connects all patch tokens immediately, whereas CNNs expand receptive fields gradually through depth. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Google interview question \u00b7 mobile ML \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #google #interviewprep",
+    "likes": 39980,
+    "saves": 6494,
+    "shares": 2353,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "D because vits hard-code translation equivariance ?? am I cook",
+        "likes": 220,
+        "time": "6h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "D?? everyone knows this right",
+        "likes": 75,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "read option B again",
+            "likes": 122,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'batch normalization' and he just stared at me for 10 seconds",
+        "likes": 1451,
+        "time": "2h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "A sounds like something a SVM would do. throwing up a little",
+        "likes": 35,
+        "time": "1h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped mobile ML to production: A is the only answer that makes sense",
+        "likes": 587,
+        "time": "5h"
+      }
+    ]
+  }
+}

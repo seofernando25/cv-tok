@@ -1,0 +1,148 @@
+{
+  "id": 237,
+  "type": "quiz",
+  "title": "Can you solve this Google interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#4DA8FF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Google",
+  "quiz": {
+    "scenario": "your model must run real-time on a phone with no GPU",
+    "question": "How does CornerNet formulate object detection without relying on pre-defined anchor boxes?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Multi-scale anchor boxes scored via focal loss",
+        "correct": false,
+        "explanation": "This uses dense anchor boxes rather than CornerNet's anchor-free keypoint design."
+      },
+      {
+        "letter": "B",
+        "text": "Iterative 2D motion vectors across video pairs",
+        "correct": false,
+        "explanation": "Estimating pixel motion across frames defines optical flow rather than single-image CornerNet."
+      },
+      {
+        "letter": "C",
+        "text": "Pixel-wise masks refined by U-Net encoder skips",
+        "correct": false,
+        "explanation": "Dense per-pixel mask decoding characterizes semantic segmentation models like U-Net."
+      },
+      {
+        "letter": "D",
+        "text": "Paired corner keypoints via corner pooling",
+        "correct": true,
+        "explanation": "It predicts top-left and bottom-right corner heatmaps, offsets, and embeddings to group corners of each object."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#4DA8FF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Google interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the mobile ML team at Google. Your model must run real-time on a phone with no gpu. The stakes are high. What"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "How does CornerNet formulate object detection without relying on pre-defined anchor boxes?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Multi-scale anchor boxes scored via focal loss. Wrong. This uses dense anchor boxes rather than CornerNet's anchor-free keypoint design."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Iterative 2D motion vectors across video pairs. Wrong. Estimating pixel motion across frames defines optical flow rather than single-image CornerNet."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Pixel-wise masks refined by U-Net encoder skips. Wrong. Dense per-pixel mask decoding characterizes semantic segmentation models like U-Net."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Paired corner keypoints via corner pooling. Correct. It predicts top-left and bottom-right corner heatmaps, offsets, and embeddings to group corners of each object."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is D. It predicts top-left and bottom-right corner heatmaps, offsets, and embeddings to group corners of each object. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Google interview question \u00b7 mobile ML \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #google #interviewprep",
+    "likes": 45797,
+    "saves": 7080,
+    "shares": 686,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because multi-scale anchor boxes scored via foca?? am I cook",
+        "likes": 158,
+        "time": "6h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "A?? it is faster right",
+        "likes": 74,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "close but no",
+            "likes": 175,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'more data' and he just stared at me for 10 seconds",
+        "likes": 786,
+        "time": "3h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "A sounds like something a quantum would do. throwing up a little",
+        "likes": 76,
+        "time": "6h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped mobile ML to production: A is the only answer that makes sense",
+        "likes": 819,
+        "time": "4h"
+      }
+    ]
+  }
+}

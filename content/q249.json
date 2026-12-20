@@ -1,0 +1,140 @@
+{
+  "id": 249,
+  "type": "quiz",
+  "title": "Can you solve this Nvidia interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#76B900",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Nvidia",
+  "quiz": {
+    "scenario": "you are optimizing a vision model for tensor core throughput",
+    "question": "Why does STTR (Stereo Transformer) replace the classical 3D/4D stereo cost volume with cross-attention along epipolar lines?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "To build higher-resolution 4D disparity cubes",
+        "correct": false,
+        "explanation": "STTR aims to replace heavy volumetric cost tensors rather than enlarging them."
+      },
+      {
+        "letter": "B",
+        "text": "To synthesize mesh textures by diffusion steps",
+        "correct": false,
+        "explanation": "STTR estimates stereo correspondences/depth and is not a generative texture diffusion model."
+      },
+      {
+        "letter": "C",
+        "text": "To trade epipolar lines for bundle adjustment",
+        "correct": false,
+        "explanation": "STTR operates on rectified epipolar lines rather than running multi-view bundle adjustment."
+      },
+      {
+        "letter": "D",
+        "text": "To drop fixed disparity windows and cube memory",
+        "correct": true,
+        "explanation": "Cross-attention matches left-right epipolar tokens dynamically without hard-coding a maximum disparity range."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#76B900"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Nvidia interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the GPU inference team at Nvidia. You are optimizing a vision model for tensor core throughput. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Why does STTR (Stereo Transformer) replace the classical 3D/4D stereo cost volume with cross-attention along epipolar lines?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. To build higher-resolution 4D disparity cubes. Wrong. STTR aims to replace heavy volumetric cost tensors rather than enlarging them."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. To synthesize mesh textures by diffusion steps. Wrong. STTR estimates stereo correspondences/depth and is not a generative texture diffusion model."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. To trade epipolar lines for bundle adjustment. Wrong. STTR operates on rectified epipolar lines rather than running multi-view bundle adjustment."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. To drop fixed disparity windows and cube memory. Correct. Cross-attention matches left-right epipolar tokens dynamically without hard-coding a maximum disparity range."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is D. Cross-attention matches left-right epipolar tokens dynamically without hard-coding a maximum disparity range. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Nvidia interview question \u00b7 GPU inference \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #nvidia #interviewprep",
+    "likes": 22766,
+    "saves": 7349,
+    "shares": 2021,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because to build higher-resolution 4d disparity ?? am I cook",
+        "likes": 298,
+        "time": "5h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "D?? it is faster right",
+        "likes": 130,
+        "time": "6h"
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'uint8 quantization' and he just stared at me for 10 seconds",
+        "likes": 645,
+        "time": "2h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "B sounds like something a Haar cascade would do. throwing up a little",
+        "likes": 31,
+        "time": "5h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped GPU inference to production: D is the only answer that makes sense",
+        "likes": 848,
+        "time": "3h"
+      }
+    ]
+  }
+}

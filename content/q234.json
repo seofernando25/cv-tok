@@ -1,0 +1,140 @@
+{
+  "id": 234,
+  "type": "quiz",
+  "title": "Can you solve this Anduril interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#FF5C38",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Anduril",
+  "quiz": {
+    "scenario": "your drone must detect threats at the edge with no cloud",
+    "question": "Which training and validation loss curve pattern signals underfitting?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Both training and validation plateau high",
+        "correct": true,
+        "explanation": "When both losses remain high and stop improving, the model lacks capacity or optimization progress."
+      },
+      {
+        "letter": "B",
+        "text": "Validation stays steadily below training loss",
+        "correct": false,
+        "explanation": "A slight gap can occur with strong training regularization like Dropout, not classic underfitting."
+      },
+      {
+        "letter": "C",
+        "text": "Training drops near zero; validation climbs up",
+        "correct": false,
+        "explanation": "A widening gap with rising validation loss is the textbook signature of overfitting."
+      },
+      {
+        "letter": "D",
+        "text": "Training diverges upward; validation hits zero",
+        "correct": false,
+        "explanation": "Diverging training loss with zero validation loss is an inconsistent/unrealistic failure pattern."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#FF5C38"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Anduril interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the defense team at Anduril. Your drone must detect threats at the edge with no cloud. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Which training and validation loss curve pattern signals underfitting?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Both training and validation plateau high. Correct. When both losses remain high and stop improving, the model lacks capacity or optimization progress."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Validation stays steadily below training loss. Wrong. A slight gap can occur with strong training regularization like Dropout, not classic underfitting."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Training drops near zero; validation climbs up. Wrong. A widening gap with rising validation loss is the textbook signature of overfitting."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Training diverges upward; validation hits zero. Wrong. Diverging training loss with zero validation loss is an inconsistent/unrealistic failure pattern."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is A. When both losses remain high and stop improving, the model lacks capacity or optimization progress. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Anduril interview question \u00b7 defense \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #anduril #interviewprep",
+    "likes": 27403,
+    "saves": 6682,
+    "shares": 2957,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "C because training drops near zero; validation cli?? am I cook",
+        "likes": 391,
+        "time": "4h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "A?? everyone knows this right",
+        "likes": 100,
+        "time": "5h"
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'uint8 quantization' and he just stared at me for 10 seconds",
+        "likes": 1539,
+        "time": "5h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "A sounds like something a random forest would do. throwing up a little",
+        "likes": 35,
+        "time": "2h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped defense to production: B is the only answer that makes sense",
+        "likes": 523,
+        "time": "6h"
+      }
+    ]
+  }
+}

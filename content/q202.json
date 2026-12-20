@@ -1,0 +1,148 @@
+{
+  "id": 202,
+  "type": "quiz",
+  "title": "Can you solve this Lockheed Martin interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#005EB8",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Lockheed Martin",
+  "quiz": {
+    "scenario": "your satellite processes imagery on orbit with limited power",
+    "question": "Which property defines a classical point-processing operation such as gamma correction or intensity thresholding?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Each output uses a local patch of neighbors",
+        "correct": false,
+        "explanation": "Describes neighborhood operations like blurring or edge filters rather than point processing."
+      },
+      {
+        "letter": "B",
+        "text": "Each output mixes global Fourier coefficients",
+        "correct": false,
+        "explanation": "Refers to frequency-domain filtering, which draws on the whole spatial image at once."
+      },
+      {
+        "letter": "C",
+        "text": "Each output ranks pixels inside a sliding window",
+        "correct": false,
+        "explanation": "Describes order-statistic neighborhood filters such as median or min/max filtering."
+      },
+      {
+        "letter": "D",
+        "text": "Each output depends only on its own input pixel",
+        "correct": true,
+        "explanation": "Point processing applies a mapping s = T(r) independently to every individual pixel intensity."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#005EB8"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Lockheed Martin interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the aerospace team at Lockheed Martin. Your satellite processes imagery on orbit with limited power. The stakes are high. What do you"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Which property defines a classical point-processing operation such as gamma correction or intensity thresholding?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Each output uses a local patch of neighbors. Wrong. Describes neighborhood operations like blurring or edge filters rather than point processing."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Each output mixes global Fourier coefficients. Wrong. Refers to frequency-domain filtering, which draws on the whole spatial image at once."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Each output ranks pixels inside a sliding window. Wrong. Describes order-statistic neighborhood filters such as median or min/max filtering."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Each output depends only on its own input pixel. Correct. Point processing applies a mapping s = T(r) independently to every individual pixel intensity."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is D. Point processing applies a mapping s = T(r) independently to every individual pixel intensity. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Lockheed Martin interview question \u00b7 aerospace \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #lockheed martin #interviewprep",
+    "likes": 30266,
+    "saves": 2486,
+    "shares": 1825,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because each output uses a local patch of neighb?? am I cook",
+        "likes": 338,
+        "time": "2h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "A?? it is faster right",
+        "likes": 42,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the math says otherwise",
+            "likes": 122,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'uint8 quantization' and he just stared at me for 10 seconds",
+        "likes": 1066,
+        "time": "2h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "C sounds like something a SVM would do. throwing up a little",
+        "likes": 36,
+        "time": "4h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped aerospace to production: C is the only answer that makes sense",
+        "likes": 581,
+        "time": "4h"
+      }
+    ]
+  }
+}

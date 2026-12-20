@@ -1,0 +1,140 @@
+{
+  "id": 212,
+  "type": "quiz",
+  "title": "Can you solve this Anduril interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#FF5C38",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Anduril",
+  "quiz": {
+    "scenario": "your drone must detect threats at the edge with no cloud",
+    "question": "In Assignment 3's multi-task loss \\mathcal{L}_{\\text{cls}} + \\lambda \\mathcal{L}_{\\text{box}}, why is a scaling weight \\lambda needed alongside Smooth L1 box regression?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Cross-entropy can drown out tiny box gradients",
+        "correct": true,
+        "explanation": "Normalized coordinate residuals are much smaller than multi-class log-loss values, so \\lambda balances gradient magnitudes."
+      },
+      {
+        "letter": "B",
+        "text": "It converts discrete labels into continuous boxes",
+        "correct": false,
+        "explanation": "The task heads remain separate; \\lambda merely weights their contributions to the joint loss."
+      },
+      {
+        "letter": "C",
+        "text": "Smooth L1 requires \\lambda to stay positive-valued",
+        "correct": false,
+        "explanation": "Smooth L1 is non-negative by definition for any residual regardless of weighting."
+      },
+      {
+        "letter": "D",
+        "text": "The weight forces box outputs inside zero to one",
+        "correct": false,
+        "explanation": "Bounding box coordinates are constrained to [0, 1] by the regression head's Sigmoid activation."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#FF5C38"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Anduril interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the defense team at Anduril. Your drone must detect threats at the edge with no cloud. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "In Assignment 3's multi-task loss the classification plus box loss, why is a scaling weight lambda needed alongside Smooth L1 box regression?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Cross-entropy can drown out tiny box gradients. Correct. Normalized coordinate residuals are much smaller than multi-class log-loss values, so lambda balances gradient magnitudes."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. It converts discrete labels into continuous boxes. Wrong. The task heads remain separate; lambda merely weights their contributions to the joint loss."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Smooth L1 requires lambda to stay positive-valued. Wrong. Smooth L1 is non-negative by definition for any residual regardless of weighting."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. The weight forces box outputs inside zero to one. Wrong. Bounding box coordinates are constrained to [0, 1] by the regression head's Sigmoid activation."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is A. Normalized coordinate residuals are much smaller than multi-class log-loss values, so lambda balances gradient magnitudes. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Anduril interview question \u00b7 defense \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #anduril #interviewprep",
+    "likes": 30969,
+    "saves": 3492,
+    "shares": 2318,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "C because smooth l1 requires $\\lambda$ to stay pos?? am I cook",
+        "likes": 195,
+        "time": "4h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "A?? it is cheaper right",
+        "likes": 143,
+        "time": "1h"
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'batch normalization' and he just stared at me for 10 seconds",
+        "likes": 449,
+        "time": "2h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "A sounds like something a LSTM would do. throwing up a little",
+        "likes": 25,
+        "time": "4h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped defense to production: A is the only answer that makes sense",
+        "likes": 610,
+        "time": "1h"
+      }
+    ]
+  }
+}

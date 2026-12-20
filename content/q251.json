@@ -1,0 +1,140 @@
+{
+  "id": 251,
+  "type": "quiz",
+  "title": "Can you solve this Tesla interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#E82127",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Tesla",
+  "quiz": {
+    "scenario": "your perception team needs to detect pedestrians in rain at night",
+    "question": "Why does Masked Autoencoder (MAE) pretraining mask out about 75% of image patches, far higher than typical text masking rates?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "MAE decoders crash above a quarter visible",
+        "correct": false,
+        "explanation": "The lightweight decoder handles full token sequences including mask tokens without a 25% cap."
+      },
+      {
+        "letter": "B",
+        "text": "Higher masking forces class-label supervision",
+        "correct": false,
+        "explanation": "MAE stays purely self-supervised, predicting masked pixel values rather than class labels."
+      },
+      {
+        "letter": "C",
+        "text": "ViT patches hold less bits than single letters",
+        "correct": false,
+        "explanation": "Image patches contain dense pixel vectors and carry plenty of local signal, not fewer bits than letters."
+      },
+      {
+        "letter": "D",
+        "text": "High spatial redundancy makes small gaps easy",
+        "correct": true,
+        "explanation": "Neighboring image pixels correlate strongly, so low masking allows trivial interpolation instead of semantic learning."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#E82127"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Tesla interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the self-driving perception team at Tesla. Your perception team needs to detect pedestrians in rain at night. The stakes are high. What"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Why does Masked Autoencoder (MAE) pretraining mask out about 75% of image patches, far higher than typical text masking rates?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. MAE decoders crash above a quarter visible. Wrong. The lightweight decoder handles full token sequences including mask tokens without a 25% cap."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Higher masking forces class-label supervision. Wrong. MAE stays purely self-supervised, predicting masked pixel values rather than class labels."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. ViT patches hold less bits than single letters. Wrong. Image patches contain dense pixel vectors and carry plenty of local signal, not fewer bits than letters."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. High spatial redundancy makes small gaps easy. Correct. Neighboring image pixels correlate strongly, so low masking allows trivial interpolation instead of semantic learning."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is D. Neighboring image pixels correlate strongly, so low masking allows trivial interpolation instead of semantic learning. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Tesla interview question \u00b7 self-driving perception \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #tesla #interviewprep",
+    "likes": 34149,
+    "saves": 1265,
+    "shares": 2404,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "D because high spatial redundancy makes small gaps?? am I cook",
+        "likes": 380,
+        "time": "2h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "D?? everyone knows this right",
+        "likes": 137,
+        "time": "2h"
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'batch normalization' and he just stared at me for 10 seconds",
+        "likes": 1340,
+        "time": "6h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "C sounds like something a quantum would do. throwing up a little",
+        "likes": 38,
+        "time": "5h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped self-driving perception to production: A is the only answer that makes sense",
+        "likes": 707,
+        "time": "5h"
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "id": 214,
+  "type": "quiz",
+  "title": "Can you solve this Microsoft interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#00A4EF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Microsoft",
+  "quiz": {
+    "scenario": "you are serving a vision API to millions of users",
+    "question": "What happens mathematically if every hidden layer in a deep MLP uses a purely linear activation function?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Hidden bias vectors cancel out to zero values",
+        "correct": false,
+        "explanation": "Biases combine into a single effective bias vector rather than canceling to zero."
+      },
+      {
+        "letter": "B",
+        "text": "The network collapses into one linear mapping",
+        "correct": true,
+        "explanation": "Composing affine transformations yields W_eff X + b_eff, adding no non-linear boundary capacity."
+      },
+      {
+        "letter": "C",
+        "text": "Training loss diverges immediately to infinity",
+        "correct": false,
+        "explanation": "Linear networks remain convex for squared loss and can converge stably without diverging."
+      },
+      {
+        "letter": "D",
+        "text": "Parameter gradients double at every deep layer",
+        "correct": false,
+        "explanation": "Gradient magnitudes depend on singular values of weight matrices, not guaranteed doubling."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#00A4EF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Microsoft interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the cloud AI team at Microsoft. You are serving a vision api to millions of users. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "What happens mathematically if every hidden layer in a deep MLP uses a purely linear activation function?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Hidden bias vectors cancel out to zero values. Wrong. Biases combine into a single effective bias vector rather than canceling to zero."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. The network collapses into one linear mapping. Correct. Composing affine transformations yields W sub eff X + b sub eff, adding no non-linear boundary capacity."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Training loss diverges immediately to infinity. Wrong. Linear networks remain convex for squared loss and can converge stably without diverging."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Parameter gradients double at every deep layer. Wrong. Gradient magnitudes depend on singular values of weight matrices, not guaranteed doubling."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is B. Composing affine transformations yields W sub eff X + b sub eff, adding no non-linear boundary capacity. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Microsoft interview question \u00b7 cloud AI \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #microsoft #interviewprep",
+    "likes": 38900,
+    "saves": 1721,
+    "shares": 1050,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because hidden bias vectors cancel out to zero v?? am I cook",
+        "likes": 239,
+        "time": "4h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "C?? it is faster right",
+        "likes": 136,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the math says otherwise",
+            "likes": 196,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'batch normalization' and he just stared at me for 10 seconds",
+        "likes": 581,
+        "time": "5h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "B sounds like something a LSTM would do. throwing up a little",
+        "likes": 73,
+        "time": "1h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped cloud AI to production: C is the only answer that makes sense",
+        "likes": 355,
+        "time": "2h"
+      }
+    ]
+  }
+}

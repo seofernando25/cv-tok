@@ -1,0 +1,140 @@
+{
+  "id": 215,
+  "type": "quiz",
+  "title": "Can you solve this Lockheed Martin interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#005EB8",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Lockheed Martin",
+  "quiz": {
+    "scenario": "your satellite processes imagery on orbit with limited power",
+    "question": "When is forward-mode automatic differentiation more efficient than reverse-mode automatic differentiation (backpropagation)?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Few input dimensions feeding many outputs",
+        "correct": true,
+        "explanation": "Forward-mode computes a Jacobian column per input in one forward sweep, scaling with input count."
+      },
+      {
+        "letter": "B",
+        "text": "Non-smooth pooling layers inside vision heads",
+        "correct": false,
+        "explanation": "Layer smoothness does not invert the input-vs-output dimensionality trade-off of AutoDiff modes."
+      },
+      {
+        "letter": "C",
+        "text": "Many weight inputs feeding one scalar loss",
+        "correct": false,
+        "explanation": "This exact neural-network regime favors reverse-mode, which retrieves all gradients in one backward sweep."
+      },
+      {
+        "letter": "D",
+        "text": "Deep residual blocks with skip connections",
+        "correct": false,
+        "explanation": "Skip connections still feed millions of weight inputs into one scalar loss, favoring reverse-mode."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#005EB8"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Lockheed Martin interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the aerospace team at Lockheed Martin. Your satellite processes imagery on orbit with limited power. The stakes are high. What do you"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "When is forward-mode automatic differentiation more efficient than reverse-mode automatic differentiation (backpropagation)?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Few input dimensions feeding many outputs. Correct. Forward-mode computes a Jacobian column per input in one forward sweep, scaling with input count."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Non-smooth pooling layers inside vision heads. Wrong. Layer smoothness does not invert the input-vs-output dimensionality trade-off of AutoDiff modes."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Many weight inputs feeding one scalar loss. Wrong. This exact neural-network regime favors reverse-mode, which retrieves all gradients in one backward sweep."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Deep residual blocks with skip connections. Wrong. Skip connections still feed millions of weight inputs into one scalar loss, favoring reverse-mode."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is A. Forward-mode computes a Jacobian column per input in one forward sweep, scaling with input count. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Lockheed Martin interview question \u00b7 aerospace \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #lockheed martin #interviewprep",
+    "likes": 7886,
+    "saves": 4402,
+    "shares": 1374,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "C because many weight inputs feeding one scalar lo?? am I cook",
+        "likes": 259,
+        "time": "4h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "A?? everyone knows this right",
+        "likes": 99,
+        "time": "3h"
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'batch normalization' and he just stared at me for 10 seconds",
+        "likes": 1330,
+        "time": "5h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "C sounds like something a Haar cascade would do. throwing up a little",
+        "likes": 70,
+        "time": "1h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped aerospace to production: B is the only answer that makes sense",
+        "likes": 784,
+        "time": "4h"
+      }
+    ]
+  }
+}

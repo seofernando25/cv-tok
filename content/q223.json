@@ -1,0 +1,153 @@
+{
+  "id": 223,
+  "type": "quiz",
+  "title": "Can you solve this Google interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#4DA8FF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Google",
+  "quiz": {
+    "scenario": "your model must run real-time on a phone with no GPU",
+    "question": "How does a depthwise-separable convolution (used in MobileNet and Xception) cut parameters and computation?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "It replaces learned weights with fixed Haar masks",
+        "correct": false,
+        "explanation": "Both depthwise and pointwise kernels remain fully trainable parameters."
+      },
+      {
+        "letter": "B",
+        "text": "It splits spatial filtering from 1\u00d71 mixing",
+        "correct": true,
+        "explanation": "One K\u00d7K filter acts per input channel first, followed by 1\u00d71 pointwise convs combining channels."
+      },
+      {
+        "letter": "C",
+        "text": "It forces one kernel to cover all output depths",
+        "correct": false,
+        "explanation": "Pointwise projections still produce distinct linear combinations for each output channel."
+      },
+      {
+        "letter": "D",
+        "text": "It applies max pooling ahead of standard convs",
+        "correct": false,
+        "explanation": "Pooling reduces resolution rather than factorizing the spatial and channel dimensions of a filter."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#4DA8FF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Google interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the mobile ML team at Google. Your model must run real-time on a phone with no gpu. The stakes are high. What"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "How does a depthwise-separable convolution (used in MobileNet and Xception) cut parameters and computation?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. It replaces learned weights with fixed Haar masks. Wrong. Both depthwise and pointwise kernels remain fully trainable parameters."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. It splits spatial filtering from 1 times 1 mixing. Correct. One K times K filter acts per input channel first, followed by 1 times 1 pointwise convs combining"
+    },
+    {
+      "key": "opt-b-1",
+      "speaker": "HOST",
+      "narration": "channels."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. It forces one kernel to cover all output depths. Wrong. Pointwise projections still produce distinct linear combinations for each output channel."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. It applies max pooling ahead of standard convs. Wrong. Pooling reduces resolution rather than factorizing the spatial and channel dimensions of a filter."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is B. One K times K filter acts per input channel first, followed by 1 times 1 pointwise convs combining channels. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Google interview question \u00b7 mobile ML \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #google #interviewprep",
+    "likes": 26764,
+    "saves": 2045,
+    "shares": 1180,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "D because it applies max pooling ahead of standard?? am I cook",
+        "likes": 275,
+        "time": "5h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "A?? it is faster right",
+        "likes": 55,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the math says otherwise",
+            "likes": 64,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'more data' and he just stared at me for 10 seconds",
+        "likes": 1053,
+        "time": "6h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "C sounds like something a LSTM would do. throwing up a little",
+        "likes": 47,
+        "time": "2h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped mobile ML to production: C is the only answer that makes sense",
+        "likes": 519,
+        "time": "1h"
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "id": 204,
+  "type": "quiz",
+  "title": "Can you solve this Waymo interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#00A7E1",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Waymo",
+  "quiz": {
+    "scenario": "your car must fuse lidar and camera in real time",
+    "question": "What distinguishes formal mathematical 2D convolution from cross-correlation?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Formal convolution pads borders with reflections",
+        "correct": false,
+        "explanation": "Boundary padding choices are independent of whether the kernel is flipped."
+      },
+      {
+        "letter": "B",
+        "text": "Cross-correlation runs two separate 1D passes",
+        "correct": false,
+        "explanation": "Running two 1D passes describes separable filters rather than cross-correlation."
+      },
+      {
+        "letter": "C",
+        "text": "Formal convolution flips the kernel on both axes",
+        "correct": true,
+        "explanation": "Flipping horizontally and vertically gives formal convolution commutativity and associativity."
+      },
+      {
+        "letter": "D",
+        "text": "Cross-correlation divides patches by patch norm",
+        "correct": false,
+        "explanation": "Dividing by intensity norm specifically defines normalized cross-correlation (NCC)."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#00A7E1"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Waymo interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the autonomous driving team at Waymo. Your car must fuse lidar and camera in real time. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "What distinguishes formal mathematical 2D convolution from cross-correlation?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Formal convolution pads borders with reflections. Wrong. Boundary padding choices are independent of whether the kernel is flipped."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Cross-correlation runs two separate 1D passes. Wrong. Running two 1D passes describes separable filters rather than cross-correlation."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Formal convolution flips the kernel on both axes. Correct. Flipping horizontally and vertically gives formal convolution commutativity and associativity."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Cross-correlation divides patches by patch norm. Wrong. Dividing by intensity norm specifically defines normalized cross-correlation (NCC)."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is C. Flipping horizontally and vertically gives formal convolution commutativity and associativity. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Waymo interview question \u00b7 autonomous driving \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #waymo #interviewprep",
+    "likes": 31011,
+    "saves": 8117,
+    "shares": 235,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "C because formal convolution flips the kernel on b?? am I cook",
+        "likes": 177,
+        "time": "3h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "A?? i read it on a blog right",
+        "likes": 109,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "close but no",
+            "likes": 72,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'just use a bigger model' and he just stared at me for 10 seconds",
+        "likes": 1570,
+        "time": "2h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "B sounds like something a random forest would do. throwing up a little",
+        "likes": 21,
+        "time": "6h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped autonomous driving to production: A is the only answer that makes sense",
+        "likes": 597,
+        "time": "3h"
+      }
+    ]
+  }
+}

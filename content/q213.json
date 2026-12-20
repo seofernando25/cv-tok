@@ -1,0 +1,148 @@
+{
+  "id": 213,
+  "type": "quiz",
+  "title": "Can you solve this Google interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#4DA8FF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Google",
+  "quiz": {
+    "scenario": "your model must run real-time on a phone with no GPU",
+    "question": "Which sequence follows the standard transfer-learning workflow for adapting a pre-trained backbone to a new classification task with limited data?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Freeze backbone, drop old head, train new head",
+        "correct": true,
+        "explanation": "Freezing preserves general visual features while optimizing only the newly sized task-specific output layers."
+      },
+      {
+        "letter": "B",
+        "text": "Train the whole backbone at a high learning rate",
+        "correct": false,
+        "explanation": "Large early updates on a small dataset typically overwrite useful pre-trained representations."
+      },
+      {
+        "letter": "C",
+        "text": "Randomize early layers and retain the old head",
+        "correct": false,
+        "explanation": "Early conv layers hold reusable edges and textures; keeping the old head retains outdated class outputs."
+      },
+      {
+        "letter": "D",
+        "text": "Append a new softmax directly onto old logits",
+        "correct": false,
+        "explanation": "Old output logits remain locked to the original task's classes and discard rich pre-head features."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#4DA8FF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Google interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the mobile ML team at Google. Your model must run real-time on a phone with no gpu. The stakes are high. What"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Which sequence follows the standard transfer-learning workflow for adapting a pre-trained backbone to a new classification task with limited data?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Freeze backbone, drop old head, train new head. Correct. Freezing preserves general visual features while optimizing only the newly sized task-specific output layers."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Train the whole backbone at a high learning rate. Wrong. Large early updates on a small dataset typically overwrite useful pre-trained representations."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Randomize early layers and retain the old head. Wrong. Early conv layers hold reusable edges and textures; keeping the old head retains outdated class outputs."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Append a new softmax directly onto old logits. Wrong. Old output logits remain locked to the original task's classes and discard rich pre-head features."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is A. Freezing preserves general visual features while optimizing only the newly sized task-specific output layers. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Google interview question \u00b7 mobile ML \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #google #interviewprep",
+    "likes": 14971,
+    "saves": 9475,
+    "shares": 380,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "C because randomize early layers and retain the ol?? am I cook",
+        "likes": 229,
+        "time": "5h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "C?? it is cheaper right",
+        "likes": 93,
+        "time": "3h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "close but no",
+            "likes": 121,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'just use a bigger model' and he just stared at me for 10 seconds",
+        "likes": 496,
+        "time": "2h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "D sounds like something a random forest would do. throwing up a little",
+        "likes": 24,
+        "time": "5h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped mobile ML to production: B is the only answer that makes sense",
+        "likes": 913,
+        "time": "1h"
+      }
+    ]
+  }
+}

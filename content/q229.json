@@ -1,0 +1,148 @@
+{
+  "id": 229,
+  "type": "quiz",
+  "title": "Can you solve this Google interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#4DA8FF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Google",
+  "quiz": {
+    "scenario": "your model must run real-time on a phone with no GPU",
+    "question": "What is the main purpose of placing 1\u00d71 convolutions ahead of 3\u00d73 and 5\u00d75 branches inside a GoogLeNet Inception module?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Guarantee exact rotation-invariant feature maps",
+        "correct": false,
+        "explanation": "1\u00d71 pointwise convs mix channels at a single pixel without imparting rotation invariance."
+      },
+      {
+        "letter": "B",
+        "text": "Eliminate non-linearities from parallel paths",
+        "correct": false,
+        "explanation": "1\u00d71 bottleneck layers in Inception are paired with ReLU activations rather than removing them."
+      },
+      {
+        "letter": "C",
+        "text": "Upsample small maps to match original resolution",
+        "correct": false,
+        "explanation": "1\u00d71 convolutions keep spatial height and width unchanged."
+      },
+      {
+        "letter": "D",
+        "text": "Shrink channel depth as bottlenecks to cut cost",
+        "correct": true,
+        "explanation": "Projecting down incoming channels before wide spatial convolutions drastically lowers compute and parameters."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#4DA8FF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Google interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the mobile ML team at Google. Your model must run real-time on a phone with no gpu. The stakes are high. What"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "What is the main purpose of placing 1 times 1 convolutions ahead of 3 times 3 and 5 times 5 branches inside a GoogLeNet Inception module?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Guarantee exact rotation-invariant feature maps. Wrong. 1 times 1 pointwise convs mix channels at a single pixel without imparting rotation invariance."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Eliminate non-linearities from parallel paths. Wrong. 1 times 1 bottleneck layers in Inception are paired with ReLU activations rather than removing them."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Upsample small maps to match original resolution. Wrong. 1 times 1 convolutions keep spatial height and width unchanged."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Shrink channel depth as bottlenecks to cut cost. Correct. Projecting down incoming channels before wide spatial convolutions drastically lowers compute and parameters."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is D. Projecting down incoming channels before wide spatial convolutions drastically lowers compute and parameters. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Google interview question \u00b7 mobile ML \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #google #interviewprep",
+    "likes": 39655,
+    "saves": 3651,
+    "shares": 289,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "B because eliminate non-linearities from parallel ?? am I cook",
+        "likes": 136,
+        "time": "1h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "C?? it is faster right",
+        "likes": 90,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "not quite bestie",
+            "likes": 125,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'batch normalization' and he just stared at me for 10 seconds",
+        "likes": 1328,
+        "time": "6h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "B sounds like something a blockchain would do. throwing up a little",
+        "likes": 31,
+        "time": "6h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped mobile ML to production: D is the only answer that makes sense",
+        "likes": 423,
+        "time": "1h"
+      }
+    ]
+  }
+}

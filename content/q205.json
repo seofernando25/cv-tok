@@ -1,0 +1,148 @@
+{
+  "id": 205,
+  "type": "quiz",
+  "title": "Can you solve this Apple interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#A2AAAD",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Apple",
+  "quiz": {
+    "scenario": "your neural engine runs vision models on device",
+    "question": "Suppose three small linear kernels are formally convolved sequentially with a large image. Why does associativity speed this up?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Associativity removes intermediate weights",
+        "correct": false,
+        "explanation": "Fusing linear filters merges coefficients into a slightly larger kernel rather than dropping weights."
+      },
+      {
+        "letter": "B",
+        "text": "Combined kernels turn symmetric automatically",
+        "correct": false,
+        "explanation": "Convolving arbitrary asymmetric kernels does not force symmetry."
+      },
+      {
+        "letter": "C",
+        "text": "Small kernels can be fused before touching the image",
+        "correct": true,
+        "explanation": "Because (I * F1) * F2 * F3 = I * (F1 * F2 * F3), combining tiny filters first avoids repeated full-image passes."
+      },
+      {
+        "letter": "D",
+        "text": "Combined kernels skip all border handling",
+        "correct": false,
+        "explanation": "A fused larger kernel still needs appropriate boundary handling at image edges."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#A2AAAD"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Apple interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the on-device ML team at Apple. Your neural engine runs vision models on device. The stakes are high. What do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Suppose three small linear kernels are formally convolved sequentially with a large image. Why does associativity speed this up?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Associativity removes intermediate weights. Wrong. Fusing linear filters merges coefficients into a slightly larger kernel rather than dropping weights."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Combined kernels turn symmetric automatically. Wrong. Convolving arbitrary asymmetric kernels does not force symmetry."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Small kernels can be fused before touching the image. Correct. Because I times F1 times F2 times F3 = I times F1 times F2 times F3, combining tiny"
+    },
+    {
+      "key": "opt-c-1",
+      "speaker": "HOST",
+      "narration": "filters first avoids repeated full-image passes."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Combined kernels skip all border handling. Wrong. A fused larger kernel still needs appropriate boundary handling at image edges."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is C. Because I times F1 times F2 times F3 = I times F1 times F2 times F3, combining tiny filters first avoids repeated full-image passes. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Apple interview question \u00b7 on-device ML \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #apple #interviewprep",
+    "likes": 33469,
+    "saves": 1141,
+    "shares": 2272,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "B because combined kernels turn symmetric automati?? am I cook",
+        "likes": 293,
+        "time": "4h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "D?? i read it on a blog right",
+        "likes": 63,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "not quite bestie",
+            "likes": 171,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'uint8 quantization' and he just stared at me for 10 seconds",
+        "likes": 871,
+        "time": "4h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "A sounds like something a Haar cascade would do. throwing up a little",
+        "likes": 34,
+        "time": "6h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped on-device ML to production: B is the only answer that makes sense",
+        "likes": 739,
+        "time": "1h"
+      }
+    ]
+  }
+}

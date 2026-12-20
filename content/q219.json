@@ -1,0 +1,143 @@
+{
+  "id": 219,
+  "type": "quiz",
+  "title": "Can you solve this Apple interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#A2AAAD",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Apple",
+  "quiz": {
+    "scenario": "your neural engine runs vision models on device",
+    "question": "How does Nesterov accelerated momentum conceptually differ from classical momentum during parameter updates?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "It computes exact inverse Hessian projections",
+        "correct": false,
+        "explanation": "Nesterov remains a first-order optimizer and avoids forming or inverting Hessians."
+      },
+      {
+        "letter": "B",
+        "text": "It resets accumulated velocity every epoch end",
+        "correct": false,
+        "explanation": "Both methods carry velocity continuously across updates rather than resetting each epoch."
+      },
+      {
+        "letter": "C",
+        "text": "It normalizes each weight by squared gradients",
+        "correct": false,
+        "explanation": "Per-parameter adaptive scaling describes RMSProp/Adam rather than Nesterov momentum."
+      },
+      {
+        "letter": "D",
+        "text": "It measures the gradient at a lookahead point",
+        "correct": true,
+        "explanation": "By peeking ahead along the momentum vector first, Nesterov corrects overshoots earlier."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#A2AAAD"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Apple interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the on-device ML team at Apple. Your neural engine runs vision models on device. The stakes are high. What do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "How does Nesterov accelerated momentum conceptually differ from classical momentum during parameter updates?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. It computes exact inverse Hessian projections. Wrong. Nesterov remains a first-order optimizer and avoids forming or inverting Hessians."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. It resets accumulated velocity every epoch end. Wrong. Both methods carry velocity continuously across updates rather than resetting each epoch."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. It normalizes each weight by squared gradients. Wrong. Per-parameter adaptive scaling describes RMSProp/Adam rather than Nesterov momentum."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. It measures the gradient at a lookahead point. Correct. By peeking ahead along the momentum vector first, Nesterov corrects overshoots earlier."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is D. By peeking ahead along the momentum vector first, Nesterov corrects overshoots earlier. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Apple interview question \u00b7 on-device ML \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #apple #interviewprep",
+    "likes": 46774,
+    "saves": 4817,
+    "shares": 1205,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "B because it resets accumulated velocity every epo?? am I cook",
+        "likes": 246,
+        "time": "1h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "B?? it is faster right",
+        "likes": 61,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the math says otherwise",
+            "likes": 58,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'more data' and he just stared at me for 10 seconds",
+        "likes": 1592,
+        "time": "4h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "A sounds like something a random forest would do. throwing up a little",
+        "likes": 57,
+        "time": "6h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped on-device ML to production: C is the only answer that makes sense",
+        "likes": 787,
+        "time": "4h"
+      }
+    ]
+  }
+}

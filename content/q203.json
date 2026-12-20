@@ -1,0 +1,148 @@
+{
+  "id": 203,
+  "type": "quiz",
+  "title": "Can you solve this Nvidia interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#76B900",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Nvidia",
+  "quiz": {
+    "scenario": "you are optimizing a vision model for tensor core throughput",
+    "question": "Why is the median filter classified as a non-linear spatial filter?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sorting and picking the median breaks additivity",
+        "correct": true,
+        "explanation": "Order-statistic ranking does not obey F(ax1 + bx2) = aF(x1) + bF(x2)."
+      },
+      {
+        "letter": "B",
+        "text": "It shifts image borders by half a window step",
+        "correct": false,
+        "explanation": "Sub-pixel shifts or border offsets do not determine whether a filter obeys linearity."
+      },
+      {
+        "letter": "C",
+        "text": "It assigns unequal weights to corner pixels",
+        "correct": false,
+        "explanation": "Unequal fixed weights still form a linear weighted sum that satisfies superposition."
+      },
+      {
+        "letter": "D",
+        "text": "It removes high frequencies in Fourier space",
+        "correct": false,
+        "explanation": "Ideal low-pass frequency cutoffs are linear shift-invariant operations."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#76B900"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Nvidia interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the GPU inference team at Nvidia. You are optimizing a vision model for tensor core throughput. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Why is the median filter classified as a non-linear spatial filter?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Sorting and picking the median breaks additivity. Correct. Order-statistic ranking does not obey F(ax1 + bx2) = aF(x1) + bF(x2)."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. It shifts image borders by half a window step. Wrong. Sub-pixel shifts or border offsets do not determine whether a filter obeys linearity."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. It assigns unequal weights to corner pixels. Wrong. Unequal fixed weights still form a linear weighted sum that satisfies superposition."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. It removes high frequencies in Fourier space. Wrong. Ideal low-pass frequency cutoffs are linear shift-invariant operations."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is A. Order-statistic ranking does not obey F(ax1 + bx2) = aF(x1) + bF(x2). Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Nvidia interview question \u00b7 GPU inference \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #nvidia #interviewprep",
+    "likes": 10947,
+    "saves": 7502,
+    "shares": 1979,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "C because it assigns unequal weights to corner pix?? am I cook",
+        "likes": 208,
+        "time": "3h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "C?? it is faster right",
+        "likes": 146,
+        "time": "5h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "read option B again",
+            "likes": 75,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'batch normalization' and he just stared at me for 10 seconds",
+        "likes": 1554,
+        "time": "4h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "C sounds like something a Haar cascade would do. throwing up a little",
+        "likes": 72,
+        "time": "1h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped GPU inference to production: C is the only answer that makes sense",
+        "likes": 808,
+        "time": "5h"
+      }
+    ]
+  }
+}

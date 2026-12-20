@@ -1,0 +1,143 @@
+{
+  "id": 220,
+  "type": "quiz",
+  "title": "Can you solve this Meta interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#0866FF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Meta",
+  "quiz": {
+    "scenario": "your headset needs to track hands in real time",
+    "question": "Which structural prior distinguishes a standard convolutional layer from a fully connected layer?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Data-dependent attention scores per token pair",
+        "correct": false,
+        "explanation": "Input-dependent pairwise weighting characterizes self-attention rather than fixed-weight convolution."
+      },
+      {
+        "letter": "B",
+        "text": "Dense all-to-all connections across raw pixels",
+        "correct": false,
+        "explanation": "All-to-all connectivity describes a fully connected MLP layer with no spatial prior."
+      },
+      {
+        "letter": "C",
+        "text": "Separate unshared kernels at every spatial cell",
+        "correct": false,
+        "explanation": "Using distinct kernels at each pixel defines a locally connected layer rather than standard convolution."
+      },
+      {
+        "letter": "D",
+        "text": "Sparse local connectivity and shared weights",
+        "correct": true,
+        "explanation": "Forcing zero weights outside the kernel and tying them across positions yields translation equivariance."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#0866FF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Meta interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the AR/VR team at Meta. Your headset needs to track hands in real time. The stakes are high. What do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Which structural prior distinguishes a standard convolutional layer from a fully connected layer?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Data-dependent attention scores per token pair. Wrong. Input-dependent pairwise weighting characterizes self-attention rather than fixed-weight convolution."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Dense all-to-all connections across raw pixels. Wrong. All-to-all connectivity describes a fully connected MLP layer with no spatial prior."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Separate unshared kernels at every spatial cell. Wrong. Using distinct kernels at each pixel defines a locally connected layer rather than standard convolution."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Sparse local connectivity and shared weights. Correct. Forcing zero weights outside the kernel and tying them across positions yields translation equivariance."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is D. Forcing zero weights outside the kernel and tying them across positions yields translation equivariance. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Meta interview question \u00b7 AR/VR \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #meta #interviewprep",
+    "likes": 20270,
+    "saves": 5021,
+    "shares": 641,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because data-dependent attention scores per toke?? am I cook",
+        "likes": 214,
+        "time": "6h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "C?? it is cheaper right",
+        "likes": 45,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "not quite bestie",
+            "likes": 174,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'batch normalization' and he just stared at me for 10 seconds",
+        "likes": 453,
+        "time": "3h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "B sounds like something a random forest would do. throwing up a little",
+        "likes": 55,
+        "time": "3h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped AR/VR to production: A is the only answer that makes sense",
+        "likes": 447,
+        "time": "2h"
+      }
+    ]
+  }
+}

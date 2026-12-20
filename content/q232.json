@@ -1,0 +1,148 @@
+{
+  "id": 232,
+  "type": "quiz",
+  "title": "Can you solve this Anduril interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#FF5C38",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Anduril",
+  "quiz": {
+    "scenario": "your drone must detect threats at the edge with no cloud",
+    "question": "What classical method is mathematically equivalent to an undercomplete linear autoencoder minimizing squared reconstruction error?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Non-linear t-SNE neighborhood embedding",
+        "correct": false,
+        "explanation": "t-SNE optimizes local pairwise probability divergences rather than linear squared reconstruction."
+      },
+      {
+        "letter": "B",
+        "text": "A KL-regularized variational latent prior",
+        "correct": false,
+        "explanation": "KL-regularized probabilistic latents define VAEs, not deterministic linear autoencoders."
+      },
+      {
+        "letter": "C",
+        "text": "Principal Component Analysis (PCA) subspace",
+        "correct": true,
+        "explanation": "A linear bottleneck trained with L2 loss spans the same variance-maximizing principal directions as SVD/PCA."
+      },
+      {
+        "letter": "D",
+        "text": "Discrete centroid clustering via k-means",
+        "correct": false,
+        "explanation": "k-means assigns points to discrete cluster centers instead of projecting onto a continuous linear subspace."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#FF5C38"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Anduril interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the defense team at Anduril. Your drone must detect threats at the edge with no cloud. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "What classical method is mathematically equivalent to an undercomplete linear autoencoder minimizing squared reconstruction error?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Non-linear t-SNE neighborhood embedding. Wrong. t-SNE optimizes local pairwise probability divergences rather than linear squared reconstruction."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. A KL-regularized variational latent prior. Wrong. KL-regularized probabilistic latents define VAEs, not deterministic linear autoencoders."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Principal Component Analysis (PCA) subspace. Correct. A linear bottleneck trained with L2 loss spans the same variance-maximizing principal directions as SVD/PCA."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Discrete centroid clustering via k-means. Wrong. k-means assigns points to discrete cluster centers instead of projecting onto a continuous linear subspace."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is C. A linear bottleneck trained with L2 loss spans the same variance-maximizing principal directions as SVD/PCA. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Anduril interview question \u00b7 defense \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #anduril #interviewprep",
+    "likes": 23416,
+    "saves": 3856,
+    "shares": 1600,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "C because principal component analysis (pca) subsp?? am I cook",
+        "likes": 180,
+        "time": "4h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "A?? it is cheaper right",
+        "likes": 56,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "read option B again",
+            "likes": 187,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'uint8 quantization' and he just stared at me for 10 seconds",
+        "likes": 1182,
+        "time": "5h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "D sounds like something a LSTM would do. throwing up a little",
+        "likes": 25,
+        "time": "2h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped defense to production: C is the only answer that makes sense",
+        "likes": 987,
+        "time": "5h"
+      }
+    ]
+  }
+}

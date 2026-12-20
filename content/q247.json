@@ -1,0 +1,143 @@
+{
+  "id": 247,
+  "type": "quiz",
+  "title": "Can you solve this Meta interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#0866FF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Meta",
+  "quiz": {
+    "scenario": "your headset needs to track hands in real time",
+    "question": "When training optical flow with a photometric warping loss between frames I0 and I1, why are occluded pixels masked out?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Occluded regions carry infinite flow speeds",
+        "correct": false,
+        "explanation": "Occlusion arises from visibility changes behind foreground edges, not infinite motion vectors."
+      },
+      {
+        "letter": "B",
+        "text": "Warping turns static backgrounds negative-valued",
+        "correct": false,
+        "explanation": "Image warping samples existing frame intensities without negating them."
+      },
+      {
+        "letter": "C",
+        "text": "Photometric loss stops being differentiable",
+        "correct": false,
+        "explanation": "Photometric differences stay differentiable everywhere; the problem is semantic correspondence invalidity."
+      },
+      {
+        "letter": "D",
+        "text": "Occluded pixels lack a valid visible match",
+        "correct": true,
+        "explanation": "A pixel hidden in the other frame has no true correspondence, so penalizing color mismatch injects false error."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#0866FF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Meta interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the AR/VR team at Meta. Your headset needs to track hands in real time. The stakes are high. What do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "When training optical flow with a photometric warping loss between frames I0 and I1, why are occluded pixels masked out?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Occluded regions carry infinite flow speeds. Wrong. Occlusion arises from visibility changes behind foreground edges, not infinite motion vectors."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Warping turns static backgrounds negative-valued. Wrong. Image warping samples existing frame intensities without negating them."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Photometric loss stops being differentiable. Wrong. Photometric differences stay differentiable everywhere; the problem is semantic correspondence invalidity."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Occluded pixels lack a valid visible match. Correct. A pixel hidden in the other frame has no true correspondence, so penalizing color mismatch injects false error."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is D. A pixel hidden in the other frame has no true correspondence, so penalizing color mismatch injects false error. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Meta interview question \u00b7 AR/VR \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #meta #interviewprep",
+    "likes": 35032,
+    "saves": 7814,
+    "shares": 1310,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because occluded regions carry infinite flow spe?? am I cook",
+        "likes": 160,
+        "time": "5h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "B?? it is faster right",
+        "likes": 136,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "read option B again",
+            "likes": 184,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'more data' and he just stared at me for 10 seconds",
+        "likes": 1299,
+        "time": "2h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "A sounds like something a LSTM would do. throwing up a little",
+        "likes": 40,
+        "time": "2h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped AR/VR to production: C is the only answer that makes sense",
+        "likes": 427,
+        "time": "6h"
+      }
+    ]
+  }
+}

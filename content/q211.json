@@ -1,0 +1,148 @@
+{
+  "id": 211,
+  "type": "quiz",
+  "title": "Can you solve this Amazon interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#FF9900",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Amazon",
+  "quiz": {
+    "scenario": "your robot needs to grasp objects from a cluttered bin",
+    "question": "Why must Assignment 2 (stoneflies) and Assignment 3 (GTSRB traffic signs) be split by specimen ID or video track ID instead of randomly by image?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Near-duplicates leak identity across splits",
+        "correct": true,
+        "explanation": "Frames from the same track or specimen share lighting and backgrounds, letting models memorize instances instead of generalizing."
+      },
+      {
+        "letter": "B",
+        "text": "Random splits unbalance validation batch sizes",
+        "correct": false,
+        "explanation": "Random splitting produces even subset sizes; the hazard is shared instance identity across splits."
+      },
+      {
+        "letter": "C",
+        "text": "Cross-entropy requires grouped mini-batch keys",
+        "correct": false,
+        "explanation": "Standard cross-entropy acts per sample and does not require specimen or track grouping."
+      },
+      {
+        "letter": "D",
+        "text": "BatchNorm crashes on shuffled video frame orders",
+        "correct": false,
+        "explanation": "BatchNorm processes each image independently in a mini-batch without requiring temporal ordering."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#FF9900"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Amazon interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the warehouse robotics team at Amazon. Your robot needs to grasp objects from a cluttered bin. The stakes are high. What do"
+    },
+    {
+      "key": "setup-1",
+      "speaker": "HOST",
+      "narration": "you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Why must Assignment 2 (stoneflies) and Assignment 3 (GTSRB traffic signs) be split by specimen ID or video track ID instead of randomly by image?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Near-duplicates leak identity across splits. Correct. Frames from the same track or specimen share lighting and backgrounds, letting models memorize instances instead of generalizing."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. Random splits unbalance validation batch sizes. Wrong. Random splitting produces even subset sizes; the hazard is shared instance identity across splits."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Cross-entropy requires grouped mini-batch keys. Wrong. Standard cross-entropy acts per sample and does not require specimen or track grouping."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. BatchNorm crashes on shuffled video frame orders. Wrong. BatchNorm processes each image independently in a mini-batch without requiring temporal ordering."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is A. Frames from the same track or specimen share lighting and backgrounds, letting models memorize instances instead of generalizing. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Amazon interview question \u00b7 warehouse robotics \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #amazon #interviewprep",
+    "likes": 42021,
+    "saves": 7492,
+    "shares": 823,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "B because random splits unbalance validation batch?? am I cook",
+        "likes": 329,
+        "time": "6h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "C?? it is cheaper right",
+        "likes": 117,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "the math says otherwise",
+            "likes": 67,
+            "time": "2h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'batch normalization' and he just stared at me for 10 seconds",
+        "likes": 752,
+        "time": "5h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "D sounds like something a Haar cascade would do. throwing up a little",
+        "likes": 40,
+        "time": "4h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped warehouse robotics to production: D is the only answer that makes sense",
+        "likes": 700,
+        "time": "5h"
+      }
+    ]
+  }
+}

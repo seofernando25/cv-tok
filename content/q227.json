@@ -1,0 +1,143 @@
+{
+  "id": 227,
+  "type": "quiz",
+  "title": "Can you solve this Meta interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#0866FF",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Meta",
+  "quiz": {
+    "scenario": "your headset needs to track hands in real time",
+    "question": "Why does standard Xavier (Glorot) initialization underperform compared to He (Kaiming) initialization in deep ReLU networks?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Xavier assumes strictly positive input images",
+        "correct": false,
+        "explanation": "Xavier assumes zero-centered symmetric activations such as tanh or linear units."
+      },
+      {
+        "letter": "B",
+        "text": "ReLU zeroes negatives, shrinking variance",
+        "correct": true,
+        "explanation": "Because ReLU kills half the pre-activation distribution, He initialization scales variance up to preserve signal flow."
+      },
+      {
+        "letter": "C",
+        "text": "Xavier explodes weights on softmax classifiers",
+        "correct": false,
+        "explanation": "The mismatch happens in ReLU hidden layers where activations get halved, not specifically at softmax."
+      },
+      {
+        "letter": "D",
+        "text": "Xavier forces biases to large positive offsets",
+        "correct": false,
+        "explanation": "Xavier targets weight variance with zero-initialized biases rather than large positive shifts."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#0866FF"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Meta interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the AR/VR team at Meta. Your headset needs to track hands in real time. The stakes are high. What do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "Why does standard Xavier (Glorot) initialization underperform compared to He (Kaiming) initialization in deep ReLU networks?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. Xavier assumes strictly positive input images. Wrong. Xavier assumes zero-centered symmetric activations such as tanh or linear units."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. ReLU zeroes negatives, shrinking variance. Correct. Because ReLU kills half the pre-activation distribution, He initialization scales variance up to preserve signal flow."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. Xavier explodes weights on softmax classifiers. Wrong. The mismatch happens in ReLU hidden layers where activations get halved, not specifically at softmax."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. Xavier forces biases to large positive offsets. Wrong. Xavier targets weight variance with zero-initialized biases rather than large positive shifts."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is B. Because ReLU kills half the pre-activation distribution, He initialization scales variance up to preserve signal flow. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Meta interview question \u00b7 AR/VR \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #meta #interviewprep",
+    "likes": 31152,
+    "saves": 4609,
+    "shares": 2365,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "A because xavier assumes strictly positive input i?? am I cook",
+        "likes": 213,
+        "time": "3h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "C?? everyone knows this right",
+        "likes": 134,
+        "time": "2h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "read option B again",
+            "likes": 146,
+            "time": "1h"
+          }
+        ]
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'more data' and he just stared at me for 10 seconds",
+        "likes": 1153,
+        "time": "6h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "D sounds like something a blockchain would do. throwing up a little",
+        "likes": 43,
+        "time": "4h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped AR/VR to production: A is the only answer that makes sense",
+        "likes": 762,
+        "time": "4h"
+      }
+    ]
+  }
+}

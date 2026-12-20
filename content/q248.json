@@ -1,0 +1,135 @@
+{
+  "id": 248,
+  "type": "quiz",
+  "title": "Can you solve this Apple interview question?",
+  "format": "interview-quiz",
+  "module": "g-quiz",
+  "accent": "#A2AAAD",
+  "mood": "tense",
+  "captions": "bottom",
+  "posterBeat": "setup-0",
+  "company": "Apple",
+  "quiz": {
+    "scenario": "your neural engine runs vision models on device",
+    "question": "What is the key limitation of generating optical flow by unprojecting MoGe single-image depth estimates and reprojecting them with known camera motion?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "It fails on static scenes with camera motion",
+        "correct": false,
+        "explanation": "Static rigid scenes under known camera motion are precisely the setting where reprojection flow works."
+      },
+      {
+        "letter": "B",
+        "text": "It assumes a static scene, failing on movers",
+        "correct": true,
+        "explanation": "Reprojection captures ego-motion only and cannot account for independently moving objects in the scene."
+      },
+      {
+        "letter": "C",
+        "text": "It cannot estimate focal length from one view",
+        "correct": false,
+        "explanation": "MoGe specifically predicts both depth and camera focal length from a single image."
+      },
+      {
+        "letter": "D",
+        "text": "It requires synchronized stereo rigs at test",
+        "correct": false,
+        "explanation": "MoGe is a monocular predictor and does not require a dual-camera stereo rig."
+      }
+    ]
+  },
+  "cast": {
+    "HOST": {
+      "voice": "Charon",
+      "style": "urgent, smart, slightly playful \u2014 like a tech recruiter who actually understands the math",
+      "label": "INTERVIEWER",
+      "color": "#A2AAAD"
+    }
+  },
+  "beats": [
+    {
+      "key": "hook",
+      "speaker": "HOST",
+      "narration": "Can you solve this Apple interview question?"
+    },
+    {
+      "key": "setup-0",
+      "speaker": "HOST",
+      "narration": "You are on the on-device ML team at Apple. Your neural engine runs vision models on device. The stakes are high. What do you do?"
+    },
+    {
+      "key": "question",
+      "speaker": "HOST",
+      "narration": "What is the key limitation of generating optical flow by unprojecting MoGe single-image depth estimates and reprojecting them with known camera motion?",
+      "hold": 1.5,
+      "quizPause": true
+    },
+    {
+      "key": "opt-a",
+      "speaker": "HOST",
+      "narration": "Option A. It fails on static scenes with camera motion. Wrong. Static rigid scenes under known camera motion are precisely the setting where reprojection flow works."
+    },
+    {
+      "key": "opt-b",
+      "speaker": "HOST",
+      "narration": "Option B. It assumes a static scene, failing on movers. Correct. Reprojection captures ego-motion only and cannot account for independently moving objects in the scene."
+    },
+    {
+      "key": "opt-c",
+      "speaker": "HOST",
+      "narration": "Option C. It cannot estimate focal length from one view. Wrong. MoGe specifically predicts both depth and camera focal length from a single image."
+    },
+    {
+      "key": "opt-d",
+      "speaker": "HOST",
+      "narration": "Option D. It requires synchronized stereo rigs at test. Wrong. MoGe is a monocular predictor and does not require a dual-camera stereo rig."
+    },
+    {
+      "key": "outro",
+      "speaker": "HOST",
+      "narration": "The answer is B. Reprojection captures ego-motion only and cannot account for independently moving objects in the scene. Now you know. Drop your reasoning in the comments."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "Apple interview question \u00b7 on-device ML \u00b7 drop your answer below",
+    "hashtags": "#computervision #machinelearning #apple #interviewprep",
+    "likes": 32259,
+    "saves": 5441,
+    "shares": 1787,
+    "sound": "original sound \u00b7 cv.tok",
+    "comments": [
+      {
+        "user": "grad.student.wav",
+        "text": "D because it requires synchronized stereo rigs at ?? am I cook",
+        "likes": 275,
+        "time": "2h"
+      },
+      {
+        "user": "notsurejustguessing",
+        "text": "B?? everyone knows this right",
+        "likes": 109,
+        "time": "3h"
+      },
+      {
+        "user": "interview_prep_acct",
+        "text": "my interviewer asked this exact question last week. i said 'uint8 quantization' and he just stared at me for 10 seconds",
+        "likes": 490,
+        "time": "3h"
+      },
+      {
+        "user": "deep_fried_weights",
+        "text": "C sounds like something a blockchain would do. throwing up a little",
+        "likes": 22,
+        "time": "4h"
+      },
+      {
+        "user": "tech_lead_energy",
+        "text": "as someone who has shipped on-device ML to production: C is the only answer that makes sense",
+        "likes": 948,
+        "time": "4h"
+      }
+    ]
+  }
+}
