@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "They shrink weight counts below 1\u00d71 kernels",
+        "text": "Atrous conv tends to increase the number of model parameters",
         "correct": false,
-        "explanation": "Dilating a K\u00d7K kernel keeps the exact same parameter count as the standard K\u00d7K kernel."
+        "explanation": "Atrous conv uses the same kernel weights with gaps; parameters are unchanged."
       },
       {
         "letter": "B",
@@ -33,9 +33,9 @@
       },
       {
         "letter": "D",
-        "text": "They make outputs invariant to object rotation",
+        "text": "Atrous conv tends to require lower resolution input images",
         "correct": false,
-        "explanation": "Spacing kernel taps apart enlarges coverage but does not confer rotation invariance."
+        "explanation": "Atrous conv maintains resolution; it does not require lower-res input."
       }
     ]
   },
@@ -68,12 +68,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. They shrink weight counts below 1 times 1 kernels. Wrong. Dilating a K times K kernel keeps the exact same parameter count as the standard K times K"
-    },
-    {
-      "key": "opt-a-1",
-      "speaker": "HOST",
-      "narration": "kernel."
+      "narration": "Option A. Atrous conv tends to increase the number of model parameters. Wrong. Atrous conv uses the same kernel weights with gaps; parameters are unchanged."
     },
     {
       "key": "opt-b",
@@ -88,7 +83,7 @@
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. They make outputs invariant to object rotation. Wrong. Spacing kernel taps apart enlarges coverage but does not confer rotation invariance."
+      "narration": "Option D. Atrous conv tends to require lower resolution input images. Wrong. Atrous conv maintains resolution; it does not require lower-res input."
     },
     {
       "key": "outro",
@@ -107,7 +102,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "D because they make outputs invariant to object ro?? am I cook",
+        "text": "D because atrous conv tends to require lower resol?? am I cook",
         "likes": 114,
         "time": "5h"
       },

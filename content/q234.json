@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "Training drops near zero; validation climbs up",
+        "text": "Both losses decreasing steadily tends to indicate underfitting",
         "correct": false,
-        "explanation": "A widening gap with rising validation loss is the textbook signature of overfitting."
+        "explanation": "Both decreasing suggests good fitting; underfitting shows both plateauing high."
       },
       {
         "letter": "D",
-        "text": "Training diverges upward; validation hits zero",
+        "text": "Validation loss below training loss tends to indicate underfitting",
         "correct": false,
-        "explanation": "Diverging training loss with zero validation loss is an inconsistent/unrealistic failure pattern."
+        "explanation": "Val below train is unusual and suggests easy val set or leakage, not underfitting."
       }
     ]
   },
@@ -83,12 +83,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Training drops near zero; validation climbs up. Wrong. A widening gap with rising validation loss is the textbook signature of overfitting."
+      "narration": "Option C. Both losses decreasing steadily tends to indicate underfitting. Wrong. Both decreasing suggests good fitting; underfitting shows both plateauing high."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Training diverges upward; validation hits zero. Wrong. Diverging training loss with zero validation loss is an inconsistent/unrealistic failure pattern."
+      "narration": "Option D. Validation loss below training loss tends to indicate underfitting. Wrong. Val below train is unusual and suggests easy val set or leakage, not underfitting."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "C because training drops near zero; validation cli?? am I cook",
+        "text": "C because both losses decreasing steadily tends to?? am I cook",
         "likes": 391,
         "time": "4h"
       },

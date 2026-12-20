@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Predicting anchors only from the final 1\u00d71 map",
+        "text": "SSD tends to use the final feature map across scales",
         "correct": false,
-        "explanation": "A single 1\u00d71 map loses the fine spatial grid needed to localize multiple small objects."
+        "explanation": "SSD uses multiple feature maps at different scales for multi-scale detection."
       },
       {
         "letter": "B",
@@ -33,9 +33,9 @@
       },
       {
         "letter": "D",
-        "text": "Cropping and re-running VGG per proposed region",
+        "text": "SSD tends to process images at a single fixed resolution",
         "correct": false,
-        "explanation": "Running the CNN separately on thousands of warped crops describes original R-CNN."
+        "explanation": "SSD uses multiple scales within the network, not a single input resolution."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Predicting anchors only from the final 1 times 1 map. Wrong. A single 1 times 1 map loses the fine spatial grid needed to localize multiple small objects."
+      "narration": "Option A. SSD tends to use the final feature map across scales. Wrong. SSD uses multiple feature maps at different scales for multi-scale detection."
     },
     {
       "key": "opt-b",
@@ -88,7 +88,7 @@
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Cropping and re-running VGG per proposed region. Wrong. Running the CNN separately on thousands of warped crops describes original R-CNN."
+      "narration": "Option D. SSD tends to process images at a single fixed resolution. Wrong. SSD uses multiple scales within the network, not a single input resolution."
     },
     {
       "key": "outro",

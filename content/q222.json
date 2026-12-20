@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "It divides Fourier spectra to invert blurring",
+        "text": "Deconvolution tends to refer to deconvolving blur kernels",
         "correct": false,
-        "explanation": "Fourier division F = G / H is true mathematical deconvolution, not what CNN transposed conv layers perform."
+        "explanation": "Blur deconvolution is a different concept; the misnomer is about transposed conv for upsampling."
       },
       {
         "letter": "D",
-        "text": "It unpools ReLU maps via saved switch indices",
+        "text": "Transposed conv tends to reduce spatial resolution of feature maps",
         "correct": false,
-        "explanation": "Max-unpooling with saved argmax switches is the Deconvnet visualization trick, not a learned transposed conv."
+        "explanation": "Transposed conv increases resolution; it is used for upsampling."
       }
     ]
   },
@@ -83,12 +83,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. It divides Fourier spectra to invert blurring. Wrong. Fourier division F = G / H is true mathematical deconvolution, not what CNN transposed conv layers perform."
+      "narration": "Option C. Deconvolution tends to refer to deconvolving blur kernels. Wrong. Blur deconvolution is a different concept; the misnomer is about transposed conv for upsampling."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. It unpools ReLU maps via saved switch indices. Wrong. Max-unpooling with saved argmax switches is the Deconvnet visualization trick, not a learned transposed conv."
+      "narration": "Option D. Transposed conv tends to reduce spatial resolution of feature maps. Wrong. Transposed conv increases resolution; it is used for upsampling."
     },
     {
       "key": "outro",

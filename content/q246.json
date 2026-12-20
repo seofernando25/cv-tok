@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Lack of perspective projection in rectified views",
+        "text": "Commercial stereo tends to produce overly smooth depth maps",
         "correct": false,
-        "explanation": "Rectified stereo cameras remain perspective pinhole cameras."
+        "explanation": "The challenge is noisy/incomplete depth, not overly smooth maps."
       },
       {
         "letter": "B",
@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "Exact metric depth over-constraining focal cues",
+        "text": "Stereo depth tends to be too accurate for training data",
         "correct": false,
-        "explanation": "Binocular stereo often suffers from noise, holes, and scale ambiguity rather than overly exact labels."
+        "explanation": "Stereo depth has errors at boundaries and textureless regions; it is not too accurate."
       },
       {
         "letter": "D",
-        "text": "Overly dense labels across flat glossy mirrors",
+        "text": "Commercial stereo tends to work well across lighting conditions",
         "correct": false,
-        "explanation": "Glossy, reflective, and mirror-like surfaces typically produce missing or erroneous stereo matches."
+        "explanation": "Stereo struggles in low light, textureless areas, and with reflective surfaces."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Lack of perspective projection in rectified views. Wrong. Rectified stereo cameras remain perspective pinhole cameras."
+      "narration": "Option A. Commercial stereo tends to produce overly smooth depth maps. Wrong. The challenge is noisy/incomplete depth, not overly smooth maps."
     },
     {
       "key": "opt-b",
@@ -83,12 +83,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Exact metric depth over-constraining focal cues. Wrong. Binocular stereo often suffers from noise, holes, and scale ambiguity rather than overly exact labels."
+      "narration": "Option C. Stereo depth tends to be too accurate for training data. Wrong. Stereo depth has errors at boundaries and textureless regions; it is not too accurate."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Overly dense labels across flat glossy mirrors. Wrong. Glossy, reflective, and mirror-like surfaces typically produce missing or erroneous stereo matches."
+      "narration": "Option D. Commercial stereo tends to work well across lighting conditions. Wrong. Stereo struggles in low light, textureless areas, and with reflective surfaces."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "C because exact metric depth over-constraining foc?? am I cook",
+        "text": "C because stereo depth tends to be too accurate fo?? am I cook",
         "likes": 136,
         "time": "5h"
       },

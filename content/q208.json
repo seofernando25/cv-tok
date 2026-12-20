@@ -21,21 +21,21 @@
       },
       {
         "letter": "B",
-        "text": "Discriminative models maximize latent variance",
+        "text": "Discriminative models tend to maximize latent space variance",
         "correct": false,
-        "explanation": "Maximizing projected variance describes PCA rather than general discriminative classifiers."
+        "explanation": "Maximizing projected variance describes PCA, not discriminative classification."
       },
       {
         "letter": "C",
-        "text": "Generative models emit only discrete class IDs",
+        "text": "Generative models typically emit discrete class labels as output",
         "correct": false,
-        "explanation": "Generative models estimate continuous or discrete data distributions and can sample new inputs."
+        "explanation": "Generative models estimate data distributions and can emit continuous samples like images."
       },
       {
         "letter": "D",
-        "text": "Generative models never accept labeled datasets",
+        "text": "Generative models rarely benefit from labeled training data",
         "correct": false,
-        "explanation": "Class-conditional generative models routinely use labels to learn P(x|y) and P(y)."
+        "explanation": "Class-conditional generative models routinely use labels to guide generation."
       }
     ]
   },
@@ -78,17 +78,17 @@
     {
       "key": "opt-b",
       "speaker": "HOST",
-      "narration": "Option B. Discriminative models maximize latent variance. Wrong. Maximizing projected variance describes PCA rather than general discriminative classifiers."
+      "narration": "Option B. Discriminative models tend to maximize latent space variance. Wrong. Maximizing projected variance describes PCA, not discriminative classification."
     },
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Generative models emit only discrete class IDs. Wrong. Generative models estimate continuous or discrete data distributions and can sample new inputs."
+      "narration": "Option C. Generative models typically emit discrete class labels as output. Wrong. Generative models estimate data distributions and can emit continuous samples like images."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Generative models never accept labeled datasets. Wrong. Class-conditional generative models routinely use labels to learn P(x|y) and P(y)."
+      "narration": "Option D. Generative models rarely benefit from labeled training data. Wrong. Class-conditional generative models routinely use labels to guide generation."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "C because generative models emit only discrete cla?? am I cook",
+        "text": "C because generative models typically emit discret?? am I cook",
         "likes": 276,
         "time": "5h"
       },

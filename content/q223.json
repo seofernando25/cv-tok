@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "It replaces learned weights with fixed Haar masks",
+        "text": "It tends to replace learned weights with fixed Haar-like masks",
         "correct": false,
-        "explanation": "Both depthwise and pointwise kernels remain fully trainable parameters."
+        "explanation": "Both depthwise and pointwise kernels remain fully trainable; nothing is fixed."
       },
       {
         "letter": "B",
@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "It forces one kernel to cover all output depths",
+        "text": "It tends to collapse output channels into one shared kernel",
         "correct": false,
-        "explanation": "Pointwise projections still produce distinct linear combinations for each output channel."
+        "explanation": "Pointwise projections produce distinct combinations per output channel; depth is preserved."
       },
       {
         "letter": "D",
-        "text": "It applies max pooling ahead of standard convs",
+        "text": "It tends to apply max pooling before each standard convolution",
         "correct": false,
-        "explanation": "Pooling reduces resolution rather than factorizing the spatial and channel dimensions of a filter."
+        "explanation": "Pooling reduces resolution; it does not factorize spatial and channel dimensions."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. It replaces learned weights with fixed Haar masks. Wrong. Both depthwise and pointwise kernels remain fully trainable parameters."
+      "narration": "Option A. It tends to replace learned weights with fixed Haar-like masks. Wrong. Both depthwise and pointwise kernels remain fully trainable; nothing is fixed."
     },
     {
       "key": "opt-b",
@@ -88,12 +88,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. It forces one kernel to cover all output depths. Wrong. Pointwise projections still produce distinct linear combinations for each output channel."
+      "narration": "Option C. It tends to collapse output channels into one shared kernel. Wrong. Pointwise projections produce distinct combinations per output channel; depth is preserved."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. It applies max pooling ahead of standard convs. Wrong. Pooling reduces resolution rather than factorizing the spatial and channel dimensions of a filter."
+      "narration": "Option D. It tends to apply max pooling before each standard convolution. Wrong. Pooling reduces resolution; it does not factorize spatial and channel dimensions."
     },
     {
       "key": "outro",
@@ -112,7 +112,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "D because it applies max pooling ahead of standard?? am I cook",
+        "text": "D because it tends to apply max pooling before eac?? am I cook",
         "likes": 275,
         "time": "5h"
       },

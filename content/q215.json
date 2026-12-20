@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "Many weight inputs feeding one scalar loss",
+        "text": "Reverse-mode tends to require less memory than forward-mode",
         "correct": false,
-        "explanation": "This exact neural-network regime favors reverse-mode, which retrieves all gradients in one backward sweep."
+        "explanation": "Reverse-mode stores intermediate activations; it typically uses more memory."
       },
       {
         "letter": "D",
-        "text": "Deep residual blocks with skip connections",
+        "text": "Forward-mode tends to compute gradients more accurately",
         "correct": false,
-        "explanation": "Skip connections still feed millions of weight inputs into one scalar loss, favoring reverse-mode."
+        "explanation": "Both modes compute exact gradients; accuracy is equivalent."
       }
     ]
   },
@@ -83,12 +83,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Many weight inputs feeding one scalar loss. Wrong. This exact neural-network regime favors reverse-mode, which retrieves all gradients in one backward sweep."
+      "narration": "Option C. Reverse-mode tends to require less memory than forward-mode. Wrong. Reverse-mode stores intermediate activations; it typically uses more memory."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Deep residual blocks with skip connections. Wrong. Skip connections still feed millions of weight inputs into one scalar loss, favoring reverse-mode."
+      "narration": "Option D. Forward-mode tends to compute gradients more accurately. Wrong. Both modes compute exact gradients; accuracy is equivalent."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "C because many weight inputs feeding one scalar lo?? am I cook",
+        "text": "C because reverse-mode tends to require less memor?? am I cook",
         "likes": 259,
         "time": "4h"
       },

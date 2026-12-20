@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Store batch means for evaluation normalization",
+        "text": "Saved switches tend to record which pixels were max-pooled",
         "correct": false,
-        "explanation": "Running statistics belong to BatchNorm, which was introduced after the Deconvnet paper."
+        "explanation": "This is partially true but incomplete; switches enable exact unpooling to original positions."
       },
       {
         "letter": "B",
@@ -33,9 +33,9 @@
       },
       {
         "letter": "D",
-        "text": "Select which color channels receive zero-padding",
+        "text": "Saved switches tend to accelerate the forward pooling pass",
         "correct": false,
-        "explanation": "Switches capture spatial locations inside pooling windows rather than channel padding rules."
+        "explanation": "Switches are used in the backward/unpooling pass; they do not speed up forward pooling."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Store batch means for evaluation normalization. Wrong. Running statistics belong to BatchNorm, which was introduced after the Deconvnet paper."
+      "narration": "Option A. Saved switches tend to record which pixels were max-pooled. Wrong. This is partially true but incomplete; switches enable exact unpooling to original positions."
     },
     {
       "key": "opt-b",
@@ -88,7 +88,7 @@
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Select which color channels receive zero-padding. Wrong. Switches capture spatial locations inside pooling windows rather than channel padding rules."
+      "narration": "Option D. Saved switches tend to accelerate the forward pooling pass. Wrong. Switches are used in the backward/unpooling pass; they do not speed up forward pooling."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "D because select which color channels receive zero?? am I cook",
+        "text": "D because saved switches tend to accelerate the fo?? am I cook",
         "likes": 339,
         "time": "6h"
       },

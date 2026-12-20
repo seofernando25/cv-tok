@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "Stacked hourglass decoders with corner pooling",
+        "text": "ConvNeXt tends to remove residual connections for simplicity",
         "correct": false,
-        "explanation": "Hourglass backbones and corner pooling characterize CornerNet rather than ConvNeXt."
+        "explanation": "ConvNeXt keeps residual connections; they are fundamental to ResNet-style blocks."
       },
       {
         "letter": "D",
-        "text": "Haar integral filters with AdaBoost cascades",
+        "text": "ConvNeXt tends to use smaller 3x3 kernels throughout the network",
         "correct": false,
-        "explanation": "Integral images and AdaBoost cascades belong to the classical Viola-Jones face detector."
+        "explanation": "ConvNeXt increases to 7x7 kernels, inspired by Vision Transformers."
       }
     ]
   },
@@ -83,12 +83,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Stacked hourglass decoders with corner pooling. Wrong. Hourglass backbones and corner pooling characterize CornerNet rather than ConvNeXt."
+      "narration": "Option C. ConvNeXt tends to remove residual connections for simplicity. Wrong. ConvNeXt keeps residual connections; they are fundamental to ResNet-style blocks."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Haar integral filters with AdaBoost cascades. Wrong. Integral images and AdaBoost cascades belong to the classical Viola-Jones face detector."
+      "narration": "Option D. ConvNeXt tends to use smaller 3x3 kernels throughout the network. Wrong. ConvNeXt increases to 7x7 kernels, inspired by Vision Transformers."
     },
     {
       "key": "outro",

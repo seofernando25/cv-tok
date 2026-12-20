@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Adam using diagonal gradient-variance scaling",
+        "text": "Gradient descent with momentum tends to converge fastest",
         "correct": false,
-        "explanation": "Adam scales axes diagonally using first-order moments rather than capturing full off-diagonal Hessian curvature."
+        "explanation": "Near a quadratic minimum, Newton's method uses second-order info for fastest convergence."
       },
       {
         "letter": "B",
@@ -33,9 +33,9 @@
       },
       {
         "letter": "D",
-        "text": "Heavy-ball momentum with cosine rate decay",
+        "text": "Stochastic gradient descent tends to outperform alternative methods",
         "correct": false,
-        "explanation": "Momentum dampens oscillations yet still relies purely on first-order gradient information."
+        "explanation": "SGD is robust but slow near minima; second-order methods converge faster."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Adam using diagonal gradient-variance scaling. Wrong. Adam scales axes diagonally using first-order moments rather than capturing full off-diagonal Hessian curvature."
+      "narration": "Option A. Gradient descent with momentum tends to converge fastest. Wrong. Near a quadratic minimum, Newton's method uses second-order info for fastest convergence."
     },
     {
       "key": "opt-b",
@@ -88,7 +88,7 @@
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Heavy-ball momentum with cosine rate decay. Wrong. Momentum dampens oscillations yet still relies purely on first-order gradient information."
+      "narration": "Option D. Stochastic gradient descent tends to outperform alternative methods. Wrong. SGD is robust but slow near minima; second-order methods converge faster."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "D because heavy-ball momentum with cosine rate dec?? am I cook",
+        "text": "D because stochastic gradient descent tends to out?? am I cook",
         "likes": 311,
         "time": "5h"
       },

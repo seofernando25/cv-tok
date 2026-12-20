@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Occluded regions carry infinite flow speeds",
+        "text": "Photometric loss tends to require ground-truth flow for training",
         "correct": false,
-        "explanation": "Occlusion arises from visibility changes behind foreground edges, not infinite motion vectors."
+        "explanation": "Photometric loss is self-supervised; it warps one frame to another without GT flow."
       },
       {
         "letter": "B",
@@ -27,9 +27,9 @@
       },
       {
         "letter": "C",
-        "text": "Photometric loss stops being differentiable",
+        "text": "Photometric loss tends to ignore occlusions between frames",
         "correct": false,
-        "explanation": "Photometric differences stay differentiable everywhere; the problem is semantic correspondence invalidity."
+        "explanation": "Occlusions are a key challenge; masks or robust losses handle them."
       },
       {
         "letter": "D",
@@ -68,7 +68,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Occluded regions carry infinite flow speeds. Wrong. Occlusion arises from visibility changes behind foreground edges, not infinite motion vectors."
+      "narration": "Option A. Photometric loss tends to require ground-truth flow for training. Wrong. Photometric loss is self-supervised; it warps one frame to another without GT flow."
     },
     {
       "key": "opt-b",
@@ -78,7 +78,7 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Photometric loss stops being differentiable. Wrong. Photometric differences stay differentiable everywhere; the problem is semantic correspondence invalidity."
+      "narration": "Option C. Photometric loss tends to ignore occlusions between frames. Wrong. Occlusions are a key challenge; masks or robust losses handle them."
     },
     {
       "key": "opt-d",
@@ -102,7 +102,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "A because occluded regions carry infinite flow spe?? am I cook",
+        "text": "A because photometric loss tends to require ground?? am I cook",
         "likes": 160,
         "time": "5h"
       },

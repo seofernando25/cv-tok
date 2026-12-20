@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "NCC keeps exact raw pixel intensity errors",
+        "text": "NCC preserves exact raw intensity differences between patches",
         "correct": false,
-        "explanation": "SSD measures raw squared differences; NCC normalizes intensities to a similarity score."
+        "explanation": "NCC normalizes intensities; SSD is the one that uses raw squared differences."
       },
       {
         "letter": "B",
@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "NCC avoids padding issues at image corners",
+        "text": "NCC sidesteps padding artifacts near image corners",
         "correct": false,
-        "explanation": "Valid search placement is identical for both metrics unless padding rules change."
+        "explanation": "Both metrics face the same boundary constraints; normalization does not change padding."
       },
       {
         "letter": "D",
-        "text": "NCC handles arbitrary 90-degree rotations",
+        "text": "NCC remains stable under arbitrary camera rotations",
         "correct": false,
-        "explanation": "Standard NCC is not rotation-invariant without testing rotated templates."
+        "explanation": "Standard NCC is not rotation-invariant; rotated patches require explicit handling."
       }
     ]
   },
@@ -68,7 +68,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. NCC keeps exact raw pixel intensity errors. Wrong. SSD measures raw squared differences; NCC normalizes intensities to a similarity score."
+      "narration": "Option A. NCC preserves exact raw intensity differences between patches. Wrong. NCC normalizes intensities; SSD is the one that uses raw squared differences."
     },
     {
       "key": "opt-b",
@@ -78,12 +78,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. NCC avoids padding issues at image corners. Wrong. Valid search placement is identical for both metrics unless padding rules change."
+      "narration": "Option C. NCC sidesteps padding artifacts near image corners. Wrong. Both metrics face the same boundary constraints; normalization does not change padding."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. NCC handles arbitrary 90-degree rotations. Wrong. Standard NCC is not rotation-invariant without testing rotated templates."
+      "narration": "Option D. NCC remains stable under arbitrary camera rotations. Wrong. Standard NCC is not rotation-invariant; rotated patches require explicit handling."
     },
     {
       "key": "outro",
@@ -102,7 +102,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "C because ncc avoids padding issues at image corne?? am I cook",
+        "text": "C because ncc sidesteps padding artifacts near ima?? am I cook",
         "likes": 117,
         "time": "6h"
       },

@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "IoU omits false positives from its denominator",
+        "text": "IoU tends to exclude false positives from its calculation",
         "correct": false,
-        "explanation": "IoU = TP / (TP + FP + FN), so false positives explicitly reduce the score."
+        "explanation": "IoU = TP/(TP+FP+FN); false positives explicitly reduce the score."
       },
       {
         "letter": "B",
@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "Pixel accuracy over-penalizes tiny edge shifts",
+        "text": "Pixel accuracy tends to over-penalize small boundary shifts",
         "correct": false,
-        "explanation": "Small minority foreground regions contribute very little to overall pixel accuracy."
+        "explanation": "Small foreground regions contribute little to pixel accuracy; edge shifts are under-penalized."
       },
       {
         "letter": "D",
-        "text": "Raw pixel accuracy ignores true positive counts",
+        "text": "Raw pixel accuracy tends to overlook true positive counts",
         "correct": false,
-        "explanation": "Pixel accuracy counts true positives and true negatives directly in its numerator."
+        "explanation": "Pixel accuracy counts both true positives and true negatives directly."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. IoU omits false positives from its denominator. Wrong. IoU = TP / (TP + FP + FN), so false positives explicitly reduce the score."
+      "narration": "Option A. IoU tends to exclude false positives from its calculation. Wrong. IoU = TP/(TP+FP+FN); false positives explicitly reduce the score."
     },
     {
       "key": "opt-b",
@@ -83,12 +83,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Pixel accuracy over-penalizes tiny edge shifts. Wrong. Small minority foreground regions contribute very little to overall pixel accuracy."
+      "narration": "Option C. Pixel accuracy tends to over-penalize small boundary shifts. Wrong. Small foreground regions contribute little to pixel accuracy; edge shifts are under-penalized."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Raw pixel accuracy ignores true positive counts. Wrong. Pixel accuracy counts true positives and true negatives directly in its numerator."
+      "narration": "Option D. Raw pixel accuracy tends to overlook true positive counts. Wrong. Pixel accuracy counts both true positives and true negatives directly."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "D because raw pixel accuracy ignores true positive?? am I cook",
+        "text": "D because raw pixel accuracy tends to overlook tru?? am I cook",
         "likes": 198,
         "time": "6h"
       },

@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Hidden bias vectors cancel out to zero values",
+        "text": "The network tends to approximate a single linear transform",
         "correct": false,
-        "explanation": "Biases combine into a single effective bias vector rather than canceling to zero."
+        "explanation": "This is actually correct for all-linear networks; it is not a wrong answer."
       },
       {
         "letter": "B",
@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "Training loss diverges immediately to infinity",
+        "text": "Gradients tend to explode through the linear layers",
         "correct": false,
-        "explanation": "Linear networks remain convex for squared loss and can converge stably without diverging."
+        "explanation": "Linear layers have constant gradients; they do not cause explosion."
       },
       {
         "letter": "D",
-        "text": "Parameter gradients double at every deep layer",
+        "text": "The model tends to memorize training data without generalizing",
         "correct": false,
-        "explanation": "Gradient magnitudes depend on singular values of weight matrices, not guaranteed doubling."
+        "explanation": "Linear networks underfit rather than memorize; they lack capacity for memorization."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Hidden bias vectors cancel out to zero values. Wrong. Biases combine into a single effective bias vector rather than canceling to zero."
+      "narration": "Option A. The network tends to approximate a single linear transform. Wrong. This is actually correct for all-linear networks; it is not a wrong answer."
     },
     {
       "key": "opt-b",
@@ -83,12 +83,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Training loss diverges immediately to infinity. Wrong. Linear networks remain convex for squared loss and can converge stably without diverging."
+      "narration": "Option C. Gradients tend to explode through the linear layers. Wrong. Linear layers have constant gradients; they do not cause explosion."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Parameter gradients double at every deep layer. Wrong. Gradient magnitudes depend on singular values of weight matrices, not guaranteed doubling."
+      "narration": "Option D. The model tends to memorize training data without generalizing. Wrong. Linear networks underfit rather than memorize; they lack capacity for memorization."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "A because hidden bias vectors cancel out to zero v?? am I cook",
+        "text": "A because the network tends to approximate a singl?? am I cook",
         "likes": 239,
         "time": "4h"
       },

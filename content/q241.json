@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "CNNs mix every distant pixel in layer one",
+        "text": "ViT tends to use local receptive fields like convolutions",
         "correct": false,
-        "explanation": "Early convolutional kernels span only tiny local neighborhoods such as 3\u00d73 or 5\u00d75."
+        "explanation": "ViT uses global self-attention; local receptive fields define CNNs."
       },
       {
         "letter": "D",
-        "text": "ViTs hard-code translation equivariance first",
+        "text": "ViT tends to require less training data than CNNs",
         "correct": false,
-        "explanation": "CNNs hard-code local translation equivariance via weight sharing; ViTs learn spatial patterns weakly from positions."
+        "explanation": "ViT typically requires more data to learn spatial relationships that CNNs have built-in."
       }
     ]
   },
@@ -83,12 +83,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. CNNs mix every distant pixel in layer one. Wrong. Early convolutional kernels span only tiny local neighborhoods such as 3 times 3 or 5 times 5."
+      "narration": "Option C. ViT tends to use local receptive fields like convolutions. Wrong. ViT uses global self-attention; local receptive fields define CNNs."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. ViTs hard-code translation equivariance first. Wrong. CNNs hard-code local translation equivariance via weight sharing; ViTs learn spatial patterns weakly from positions."
+      "narration": "Option D. ViT tends to require less training data than CNNs. Wrong. ViT typically requires more data to learn spatial relationships that CNNs have built-in."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "D because vits hard-code translation equivariance ?? am I cook",
+        "text": "D because vit tends to require less training data ?? am I cook",
         "likes": 220,
         "time": "6h"
       },

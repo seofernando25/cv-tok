@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Multi-scale anchor boxes scored via focal loss",
+        "text": "CornerNet tends to use anchor boxes with learned offsets",
         "correct": false,
-        "explanation": "This uses dense anchor boxes rather than CornerNet's anchor-free keypoint design."
+        "explanation": "CornerNet is anchor-free; it detects corners directly without anchors."
       },
       {
         "letter": "B",
@@ -27,9 +27,9 @@
       },
       {
         "letter": "C",
-        "text": "Pixel-wise masks refined by U-Net encoder skips",
+        "text": "CornerNet tends to rely on a region proposal network",
         "correct": false,
-        "explanation": "Dense per-pixel mask decoding characterizes semantic segmentation models like U-Net."
+        "explanation": "CornerNet is proposal-free; it detects objects via corner points."
       },
       {
         "letter": "D",
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Multi-scale anchor boxes scored via focal loss. Wrong. This uses dense anchor boxes rather than CornerNet's anchor-free keypoint design."
+      "narration": "Option A. CornerNet tends to use anchor boxes with learned offsets. Wrong. CornerNet is anchor-free; it detects corners directly without anchors."
     },
     {
       "key": "opt-b",
@@ -83,7 +83,7 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Pixel-wise masks refined by U-Net encoder skips. Wrong. Dense per-pixel mask decoding characterizes semantic segmentation models like U-Net."
+      "narration": "Option C. CornerNet tends to rely on a region proposal network. Wrong. CornerNet is proposal-free; it detects objects via corner points."
     },
     {
       "key": "opt-d",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "A because multi-scale anchor boxes scored via foca?? am I cook",
+        "text": "A because cornernet tends to use anchor boxes with?? am I cook",
         "likes": 158,
         "time": "6h"
       },

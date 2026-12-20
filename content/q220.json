@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Data-dependent attention scores per token pair",
+        "text": "Convolutional layers tend to share weights across spatial positions",
         "correct": false,
-        "explanation": "Input-dependent pairwise weighting characterizes self-attention rather than fixed-weight convolution."
+        "explanation": "This is true of conv layers; it does not distinguish them from fully connected in the way asked."
       },
       {
         "letter": "B",
@@ -27,9 +27,9 @@
       },
       {
         "letter": "C",
-        "text": "Separate unshared kernels at every spatial cell",
+        "text": "Fully connected layers tend to use local receptive fields",
         "correct": false,
-        "explanation": "Using distinct kernels at each pixel defines a locally connected layer rather than standard convolution."
+        "explanation": "Fully connected layers have global receptive fields; local fields define convolutions."
       },
       {
         "letter": "D",
@@ -68,7 +68,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Data-dependent attention scores per token pair. Wrong. Input-dependent pairwise weighting characterizes self-attention rather than fixed-weight convolution."
+      "narration": "Option A. Convolutional layers tend to share weights across spatial positions. Wrong. This is true of conv layers; it does not distinguish them from fully connected in the way asked."
     },
     {
       "key": "opt-b",
@@ -78,7 +78,7 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Separate unshared kernels at every spatial cell. Wrong. Using distinct kernels at each pixel defines a locally connected layer rather than standard convolution."
+      "narration": "Option C. Fully connected layers tend to use local receptive fields. Wrong. Fully connected layers have global receptive fields; local fields define convolutions."
     },
     {
       "key": "opt-d",
@@ -102,7 +102,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "A because data-dependent attention scores per toke?? am I cook",
+        "text": "A because convolutional layers tend to share weigh?? am I cook",
         "likes": 214,
         "time": "6h"
       },

@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Locally connected layers preserve shift equivariance",
+        "text": "Tiled layers tend to share weights across positions globally",
         "correct": false,
-        "explanation": "Without weight sharing across positions, strict shift equivariance is lost."
+        "explanation": "Tiled layers share within tiles but not globally; full sharing defines standard conv."
       },
       {
         "letter": "B",
@@ -33,9 +33,9 @@
       },
       {
         "letter": "D",
-        "text": "Tiled conv flips filters before applying strides",
+        "text": "Tiled layers tend to eliminate the need for padding",
         "correct": false,
-        "explanation": "Kernel flipping distinguishes formal convolution from cross-correlation, not tiled layouts."
+        "explanation": "Tiling affects weight sharing, not boundary handling; padding is still needed."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Locally connected layers preserve shift equivariance. Wrong. Without weight sharing across positions, strict shift equivariance is lost."
+      "narration": "Option A. Tiled layers tend to share weights across positions globally. Wrong. Tiled layers share within tiles but not globally; full sharing defines standard conv."
     },
     {
       "key": "opt-b",
@@ -88,7 +88,7 @@
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Tiled conv flips filters before applying strides. Wrong. Kernel flipping distinguishes formal convolution from cross-correlation, not tiled layouts."
+      "narration": "Option D. Tiled layers tend to eliminate the need for padding. Wrong. Tiling affects weight sharing, not boundary handling; padding is still needed."
     },
     {
       "key": "outro",

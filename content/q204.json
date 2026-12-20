@@ -15,15 +15,15 @@
     "options": [
       {
         "letter": "A",
-        "text": "Formal convolution pads borders with reflections",
+        "text": "Formal convolution uses reflective padding at the borders",
         "correct": false,
-        "explanation": "Boundary padding choices are independent of whether the kernel is flipped."
+        "explanation": "Padding strategy is independent of whether the kernel is flipped."
       },
       {
         "letter": "B",
-        "text": "Cross-correlation runs two separate 1D passes",
+        "text": "Cross-correlation decomposes into two sequential 1D passes",
         "correct": false,
-        "explanation": "Running two 1D passes describes separable filters rather than cross-correlation."
+        "explanation": "Separable 1D passes describe filter factorization, not the conv/corr distinction."
       },
       {
         "letter": "C",
@@ -33,9 +33,9 @@
       },
       {
         "letter": "D",
-        "text": "Cross-correlation divides patches by patch norm",
+        "text": "Cross-correlation normalizes each patch by its intensity norm",
         "correct": false,
-        "explanation": "Dividing by intensity norm specifically defines normalized cross-correlation (NCC)."
+        "explanation": "Patch normalization defines NCC, a specific variant, not cross-correlation itself."
       }
     ]
   },
@@ -73,12 +73,12 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Formal convolution pads borders with reflections. Wrong. Boundary padding choices are independent of whether the kernel is flipped."
+      "narration": "Option A. Formal convolution uses reflective padding at the borders. Wrong. Padding strategy is independent of whether the kernel is flipped."
     },
     {
       "key": "opt-b",
       "speaker": "HOST",
-      "narration": "Option B. Cross-correlation runs two separate 1D passes. Wrong. Running two 1D passes describes separable filters rather than cross-correlation."
+      "narration": "Option B. Cross-correlation decomposes into two sequential 1D passes. Wrong. Separable 1D passes describe filter factorization, not the conv/corr distinction."
     },
     {
       "key": "opt-c",
@@ -88,7 +88,7 @@
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Cross-correlation divides patches by patch norm. Wrong. Dividing by intensity norm specifically defines normalized cross-correlation (NCC)."
+      "narration": "Option D. Cross-correlation normalizes each patch by its intensity norm. Wrong. Patch normalization defines NCC, a specific variant, not cross-correlation itself."
     },
     {
       "key": "outro",

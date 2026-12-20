@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "Smooth L1 requires \\lambda to stay positive-valued",
+        "text": "Smooth L1 requires lambda to remain strictly positive",
         "correct": false,
-        "explanation": "Smooth L1 is non-negative by definition for any residual regardless of weighting."
+        "explanation": "Lambda is a weight; Smooth L1 itself does not constrain its sign."
       },
       {
         "letter": "D",
-        "text": "The weight forces box outputs inside zero to one",
+        "text": "The box loss tends to use cross-entropy over coordinates",
         "correct": false,
-        "explanation": "Bounding box coordinates are constrained to [0, 1] by the regression head's Sigmoid activation."
+        "explanation": "Box regression uses Smooth L1 or L2 on coordinates, not cross-entropy."
       }
     ]
   },
@@ -83,12 +83,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Smooth L1 requires lambda to stay positive-valued. Wrong. Smooth L1 is non-negative by definition for any residual regardless of weighting."
+      "narration": "Option C. Smooth L1 requires lambda to remain strictly positive. Wrong. Lambda is a weight; Smooth L1 itself does not constrain its sign."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. The weight forces box outputs inside zero to one. Wrong. Bounding box coordinates are constrained to [0, 1] by the regression head's Sigmoid activation."
+      "narration": "Option D. The box loss tends to use cross-entropy over coordinates. Wrong. Box regression uses Smooth L1 or L2 on coordinates, not cross-entropy."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "C because smooth l1 requires $\\lambda$ to stay pos?? am I cook",
+        "text": "C because smooth l1 requires lambda to remain stri?? am I cook",
         "likes": 195,
         "time": "4h"
       },

@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "To avoid spatial feature maps inside the decoder",
+        "text": "The image encoder tends to be lightweight for mobile deployment",
         "correct": false,
-        "explanation": "The mask decoder explicitly fuses spatial image embeddings with prompt tokens to emit masks."
+        "explanation": "SAM's image encoder is heavy (ViT); the prompt encoder is lightweight."
       },
       {
         "letter": "B",
@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "To retrain backbone weights for each new user",
+        "text": "The mask decoder tends to run once per image",
         "correct": false,
-        "explanation": "SAM runs zero-shot inference with frozen weights driven solely by prompt embeddings."
+        "explanation": "The mask decoder runs per prompt; the image encoder runs once per image."
       },
       {
         "letter": "D",
-        "text": "To re-encode the image after every click prompt",
+        "text": "The prompt encoder tends to process the full image pixels",
         "correct": false,
-        "explanation": "Re-running the heavy ViT per click would destroy interactive latency; embeddings are computed once."
+        "explanation": "The prompt encoder processes sparse prompts (points, boxes); the image encoder processes pixels."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. To avoid spatial feature maps inside the decoder. Wrong. The mask decoder explicitly fuses spatial image embeddings with prompt tokens to emit masks."
+      "narration": "Option A. The image encoder tends to be lightweight for mobile deployment. Wrong. SAM's image encoder is heavy (ViT); the prompt encoder is lightweight."
     },
     {
       "key": "opt-b",
@@ -83,12 +83,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. To retrain backbone weights for each new user. Wrong. SAM runs zero-shot inference with frozen weights driven solely by prompt embeddings."
+      "narration": "Option C. The mask decoder tends to run once per image. Wrong. The mask decoder runs per prompt; the image encoder runs once per image."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. To re-encode the image after every click prompt. Wrong. Re-running the heavy ViT per click would destroy interactive latency; embeddings are computed once."
+      "narration": "Option D. The prompt encoder tends to process the full image pixels. Wrong. The prompt encoder processes sparse prompts (points, boxes); the image encoder processes pixels."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "D because to re-encode the image after every click?? am I cook",
+        "text": "D because the prompt encoder tends to process the ?? am I cook",
         "likes": 172,
         "time": "4h"
       },

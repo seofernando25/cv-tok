@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Attention removes channels before the box head",
+        "text": "Positional encodings tend to reduce attention accuracy",
         "correct": false,
-        "explanation": "Self-attention preserves embedding channel dimensions (96 in that block) rather than dropping them."
+        "explanation": "Positional encodings provide spatial information; they typically improve accuracy."
       },
       {
         "letter": "B",
@@ -33,9 +33,9 @@
       },
       {
         "letter": "D",
-        "text": "Smooth L1 ignores gradients from self-attention",
+        "text": "Positional encodings tend to increase computational cost significantly",
         "correct": false,
-        "explanation": "Backpropagation flows normally through attention weights into earlier features."
+        "explanation": "Positional encodings add minimal cost; the main cost is the attention matrix itself."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Attention removes channels before the box head. Wrong. Self-attention preserves embedding channel dimensions (96 in that block) rather than dropping them."
+      "narration": "Option A. Positional encodings tend to reduce attention accuracy. Wrong. Positional encodings provide spatial information; they typically improve accuracy."
     },
     {
       "key": "opt-b",
@@ -88,7 +88,7 @@
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Smooth L1 ignores gradients from self-attention. Wrong. Backpropagation flows normally through attention weights into earlier features."
+      "narration": "Option D. Positional encodings tend to increase computational cost significantly. Wrong. Positional encodings add minimal cost; the main cost is the attention matrix itself."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "A because attention removes channels before the bo?? am I cook",
+        "text": "A because positional encodings tend to reduce atte?? am I cook",
         "likes": 235,
         "time": "1h"
       },

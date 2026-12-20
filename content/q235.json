@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "A Haar-feature cascade across image pyramids",
+        "text": "Fast R-CNN tends to replace Selective Search with a learned RPN",
         "correct": false,
-        "explanation": "Haar cascades belong to classical Viola-Jones detection rather than Faster R-CNN."
+        "explanation": "This describes Faster R-CNN, not Fast R-CNN. Fast R-CNN still uses Selective Search."
       },
       {
         "letter": "B",
@@ -27,9 +27,9 @@
       },
       {
         "letter": "C",
-        "text": "Global average pooling on raw RGB patches",
+        "text": "R-CNN tends to eliminate region proposals entirely",
         "correct": false,
-        "explanation": "Global pooling collapses spatial coordinates required for proposing candidate boxes."
+        "explanation": "R-CNN introduced region proposals with CNNs; it did not eliminate them."
       },
       {
         "letter": "D",
@@ -68,7 +68,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. A Haar-feature cascade across image pyramids. Wrong. Haar cascades belong to classical Viola-Jones detection rather than Faster R-CNN."
+      "narration": "Option A. Fast R-CNN tends to replace Selective Search with a learned RPN. Wrong. This describes Faster R-CNN, not Fast R-CNN. Fast R-CNN still uses Selective Search."
     },
     {
       "key": "opt-b",
@@ -78,7 +78,7 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Global average pooling on raw RGB patches. Wrong. Global pooling collapses spatial coordinates required for proposing candidate boxes."
+      "narration": "Option C. R-CNN tends to eliminate region proposals entirely. Wrong. R-CNN introduced region proposals with CNNs; it did not eliminate them."
     },
     {
       "key": "opt-d",
@@ -102,7 +102,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "A because a haar-feature cascade across image pyra?? am I cook",
+        "text": "A because fast r-cnn tends to replace selective se?? am I cook",
         "likes": 300,
         "time": "2h"
       },

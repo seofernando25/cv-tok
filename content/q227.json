@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Xavier assumes strictly positive input images",
+        "text": "Xavier tends to work better for ReLU-based deep networks",
         "correct": false,
-        "explanation": "Xavier assumes zero-centered symmetric activations such as tanh or linear units."
+        "explanation": "Xavier assumes symmetric activations; He initialization is designed for ReLU."
       },
       {
         "letter": "B",
@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "Xavier explodes weights on softmax classifiers",
+        "text": "Xavier tends to cause activation explosions in deep networks",
         "correct": false,
-        "explanation": "The mismatch happens in ReLU hidden layers where activations get halved, not specifically at softmax."
+        "explanation": "Xavier can cause vanishing signals with ReLU; explosion is more associated with poor scaling up."
       },
       {
         "letter": "D",
-        "text": "Xavier forces biases to large positive offsets",
+        "text": "He initialization tends to use smaller weights than Xavier",
         "correct": false,
-        "explanation": "Xavier targets weight variance with zero-initialized biases rather than large positive shifts."
+        "explanation": "He uses larger variance (sqrt(2/fan_in)) vs Xavier (sqrt(1/fan_in)); He weights are larger."
       }
     ]
   },
@@ -68,7 +68,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Xavier assumes strictly positive input images. Wrong. Xavier assumes zero-centered symmetric activations such as tanh or linear units."
+      "narration": "Option A. Xavier tends to work better for ReLU-based deep networks. Wrong. Xavier assumes symmetric activations; He initialization is designed for ReLU."
     },
     {
       "key": "opt-b",
@@ -78,12 +78,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Xavier explodes weights on softmax classifiers. Wrong. The mismatch happens in ReLU hidden layers where activations get halved, not specifically at softmax."
+      "narration": "Option C. Xavier tends to cause activation explosions in deep networks. Wrong. Xavier can cause vanishing signals with ReLU; explosion is more associated with poor scaling up."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Xavier forces biases to large positive offsets. Wrong. Xavier targets weight variance with zero-initialized biases rather than large positive shifts."
+      "narration": "Option D. He initialization tends to use smaller weights than Xavier. Wrong. He uses larger variance (sqrt(2/fan sub in)) vs Xavier (sqrt(1/fan sub in)); He weights are larger."
     },
     {
       "key": "outro",
@@ -102,7 +102,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "A because xavier assumes strictly positive input i?? am I cook",
+        "text": "A because xavier tends to work better for relu-bas?? am I cook",
         "likes": 213,
         "time": "3h"
       },

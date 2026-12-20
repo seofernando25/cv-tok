@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "It computes exact inverse Hessian projections",
+        "text": "Nesterov momentum tends to use a larger effective step size",
         "correct": false,
-        "explanation": "Nesterov remains a first-order optimizer and avoids forming or inverting Hessians."
+        "explanation": "Nesterov uses a lookahead gradient; the step size is not inherently larger."
       },
       {
         "letter": "B",
@@ -27,9 +27,9 @@
       },
       {
         "letter": "C",
-        "text": "It normalizes each weight by squared gradients",
+        "text": "Nesterov momentum tends to ignore the previous velocity",
         "correct": false,
-        "explanation": "Per-parameter adaptive scaling describes RMSProp/Adam rather than Nesterov momentum."
+        "explanation": "Nesterov builds on classical momentum and uses velocity; it does not ignore it."
       },
       {
         "letter": "D",
@@ -68,7 +68,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. It computes exact inverse Hessian projections. Wrong. Nesterov remains a first-order optimizer and avoids forming or inverting Hessians."
+      "narration": "Option A. Nesterov momentum tends to use a larger effective step size. Wrong. Nesterov uses a lookahead gradient; the step size is not inherently larger."
     },
     {
       "key": "opt-b",
@@ -78,7 +78,7 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. It normalizes each weight by squared gradients. Wrong. Per-parameter adaptive scaling describes RMSProp/Adam rather than Nesterov momentum."
+      "narration": "Option C. Nesterov momentum tends to ignore the previous velocity. Wrong. Nesterov builds on classical momentum and uses velocity; it does not ignore it."
     },
     {
       "key": "opt-d",

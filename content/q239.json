@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Enforce global shift invariance across output masks",
+        "text": "Skip connections tend to reduce the number of parameters",
         "correct": false,
-        "explanation": "Segmentation aims for pixel-accurate alignment (equivariance), not throwing away positions."
+        "explanation": "Skip connections add no parameters; they concatenate or add feature maps."
       },
       {
         "letter": "B",
@@ -33,9 +33,9 @@
       },
       {
         "letter": "D",
-        "text": "Compress output channels for image-level labels",
+        "text": "Skip connections tend to replace the need for upsampling",
         "correct": false,
-        "explanation": "U-Net outputs full-resolution spatial masks rather than a single image-level classification vector."
+        "explanation": "U-Net still uses upsampling in the decoder; skips provide additional detail."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Enforce global shift invariance across output masks. Wrong. Segmentation aims for pixel-accurate alignment (equivariance), not throwing away positions."
+      "narration": "Option A. Skip connections tend to reduce the number of parameters. Wrong. Skip connections add no parameters; they concatenate or add feature maps."
     },
     {
       "key": "opt-b",
@@ -88,7 +88,7 @@
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Compress output channels for image-level labels. Wrong. U-Net outputs full-resolution spatial masks rather than a single image-level classification vector."
+      "narration": "Option D. Skip connections tend to replace the need for upsampling. Wrong. U-Net still uses upsampling in the decoder; skips provide additional detail."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "A because enforce global shift invariance across o?? am I cook",
+        "text": "A because skip connections tend to reduce the numb?? am I cook",
         "likes": 351,
         "time": "2h"
       },

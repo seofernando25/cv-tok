@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "Vertical epipolar bands require full 2D search",
+        "text": "Rectification tends to eliminate the need for camera calibration",
         "correct": false,
-        "explanation": "The key advantage is avoiding 2D search altogether by locking matches onto the same horizontal row."
+        "explanation": "Rectification requires calibration; it does not eliminate the need for it."
       },
       {
         "letter": "D",
-        "text": "Epipolar circles switch search to polar grids",
+        "text": "Epipolar lines tend to run vertically in rectified stereo pairs",
         "correct": false,
-        "explanation": "Parallel optical axes push epipoles to infinity, turning epipolar lines straight and horizontal rather than circular."
+        "explanation": "In rectified stereo, epipolar lines are horizontal (along scanlines)."
       }
     ]
   },
@@ -83,12 +83,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Vertical epipolar bands require full 2D search. Wrong. The key advantage is avoiding 2D search altogether by locking matches onto the same horizontal row."
+      "narration": "Option C. Rectification tends to eliminate the need for camera calibration. Wrong. Rectification requires calibration; it does not eliminate the need for it."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Epipolar circles switch search to polar grids. Wrong. Parallel optical axes push epipoles to infinity, turning epipolar lines straight and horizontal rather than circular."
+      "narration": "Option D. Epipolar lines tend to run vertically in rectified stereo pairs. Wrong. In rectified stereo, epipolar lines are horizontal (along scanlines)."
     },
     {
       "key": "outro",

@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Built-in identity skips bridging shallow blocks",
+        "text": "Three 3x3 layers tend to use more parameters than one 7x7",
         "correct": false,
-        "explanation": "VGGNet is purely sequential and lacks the residual skip connections introduced later in ResNet."
+        "explanation": "3x(3x3)=27 weights vs 49 for 7x7; stacked 3x3 uses fewer parameters."
       },
       {
         "letter": "B",
@@ -33,9 +33,9 @@
       },
       {
         "letter": "D",
-        "text": "Faster downsampling via larger built-in strides",
+        "text": "A single 7x7 layer tends to capture more non-linearities",
         "correct": false,
-        "explanation": "VGG keeps stride 1 in conv stacks and delegates spatial downsampling to separate max-pooling layers."
+        "explanation": "One 7x7 layer has one non-linearity; three 3x3 layers have three, adding more non-linearity."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Built-in identity skips bridging shallow blocks. Wrong. VGGNet is purely sequential and lacks the residual skip connections introduced later in ResNet."
+      "narration": "Option A. Three 3x3 layers tend to use more parameters than one 7x7. Wrong. 3x(3x3)=27 weights vs 49 for 7x7; stacked 3x3 uses fewer parameters."
     },
     {
       "key": "opt-b",
@@ -93,7 +93,7 @@
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Faster downsampling via larger built-in strides. Wrong. VGG keeps stride 1 in conv stacks and delegates spatial downsampling to separate max-pooling layers."
+      "narration": "Option D. A single 7x7 layer tends to capture more non-linearities. Wrong. One 7x7 layer has one non-linearity; three 3x3 layers have three, adding more non-linearity."
     },
     {
       "key": "outro",
@@ -112,7 +112,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "D because faster downsampling via larger built-in ?? am I cook",
+        "text": "D because a single 7x7 layer tends to capture more?? am I cook",
         "likes": 338,
         "time": "3h"
       },

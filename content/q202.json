@@ -15,21 +15,21 @@
     "options": [
       {
         "letter": "A",
-        "text": "Each output uses a local patch of neighbors",
+        "text": "Each output blends a weighted patch of neighboring pixels",
         "correct": false,
-        "explanation": "Describes neighborhood operations like blurring or edge filters rather than point processing."
+        "explanation": "Describes convolution or blur, which are neighborhood operations, not point processing."
       },
       {
         "letter": "B",
-        "text": "Each output mixes global Fourier coefficients",
+        "text": "Each output combines frequency coefficients from the full spectrum",
         "correct": false,
-        "explanation": "Refers to frequency-domain filtering, which draws on the whole spatial image at once."
+        "explanation": "Describes Fourier-domain filtering, which is global, not a per-pixel point operation."
       },
       {
         "letter": "C",
-        "text": "Each output ranks pixels inside a sliding window",
+        "text": "Each output selects the median value within a sliding window",
         "correct": false,
-        "explanation": "Describes order-statistic neighborhood filters such as median or min/max filtering."
+        "explanation": "Describes median filtering, an order-statistic neighborhood operation."
       },
       {
         "letter": "D",
@@ -73,17 +73,17 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Each output uses a local patch of neighbors. Wrong. Describes neighborhood operations like blurring or edge filters rather than point processing."
+      "narration": "Option A. Each output blends a weighted patch of neighboring pixels. Wrong. Describes convolution or blur, which are neighborhood operations, not point processing."
     },
     {
       "key": "opt-b",
       "speaker": "HOST",
-      "narration": "Option B. Each output mixes global Fourier coefficients. Wrong. Refers to frequency-domain filtering, which draws on the whole spatial image at once."
+      "narration": "Option B. Each output combines frequency coefficients from the full spectrum. Wrong. Describes Fourier-domain filtering, which is global, not a per-pixel point operation."
     },
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Each output ranks pixels inside a sliding window. Wrong. Describes order-statistic neighborhood filters such as median or min/max filtering."
+      "narration": "Option C. Each output selects the median value within a sliding window. Wrong. Describes median filtering, an order-statistic neighborhood operation."
     },
     {
       "key": "opt-d",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "A because each output uses a local patch of neighb?? am I cook",
+        "text": "A because each output blends a weighted patch of n?? am I cook",
         "likes": 338,
         "time": "2h"
       },

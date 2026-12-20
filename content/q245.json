@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "Disparity depends solely on vertical row height",
+        "text": "Disparity tends to be independent of the baseline distance",
         "correct": false,
-        "explanation": "Horizontal disparity is governed by baseline, focal length, and depth, not row index."
+        "explanation": "Disparity is directly proportional to baseline; longer baseline gives larger disparity."
       },
       {
         "letter": "D",
-        "text": "Disparity stays constant at all scene depths",
+        "text": "Disparity tends to increase linearly with depth",
         "correct": false,
-        "explanation": "If disparity were constant, stereo triangulation could not distinguish near objects from far ones."
+        "explanation": "Disparity is inversely proportional to depth (d = fB/Z), not linearly increasing."
       }
     ]
   },
@@ -83,12 +83,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Disparity depends solely on vertical row height. Wrong. Horizontal disparity is governed by baseline, focal length, and depth, not row index."
+      "narration": "Option C. Disparity tends to be independent of the baseline distance. Wrong. Disparity is directly proportional to baseline; longer baseline gives larger disparity."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Disparity stays constant at all scene depths. Wrong. If disparity were constant, stereo triangulation could not distinguish near objects from far ones."
+      "narration": "Option D. Disparity tends to increase linearly with depth. Wrong. Disparity is inversely proportional to depth (d = fB/Z), not linearly increasing."
     },
     {
       "key": "outro",

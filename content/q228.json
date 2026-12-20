@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "The depthwise normalization layers after ReLU",
+        "text": "The convolutional layers tend to hold most parameters",
         "correct": false,
-        "explanation": "Standard VGG-16 uses no BatchNorm layers, and even with BN, affine terms are tiny relative to dense layers."
+        "explanation": "VGG-16's FC layers hold ~90% of parameters; conv layers are parameter-efficient."
       },
       {
         "letter": "B",
@@ -27,9 +27,9 @@
       },
       {
         "letter": "C",
-        "text": "The early 3\u00d73 RGB convolutional filter banks",
+        "text": "The parameters tend to be evenly distributed across layers",
         "correct": false,
-        "explanation": "Early spatial layers have tiny kernels and relatively few channels, keeping weights small."
+        "explanation": "Parameters are heavily concentrated in the FC layers, not evenly distributed."
       },
       {
         "letter": "D",
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. The depthwise normalization layers after ReLU. Wrong. Standard VGG-16 uses no BatchNorm layers, and even with BN, affine terms are tiny relative to dense layers."
+      "narration": "Option A. The convolutional layers tend to hold most parameters. Wrong. VGG-16's FC layers hold ~90% of parameters; conv layers are parameter-efficient."
     },
     {
       "key": "opt-b",
@@ -83,7 +83,7 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. The early 3 times 3 RGB convolutional filter banks. Wrong. Early spatial layers have tiny kernels and relatively few channels, keeping weights small."
+      "narration": "Option C. The parameters tend to be evenly distributed across layers. Wrong. Parameters are heavily concentrated in the FC layers, not evenly distributed."
     },
     {
       "key": "opt-d",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "C because the early 3\u00d73 rgb convolutional filter b?? am I cook",
+        "text": "C because the parameters tend to be evenly distrib?? am I cook",
         "likes": 186,
         "time": "2h"
       },

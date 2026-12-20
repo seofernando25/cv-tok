@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Non-linear t-SNE neighborhood embedding",
+        "text": "K-means clustering tends to be equivalent to linear autoencoders",
         "correct": false,
-        "explanation": "t-SNE optimizes local pairwise probability divergences rather than linear squared reconstruction."
+        "explanation": "K-means is a clustering algorithm; PCA is the equivalent of linear autoencoders."
       },
       {
         "letter": "B",
@@ -33,9 +33,9 @@
       },
       {
         "letter": "D",
-        "text": "Discrete centroid clustering via k-means",
+        "text": "ICA tends to be equivalent to undercomplete linear autoencoders",
         "correct": false,
-        "explanation": "k-means assigns points to discrete cluster centers instead of projecting onto a continuous linear subspace."
+        "explanation": "ICA finds independent components; PCA (not ICA) matches linear autoencoders."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Non-linear t-SNE neighborhood embedding. Wrong. t-SNE optimizes local pairwise probability divergences rather than linear squared reconstruction."
+      "narration": "Option A. K-means clustering tends to be equivalent to linear autoencoders. Wrong. K-means is a clustering algorithm; PCA is the equivalent of linear autoencoders."
     },
     {
       "key": "opt-b",
@@ -88,7 +88,7 @@
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Discrete centroid clustering via k-means. Wrong. k-means assigns points to discrete cluster centers instead of projecting onto a continuous linear subspace."
+      "narration": "Option D. ICA tends to be equivalent to undercomplete linear autoencoders. Wrong. ICA finds independent components; PCA (not ICA) matches linear autoencoders."
     },
     {
       "key": "outro",

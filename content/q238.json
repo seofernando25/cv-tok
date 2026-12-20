@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Bounding-box coordinate regression loss terms",
+        "text": "DETR tends to replace anchors and NMS with learned queries",
         "correct": false,
-        "explanation": "DETR explicitly trains bounding-box regression losses (L1 and GIoU) inside its matching loss."
+        "explanation": "This is correct; it is not a wrong answer."
       },
       {
         "letter": "B",
@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "Convolutional image feature extraction backbones",
+        "text": "DETR tends to replace convolutions with pure MLPs",
         "correct": false,
-        "explanation": "DETR still extracts initial visual feature maps with a CNN backbone such as ResNet."
+        "explanation": "DETR uses a CNN backbone plus transformer; it does not use pure MLPs."
       },
       {
         "letter": "D",
-        "text": "Positional encodings and multi-head attention",
+        "text": "DETR tends to eliminate the need for a CNN backbone",
         "correct": false,
-        "explanation": "DETR relies directly on spatial positional encodings and transformer attention layers."
+        "explanation": "DETR uses a CNN backbone for feature extraction before the transformer."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Bounding-box coordinate regression loss terms. Wrong. DETR explicitly trains bounding-box regression losses (L1 and GIoU) inside its matching loss."
+      "narration": "Option A. DETR tends to replace anchors and NMS with learned queries. Wrong. This is correct; it is not a wrong answer."
     },
     {
       "key": "opt-b",
@@ -83,12 +83,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Convolutional image feature extraction backbones. Wrong. DETR still extracts initial visual feature maps with a CNN backbone such as ResNet."
+      "narration": "Option C. DETR tends to replace convolutions with pure MLPs. Wrong. DETR uses a CNN backbone plus transformer; it does not use pure MLPs."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Positional encodings and multi-head attention. Wrong. DETR relies directly on spatial positional encodings and transformer attention layers."
+      "narration": "Option D. DETR tends to eliminate the need for a CNN backbone. Wrong. DETR uses a CNN backbone for feature extraction before the transformer."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "C because convolutional image feature extraction b?? am I cook",
+        "text": "C because detr tends to replace convolutions with ?? am I cook",
         "likes": 282,
         "time": "3h"
       },

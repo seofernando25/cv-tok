@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "To turn attention cost exponential in pixels",
+        "text": "Swin tends to alternate attention types to increase model depth",
         "correct": false,
-        "explanation": "Window partitioning reduces cost from quadratic to linear in image size, not exponential."
+        "explanation": "The alternation enables cross-window connections, not just depth."
       },
       {
         "letter": "B",
@@ -27,9 +27,9 @@
       },
       {
         "letter": "C",
-        "text": "To discard positional bias from deeper layers",
+        "text": "W-MSA and SW-MSA tend to produce identical attention patterns",
         "correct": false,
-        "explanation": "Swin retains relative position biases inside windows across its stages."
+        "explanation": "Shifted windows create different groupings, enabling information flow across window boundaries."
       },
       {
         "letter": "D",
@@ -68,7 +68,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. To turn attention cost exponential in pixels. Wrong. Window partitioning reduces cost from quadratic to linear in image size, not exponential."
+      "narration": "Option A. Swin tends to alternate attention types to increase model depth. Wrong. The alternation enables cross-window connections, not just depth."
     },
     {
       "key": "opt-b",
@@ -78,7 +78,7 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. To discard positional bias from deeper layers. Wrong. Swin retains relative position biases inside windows across its stages."
+      "narration": "Option C. W-MSA and SW-MSA tend to produce identical attention patterns. Wrong. Shifted windows create different groupings, enabling information flow across window boundaries."
     },
     {
       "key": "opt-d",

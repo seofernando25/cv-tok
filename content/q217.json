@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "It squashes large positive logits under one",
+        "text": "PReLU tends to produce sparse activations like standard ReLU",
         "correct": false,
-        "explanation": "PReLU remains the identity function for positive inputs and never bounds them."
+        "explanation": "PReLU passes negative values scaled by alpha; it is not sparse."
       },
       {
         "letter": "D",
-        "text": "It guarantees convex training loss surfaces",
+        "text": "PReLU tends to reduce model parameters compared to ReLU",
         "correct": false,
-        "explanation": "Deep networks remain non-convex regardless of whether ReLU or PReLU is used."
+        "explanation": "PReLU adds one parameter per channel; it increases parameters slightly."
       }
     ]
   },
@@ -88,12 +88,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. It squashes large positive logits under one. Wrong. PReLU remains the identity function for positive inputs and never bounds them."
+      "narration": "Option C. PReLU tends to produce sparse activations like standard ReLU. Wrong. PReLU passes negative values scaled by alpha; it is not sparse."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. It guarantees convex training loss surfaces. Wrong. Deep networks remain non-convex regardless of whether ReLU or PReLU is used."
+      "narration": "Option D. PReLU tends to reduce model parameters compared to ReLU. Wrong. PReLU adds one parameter per channel; it increases parameters slightly."
     },
     {
       "key": "outro",
@@ -112,7 +112,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "D because it guarantees convex training loss surfa?? am I cook",
+        "text": "D because prelu tends to reduce model parameters c?? am I cook",
         "likes": 242,
         "time": "5h"
       },

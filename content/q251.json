@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "MAE decoders crash above a quarter visible",
+        "text": "MAE tends to mask 75% because lower ratios waste compute",
         "correct": false,
-        "explanation": "The lightweight decoder handles full token sequences including mask tokens without a 25% cap."
+        "explanation": "Lower ratios are less efficient for learning; 75% forces holistic understanding."
       },
       {
         "letter": "B",
@@ -27,9 +27,9 @@
       },
       {
         "letter": "C",
-        "text": "ViT patches hold less bits than single letters",
+        "text": "MAE tends to mask 75% to match BERT's masking ratio",
         "correct": false,
-        "explanation": "Image patches contain dense pixel vectors and carry plenty of local signal, not fewer bits than letters."
+        "explanation": "BERT masks 15%; MAE's 75% is much higher and serves a different purpose."
       },
       {
         "letter": "D",
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. MAE decoders crash above a quarter visible. Wrong. The lightweight decoder handles full token sequences including mask tokens without a 25% cap."
+      "narration": "Option A. MAE tends to mask 75% because lower ratios waste compute. Wrong. Lower ratios are less efficient for learning; 75% forces holistic understanding."
     },
     {
       "key": "opt-b",
@@ -83,7 +83,7 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. ViT patches hold less bits than single letters. Wrong. Image patches contain dense pixel vectors and carry plenty of local signal, not fewer bits than letters."
+      "narration": "Option C. MAE tends to mask 75% to match BERT's masking ratio. Wrong. BERT masks 15%; MAE's 75% is much higher and serves a different purpose."
     },
     {
       "key": "opt-d",

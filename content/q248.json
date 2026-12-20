@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "It fails on static scenes with camera motion",
+        "text": "Monocular depth tends to provide metric scale for flow",
         "correct": false,
-        "explanation": "Static rigid scenes under known camera motion are precisely the setting where reprojection flow works."
+        "explanation": "Monocular depth is scale-ambiguous; it does not provide metric scale without additional info."
       },
       {
         "letter": "B",
@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "It cannot estimate focal length from one view",
+        "text": "Unprojected depth tends to capture non-rigid object motion",
         "correct": false,
-        "explanation": "MoGe specifically predicts both depth and camera focal length from a single image."
+        "explanation": "Unprojecting depth captures camera motion only; non-rigid object motion is not captured."
       },
       {
         "letter": "D",
-        "text": "It requires synchronized stereo rigs at test",
+        "text": "MoGe depth tends to be too accurate for flow generation",
         "correct": false,
-        "explanation": "MoGe is a monocular predictor and does not require a dual-camera stereo rig."
+        "explanation": "MoGe depth has errors and scale ambiguity; it is not too accurate."
       }
     ]
   },
@@ -68,7 +68,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. It fails on static scenes with camera motion. Wrong. Static rigid scenes under known camera motion are precisely the setting where reprojection flow works."
+      "narration": "Option A. Monocular depth tends to provide metric scale for flow. Wrong. Monocular depth is scale-ambiguous; it does not provide metric scale without additional info."
     },
     {
       "key": "opt-b",
@@ -78,12 +78,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. It cannot estimate focal length from one view. Wrong. MoGe specifically predicts both depth and camera focal length from a single image."
+      "narration": "Option C. Unprojected depth tends to capture non-rigid object motion. Wrong. Unprojecting depth captures camera motion only; non-rigid object motion is not captured."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. It requires synchronized stereo rigs at test. Wrong. MoGe is a monocular predictor and does not require a dual-camera stereo rig."
+      "narration": "Option D. MoGe depth tends to be too accurate for flow generation. Wrong. MoGe depth has errors and scale ambiguity; it is not too accurate."
     },
     {
       "key": "outro",
@@ -102,7 +102,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "D because it requires synchronized stereo rigs at ?? am I cook",
+        "text": "D because moge depth tends to be too accurate for ?? am I cook",
         "likes": 275,
         "time": "2h"
       },

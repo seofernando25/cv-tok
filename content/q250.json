@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Huge batch negatives plus an MLP predictor",
+        "text": "DINO tends to use negative pairs to prevent collapse",
         "correct": false,
-        "explanation": "Large in-batch negative queues belong to SimCLR/MoCo, and an asymmetric predictor belongs to BYOL."
+        "explanation": "DINO prevents collapse without negative pairs, using centering and sharpening instead."
       },
       {
         "letter": "B",
@@ -33,9 +33,9 @@
       },
       {
         "letter": "D",
-        "text": "Supervised cross-entropy on ImageNet labels",
+        "text": "DINO tends to use the same teacher and student weights",
         "correct": false,
-        "explanation": "DINO is self-supervised and trains student-teacher views without ground-truth class labels."
+        "explanation": "DINO uses a momentum-updated teacher that differs from the student."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Huge batch negatives plus an MLP predictor. Wrong. Large in-batch negative queues belong to SimCLR/MoCo, and an asymmetric predictor belongs to BYOL."
+      "narration": "Option A. DINO tends to use negative pairs to prevent collapse. Wrong. DINO prevents collapse without negative pairs, using centering and sharpening instead."
     },
     {
       "key": "opt-b",
@@ -88,7 +88,7 @@
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Supervised cross-entropy on ImageNet labels. Wrong. DINO is self-supervised and trains student-teacher views without ground-truth class labels."
+      "narration": "Option D. DINO tends to use the same teacher and student weights. Wrong. DINO uses a momentum-updated teacher that differs from the student."
     },
     {
       "key": "outro",

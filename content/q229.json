@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Guarantee exact rotation-invariant feature maps",
+        "text": "1x1 convs tend to increase the spatial resolution of feature maps",
         "correct": false,
-        "explanation": "1\u00d71 pointwise convs mix channels at a single pixel without imparting rotation invariance."
+        "explanation": "1x1 convs preserve spatial dimensions; they operate channel-wise."
       },
       {
         "letter": "B",
@@ -27,9 +27,9 @@
       },
       {
         "letter": "C",
-        "text": "Upsample small maps to match original resolution",
+        "text": "1x1 convs tend to replace the need for non-linear activations",
         "correct": false,
-        "explanation": "1\u00d71 convolutions keep spatial height and width unchanged."
+        "explanation": "1x1 convs are linear; non-linearities are still needed after them."
       },
       {
         "letter": "D",
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Guarantee exact rotation-invariant feature maps. Wrong. 1 times 1 pointwise convs mix channels at a single pixel without imparting rotation invariance."
+      "narration": "Option A. 1x1 convs tend to increase the spatial resolution of feature maps. Wrong. 1x1 convs preserve spatial dimensions; they operate channel-wise."
     },
     {
       "key": "opt-b",
@@ -83,7 +83,7 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Upsample small maps to match original resolution. Wrong. 1 times 1 convolutions keep spatial height and width unchanged."
+      "narration": "Option C. 1x1 convs tend to replace the need for non-linear activations. Wrong. 1x1 convs are linear; non-linearities are still needed after them."
     },
     {
       "key": "opt-d",

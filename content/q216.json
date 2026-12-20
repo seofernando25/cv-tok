@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Their positive outputs grow without any bound",
+        "text": "Sigmoid outputs tend to saturate near zero and one",
         "correct": false,
-        "explanation": "Sigmoid outputs stay strictly bounded inside (0, 1); unbounded growth belongs to activations like ReLU."
+        "explanation": "This is true but describes saturation, not the vanishing gradient mechanism."
       },
       {
         "letter": "B",
@@ -27,9 +27,9 @@
       },
       {
         "letter": "C",
-        "text": "Their derivatives flip sign on negative inputs",
+        "text": "Sigmoid tends to produce sparse activations like ReLU",
         "correct": false,
-        "explanation": "The sigmoid derivative is always strictly positive everywhere on the real line."
+        "explanation": "Sigmoid outputs are dense in (0,1); ReLU produces sparsity."
       },
       {
         "letter": "D",
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Their positive outputs grow without any bound. Wrong. Sigmoid outputs stay strictly bounded inside (0, 1); unbounded growth belongs to activations like ReLU."
+      "narration": "Option A. Sigmoid outputs tend to saturate near zero and one. Wrong. This is true but describes saturation, not the vanishing gradient mechanism."
     },
     {
       "key": "opt-b",
@@ -83,7 +83,7 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Their derivatives flip sign on negative inputs. Wrong. The sigmoid derivative is always strictly positive everywhere on the real line."
+      "narration": "Option C. Sigmoid tends to produce sparse activations like ReLU. Wrong. Sigmoid outputs are dense in (0,1); ReLU produces sparsity."
     },
     {
       "key": "opt-d",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "A because their positive outputs grow without any ?? am I cook",
+        "text": "A because sigmoid outputs tend to saturate near ze?? am I cook",
         "likes": 305,
         "time": "6h"
       },

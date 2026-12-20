@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "Randomize early layers and retain the old head",
+        "text": "Train from scratch, then transfer weights to the target",
         "correct": false,
-        "explanation": "Early conv layers hold reusable edges and textures; keeping the old head retains outdated class outputs."
+        "explanation": "This reverses the workflow; transfer learning starts from pre-trained weights."
       },
       {
         "letter": "D",
-        "text": "Append a new softmax directly onto old logits",
+        "text": "Fine-tune the full network at once with a high learning rate",
         "correct": false,
-        "explanation": "Old output logits remain locked to the original task's classes and discard rich pre-head features."
+        "explanation": "High LR on pre-trained features tends to destroy them; gradual unfreezing is standard."
       }
     ]
   },
@@ -83,12 +83,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Randomize early layers and retain the old head. Wrong. Early conv layers hold reusable edges and textures; keeping the old head retains outdated class outputs."
+      "narration": "Option C. Train from scratch, then transfer weights to the target. Wrong. This reverses the workflow; transfer learning starts from pre-trained weights."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Append a new softmax directly onto old logits. Wrong. Old output logits remain locked to the original task's classes and discard rich pre-head features."
+      "narration": "Option D. Fine-tune the full network at once with a high learning rate. Wrong. High LR on pre-trained features tends to destroy them; gradual unfreezing is standard."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "C because randomize early layers and retain the ol?? am I cook",
+        "text": "C because train from scratch, then transfer weight?? am I cook",
         "likes": 229,
         "time": "5h"
       },

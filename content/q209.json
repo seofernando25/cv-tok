@@ -15,21 +15,21 @@
     "options": [
       {
         "letter": "A",
-        "text": "Recall drops while precision usually increases",
+        "text": "Recall tends to drop while precision tends to rise",
         "correct": false,
-        "explanation": "This happens when raising the threshold, which makes positive predictions stricter."
+        "explanation": "This describes raising the threshold, not lowering it."
       },
       {
         "letter": "B",
-        "text": "Both recall and precision drop together sharply",
+        "text": "Both recall and precision tend to decrease together",
         "correct": false,
-        "explanation": "Lowering the threshold cannot create additional false negatives, so recall cannot decrease."
+        "explanation": "Lowering the threshold captures more positives, so recall rises; they do not both drop."
       },
       {
         "letter": "C",
-        "text": "True positive rate stays fixed at every cutoff",
+        "text": "The true positive rate remains stable across cutoffs",
         "correct": false,
-        "explanation": "True positive rate equals recall, which responds directly to threshold adjustments."
+        "explanation": "True positive rate equals recall, which changes directly with the threshold."
       },
       {
         "letter": "D",
@@ -73,17 +73,17 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Recall drops while precision usually increases. Wrong. This happens when raising the threshold, which makes positive predictions stricter."
+      "narration": "Option A. Recall tends to drop while precision tends to rise. Wrong. This describes raising the threshold, not lowering it."
     },
     {
       "key": "opt-b",
       "speaker": "HOST",
-      "narration": "Option B. Both recall and precision drop together sharply. Wrong. Lowering the threshold cannot create additional false negatives, so recall cannot decrease."
+      "narration": "Option B. Both recall and precision tend to decrease together. Wrong. Lowering the threshold captures more positives, so recall rises; they do not both drop."
     },
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. True positive rate stays fixed at every cutoff. Wrong. True positive rate equals recall, which responds directly to threshold adjustments."
+      "narration": "Option C. The true positive rate remains stable across cutoffs. Wrong. True positive rate equals recall, which changes directly with the threshold."
     },
     {
       "key": "opt-d",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "A because recall drops while precision usually inc?? am I cook",
+        "text": "A because recall tends to drop while precision ten?? am I cook",
         "likes": 120,
         "time": "2h"
       },

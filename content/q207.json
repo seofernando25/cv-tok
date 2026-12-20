@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Linear boundaries collapse to zero far out",
+        "text": "The linear margin shrinks toward zero for distant inputs",
         "correct": false,
-        "explanation": "Linear decision margins grow linearly in magnitude away from the hyperplane rather than collapsing."
+        "explanation": "Linear margins grow with distance from the boundary; they do not shrink."
       },
       {
         "letter": "B",
@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "Cross-entropy updates halt on new leaf textures",
+        "text": "Cross-entropy gradients vanish on unfamiliar leaf textures",
         "correct": false,
-        "explanation": "The collapse occurred at test time when weights were fixed, not from training updates."
+        "explanation": "The failure occurred at test time with fixed weights; training gradients are irrelevant."
       },
       {
         "letter": "D",
-        "text": "Binary classifiers reject all out-of-distribution data",
+        "text": "Binary classifiers tend to reject out-of-distribution samples",
         "correct": false,
-        "explanation": "Out-of-distribution samples were falsely accepted as positive rather than rejected."
+        "explanation": "The opposite happened: OOD samples were falsely accepted as positive."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Linear boundaries collapse to zero far out. Wrong. Linear decision margins grow linearly in magnitude away from the hyperplane rather than collapsing."
+      "narration": "Option A. The linear margin shrinks toward zero for distant inputs. Wrong. Linear margins grow with distance from the boundary; they do not shrink."
     },
     {
       "key": "opt-b",
@@ -88,12 +88,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Cross-entropy updates halt on new leaf textures. Wrong. The collapse occurred at test time when weights were fixed, not from training updates."
+      "narration": "Option C. Cross-entropy gradients vanish on unfamiliar leaf textures. Wrong. The failure occurred at test time with fixed weights; training gradients are irrelevant."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Binary classifiers reject all out-of-distribution data. Wrong. Out-of-distribution samples were falsely accepted as positive rather than rejected."
+      "narration": "Option D. Binary classifiers tend to reject out-of-distribution samples. Wrong. The opposite happened: OOD samples were falsely accepted as positive."
     },
     {
       "key": "outro",
@@ -112,7 +112,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "A because linear boundaries collapse to zero far o?? am I cook",
+        "text": "A because the linear margin shrinks toward zero fo?? am I cook",
         "likes": 395,
         "time": "5h"
       },

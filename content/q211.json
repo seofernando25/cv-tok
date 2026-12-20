@@ -21,21 +21,21 @@
       },
       {
         "letter": "B",
-        "text": "Random splits unbalance validation batch sizes",
+        "text": "Random splits tend to unbalance validation batch sizes",
         "correct": false,
-        "explanation": "Random splitting produces even subset sizes; the hazard is shared instance identity across splits."
+        "explanation": "Random splitting produces roughly even subsets; the real hazard is identity leakage."
       },
       {
         "letter": "C",
-        "text": "Cross-entropy requires grouped mini-batch keys",
+        "text": "Cross-entropy tends to require grouped mini-batch keys",
         "correct": false,
-        "explanation": "Standard cross-entropy acts per sample and does not require specimen or track grouping."
+        "explanation": "Standard cross-entropy operates per sample and needs no grouping."
       },
       {
         "letter": "D",
-        "text": "BatchNorm crashes on shuffled video frame orders",
+        "text": "BatchNorm tends to crash on shuffled video frame orders",
         "correct": false,
-        "explanation": "BatchNorm processes each image independently in a mini-batch without requiring temporal ordering."
+        "explanation": "BatchNorm processes each image independently; frame order does not cause crashes."
       }
     ]
   },
@@ -78,17 +78,17 @@
     {
       "key": "opt-b",
       "speaker": "HOST",
-      "narration": "Option B. Random splits unbalance validation batch sizes. Wrong. Random splitting produces even subset sizes; the hazard is shared instance identity across splits."
+      "narration": "Option B. Random splits tend to unbalance validation batch sizes. Wrong. Random splitting produces roughly even subsets; the real hazard is identity leakage."
     },
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Cross-entropy requires grouped mini-batch keys. Wrong. Standard cross-entropy acts per sample and does not require specimen or track grouping."
+      "narration": "Option C. Cross-entropy tends to require grouped mini-batch keys. Wrong. Standard cross-entropy operates per sample and needs no grouping."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. BatchNorm crashes on shuffled video frame orders. Wrong. BatchNorm processes each image independently in a mini-batch without requiring temporal ordering."
+      "narration": "Option D. BatchNorm tends to crash on shuffled video frame orders. Wrong. BatchNorm processes each image independently; frame order does not cause crashes."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "B because random splits unbalance validation batch?? am I cook",
+        "text": "B because random splits tend to unbalance validati?? am I cook",
         "likes": 329,
         "time": "6h"
       },

@@ -21,21 +21,21 @@
       },
       {
         "letter": "B",
-        "text": "It shifts image borders by half a window step",
+        "text": "It applies a fixed offset to pixels near the image boundary",
         "correct": false,
-        "explanation": "Sub-pixel shifts or border offsets do not determine whether a filter obeys linearity."
+        "explanation": "Border handling affects edge pixels but does not determine linearity of the filter itself."
       },
       {
         "letter": "C",
-        "text": "It assigns unequal weights to corner pixels",
+        "text": "It weights corner pixels differently from center pixels",
         "correct": false,
-        "explanation": "Unequal fixed weights still form a linear weighted sum that satisfies superposition."
+        "explanation": "Unequal fixed weights still produce a linear weighted sum, which is linear."
       },
       {
         "letter": "D",
-        "text": "It removes high frequencies in Fourier space",
+        "text": "It attenuates high-frequency components in the Fourier domain",
         "correct": false,
-        "explanation": "Ideal low-pass frequency cutoffs are linear shift-invariant operations."
+        "explanation": "Frequency-domain low-pass filtering is a linear shift-invariant operation."
       }
     ]
   },
@@ -78,17 +78,17 @@
     {
       "key": "opt-b",
       "speaker": "HOST",
-      "narration": "Option B. It shifts image borders by half a window step. Wrong. Sub-pixel shifts or border offsets do not determine whether a filter obeys linearity."
+      "narration": "Option B. It applies a fixed offset to pixels near the image boundary. Wrong. Border handling affects edge pixels but does not determine linearity of the filter itself."
     },
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. It assigns unequal weights to corner pixels. Wrong. Unequal fixed weights still form a linear weighted sum that satisfies superposition."
+      "narration": "Option C. It weights corner pixels differently from center pixels. Wrong. Unequal fixed weights still produce a linear weighted sum, which is linear."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. It removes high frequencies in Fourier space. Wrong. Ideal low-pass frequency cutoffs are linear shift-invariant operations."
+      "narration": "Option D. It attenuates high-frequency components in the Fourier domain. Wrong. Frequency-domain low-pass filtering is a linear shift-invariant operation."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "C because it assigns unequal weights to corner pix?? am I cook",
+        "text": "C because it weights corner pixels differently fro?? am I cook",
         "likes": 208,
         "time": "3h"
       },

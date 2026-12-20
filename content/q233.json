@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "Dropout injects noise; BN zeroes half the units",
+        "text": "Dropout tends to activate more neurons during inference",
         "correct": false,
-        "explanation": "Noise injection and unit dropping do not describe inference behavior for either layer."
+        "explanation": "Dropout is disabled at inference; all neurons are used, not more activated."
       },
       {
         "letter": "B",
@@ -27,15 +27,15 @@
       },
       {
         "letter": "C",
-        "text": "Dropout stays active; BN drops affine scales",
+        "text": "BatchNorm tends to use batch statistics during inference",
         "correct": false,
-        "explanation": "Keeping Dropout active corrupts test predictions stochastically, and BN keeps its learned gamma and beta."
+        "explanation": "BatchNorm uses running averages at inference, not batch statistics."
       },
       {
         "letter": "D",
-        "text": "Both recompute statistics per single image",
+        "text": "Both tend to behave identically in train and eval modes",
         "correct": false,
-        "explanation": "Single-image statistics cannot form a batch estimate in BatchNorm and ignore Dropout's test-time identity behavior."
+        "explanation": "Both change behavior: dropout disables, BatchNorm switches to running stats."
       }
     ]
   },
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Dropout injects noise; BN zeroes half the units. Wrong. Noise injection and unit dropping do not describe inference behavior for either layer."
+      "narration": "Option A. Dropout tends to activate more neurons during inference. Wrong. Dropout is disabled at inference; all neurons are used, not more activated."
     },
     {
       "key": "opt-b",
@@ -83,12 +83,12 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. Dropout stays active; BN drops affine scales. Wrong. Keeping Dropout active corrupts test predictions stochastically, and BN keeps its learned gamma and beta."
+      "narration": "Option C. BatchNorm tends to use batch statistics during inference. Wrong. BatchNorm uses running averages at inference, not batch statistics."
     },
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Both recompute statistics per single image. Wrong. Single-image statistics cannot form a batch estimate in BatchNorm and ignore Dropout's test-time identity behavior."
+      "narration": "Option D. Both tend to behave identically in train and eval modes. Wrong. Both change behavior: dropout disables, BatchNorm switches to running stats."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "A because dropout injects noise; bn zeroes half th?? am I cook",
+        "text": "A because dropout tends to activate more neurons d?? am I cook",
         "likes": 337,
         "time": "6h"
       },

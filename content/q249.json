@@ -15,9 +15,9 @@
     "options": [
       {
         "letter": "A",
-        "text": "To build higher-resolution 4D disparity cubes",
+        "text": "STTR tends to use a larger 4D cost volume than classical stereo",
         "correct": false,
-        "explanation": "STTR aims to replace heavy volumetric cost tensors rather than enlarging them."
+        "explanation": "STTR replaces the cost volume with cross-attention; it does not use a larger one."
       },
       {
         "letter": "B",
@@ -27,9 +27,9 @@
       },
       {
         "letter": "C",
-        "text": "To trade epipolar lines for bundle adjustment",
+        "text": "STTR tends to rely on hand-crafted matching cost functions",
         "correct": false,
-        "explanation": "STTR operates on rectified epipolar lines rather than running multi-view bundle adjustment."
+        "explanation": "STTR learns matching via attention; it does not use hand-crafted costs."
       },
       {
         "letter": "D",
@@ -73,7 +73,7 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. To build higher-resolution 4D disparity cubes. Wrong. STTR aims to replace heavy volumetric cost tensors rather than enlarging them."
+      "narration": "Option A. STTR tends to use a larger 4D cost volume than classical stereo. Wrong. STTR replaces the cost volume with cross-attention; it does not use a larger one."
     },
     {
       "key": "opt-b",
@@ -83,7 +83,7 @@
     {
       "key": "opt-c",
       "speaker": "HOST",
-      "narration": "Option C. To trade epipolar lines for bundle adjustment. Wrong. STTR operates on rectified epipolar lines rather than running multi-view bundle adjustment."
+      "narration": "Option C. STTR tends to rely on hand-crafted matching cost functions. Wrong. STTR learns matching via attention; it does not use hand-crafted costs."
     },
     {
       "key": "opt-d",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "A because to build higher-resolution 4d disparity ?? am I cook",
+        "text": "A because sttr tends to use a larger 4d cost volum?? am I cook",
         "likes": 298,
         "time": "5h"
       },

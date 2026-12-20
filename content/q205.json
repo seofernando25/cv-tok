@@ -15,15 +15,15 @@
     "options": [
       {
         "letter": "A",
-        "text": "Associativity removes intermediate weights",
+        "text": "Associativity allows dropping intermediate kernel coefficients",
         "correct": false,
-        "explanation": "Fusing linear filters merges coefficients into a slightly larger kernel rather than dropping weights."
+        "explanation": "Fusing merges coefficients into a larger kernel; no weights are discarded."
       },
       {
         "letter": "B",
-        "text": "Combined kernels turn symmetric automatically",
+        "text": "The combined kernel becomes symmetric after fusion",
         "correct": false,
-        "explanation": "Convolving arbitrary asymmetric kernels does not force symmetry."
+        "explanation": "Convolving asymmetric kernels produces an asymmetric result; symmetry is not forced."
       },
       {
         "letter": "C",
@@ -33,9 +33,9 @@
       },
       {
         "letter": "D",
-        "text": "Combined kernels skip all border handling",
+        "text": "The fused kernel avoids boundary handling at image edges",
         "correct": false,
-        "explanation": "A fused larger kernel still needs appropriate boundary handling at image edges."
+        "explanation": "A larger fused kernel still needs padding or cropping at borders."
       }
     ]
   },
@@ -68,12 +68,12 @@
     {
       "key": "opt-a",
       "speaker": "HOST",
-      "narration": "Option A. Associativity removes intermediate weights. Wrong. Fusing linear filters merges coefficients into a slightly larger kernel rather than dropping weights."
+      "narration": "Option A. Associativity allows dropping intermediate kernel coefficients. Wrong. Fusing merges coefficients into a larger kernel; no weights are discarded."
     },
     {
       "key": "opt-b",
       "speaker": "HOST",
-      "narration": "Option B. Combined kernels turn symmetric automatically. Wrong. Convolving arbitrary asymmetric kernels does not force symmetry."
+      "narration": "Option B. The combined kernel becomes symmetric after fusion. Wrong. Convolving asymmetric kernels produces an asymmetric result; symmetry is not forced."
     },
     {
       "key": "opt-c",
@@ -88,7 +88,7 @@
     {
       "key": "opt-d",
       "speaker": "HOST",
-      "narration": "Option D. Combined kernels skip all border handling. Wrong. A fused larger kernel still needs appropriate boundary handling at image edges."
+      "narration": "Option D. The fused kernel avoids boundary handling at image edges. Wrong. A larger fused kernel still needs padding or cropping at borders."
     },
     {
       "key": "outro",
@@ -107,7 +107,7 @@
     "comments": [
       {
         "user": "grad.student.wav",
-        "text": "B because combined kernels turn symmetric automati?? am I cook",
+        "text": "B because the combined kernel becomes symmetric af?? am I cook",
         "likes": 293,
         "time": "4h"
       },
