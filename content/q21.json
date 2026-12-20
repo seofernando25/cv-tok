@@ -1,0 +1,130 @@
+{
+  "id": 21,
+  "title": "Deconvolution Is a Lie",
+  "format": "stitch",
+  "module": "cnn",
+  "accent": "rose",
+  "mood": "playful",
+  "captions": "karaoke",
+  "posterBeat": "freeze",
+  "cast": {
+    "WRONG": {
+      "voice": "Laomedeia",
+      "style": "Overconfident influencer, fast, bubbly, zero doubt, a little vocal fry.",
+      "label": "@pixel.guru",
+      "color": "rose",
+      "rate": 1.08
+    },
+    "ME": {
+      "voice": "Charon",
+      "style": "Calm, amused, patient correction. Dry humour. clears down on the key facts.",
+      "label": "",
+      "color": "teal"
+    }
+  },
+  "beats": [
+    {
+      "key": "clip",
+      "speaker": "WRONG",
+      "narration": "Deconvolution is easy! A transposed conv just undoes your convolution. Blur goes in, sharp comes out. Pixels back. You're welcome."
+    },
+    {
+      "key": "freeze",
+      "speaker": "ME",
+      "narration": "Okay. No.",
+      "hold": 0.4
+    },
+    {
+      "key": "why-it-sounds-right",
+      "speaker": "ME",
+      "narration": "I get it, the name says so. And real deconvolution does undo a blur. You divide in the Fourier domain: F equals G over H."
+    },
+    {
+      "key": "transpose",
+      "speaker": "ME",
+      "narration": "But a transposed convolution never divides by anything. It takes the convolution's matrix and just transposes it. Same pattern, flipped. The shape grows. Nothing is inverted."
+    },
+    {
+      "key": "stamp",
+      "speaker": "ME",
+      "narration": "Picture it with stride one half. Each input pixel stamps a copy of the kernel onto a bigger output, and the stamps add up where they overlap. And those kernel weights? Learned."
+    },
+    {
+      "key": "lost",
+      "speaker": "ME",
+      "narration": "Whatever the forward pass threw away, the ReLU, the pooling, is gone. Upsampling can only make a smart guess."
+    },
+    {
+      "key": "signoff",
+      "speaker": "ME",
+      "narration": "Learned upsampling, not inversion. Call it transposed convolution, and your decoder stops lying to you."
+    }
+  ],
+  "social": {
+    "handle": "cv.tok",
+    "caption": "stitch with @pixel.guru: no, deconvolution is not an undo button",
+    "hashtags": "#stitch #deconvolution #transposedconv #cnn #computervision #studytok",
+    "likes": 41200,
+    "saves": 7800,
+    "shares": 2950,
+    "sound": "original sound · cv.tok · Laomedeia, Charon",
+    "comments": [
+      {
+        "user": "pixel.guru",
+        "text": "ok but it's literally called DEconvolution",
+        "likes": 1204,
+        "time": "4h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "and a seahorse is not a horse. names lie, matrices don't",
+            "likes": 640,
+            "time": "3h"
+          }
+        ]
+      },
+      {
+        "user": "kernel.kween",
+        "text": "the stamp animation is so good, I finally get overlapping outputs",
+        "likes": 733,
+        "time": "5h",
+        "replies": []
+      },
+      {
+        "user": "freq_domain_fan",
+        "text": "F = G/H is the REAL deconvolution, wiener filter if you're fancy",
+        "likes": 391,
+        "time": "6h",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "yes, and it blows up where H is near zero. different beast entirely",
+            "likes": 112,
+            "time": "5h"
+          }
+        ]
+      },
+      {
+        "user": "decoder_dan",
+        "text": "so my U-Net upsampling is learned guessing??",
+        "likes": 286,
+        "time": "1d",
+        "replies": [
+          {
+            "user": "cv.tok",
+            "text": "learned and very good guessing, yes",
+            "likes": 94,
+            "time": "1d"
+          }
+        ]
+      },
+      {
+        "user": "checkerboard_hater",
+        "text": "and the overlap is why you get checkerboard artifacts",
+        "likes": 205,
+        "time": "2d",
+        "replies": []
+      }
+    ]
+  }
+}
